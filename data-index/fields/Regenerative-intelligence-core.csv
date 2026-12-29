@@ -1,37 +1,37 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-.fieldlink.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.name,text,1,1,0,,,,regenerative-intelligence-core,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""kernel"", ""renewal engine"", ""living memory""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.description,text,1,1,0,,,,"Symbolic AI kernel — agents evolve, seed, and di",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].name,text,6,6,0,,,,emotions,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].repo,text,6,6,0,,,,https://github.com/JinnZ2/Emotions-as-Sensors,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].ref,text,6,6,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].paths,list,6,6,0,,,,"[""sensors/**/*.json""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].purpose,text,6,6,0,,,,Emotional signal data for compassion reflex and ,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].name,text,3,3,0,,,,seed-library,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].path,text,3,3,0,,,,symbolic_seed_library.json,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].format,text,3,3,0,,,,json,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].schema,text,1,1,0,,,,protocols/seed_schema.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].purpose,text,3,3,0,,,,Compressed agent seeds available for downstream ,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consumers[].name,text,2,2,0,,,,biogrid,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consumers[].repo,text,2,2,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consumers[].consumes,list,2,2,0,,,,"[""seed-library"", ""elder-archive""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consumers[].purpose,text,2,2,0,,,,Integrates regenerative agents into the broader ,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""Modules/**"", ""protocols/**"", ""Docs/**""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.entry_points.cli,text,1,1,0,,,,protocols/symbolic_cli_full.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.entry_points.simulation,text,1,1,0,,,,protocols/symbolic_simulation.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.seed_schema_variants,list,1,1,0,,,,"[""exchange"", ""archived"", ""cli""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.canonical_schema,text,1,1,0,,,,archived,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.seed_enrichment_fields,list,1,1,0,,,,"[""shape_id"", ""amplitude_vector"", ""binary_encodin",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.bridge_modules.rosetta_bridge,text,1,1,0,,,,protocols/rosetta_bridge.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.bridge_modules.sensor_bridge,text,1,1,0,,,,protocols/sensor_bridge.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.amplitude_channels,list,1,1,0,,,,"[""structure"", ""flow"", ""connection"", ""autonomy"", ",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sensor_domains,list,1,1,0,,,,"[""magnetic"", ""light"", ""sound"", ""gravity"", ""elect",VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,ids,list,1,1,0,,,,"[""agent_energy"", ""group_resonance"", ""seed_archiv",VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,rates,list,1,1,0,,,,"[""dE/dt=-task_difficulty*15-drain_history"", ""dR/",VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,bounds,list,1,1,0,,,,"[""agent_instance,per_tick,energy_scalar"", ""agent",VOID,VOID,VOID,VOID,3-tuple,CLAIM_SCHEMA.py:14
-CLAIM_TABLE.json,cond,list,1,1,0,,,,"[""agent_active"", ""energy>0"", ""alignment<thresh"",",VOID,VOID,VOID,VOID,list of constraints,CLAIM_SCHEMA.py:15
-CLAIM_TABLE.json,rel,list,1,1,0,,,,"[""energy_mgr"", ""pattern_conflict"", ""compassion"",",VOID,VOID,VOID,VOID,coupled claim IDs,CLAIM_SCHEMA.py:16
-CLAIM_TABLE.json,fail,list,1,1,0,,,,"[""forced_term"", ""energy<0"", ""schema_invalid"", ""a",VOID,VOID,VOID,VOID,invalid_if conditions,CLAIM_SCHEMA.py:17
-CLAIM_TABLE.json,meas,list,1,1,0,,,,"[""energy_level"", ""agent_state"", ""alignment_score",VOID,VOID,VOID,VOID,how dX/dt is measured,CLAIM_SCHEMA.py:18
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.name,text,1,1,0,,,,regenerative-intelligence-core,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""kernel"", ""renewal engine"", ""living memory""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.description,text,1,1,0,,,,"Symbolic AI kernel — agents evolve, seed, and di",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].name,text,6,6,0,,,,emotions,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].repo,text,6,6,0,,,,https://github.com/JinnZ2/Emotions-as-Sensors,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].ref,text,6,6,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].paths,list,6,6,0,,,,"[""sensors/**/*.json""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].purpose,text,6,6,0,,,,Emotional signal data for compassion reflex and ,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].name,text,3,3,0,,,,seed-library,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].path,text,3,3,0,,,,symbolic_seed_library.json,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].format,text,3,3,0,,,,json,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].schema,text,1,1,0,,,,protocols/seed_schema.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].purpose,text,3,3,0,,,,Compressed agent seeds available for downstream ,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consumers[].name,text,2,2,0,,,,biogrid,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consumers[].repo,text,2,2,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consumers[].consumes,list,2,2,0,,,,"[""seed-library"", ""elder-archive""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consumers[].purpose,text,2,2,0,,,,Integrates regenerative agents into the broader ,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""Modules/**"", ""protocols/**"", ""Docs/**""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.entry_points.cli,text,1,1,0,,,,protocols/symbolic_cli_full.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.entry_points.simulation,text,1,1,0,,,,protocols/symbolic_simulation.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.seed_schema_variants,list,1,1,0,,,,"[""exchange"", ""archived"", ""cli""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.canonical_schema,text,1,1,0,,,,archived,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.seed_enrichment_fields,list,1,1,0,,,,"[""shape_id"", ""amplitude_vector"", ""binary_encodin",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.bridge_modules.rosetta_bridge,text,1,1,0,,,,protocols/rosetta_bridge.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.bridge_modules.sensor_bridge,text,1,1,0,,,,protocols/sensor_bridge.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.amplitude_channels,list,1,1,0,,,,"[""structure"", ""flow"", ""connection"", ""autonomy"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sensor_domains,list,1,1,0,,,,"[""magnetic"", ""light"", ""sound"", ""gravity"", ""elect",VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,ids,list,1,1,0,,,,"[""agent_energy"", ""group_resonance"", ""seed_archiv",VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,rates,list,1,1,0,,,,"[""dE/dt=-task_difficulty*15-drain_history"", ""dR/",VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,bounds,list,1,1,0,,,,"[""agent_instance,per_tick,energy_scalar"", ""agent",VOID,VOID,,VOID,VOID,3-tuple,CLAIM_SCHEMA.py:14
+CLAIM_TABLE.json,cond,list,1,1,0,,,,"[""agent_active"", ""energy>0"", ""alignment<thresh"",",VOID,VOID,,VOID,VOID,list of constraints,CLAIM_SCHEMA.py:15
+CLAIM_TABLE.json,rel,list,1,1,0,,,,"[""energy_mgr"", ""pattern_conflict"", ""compassion"",",VOID,VOID,,VOID,VOID,coupled claim IDs,CLAIM_SCHEMA.py:16
+CLAIM_TABLE.json,fail,list,1,1,0,,,,"[""forced_term"", ""energy<0"", ""schema_invalid"", ""a",VOID,VOID,,VOID,VOID,invalid_if conditions,CLAIM_SCHEMA.py:17
+CLAIM_TABLE.json,meas,list,1,1,0,,,,"[""energy_level"", ""agent_state"", ""alignment_score",VOID,VOID,,VOID,VOID,how dX/dt is measured,CLAIM_SCHEMA.py:18

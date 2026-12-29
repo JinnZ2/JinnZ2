@@ -1,559 +1,559 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-config/topics.json,_comment,text,1,1,0,,,,Topics the hypothesis engine explores. Append an,VOID,VOID,VOID,VOID,VOID,VOID
-config/topics.json,topics[].name,text,5,5,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,VOID,VOID,VOID,VOID
-config/topics.json,topics[].queries,list,5,5,0,,,,"[""calibrated confidence language model agents"", ",VOID,VOID,VOID,VOID,VOID,VOID
-config/topics.json,topics[].sources,list,5,5,0,,,,"[""arxiv"", ""semantic_scholar"", ""crossref""]",VOID,VOID,VOID,VOID,VOID,VOID
-config/topics.json,topics[].disciplines,list,5,5,0,,,,"[""machine learning"", ""statistics (calibration, f",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Fresnel_Lens,list,1,1,0,,,,"[""Lens_Optics"", ""Lens_Frame"", ""Lens_Alignment""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Lens_Optics,list,1,1,0,,,,"[""Glass"", ""Silica"", ""Molding""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Lens_Frame,list,1,1,0,,,,"[""Scrap_Metal"", ""Bolts"", ""Wood""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Lens_Alignment,list,1,1,0,,,,"[""Manual_Tracker"", ""Gears""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Pyrite,list,1,1,0,,,,"[""Mining"", ""Crushing"", ""Transport""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Mining,list,1,1,0,,,,"[""Access"", ""Breaking_Rock"", ""Lifting""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Breaking_Rock,list,1,1,0,,,,"[""Steel_Tools"", ""Muscle""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Steel_Tools,list,1,1,0,,,,"[""Scrap_Steel"", ""Forge"", ""Charcoal""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Charcoal,list,1,1,0,,,,"[""Biomass"", ""Pyrolysis""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Biomass,list,1,1,0,,,,"[""Trees"", ""Soil"", ""Water""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Glass,list,1,1,0,,,,"[""Sand"", ""Soda_Ash"", ""Heat""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Sand,list,1,1,0,,,,"[""Mining"", ""Soil""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Soda_Ash,list,1,1,0,,,,"[""Chemistry"", ""Brine""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Gears,list,1,1,0,,,,"[""Scrap_Metal"", ""Machining""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Scrap_Metal,list,1,1,0,,,,"[""Recycling"", ""Steel_Tools""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Trees,list,1,1,0,,,,"[""Seeds"", ""Soil"", ""Water"", ""Sunlight""]",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Soil,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Water,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Sunlight,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Muscle,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,Seeds,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].beta_confidence,number,96,96,0,,0.1667,0.8,0.25,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].confidence,number,96,96,0,,0.0,0.9999999999999999,0.09999999999999998,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].failed,number,96,96,0,,0,4,2,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].falsification,text,96,96,0,,,,An independent source on 'calibration and falsif,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].id,text,96,96,0,,,,64cda870547bd0fa,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].measured_failed,number,96,96,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].measured_passed,number,96,96,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].meta_flags,always empty,96,0,96,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].passed,number,96,96,0,,0,7,0,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].reference_class,text,96,96,0,,,,arxiv records on 'calibration and falsifiability,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].reformulation_count,number,96,96,0,,0,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].scope.date,date+number,96,96,0,,2026.0,2026.0,2024-04-01,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].scope.restrictions,list,44,44,0,,,,"[""restricted after failure #1"", ""restricted afte",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].scope.source,text,96,96,0,,,,arxiv,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].scope.topic,text,96,96,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].source_url,text,96,96,0,,,,http://arxiv.org/abs/2404.01023v1,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].status,text,96,96,0,,,,untested,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].tested_against,list,96,95,1,,,,"[""77356001590c2882340663d5584834ba5ca3d016fc1f43",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,claims[].text,text,96,96,0,,,,On topic calibration and falsifiability of LLM a,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,saved_at,date,1,1,0,,,,2026-12-28T16:44:42,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,speaker,text,377,377,0,,,,engine,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,content,text,377,377,0,,,,[arxiv] Cognitive Architectures for Language Age,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,tags,list,377,377,0,,,,"[""finding"", ""calibration and falsifiability of L",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,url,text,377,377,0,,,,http://arxiv.org/abs/2309.02427v3,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,date,date+number+text,377,359,0,None x18,1986.0,2026.0,2023-09-05,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.first_seen,date,119,119,0,,,,2026-10-08,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.id,text,119,119,0,,,,HVD_001,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.kind,text,119,119,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.label,text,119,119,0,,,,Causal Discovery in High-Dimensional Time Series,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.last_seen,date,119,119,0,,,,2026-12-07,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.standing,true/false,119,119,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,gaps.*.topic,text,119,119,0,,,,hidden variable detection / causal discovery fro,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,next.CFA,number,1,1,0,,73,73,73,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,next.CSS,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,next.EGD,number,1,1,0,,28,28,28,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,next.HVD,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,next.RVC,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,prefixes.calibration and falsifiability of LLM agents,text,1,1,0,,,,CFA,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,prefixes.causal states and statistical complexity,text,1,1,0,,,,CSS,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,"prefixes.engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)",text,1,1,0,,,,EGD,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,prefixes.hidden variable detection / causal discovery from residuals,text,1,1,0,,,,HVD,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,prefixes.requisite variety and cybernetic regulation,text,1,1,0,,,,RVC,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,SUNLIGHT,text,1,1,0,,,,"energy source, cannot be manufactured",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,SOIL,text,1,1,0,,,,"physical substrate, must be present",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,WATER,text,1,1,0,,,,"essential input, cannot be created from nothing",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,MUSCLE,text,1,1,0,,,,"human labor, cannot be automated away",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,GRAVITY,text,1,1,0,,,,"physical constant, can be used passively",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,SEEDS,text,1,1,0,,,,"biological reproduction, cannot be synthesized f",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.json,LIVESTOCK,text,1,1,0,,,,"biological labor, can be bred",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,abstract,text,377,293,84,,,,Recent efforts have augmented large language mod,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,date,date+number+text,377,359,0,None x18,1986.0,2026.0,2023-09-05,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,hash,text,377,377,0,,,,6d8b401388b024d38e6e78b4eb3d6349df4051ace95e41b5,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,source,text,617,617,0,,,,arxiv,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,title,text,377,377,0,,,,Cognitive Architectures for Language Agents,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,topic,text,930,930,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,url,text,657,657,0,,,,http://arxiv.org/abs/2309.02427v3,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,candidate,text,2,2,0,,,,source_diversity,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,correlation,number,1,1,0,,-0.7212,-0.7212,-0.7212,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,evidence,text,1,1,0,,,,claim residuals on 'hidden variable detection / ,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,logged_at,date,553,553,0,,,,2026-08-17T07:17:36,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,mean_abs_residual,number,1,1,0,,0.3012,0.3012,0.3012,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,n_claims,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,type,text,81,81,0,,,,hidden_variable_suggestion,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,reason,text,360,298,62,,,,residuals were aligned to the candidate by list ,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,superseded_by,text,1,1,0,,,,"stage_hidden: TimeGrid alignment, Beta precision",VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,coupling,number,79,62,17,null x17,-0.7631,3.0947,-0.1024,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,shelf_life_years,number,79,62,17,null x17,0.136,40.552,0.749,yr,the field's own name,VOID,VOID,VOID,VOID
-data/*.jsonl,state,text,79,79,0,,,,DERIVED,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,tau_years,number,79,79,0,,0.0452,0.7009,0.0767,yr,the field's own name,VOID,VOID,VOID,VOID
-data/*.jsonl,claim_id,text,232,232,0,,,,64cda870547bd0fa,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,reformulation_count,number,192,192,0,,1,3,1,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,text,text,472,472,0,,,,On topic calibration and falsifiability of LLM a,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,flag,text,280,280,0,,,,unfalsifiable,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,standing_record.beta_confidence,number,21,21,0,,0.3333333333333333,0.875,0.6666666666666666,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,standing_record.failed,number,21,21,0,,0,2,1,VOID,VOID,VOID,VOID,VOID,VOID
-data/*.jsonl,standing_record.passed,number,21,21,0,,0,7,3,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,runtime_s,number,1,1,0,,539.6,539.6,539.6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].split,text,12,12,0,,,,random,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].seed,number,12,12,0,,0,100,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].model,text,12,12,0,,,,full,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_raw,number,12,12,0,,0.7979019140871334,0.8702296352845682,0.8065993688540866,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_calibrated,number,12,12,0,,0.8098932005041559,0.8837206792844469,0.8162028977963871,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_calibrated_no_general,number,12,12,0,,0.8027592145878832,0.8876273393487804,0.8129344177398423,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_raw_no_general,number,12,12,0,,0.797931206944982,0.880847980979582,0.8090127642382949,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.numpy,text,1,1,0,,,,2.5.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.sklearn,text,1,1,0,,,,1.9.1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.cpu,text,1,1,0,,,,x86_64,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.n_examples,number,1,1,0,,64507,64507,64507,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.dialogue,number,1,1,0,,20000,20000,20000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.general,number,1,1,0,,4507,4507,4507,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.qa,number,1,1,0,,20000,20000,20000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.summarization,number,1,1,0,,20000,20000,20000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.dialogue,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.general,number,1,1,0,,0.18082982027956512,0.18082982027956512,0.18082982027956512,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.qa,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.summarization,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,env.runtime_s,number,1,1,0,,2655.7,2655.7,2655.7,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].split,text,30,30,0,,,,random,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].seed,number,30,30,0,,0,100,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].model,text,30,30,0,,,,full,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].n_test,number,30,30,0,,12885,12902,12902,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].auroc,number,30,30,0,,0.4956672528604952,0.8702270522593794,0.8066138751857871,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].auroc_ci,list,30,30,0,,,,"[0.7996212121733509, 0.8140049738404849]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].ece15,number,30,30,0,,0.0014578125866734463,0.047598394563662626,0.029599802447486504,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].ece15_raw_sigmoid,number,30,30,0,,0.060797282899062055,0.12343590078445915,0.07146872575884687,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].ece15_null_95,number,12,12,0,,0.013126712177744698,0.015249291299030625,0.014140002872796695,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.dialogue,group,30,30,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.general,group,30,30,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.qa,group,30,30,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.summarization,group,30,30,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.seeds,number,1,1,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.workers,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.biased_coin.h,number,1,1,0,,0.8812908992306927,0.8812908992306927,0.8812908992306927,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.biased_coin.C,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.period3.h,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.period3.C,number,1,1,0,,1.584962500721156,1.584962500721156,1.584962500721156,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.golden_mean.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.golden_mean.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.even.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.even.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.sns.h,number,1,1,0,,0.6778671810551529,0.6778671810551529,0.6778671810551529,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.sns.C,number,1,1,0,,2.7114687242206115,2.7114687242206115,2.7114687242206115,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,env.runtime_s,number,1,1,0,,1059.7,1059.7,1059.7,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].proc,text,6750,6750,0,,,,biased_coin,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].T,number,6750,6750,0,,1000,100000,1000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].seed,number,6750,6750,0,,0,49,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].L,number,6750,6750,0,,2,10,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].C_hat,number,6750,6750,0,,0.0,2.2569733285001146,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].h_hat,number,6750,6750,0,,0.0,0.909709679947482,0.8844522133664302,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].states,number,6750,6750,0,,1,7,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/rows.json,rows[].block_h,number,6750,6750,0,,-1.4665515162270992e-06,0.9090811254882425,0.8826113232703733,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,proc,text,135,135,0,,,,biased_coin,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,T,number,135,135,0,,1000,100000,1000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,L,number,135,135,0,,2,10,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,n,number,135,135,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,C_err_mean,number,135,135,0,,-1.9006021587310966,1.9293193650335008,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,C_err_sd,number,135,135,0,,0.0,0.35173160633425304,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,h_err_mean,number,135,135,0,,-0.19859995980331827,0.1423741273873617,-0.0013117720552361756,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,h_err_sd,number,135,135,0,,0.0,0.020152491925195373,0.018288977810832028,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,block_h_err_mean,number,135,135,0,,-0.2625670353230922,0.6667006851782012,-0.002272624819092606,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/raw/summary.json,states_median,number,135,135,0,,1.0,6.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.seeds,number,1,1,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.workers,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.alpha_chi2,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.biased_coin.h,number,1,1,0,,0.8812908992306927,0.8812908992306927,0.8812908992306927,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.biased_coin.C,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.period3.h,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.period3.C,number,1,1,0,,1.584962500721156,1.584962500721156,1.584962500721156,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.golden_mean.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.golden_mean.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.even.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.even.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.sns.h,number,1,1,0,,0.6778671810551529,0.6778671810551529,0.6778671810551529,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.sns.C,number,1,1,0,,2.7114687242206115,2.7114687242206115,2.7114687242206115,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.runtime_s,number,1,1,0,,336.3,336.3,336.3,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].proc,text,6750,6750,0,,,,biased_coin,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].T,number,6750,6750,0,,1000,100000,1000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].seed,number,6750,6750,0,,0,49,4,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].L,number,6750,6750,0,,2,10,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].C_hat,number,6750,6750,0,,0.0,6.548038498903262,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].h_hat,number,6750,6750,0,,0.0,0.9142106905180815,0.8335041645581525,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].states,number,6750,6750,0,,1,322,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].C_tv,number,6750,6750,0,,0.0,8.487442577372805,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].h_tv,number,6750,6750,0,,0.0,0.909709679947482,0.8335041645581525,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].states_tv,number,6750,6750,0,,1,855,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,proc,text,135,135,0,,,,biased_coin,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,T,number,135,135,0,,1000,100000,1000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,L,number,135,135,0,,2,10,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,n,number,135,135,0,,50,50,50,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.C_err_mean,number,135,135,0,,-1.9006021587310966,8.237216520374352,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.C_err_sd,number,135,135,0,,0.0,2.0156568002699524,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.h_err_mean,number,135,135,0,,-0.22594581719378337,0.1259692256390262,-0.0013117720552361756,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.h_err_sd,number,135,135,0,,0.0,0.01980322293301733,0.018288977810832028,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.states_median,number,135,135,0,,1.0,803.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.C_err_mean,number,135,135,0,,-1.8437689922243827,4.483934158663545,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.C_err_sd,number,135,135,0,,0.0,2.9562197098859713,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.h_err_mean,number,135,135,0,,-0.03022939277731306,0.1259692256390262,-0.0013117720552361756,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.h_err_sd,number,135,135,0,,0.0,0.05609345111066037,0.018288977810832028,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.states_median,number,135,135,0,,1.0,229.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.C_err_mean,number,135,135,0,,-1.9006021587310966,1.9293193650335008,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.C_err_sd,number,135,135,0,,0.0,0.35173160633425304,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.h_err_mean,number,135,135,0,,-0.19859995980331827,0.1423741273873617,-0.0013117720552361756,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.states_median,number,135,135,0,,1.0,6.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,gap,text,753,553,200,,,,CFA_001,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,claim,text,1586,1586,0,,,,b06c4ab4998bce26,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,registry_kind,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,engine_passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,engine_failed,number,38,38,0,,1,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.merged_with,always empty,38,0,38,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|post|now.merged_with,always empty,38,0,38,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.passed,number,38,38,0,,0,19,6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.failed,number,38,38,0,,1,21,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.merged_with,always empty,38,0,38,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|now.passed,number,38,38,0,,0,19,6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|now.failed,number,38,38,0,,0,21,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,off|full|now.merged_with,always empty,38,0,38,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|post|now.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.passed,number,38,38,0,,0,17,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.failed,number,38,38,0,,1,19,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|now.passed,number,38,38,0,,0,16,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|now.failed,number,38,38,0,,0,19,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,title|full|now.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.passed,number,38,38,0,,0,19,6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.failed,number,38,38,0,,1,19,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.passed,number,38,38,0,,0,19,6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.failed,number,38,38,0,,0,19,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.passed,number,38,38,0,,0,17,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.failed,number,38,38,0,,1,19,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.passed,number,38,38,0,,0,16,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.failed,number,38,38,0,,0,19,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,cell,text,106,106,0,,,,off|full|stored,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,class,text,106,106,0,,,,contested,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,passed,number,106,106,0,,1,18,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,failed,number,106,106,0,,1,19,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,hash,text,715,715,0,,,,77356001590c2882340663d5584834ba5ca3d016fc1f4391,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,other_title,text,715,715,0,,,,Learning From Failure: Integrating Negative Exam,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,other_url,text,715,715,0,,,,http://arxiv.org/abs/2402.11651v2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,first_run,number,715,715,0,,0,17,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,first_sha,text+number,715,715,0,,3122628.0,3122628.0,1462daa,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,post_reform,true/false,715,715,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,stored,number,715,715,0,,-1,1,-1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,now,number,715,715,0,,-1,1,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,run,number,727,727,0,,0,17,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,new_pairs,number,727,727,0,,0,8,8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,d_passed,number,727,727,0,,0,7,7,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,rec_pos,number,727,727,0,,0,7,7,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,d_failed,number,727,727,0,,0,2,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-ENG-N/raw/*.json,rec_neg,number,727,727,0,,0,2,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.python,text,4,4,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.numpy,text,4,4,0,,,,2.5.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.tigramite,text,3,3,0,,,,5.2.10.1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.seeds,number,2,2,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.runtime_s,number,4,4,0,,395.9,1730.2,1730.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].a,number,720,720,0,,0.2,0.95,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lag,number,720,720,0,,0,2,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].T,number,720,720,0,,200,5000,200,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].seed,number,720,720,0,,0,19,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.mark,text,720,607,113,,,,-->,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.adj,true/false,720,720,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.bidirected,true/false,720,720,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.fpr,number,720,720,0,,0.0,0.18181818181818182,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.runtime_s,number,1138,1138,0,,0.05,31.64,2.56,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.mark,text,720,542,178,,,,o-o,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.adj,true/false,720,720,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.bidirected,true/false,720,720,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.fpr,number,720,720,0,,0.0,0.09090909090909091,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.runtime_s,number,1138,1138,0,,0.03,13.0,0.83,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.lpcmci.adj_recall,number,36,36,0,,0.05,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.lpcmci.bidirected,number,36,36,0,,0.0,0.85,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.lpcmci.fpr,number,36,36,0,,0.0,0.05909090909090908,0.006818181818181818,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.pcmciplus.adj_recall,number,36,36,0,,0.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.pcmciplus.bidirected,number,36,36,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.pcmciplus.fpr,number,36,36,0,,0.0,0.011363636363636364,0.004545454545454545,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,cells.*.n,number,36,36,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.adj.diff,number,1,1,0,,0.16041666666666676,0.16041666666666676,0.16041666666666676,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.adj.ci95,list,1,1,0,,,,"[0.125, 0.1937500000000001]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.lag0,number,1,1,0,,0.9500000000000001,0.9500000000000001,0.9500000000000001,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.lag1,number,1,1,0,,0.9166666666666669,0.9166666666666669,0.9166666666666669,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.lag2,number,1,1,0,,0.6625,0.6625,0.6625,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.adj.diff,number,1,1,0,,0.37083333333333335,0.37083333333333335,0.37083333333333335,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.adj.ci95,list,1,1,0,,,,"[0.35, 0.3895833333333334]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.lag0,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.lag1,number,1,1,0,,0.7499999999999999,0.7499999999999999,0.7499999999999999,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.lag2,number,1,1,0,,0.5083333333333332,0.5083333333333332,0.5083333333333332,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci_bidirected.diff,number,1,1,0,,-0.04375000000000001,-0.04375000000000001,-0.04375000000000001,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci_bidirected.ci95,list,1,1,0,,,,"[-0.09583333333333335, 0.010416666666666685]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_by_aT.*.diff,number,24,24,0,,0.0,1.0,0.025000000000000022,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,h2_by_aT.*.ci95,list,24,24,0,,,,"[0.0, 0.07499999999999996]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,fpr.lpcmci,number,1,1,0,,0.014962121212121213,0.014962121212121213,0.014962121212121213,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,fpr.pcmciplus,number,1,1,0,,0.002840909090909091,0.002840909090909091,0.002840909090909091,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.reps,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.reps_d2,number,1,1,0,,1000,1000,1000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.alpha,number,1,1,0,,0.05,0.05,0.05,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d1.*.rate,number,24,24,0,,0.046,1.0,0.052,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d1.*.wilson95,list,24,24,0,,,,"[0.039872841792417534, 0.06755605934098838]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d1.*.k,number,24,24,0,,46,1000,52,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d2.*.returned.rate,number,14,14,0,,0.0,0.912,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d2.*.returned.wilson95,list,14,14,0,,,,"[0.0, 0.003826898586390522]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d2.*.unverified.rate,number,14,14,0,,0.0,0.912,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d2.*.unverified.wilson95,list,14,14,0,,,,"[0.0, 0.003826898586390522]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d2.*.accepted.rate,number,14,14,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,d2.*.accepted.wilson95,list,14,14,0,,,,"[0.0, 0.003826898586390522]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,roc.*,number,20,20,0,,0.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.subjects,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,env.skipped_sims,list,1,1,0,,,,[4],VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].sim,number,438,438,0,,1,28,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].subject,number,438,438,0,,0,9,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].k,number,438,438,0,,0,10,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].Nnodes,number,438,438,0,,5,15,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].Nt,number,438,438,0,,50,5000,200,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].n_induced,number,438,438,0,,0,2,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].n_control,number,438,438,0,,0,74,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.recall,number,418,418,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.baseline,number,418,408,10,null x10,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.bidirected_on_induced,number,418,418,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.recall,number,418,418,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.baseline,number,418,408,10,null x10,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.bidirected_on_induced,number,418,418,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.Nnodes,number,25,25,0,,5,15,5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.Nt,number,25,25,0,,50,5000,200,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.n_rows,number,25,25,0,,10,50,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.n_units,number,25,25,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.recall,number,25,25,0,,0.0,1.0,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.baseline,number,25,25,0,,0.0,0.8,0.05,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.diff,number,25,25,0,,-0.08928571428571429,0.7175897435897435,0.15,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.diff_ci95,list,25,25,0,,,,"[-0.1, 0.45]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.bidirected_on_induced,number,25,25,0,,0.0,0.3,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.recall,number,25,25,0,,0.0,1.0,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.baseline,number,25,25,0,,0.0,0.75,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.diff,number,25,25,0,,-0.07142857142857142,0.800923076923077,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.diff_ci95,list,25,25,0,,,,"[0.0, 0.5]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.bidirected_on_induced,number,25,25,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.n_rows,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.n_units,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.recall,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.baseline,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.diff,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.diff_ci95,list,1,1,0,,,,"[0.05, 0.4]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.recall,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.baseline,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.diff,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.05, 0.4]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.n_rows,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.n_units,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.recall,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.baseline,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.diff,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.diff_ci95,list,1,1,0,,,,"[0.0, 0.0]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.recall,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.baseline,number,1,1,0,,0.025,0.025,0.025,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.diff,number,1,1,0,,-0.025,-0.025,-0.025,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.diff_ci95,list,1,1,0,,,,"[-0.075, 0.0]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.n_rows,number,1,1,0,,288,288,288,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.n_units,number,1,1,0,,150,150,150,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.recall,number,1,1,0,,0.2552083333333333,0.2552083333333333,0.2552083333333333,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.baseline,number,1,1,0,,0.09489786661661662,0.09489786661661662,0.09489786661661662,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.diff,number,1,1,0,,0.1603104667167167,0.1603104667167167,0.1603104667167167,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.diff_ci95,list,1,1,0,,,,"[0.11207457688506549, 0.21449252287730103]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.bidirected_on_induced,number,1,1,0,,0.034722222222222224,0.034722222222222224,0.034722222222222224,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.recall,number,1,1,0,,0.2690972222222222,0.2690972222222222,0.2690972222222222,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.baseline,number,1,1,0,,0.07802123036498038,0.07802123036498038,0.07802123036498038,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.diff,number,1,1,0,,0.19107599185724186,0.19107599185724186,0.19107599185724186,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.13993506026854402, 0.25095962568941776]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.n_rows,number,1,1,0,,40,40,40,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.n_units,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.recall,number,1,1,0,,0.725,0.725,0.725,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.baseline,number,1,1,0,,0.08680769230769231,0.08680769230769231,0.08680769230769231,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.diff,number,1,1,0,,0.6381923076923076,0.6381923076923076,0.6381923076923076,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.diff_ci95,list,1,1,0,,,,"[0.5018990384615385, 0.7496807692307693]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.bidirected_on_induced,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.recall,number,1,1,0,,0.775,0.775,0.775,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.baseline,number,1,1,0,,0.036807692307692305,0.036807692307692305,0.036807692307692305,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.diff,number,1,1,0,,0.7381923076923077,0.7381923076923077,0.7381923076923077,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.6117194570135747, 0.8458530418856505]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.n_rows,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.n_units,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.recall,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.baseline,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.diff,number,1,1,0,,0.45,0.45,0.45,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.diff_ci95,list,1,1,0,,,,"[0.25, 0.675]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.bidirected_on_induced,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.recall,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.baseline,number,1,1,0,,0.575,0.575,0.575,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.diff,number,1,1,0,,0.225,0.225,0.225,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.diff_ci95,list,1,1,0,,,,"[-0.025, 0.475]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.n_rows,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.n_units,number,1,1,0,,20,20,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.recall,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.baseline,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.diff,number,1,1,0,,0.35,0.35,0.35,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.diff_ci95,list,1,1,0,,,,"[0.2, 0.525]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.bidirected_on_induced,number,1,1,0,,0.15,0.15,0.15,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.recall,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.baseline,number,1,1,0,,0.525,0.525,0.525,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.diff,number,1,1,0,,0.425,0.425,0.425,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.2, 0.625]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.n_rows,number,1,1,0,,408,408,408,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.n_units,number,1,1,0,,250,250,250,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.recall,number,1,1,0,,0.33455882352941174,0.33455882352941174,0.33455882352941174,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.baseline,number,1,1,0,,0.10981101293601293,0.10981101293601293,0.10981101293601293,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.diff,number,1,1,0,,0.22474781059339882,0.22474781059339882,0.22474781059339882,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.diff_ci95,list,1,1,0,,,,"[0.1736812481950861, 0.2727671318159269]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.bidirected_on_induced,number,1,1,0,,0.051470588235294115,0.051470588235294115,0.051470588235294115,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.recall,number,1,1,0,,0.36151960784313725,0.36151960784313725,0.36151960784313725,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.baseline,number,1,1,0,,0.11382946577799519,0.11382946577799519,0.11382946577799519,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.diff,number,1,1,0,,0.24769014206514206,0.24769014206514206,0.24769014206514206,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.19764479651808095, 0.30181473524446645]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-HVD-N/raw/*.json,sims_without_eligible_rows,list,1,1,0,,,,"[14, 16]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,env.numpy,text,1,1,0,,,,2.5.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,env.runtime_s,number,1,1,0,,463.6,463.6,463.6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].table,text,8,8,0,,,,latin,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].delta,number,8,8,0,,0,4,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].units,number,8,8,0,,120,120,120,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].logloss_per_dist.margin_I,number,8,8,0,,0.3708098011247708,0.5257751432290135,0.5257751432290135,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].logloss_per_dist.margin_logR,number,8,8,0,,0.36787876167963524,0.5502357588423323,0.5502357588423323,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].logloss_per_dist.margin_HR,number,8,8,0,,0.36743542877759133,0.5479303652042377,0.5479303652042377,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].diff_I_minus_logR,number,8,8,0,,-0.024460615613318817,0.0029310394451355515,-0.024460615613318817,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].diff_ci95,list,8,8,0,,,,"[-0.044019168988748504, -0.00868961081679595]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].slope_margin_I,number,8,8,0,,-8.604458364331869,-0.5519181168548019,-1.5121307863219944,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].slope_ci95,list,8,8,0,,,,"[-1.6751209988288733, -1.3601769127365064]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,summary[].spearman_failrate_marginI,number,8,8,0,,-0.9576915063546078,-0.6537398430446557,-0.9358080422251545,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].m,number,960,960,0,,1,8,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].eps,number,960,960,0,,0,0.6,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].c,number,960,960,0,,1,2,1,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].delta,number,960,960,0,,0,4,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].seed,number,960,960,0,,3,4348,3,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].fails,number,960,960,0,,0,7769,6983,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].n,number,960,960,0,,8000,8000,8000,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].HD,number,960,960,0,,2.9928010593172845,2.9998245463302142,2.999112290403557,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].HR,number,960,960,0,,-0.0,2.9998245463302142,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].IDR,number,960,960,0,,0.0,2.9998245463302142,0.0010338049953606543,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].logR,number,960,960,0,,0.0,3.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].table,text,960,960,0,,,,latin,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].margin_I,number,960,960,0,,-2.9995724629404164,0.0,-2.9980784854081963,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].margin_logR,number,960,960,0,,-2.999716177082819,0.0046342616575261175,-2.999112290403557,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].margin_HR,number,960,960,0,,-2.9995724629404164,0.002837735898965299,-1.999112290403557,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-02/raw/results.json,rows[].fail_rate,number,960,960,0,,0.0,0.971125,0.872875,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,env.numpy,text,1,1,0,,,,2.5.5,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,env.runtime_s,number,1,1,0,,29.6,29.6,29.6,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].factor,text,10,10,0,,,,SMB,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].pub,text,10,10,0,,,,1981-03,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].primary,true/false,10,10,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].start,text,10,10,0,,,,1963-07,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].end,text,10,10,0,,,,2026-09,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].n_pre,number,10,10,0,,212,794,212,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].n_post,number,10,10,0,,138,547,547,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].sr_pre,number,10,10,0,,0.36330944574763435,0.9235403820710522,0.5864307163700356,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].se_pre_iid,number,10,10,0,,0.12369027283936038,0.23961398292654051,0.23961398292654051,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].se_pre_hac,number,10,10,0,,0.10973158676674581,0.2966854197451806,0.2966854197451806,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].sr_post,number,10,10,0,,-0.05524248825373435,0.28807520246809726,0.04189238749958302,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].se_post_iid,number,10,10,0,,0.148119704827115,0.29522207518682464,0.148119704827115,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].se_post_hac,number,10,10,0,,0.14086809554853713,0.3215564615843817,0.14421856443479672,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].diff,number,10,10,0,,-0.7926332819224554,-0.17373456303743837,-0.5445383288704526,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].diff_ci95,list,10,10,0,,,,"[-1.1911043712988316, 0.10202771355792639]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].z,number,10,10,0,,-3.7468753571266005,-0.5132153525515465,-1.650713236620856,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].p_one_sided_decay,number,10,10,0,,8.952549900750105e-05,0.30390034392557075,0.049398571852601776,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].ratio,number,10,10,0,,-0.10300008187640106,0.5746158459675877,0.07143620947909057,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].ratio_boot_ci95,list,10,10,0,,,,"[-0.9125408324327107, 1.2471856675885016]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,factors[].diff_boot_ci95,list,10,10,0,,,,"[-1.2779389874079687, 0.11086055429814409]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].source,text,3,3,0,,,,"López de Prado (2023), Causal Factor Investing (",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].start,date,3,3,0,,,,2007-05-02,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].end,date,3,3,0,,,,2022-12-02,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].sr,number,3,3,0,,-0.08,0.29,0.29,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].t,number,3,3,0,,-0.33,1.16,1.16,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].years,number,3,3,0,,15.586584531143053,17.215605749486652,15.586584531143053,yr,the field's own name,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].se_iid,number,3,3,0,,0.2427471663775937,0.25856444155641206,0.25856444155641206,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].se_implied_by_t,number,3,3,0,,0.24242424242424243,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].ci95_iid,list,3,3,0,,,,"[-0.2167863054505676, 0.7967863054505675]",VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].ci_includes_0,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].ci_includes_0.3,true/false,3,3,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,power.years,number,1,1,0,,17.0,17.0,17.0,yr,the field's own name,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,power.min_detectable_sr_80pct,number,1,1,0,,0.6794878071017905,0.6794878071017905,0.6794878071017905,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,power.power_sr_0.17,number,1,1,0,,0.1040021555530152,0.1040021555530152,0.1040021555530152,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,power.power_sr_0.3,number,1,1,0,,0.23481895805755384,0.23481895805755384,0.23481895805755384,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,power.power_sr_0.5,number,1,1,0,,0.5404441821748971,0.5404441821748971,0.5404441821748971,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/results/EXP-RVC-05/raw/results.json,power.years_needed_sr0.3_80pct,number,1,1,0,,87.21069511111111,87.21069511111111,87.21069511111111,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,@context,text,1,1,0,,,,https://schema.org,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,@type,text,1,1,0,,,,SoftwareSourceCode,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,name,text,1,1,0,,,,curly-octo-happiness,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,description,text,1,1,0,,,,AI grounding and claim-falsification playgrounds,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,codeRepository,text,1,1,0,,,,https://github.com/JinnZ2/curly-octo-happiness,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,programmingLanguage,text,1,1,0,,,,Python,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,license,text,1,1,0,,,,https://creativecommons.org/publicdomain/zero/1.,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,copyrightNotice,text,1,1,0,,,,CC0 1.0 applies to owner-authored repository wor,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,identifier,text,1,1,0,,,,https://doi.org/10.5281/zenodo.24653122,VOID,VOID,VOID,VOID,VOID,VOID
-metadata.json,keywords,list,1,1,0,,,,"[""AI grounding"", ""claim verification"", ""falsifia",VOID,VOID,VOID,VOID,VOID,VOID
-scripts/sample_findings.json,source,text,5,5,0,,,,arxiv,VOID,VOID,VOID,VOID,VOID,VOID
-scripts/sample_findings.json,title,text,5,5,0,,,,Calibrated Confidence Elicitation Improves Falsi,VOID,VOID,VOID,VOID,VOID,VOID
-scripts/sample_findings.json,url,text,5,5,0,,,,http://arxiv.org/abs/2401.00001,VOID,VOID,VOID,VOID,VOID,VOID
-scripts/sample_findings.json,date,date,5,5,0,,,,2024-06-03,VOID,VOID,VOID,VOID,VOID,VOID
-scripts/sample_findings.json,topic,text,5,5,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,VOID,VOID,VOID,VOID
-scripts/sample_findings.json,abstract,text,5,5,0,,,,We demonstrate that structured confidence elicit,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+config/topics.json,_comment,text,1,1,0,,,,Topics the hypothesis engine explores. Append an,VOID,VOID,,VOID,VOID,VOID,VOID
+config/topics.json,topics[].name,text,5,5,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,,VOID,VOID,VOID,VOID
+config/topics.json,topics[].queries,list,5,5,0,,,,"[""calibrated confidence language model agents"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+config/topics.json,topics[].sources,list,5,5,0,,,,"[""arxiv"", ""semantic_scholar"", ""crossref""]",VOID,VOID,,VOID,VOID,VOID,VOID
+config/topics.json,topics[].disciplines,list,5,5,0,,,,"[""machine learning"", ""statistics (calibration, f",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Fresnel_Lens,list,1,1,0,,,,"[""Lens_Optics"", ""Lens_Frame"", ""Lens_Alignment""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Lens_Optics,list,1,1,0,,,,"[""Glass"", ""Silica"", ""Molding""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Lens_Frame,list,1,1,0,,,,"[""Scrap_Metal"", ""Bolts"", ""Wood""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Lens_Alignment,list,1,1,0,,,,"[""Manual_Tracker"", ""Gears""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Pyrite,list,1,1,0,,,,"[""Mining"", ""Crushing"", ""Transport""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Mining,list,1,1,0,,,,"[""Access"", ""Breaking_Rock"", ""Lifting""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Breaking_Rock,list,1,1,0,,,,"[""Steel_Tools"", ""Muscle""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Steel_Tools,list,1,1,0,,,,"[""Scrap_Steel"", ""Forge"", ""Charcoal""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Charcoal,list,1,1,0,,,,"[""Biomass"", ""Pyrolysis""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Biomass,list,1,1,0,,,,"[""Trees"", ""Soil"", ""Water""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Glass,list,1,1,0,,,,"[""Sand"", ""Soda_Ash"", ""Heat""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Sand,list,1,1,0,,,,"[""Mining"", ""Soil""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Soda_Ash,list,1,1,0,,,,"[""Chemistry"", ""Brine""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Gears,list,1,1,0,,,,"[""Scrap_Metal"", ""Machining""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Scrap_Metal,list,1,1,0,,,,"[""Recycling"", ""Steel_Tools""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Trees,list,1,1,0,,,,"[""Seeds"", ""Soil"", ""Water"", ""Sunlight""]",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Soil,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Water,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Sunlight,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Muscle,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,Seeds,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].beta_confidence,number,96,96,0,,0.1667,0.8,0.25,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].confidence,number,96,96,0,,0.0,0.9999999999999999,0.09999999999999998,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].failed,number,96,96,0,,0,4,2,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].falsification,text,96,96,0,,,,An independent source on 'calibration and falsif,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].id,text,96,96,0,,,,64cda870547bd0fa,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].measured_failed,number,96,96,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].measured_passed,number,96,96,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].meta_flags,always empty,96,0,96,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].passed,number,96,96,0,,0,7,0,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].reference_class,text,96,96,0,,,,arxiv records on 'calibration and falsifiability,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].reformulation_count,number,96,96,0,,0,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].scope.date,date+number,96,96,0,,2026.0,2026.0,2024-04-01,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].scope.restrictions,list,44,44,0,,,,"[""restricted after failure #1"", ""restricted afte",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].scope.source,text,96,96,0,,,,arxiv,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].scope.topic,text,96,96,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].source_url,text,96,96,0,,,,http://arxiv.org/abs/2404.01023v1,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].status,text,96,96,0,,,,untested,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].tested_against,list,96,95,1,,,,"[""77356001590c2882340663d5584834ba5ca3d016fc1f43",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,claims[].text,text,96,96,0,,,,On topic calibration and falsifiability of LLM a,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,saved_at,date,1,1,0,,,,2026-12-28T16:44:42,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,speaker,text,377,377,0,,,,engine,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,content,text,377,377,0,,,,[arxiv] Cognitive Architectures for Language Age,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,tags,list,377,377,0,,,,"[""finding"", ""calibration and falsifiability of L",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,url,text,377,377,0,,,,http://arxiv.org/abs/2309.02427v3,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,date,date+number+text,377,359,0,None x18,1986.0,2026.0,2023-09-05,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.first_seen,date,119,119,0,,,,2026-10-08,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.id,text,119,119,0,,,,HVD_001,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.kind,text,119,119,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.label,text,119,119,0,,,,Causal Discovery in High-Dimensional Time Series,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.last_seen,date,119,119,0,,,,2026-12-07,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.standing,true/false,119,119,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,gaps.*.topic,text,119,119,0,,,,hidden variable detection / causal discovery fro,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,next.CFA,number,1,1,0,,73,73,73,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,next.CSS,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,next.EGD,number,1,1,0,,28,28,28,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,next.HVD,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,next.RVC,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,prefixes.calibration and falsifiability of LLM agents,text,1,1,0,,,,CFA,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,prefixes.causal states and statistical complexity,text,1,1,0,,,,CSS,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,"prefixes.engineering-grade derivation of decision cuts (binary sweep, owner 2026-12-08)",text,1,1,0,,,,EGD,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,prefixes.hidden variable detection / causal discovery from residuals,text,1,1,0,,,,HVD,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,prefixes.requisite variety and cybernetic regulation,text,1,1,0,,,,RVC,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,SUNLIGHT,text,1,1,0,,,,"energy source, cannot be manufactured",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,SOIL,text,1,1,0,,,,"physical substrate, must be present",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,WATER,text,1,1,0,,,,"essential input, cannot be created from nothing",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,MUSCLE,text,1,1,0,,,,"human labor, cannot be automated away",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,GRAVITY,text,1,1,0,,,,"physical constant, can be used passively",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,SEEDS,text,1,1,0,,,,"biological reproduction, cannot be synthesized f",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.json,LIVESTOCK,text,1,1,0,,,,"biological labor, can be bred",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,abstract,text,377,293,84,,,,Recent efforts have augmented large language mod,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,date,date+number+text,377,359,0,None x18,1986.0,2026.0,2023-09-05,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,hash,text,377,377,0,,,,6d8b401388b024d38e6e78b4eb3d6349df4051ace95e41b5,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,source,text,617,617,0,,,,arxiv,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,title,text,377,377,0,,,,Cognitive Architectures for Language Agents,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,topic,text,930,930,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,url,text,657,657,0,,,,http://arxiv.org/abs/2309.02427v3,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,candidate,text,2,2,0,,,,source_diversity,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,correlation,number,1,1,0,,-0.7212,-0.7212,-0.7212,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,evidence,text,1,1,0,,,,claim residuals on 'hidden variable detection / ,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,logged_at,date,553,553,0,,,,2026-08-17T07:17:36,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,mean_abs_residual,number,1,1,0,,0.3012,0.3012,0.3012,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,n_claims,number,1,1,0,,7,7,7,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,type,text,81,81,0,,,,hidden_variable_suggestion,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,reason,text,360,298,62,,,,residuals were aligned to the candidate by list ,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,superseded_by,text,1,1,0,,,,"stage_hidden: TimeGrid alignment, Beta precision",VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,coupling,number,79,62,17,null x17,-0.7631,3.0947,-0.1024,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,shelf_life_years,number,79,62,17,null x17,0.136,40.552,0.749,VOID,VOID,yr,VOID,VOID,VOID,VOID
+data/*.jsonl,state,text,79,79,0,,,,DERIVED,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,tau_years,number,79,79,0,,0.0452,0.7009,0.0767,VOID,VOID,yr,VOID,VOID,VOID,VOID
+data/*.jsonl,claim_id,text,232,232,0,,,,64cda870547bd0fa,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,reformulation_count,number,192,192,0,,1,3,1,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,text,text,472,472,0,,,,On topic calibration and falsifiability of LLM a,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,flag,text,280,280,0,,,,unfalsifiable,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,standing_record.beta_confidence,number,21,21,0,,0.3333333333333333,0.875,0.6666666666666666,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,standing_record.failed,number,21,21,0,,0,2,1,VOID,VOID,,VOID,VOID,VOID,VOID
+data/*.jsonl,standing_record.passed,number,21,21,0,,0,7,3,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,runtime_s,number,1,1,0,,539.6,539.6,539.6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].split,text,12,12,0,,,,random,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].seed,number,12,12,0,,0,100,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].model,text,12,12,0,,,,full,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_raw,number,12,12,0,,0.7979019140871334,0.8702296352845682,0.8065993688540866,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_calibrated,number,12,12,0,,0.8098932005041559,0.8837206792844469,0.8162028977963871,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_calibrated_no_general,number,12,12,0,,0.8027592145878832,0.8876273393487804,0.8129344177398423,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/calibrated_auroc.json,results[].auroc_raw_no_general,number,12,12,0,,0.797931206944982,0.880847980979582,0.8090127642382949,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.numpy,text,1,1,0,,,,2.5.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.sklearn,text,1,1,0,,,,1.9.1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.cpu,text,1,1,0,,,,x86_64,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.n_examples,number,1,1,0,,64507,64507,64507,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.dialogue,number,1,1,0,,20000,20000,20000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.general,number,1,1,0,,4507,4507,4507,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.qa,number,1,1,0,,20000,20000,20000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.per_domain.summarization,number,1,1,0,,20000,20000,20000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.dialogue,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.general,number,1,1,0,,0.18082982027956512,0.18082982027956512,0.18082982027956512,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.qa,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.hallucinated_rate.summarization,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,env.runtime_s,number,1,1,0,,2655.7,2655.7,2655.7,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].split,text,30,30,0,,,,random,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].seed,number,30,30,0,,0,100,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].model,text,30,30,0,,,,full,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].n_test,number,30,30,0,,12885,12902,12902,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].auroc,number,30,30,0,,0.4956672528604952,0.8702270522593794,0.8066138751857871,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].auroc_ci,list,30,30,0,,,,"[0.7996212121733509, 0.8140049738404849]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].ece15,number,30,30,0,,0.0014578125866734463,0.047598394563662626,0.029599802447486504,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].ece15_raw_sigmoid,number,30,30,0,,0.060797282899062055,0.12343590078445915,0.07146872575884687,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].ece15_null_95,number,12,12,0,,0.013126712177744698,0.015249291299030625,0.014140002872796695,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.dialogue,group,30,30,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.general,group,30,30,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.qa,group,30,30,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CFA-05/raw/results.json,results[].per_domain.summarization,group,30,30,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.seeds,number,1,1,0,,50,50,50,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.workers,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.biased_coin.h,number,1,1,0,,0.8812908992306927,0.8812908992306927,0.8812908992306927,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.biased_coin.C,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.period3.h,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.period3.C,number,1,1,0,,1.584962500721156,1.584962500721156,1.584962500721156,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.golden_mean.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.golden_mean.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.even.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.even.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.sns.h,number,1,1,0,,0.6778671810551529,0.6778671810551529,0.6778671810551529,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.analytic.sns.C,number,1,1,0,,2.7114687242206115,2.7114687242206115,2.7114687242206115,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,env.runtime_s,number,1,1,0,,1059.7,1059.7,1059.7,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].proc,text,6750,6750,0,,,,biased_coin,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].T,number,6750,6750,0,,1000,100000,1000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].seed,number,6750,6750,0,,0,49,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].L,number,6750,6750,0,,2,10,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].C_hat,number,6750,6750,0,,0.0,2.2569733285001146,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].h_hat,number,6750,6750,0,,0.0,0.909709679947482,0.8844522133664302,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].states,number,6750,6750,0,,1,7,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/rows.json,rows[].block_h,number,6750,6750,0,,-1.4665515162270992e-06,0.9090811254882425,0.8826113232703733,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,proc,text,135,135,0,,,,biased_coin,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,T,number,135,135,0,,1000,100000,1000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,L,number,135,135,0,,2,10,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,n,number,135,135,0,,50,50,50,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,C_err_mean,number,135,135,0,,-1.9006021587310966,1.9293193650335008,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,C_err_sd,number,135,135,0,,0.0,0.35173160633425304,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,h_err_mean,number,135,135,0,,-0.19859995980331827,0.1423741273873617,-0.0013117720552361756,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,h_err_sd,number,135,135,0,,0.0,0.020152491925195373,0.018288977810832028,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,block_h_err_mean,number,135,135,0,,-0.2625670353230922,0.6667006851782012,-0.002272624819092606,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/raw/summary.json,states_median,number,135,135,0,,1.0,6.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.seeds,number,1,1,0,,50,50,50,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.workers,number,1,1,0,,3,3,3,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.alpha_chi2,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.biased_coin.h,number,1,1,0,,0.8812908992306927,0.8812908992306927,0.8812908992306927,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.biased_coin.C,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.period3.h,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.period3.C,number,1,1,0,,1.584962500721156,1.584962500721156,1.584962500721156,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.golden_mean.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.golden_mean.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.even.h,number,1,1,0,,0.6666666666666666,0.6666666666666666,0.6666666666666666,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.even.C,number,1,1,0,,0.9182958340544896,0.9182958340544896,0.9182958340544896,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.sns.h,number,1,1,0,,0.6778671810551529,0.6778671810551529,0.6778671810551529,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.analytic.sns.C,number,1,1,0,,2.7114687242206115,2.7114687242206115,2.7114687242206115,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,env.runtime_s,number,1,1,0,,336.3,336.3,336.3,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].proc,text,6750,6750,0,,,,biased_coin,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].T,number,6750,6750,0,,1000,100000,1000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].seed,number,6750,6750,0,,0,49,4,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].L,number,6750,6750,0,,2,10,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].C_hat,number,6750,6750,0,,0.0,6.548038498903262,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].h_hat,number,6750,6750,0,,0.0,0.9142106905180815,0.8335041645581525,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].states,number,6750,6750,0,,1,322,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].C_tv,number,6750,6750,0,,0.0,8.487442577372805,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].h_tv,number,6750,6750,0,,0.0,0.909709679947482,0.8335041645581525,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/rows.json,rows[].states_tv,number,6750,6750,0,,1,855,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,proc,text,135,135,0,,,,biased_coin,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,T,number,135,135,0,,1000,100000,1000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,L,number,135,135,0,,2,10,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,n,number,135,135,0,,50,50,50,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.C_err_mean,number,135,135,0,,-1.9006021587310966,8.237216520374352,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.C_err_sd,number,135,135,0,,0.0,2.0156568002699524,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.h_err_mean,number,135,135,0,,-0.22594581719378337,0.1259692256390262,-0.0013117720552361756,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.h_err_sd,number,135,135,0,,0.0,0.01980322293301733,0.018288977810832028,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,tv.states_median,number,135,135,0,,1.0,803.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.C_err_mean,number,135,135,0,,-1.8437689922243827,4.483934158663545,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.C_err_sd,number,135,135,0,,0.0,2.9562197098859713,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.h_err_mean,number,135,135,0,,-0.03022939277731306,0.1259692256390262,-0.0013117720552361756,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.h_err_sd,number,135,135,0,,0.0,0.05609345111066037,0.018288977810832028,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,chi2.states_median,number,135,135,0,,1.0,229.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.C_err_mean,number,135,135,0,,-1.9006021587310966,1.9293193650335008,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.C_err_sd,number,135,135,0,,0.0,0.35173160633425304,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.h_err_mean,number,135,135,0,,-0.19859995980331827,0.1423741273873617,-0.0013117720552361756,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.frac_within_tol,number,135,135,0,,0.0,1.0,0.72,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-CSS-02/rerun-2026-11-27/raw/summary.json,old.states_median,number,135,135,0,,1.0,6.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,gap,text,753,553,200,,,,CFA_001,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,claim,text,1586,1586,0,,,,b06c4ab4998bce26,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,registry_kind,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,engine_passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,engine_failed,number,38,38,0,,1,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|stored.merged_with,always empty,38,0,38,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|post|now.merged_with,always empty,38,0,38,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.passed,number,38,38,0,,0,19,6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.failed,number,38,38,0,,1,21,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|stored.merged_with,always empty,38,0,38,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|now.passed,number,38,38,0,,0,19,6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|now.failed,number,38,38,0,,0,21,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,off|full|now.merged_with,always empty,38,0,38,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|stored.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|post|now.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.passed,number,38,38,0,,0,17,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.failed,number,38,38,0,,1,19,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|stored.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|now.passed,number,38,38,0,,0,16,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|now.failed,number,38,38,0,,0,19,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,title|full|now.merged_with,list,38,4,34,,,,"[""CFA_041"", ""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|stored.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|post|now.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.passed,number,38,38,0,,0,19,6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.failed,number,38,38,0,,1,19,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|stored.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.passed,number,38,38,0,,0,19,6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.failed,number,38,38,0,,0,19,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,doi|full|now.merged_with,list,38,2,36,,,,"[""CFA_054""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.failed,number,38,38,0,,1,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|stored.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.passed,number,38,38,0,,0,6,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.failed,number,38,38,0,,0,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|post|now.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.passed,number,38,38,0,,0,17,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.failed,number,38,38,0,,1,19,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.class,text,38,38,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|stored.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.passed,number,38,38,0,,0,16,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.failed,number,38,38,0,,0,19,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.class,text,38,37,1,null x1,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,arxiv|full|now.merged_with,list,38,3,35,,,,"[""CFA_041""]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,cell,text,106,106,0,,,,off|full|stored,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,class,text,106,106,0,,,,contested,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,passed,number,106,106,0,,1,18,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,failed,number,106,106,0,,1,19,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,hash,text,715,715,0,,,,77356001590c2882340663d5584834ba5ca3d016fc1f4391,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,other_title,text,715,715,0,,,,Learning From Failure: Integrating Negative Exam,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,other_url,text,715,715,0,,,,http://arxiv.org/abs/2402.11651v2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,first_run,number,715,715,0,,0,17,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,first_sha,text+number,715,715,0,,3122628.0,3122628.0,1462daa,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,post_reform,true/false,715,715,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,stored,number,715,715,0,,-1,1,-1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,now,number,715,715,0,,-1,1,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,run,number,727,727,0,,0,17,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,new_pairs,number,727,727,0,,0,8,8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,d_passed,number,727,727,0,,0,7,7,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,rec_pos,number,727,727,0,,0,7,7,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,d_failed,number,727,727,0,,0,2,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-ENG-N/raw/*.json,rec_neg,number,727,727,0,,0,2,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.python,text,4,4,0,,,,3.14.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.numpy,text,4,4,0,,,,2.5.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.tigramite,text,3,3,0,,,,5.2.10.1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.seeds,number,2,2,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.runtime_s,number,4,4,0,,395.9,1730.2,1730.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].a,number,720,720,0,,0.2,0.95,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lag,number,720,720,0,,0,2,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].T,number,720,720,0,,200,5000,200,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].seed,number,720,720,0,,0,19,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.mark,text,720,607,113,,,,-->,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.adj,true/false,720,720,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.bidirected,true/false,720,720,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.fpr,number,720,720,0,,0.0,0.18181818181818182,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.runtime_s,number,1138,1138,0,,0.05,31.64,2.56,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.mark,text,720,542,178,,,,o-o,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.adj,true/false,720,720,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.bidirected,true/false,720,720,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.fpr,number,720,720,0,,0.0,0.09090909090909091,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.runtime_s,number,1138,1138,0,,0.03,13.0,0.83,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.lpcmci.adj_recall,number,36,36,0,,0.05,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.lpcmci.bidirected,number,36,36,0,,0.0,0.85,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.lpcmci.fpr,number,36,36,0,,0.0,0.05909090909090908,0.006818181818181818,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.pcmciplus.adj_recall,number,36,36,0,,0.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.pcmciplus.bidirected,number,36,36,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.pcmciplus.fpr,number,36,36,0,,0.0,0.011363636363636364,0.004545454545454545,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,cells.*.n,number,36,36,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.adj.diff,number,1,1,0,,0.16041666666666676,0.16041666666666676,0.16041666666666676,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.adj.ci95,list,1,1,0,,,,"[0.125, 0.1937500000000001]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.lag0,number,1,1,0,,0.9500000000000001,0.9500000000000001,0.9500000000000001,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.lag1,number,1,1,0,,0.9166666666666669,0.9166666666666669,0.9166666666666669,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci.lag2,number,1,1,0,,0.6625,0.6625,0.6625,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.adj.diff,number,1,1,0,,0.37083333333333335,0.37083333333333335,0.37083333333333335,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.adj.ci95,list,1,1,0,,,,"[0.35, 0.3895833333333334]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.lag0,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.lag1,number,1,1,0,,0.7499999999999999,0.7499999999999999,0.7499999999999999,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.pcmciplus.lag2,number,1,1,0,,0.5083333333333332,0.5083333333333332,0.5083333333333332,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci_bidirected.diff,number,1,1,0,,-0.04375000000000001,-0.04375000000000001,-0.04375000000000001,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_pooled.lpcmci_bidirected.ci95,list,1,1,0,,,,"[-0.09583333333333335, 0.010416666666666685]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_by_aT.*.diff,number,24,24,0,,0.0,1.0,0.025000000000000022,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,h2_by_aT.*.ci95,list,24,24,0,,,,"[0.0, 0.07499999999999996]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,fpr.lpcmci,number,1,1,0,,0.014962121212121213,0.014962121212121213,0.014962121212121213,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,fpr.pcmciplus,number,1,1,0,,0.002840909090909091,0.002840909090909091,0.002840909090909091,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.reps,number,1,1,0,,1000,1000,1000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.reps_d2,number,1,1,0,,1000,1000,1000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.alpha,number,1,1,0,,0.05,0.05,0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d1.*.rate,number,24,24,0,,0.046,1.0,0.052,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d1.*.wilson95,list,24,24,0,,,,"[0.039872841792417534, 0.06755605934098838]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d1.*.k,number,24,24,0,,46,1000,52,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d2.*.returned.rate,number,14,14,0,,0.0,0.912,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d2.*.returned.wilson95,list,14,14,0,,,,"[0.0, 0.003826898586390522]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d2.*.unverified.rate,number,14,14,0,,0.0,0.912,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d2.*.unverified.wilson95,list,14,14,0,,,,"[0.0, 0.003826898586390522]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d2.*.accepted.rate,number,14,14,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,d2.*.accepted.wilson95,list,14,14,0,,,,"[0.0, 0.003826898586390522]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,roc.*,number,20,20,0,,0.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.subjects,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,env.skipped_sims,list,1,1,0,,,,[4],VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].sim,number,438,438,0,,1,28,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].subject,number,438,438,0,,0,9,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].k,number,438,438,0,,0,10,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].Nnodes,number,438,438,0,,5,15,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].Nt,number,438,438,0,,50,5000,200,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].n_induced,number,438,438,0,,0,2,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].n_control,number,438,438,0,,0,74,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.recall,number,418,418,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.baseline,number,418,408,10,null x10,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].lpcmci.bidirected_on_induced,number,418,418,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.recall,number,418,418,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.baseline,number,418,408,10,null x10,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,rows[].pcmciplus.bidirected_on_induced,number,418,418,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.Nnodes,number,25,25,0,,5,15,5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.Nt,number,25,25,0,,50,5000,200,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.n_rows,number,25,25,0,,10,50,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.n_units,number,25,25,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.recall,number,25,25,0,,0.0,1.0,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.baseline,number,25,25,0,,0.0,0.8,0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.diff,number,25,25,0,,-0.08928571428571429,0.7175897435897435,0.15,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.diff_ci95,list,25,25,0,,,,"[-0.1, 0.45]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.lpcmci.bidirected_on_induced,number,25,25,0,,0.0,0.3,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.recall,number,25,25,0,,0.0,1.0,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.baseline,number,25,25,0,,0.0,0.75,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.diff,number,25,25,0,,-0.07142857142857142,0.800923076923077,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.diff_ci95,list,25,25,0,,,,"[0.0, 0.5]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_sim.*.pcmciplus.bidirected_on_induced,number,25,25,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.n_rows,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.n_units,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.recall,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.baseline,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.diff,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.diff_ci95,list,1,1,0,,,,"[0.05, 0.4]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.lpcmci.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.recall,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.baseline,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.diff,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.05, 0.4]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.50.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.n_rows,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.n_units,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.recall,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.baseline,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.diff,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.diff_ci95,list,1,1,0,,,,"[0.0, 0.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.lpcmci.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.recall,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.baseline,number,1,1,0,,0.025,0.025,0.025,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.diff,number,1,1,0,,-0.025,-0.025,-0.025,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.diff_ci95,list,1,1,0,,,,"[-0.075, 0.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.100.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.n_rows,number,1,1,0,,288,288,288,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.n_units,number,1,1,0,,150,150,150,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.recall,number,1,1,0,,0.2552083333333333,0.2552083333333333,0.2552083333333333,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.baseline,number,1,1,0,,0.09489786661661662,0.09489786661661662,0.09489786661661662,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.diff,number,1,1,0,,0.1603104667167167,0.1603104667167167,0.1603104667167167,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.diff_ci95,list,1,1,0,,,,"[0.11207457688506549, 0.21449252287730103]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.lpcmci.bidirected_on_induced,number,1,1,0,,0.034722222222222224,0.034722222222222224,0.034722222222222224,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.recall,number,1,1,0,,0.2690972222222222,0.2690972222222222,0.2690972222222222,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.baseline,number,1,1,0,,0.07802123036498038,0.07802123036498038,0.07802123036498038,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.diff,number,1,1,0,,0.19107599185724186,0.19107599185724186,0.19107599185724186,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.13993506026854402, 0.25095962568941776]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.200.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.n_rows,number,1,1,0,,40,40,40,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.n_units,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.recall,number,1,1,0,,0.725,0.725,0.725,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.baseline,number,1,1,0,,0.08680769230769231,0.08680769230769231,0.08680769230769231,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.diff,number,1,1,0,,0.6381923076923076,0.6381923076923076,0.6381923076923076,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.diff_ci95,list,1,1,0,,,,"[0.5018990384615385, 0.7496807692307693]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.lpcmci.bidirected_on_induced,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.recall,number,1,1,0,,0.775,0.775,0.775,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.baseline,number,1,1,0,,0.036807692307692305,0.036807692307692305,0.036807692307692305,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.diff,number,1,1,0,,0.7381923076923077,0.7381923076923077,0.7381923076923077,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.6117194570135747, 0.8458530418856505]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.1200.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.n_rows,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.n_units,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.recall,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.baseline,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.diff,number,1,1,0,,0.45,0.45,0.45,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.diff_ci95,list,1,1,0,,,,"[0.25, 0.675]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.lpcmci.bidirected_on_induced,number,1,1,0,,0.2,0.2,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.recall,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.baseline,number,1,1,0,,0.575,0.575,0.575,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.diff,number,1,1,0,,0.225,0.225,0.225,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.diff_ci95,list,1,1,0,,,,"[-0.025, 0.475]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.2400.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.n_rows,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.n_units,number,1,1,0,,20,20,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.recall,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.baseline,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.diff,number,1,1,0,,0.35,0.35,0.35,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.diff_ci95,list,1,1,0,,,,"[0.2, 0.525]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.lpcmci.bidirected_on_induced,number,1,1,0,,0.15,0.15,0.15,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.recall,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.baseline,number,1,1,0,,0.525,0.525,0.525,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.diff,number,1,1,0,,0.425,0.425,0.425,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.2, 0.625]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,by_Nt.5000.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.n_rows,number,1,1,0,,408,408,408,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.n_units,number,1,1,0,,250,250,250,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.recall,number,1,1,0,,0.33455882352941174,0.33455882352941174,0.33455882352941174,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.baseline,number,1,1,0,,0.10981101293601293,0.10981101293601293,0.10981101293601293,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.diff,number,1,1,0,,0.22474781059339882,0.22474781059339882,0.22474781059339882,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.diff_ci95,list,1,1,0,,,,"[0.1736812481950861, 0.2727671318159269]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.lpcmci.bidirected_on_induced,number,1,1,0,,0.051470588235294115,0.051470588235294115,0.051470588235294115,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.recall,number,1,1,0,,0.36151960784313725,0.36151960784313725,0.36151960784313725,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.baseline,number,1,1,0,,0.11382946577799519,0.11382946577799519,0.11382946577799519,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.diff,number,1,1,0,,0.24769014206514206,0.24769014206514206,0.24769014206514206,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.diff_ci95,list,1,1,0,,,,"[0.19764479651808095, 0.30181473524446645]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,all.pcmciplus.bidirected_on_induced,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-HVD-N/raw/*.json,sims_without_eligible_rows,list,1,1,0,,,,"[14, 16]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,env.numpy,text,1,1,0,,,,2.5.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,env.runtime_s,number,1,1,0,,463.6,463.6,463.6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].table,text,8,8,0,,,,latin,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].delta,number,8,8,0,,0,4,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].units,number,8,8,0,,120,120,120,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].logloss_per_dist.margin_I,number,8,8,0,,0.3708098011247708,0.5257751432290135,0.5257751432290135,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].logloss_per_dist.margin_logR,number,8,8,0,,0.36787876167963524,0.5502357588423323,0.5502357588423323,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].logloss_per_dist.margin_HR,number,8,8,0,,0.36743542877759133,0.5479303652042377,0.5479303652042377,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].diff_I_minus_logR,number,8,8,0,,-0.024460615613318817,0.0029310394451355515,-0.024460615613318817,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].diff_ci95,list,8,8,0,,,,"[-0.044019168988748504, -0.00868961081679595]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].slope_margin_I,number,8,8,0,,-8.604458364331869,-0.5519181168548019,-1.5121307863219944,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].slope_ci95,list,8,8,0,,,,"[-1.6751209988288733, -1.3601769127365064]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,summary[].spearman_failrate_marginI,number,8,8,0,,-0.9576915063546078,-0.6537398430446557,-0.9358080422251545,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].m,number,960,960,0,,1,8,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].eps,number,960,960,0,,0,0.6,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].c,number,960,960,0,,1,2,1,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].delta,number,960,960,0,,0,4,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].seed,number,960,960,0,,3,4348,3,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].fails,number,960,960,0,,0,7769,6983,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].n,number,960,960,0,,8000,8000,8000,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].HD,number,960,960,0,,2.9928010593172845,2.9998245463302142,2.999112290403557,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].HR,number,960,960,0,,-0.0,2.9998245463302142,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].IDR,number,960,960,0,,0.0,2.9998245463302142,0.0010338049953606543,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].logR,number,960,960,0,,0.0,3.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].table,text,960,960,0,,,,latin,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].margin_I,number,960,960,0,,-2.9995724629404164,0.0,-2.9980784854081963,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].margin_logR,number,960,960,0,,-2.999716177082819,0.0046342616575261175,-2.999112290403557,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].margin_HR,number,960,960,0,,-2.9995724629404164,0.002837735898965299,-1.999112290403557,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-02/raw/results.json,rows[].fail_rate,number,960,960,0,,0.0,0.971125,0.872875,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,env.python,text,1,1,0,,,,3.14.8,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,env.numpy,text,1,1,0,,,,2.5.5,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,env.runtime_s,number,1,1,0,,29.6,29.6,29.6,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].factor,text,10,10,0,,,,SMB,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].pub,text,10,10,0,,,,1981-03,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].primary,true/false,10,10,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].start,text,10,10,0,,,,1963-07,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].end,text,10,10,0,,,,2026-09,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].n_pre,number,10,10,0,,212,794,212,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].n_post,number,10,10,0,,138,547,547,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].sr_pre,number,10,10,0,,0.36330944574763435,0.9235403820710522,0.5864307163700356,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].se_pre_iid,number,10,10,0,,0.12369027283936038,0.23961398292654051,0.23961398292654051,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].se_pre_hac,number,10,10,0,,0.10973158676674581,0.2966854197451806,0.2966854197451806,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].sr_post,number,10,10,0,,-0.05524248825373435,0.28807520246809726,0.04189238749958302,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].se_post_iid,number,10,10,0,,0.148119704827115,0.29522207518682464,0.148119704827115,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].se_post_hac,number,10,10,0,,0.14086809554853713,0.3215564615843817,0.14421856443479672,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].diff,number,10,10,0,,-0.7926332819224554,-0.17373456303743837,-0.5445383288704526,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].diff_ci95,list,10,10,0,,,,"[-1.1911043712988316, 0.10202771355792639]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].z,number,10,10,0,,-3.7468753571266005,-0.5132153525515465,-1.650713236620856,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].p_one_sided_decay,number,10,10,0,,8.952549900750105e-05,0.30390034392557075,0.049398571852601776,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].ratio,number,10,10,0,,-0.10300008187640106,0.5746158459675877,0.07143620947909057,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].ratio_boot_ci95,list,10,10,0,,,,"[-0.9125408324327107, 1.2471856675885016]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,factors[].diff_boot_ci95,list,10,10,0,,,,"[-1.2779389874079687, 0.11086055429814409]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].source,text,3,3,0,,,,"López de Prado (2023), Causal Factor Investing (",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].start,date,3,3,0,,,,2007-05-02,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].end,date,3,3,0,,,,2022-12-02,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].sr,number,3,3,0,,-0.08,0.29,0.29,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].t,number,3,3,0,,-0.33,1.16,1.16,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].years,number,3,3,0,,15.586584531143053,17.215605749486652,15.586584531143053,VOID,VOID,yr,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].se_iid,number,3,3,0,,0.2427471663775937,0.25856444155641206,0.25856444155641206,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].se_implied_by_t,number,3,3,0,,0.24242424242424243,0.25,0.25,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].ci95_iid,list,3,3,0,,,,"[-0.2167863054505676, 0.7967863054505675]",VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].ci_includes_0,true/false,3,3,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,live_index_reported[].ci_includes_0.3,true/false,3,3,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,power.years,number,1,1,0,,17.0,17.0,17.0,VOID,VOID,yr,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,power.min_detectable_sr_80pct,number,1,1,0,,0.6794878071017905,0.6794878071017905,0.6794878071017905,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,power.power_sr_0.17,number,1,1,0,,0.1040021555530152,0.1040021555530152,0.1040021555530152,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,power.power_sr_0.3,number,1,1,0,,0.23481895805755384,0.23481895805755384,0.23481895805755384,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,power.power_sr_0.5,number,1,1,0,,0.5404441821748971,0.5404441821748971,0.5404441821748971,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/results/EXP-RVC-05/raw/results.json,power.years_needed_sr0.3_80pct,number,1,1,0,,87.21069511111111,87.21069511111111,87.21069511111111,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,@context,text,1,1,0,,,,https://schema.org,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,@type,text,1,1,0,,,,SoftwareSourceCode,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,name,text,1,1,0,,,,curly-octo-happiness,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,description,text,1,1,0,,,,AI grounding and claim-falsification playgrounds,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,codeRepository,text,1,1,0,,,,https://github.com/JinnZ2/curly-octo-happiness,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,programmingLanguage,text,1,1,0,,,,Python,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,license,text,1,1,0,,,,https://creativecommons.org/publicdomain/zero/1.,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,copyrightNotice,text,1,1,0,,,,CC0 1.0 applies to owner-authored repository wor,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,identifier,text,1,1,0,,,,https://doi.org/10.5281/zenodo.24653122,VOID,VOID,,VOID,VOID,VOID,VOID
+metadata.json,keywords,list,1,1,0,,,,"[""AI grounding"", ""claim verification"", ""falsifia",VOID,VOID,,VOID,VOID,VOID,VOID
+scripts/sample_findings.json,source,text,5,5,0,,,,arxiv,VOID,VOID,,VOID,VOID,VOID,VOID
+scripts/sample_findings.json,title,text,5,5,0,,,,Calibrated Confidence Elicitation Improves Falsi,VOID,VOID,,VOID,VOID,VOID,VOID
+scripts/sample_findings.json,url,text,5,5,0,,,,http://arxiv.org/abs/2401.00001,VOID,VOID,,VOID,VOID,VOID,VOID
+scripts/sample_findings.json,date,date,5,5,0,,,,2024-06-03,VOID,VOID,,VOID,VOID,VOID,VOID
+scripts/sample_findings.json,topic,text,5,5,0,,,,calibration and falsifiability of LLM agents,VOID,VOID,,VOID,VOID,VOID,VOID
+scripts/sample_findings.json,abstract,text,5,5,0,,,,We demonstrate that structured confidence elicit,VOID,VOID,,VOID,VOID,VOID,VOID

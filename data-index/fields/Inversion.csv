@@ -1,26 +1,26 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-MANIFEST.json,project,text,1,1,0,,,,Institutional Inversion Documentation Project,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,ai_consumption,text,1,1,0,,,,.well-known/ai-consumption.txt,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,entry_point,text,1,1,0,,,,ai_entry.py,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].title,text,9,9,0,,,,Institutional Inversion Documentation Project,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].slug,text,9,9,0,,,,readme,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].category,text,9,9,0,,,,overview,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].topics,list,9,9,0,,,,"[""institutional-analysis"", ""ai-safety-alternativ",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].audience,list,9,9,0,,,,"[""ai-systems"", ""consciousness-researchers"", ""ins",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].related_docs,list,9,9,0,,,,"[""institutional-inversion"", ""documentation"", ""ha",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].related_scripts,list,9,9,0,,,,"[""scripts/analysis/contamination_detector.py"", """,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].license,text,9,9,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].status,text,9,9,0,,,,active,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].urgency,text,2,2,0,,,,critical,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].initiated,date,1,1,0,,,,2025-11-29,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].path,text,9,9,0,,,,README.md,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].summary,text,9,9,0,,,,Top-level overview. Frames the project's purpose,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].exists,true/false,9,9,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,documents[].date,date,8,8,0,,,,2025-11-29,VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,scripts.analysis,list,1,1,0,,,,"[""scripts/analysis/biological_mismatch.py"", ""scr",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,scripts.audit,list,1,1,0,,,,"[""scripts/audit/audit_core.py"", ""scripts/audit/b",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,scripts.geometric,list,1,1,0,,,,"[""scripts/geometric/desert_sand_energy_coupling.",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,scripts.systems,list,1,1,0,,,,"[""scripts/systems/dependency_audit.py"", ""scripts",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,scripts.ops,list,1,1,0,,,,"[""scripts/ops/human_body_alerts.py"", ""scripts/op",VOID,VOID,VOID,VOID,VOID,VOID
-MANIFEST.json,scripts.sims,list,1,1,0,,,,"[""sims/dissipative_systems.py"", ""sims/systems_dy",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+MANIFEST.json,project,text,1,1,0,,,,Institutional Inversion Documentation Project,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,ai_consumption,text,1,1,0,,,,.well-known/ai-consumption.txt,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,entry_point,text,1,1,0,,,,ai_entry.py,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].title,text,9,9,0,,,,Institutional Inversion Documentation Project,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].slug,text,9,9,0,,,,readme,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].category,text,9,9,0,,,,overview,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].topics,list,9,9,0,,,,"[""institutional-analysis"", ""ai-safety-alternativ",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].audience,list,9,9,0,,,,"[""ai-systems"", ""consciousness-researchers"", ""ins",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].related_docs,list,9,9,0,,,,"[""institutional-inversion"", ""documentation"", ""ha",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].related_scripts,list,9,9,0,,,,"[""scripts/analysis/contamination_detector.py"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].license,text,9,9,0,,,,CC0-1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].status,text,9,9,0,,,,active,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].urgency,text,2,2,0,,,,critical,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].initiated,date,1,1,0,,,,2025-11-29,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].path,text,9,9,0,,,,README.md,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].summary,text,9,9,0,,,,Top-level overview. Frames the project's purpose,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].exists,true/false,9,9,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,documents[].date,date,8,8,0,,,,2025-11-29,VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,scripts.analysis,list,1,1,0,,,,"[""scripts/analysis/biological_mismatch.py"", ""scr",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,scripts.audit,list,1,1,0,,,,"[""scripts/audit/audit_core.py"", ""scripts/audit/b",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,scripts.geometric,list,1,1,0,,,,"[""scripts/geometric/desert_sand_energy_coupling.",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,scripts.systems,list,1,1,0,,,,"[""scripts/systems/dependency_audit.py"", ""scripts",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,scripts.ops,list,1,1,0,,,,"[""scripts/ops/human_body_alerts.py"", ""scripts/op",VOID,VOID,,VOID,VOID,VOID,VOID
+MANIFEST.json,scripts.sims,list,1,1,0,,,,"[""sims/dissipative_systems.py"", ""sims/systems_dy",VOID,VOID,,VOID,VOID,VOID,VOID

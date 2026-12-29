@@ -1,20 +1,20 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-Docs/forecast-2026.json,issued,number,1,1,0,,2026,2026,2026,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,initialised_from,number,1,1,0,,2024,2024,2024,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,interval_sigma,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,interval_basis,text,1,1,0,,,,held-out test RMSE from simulation/validation.py,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,model_has_enso,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].system,text,24,24,0,,,,solar,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].year,number,24,24,0,,2025,2030,2025,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].value,number,24,24,0,,1.4947569195900545,176.0357560402137,176.0357560402137,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].lower,number,24,24,0,,1.1742487936878474,122.03782546020963,122.03782546020963,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].upper,number,24,24,0,,1.8152650454922616,230.03368662021776,230.03368662021776,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].units,text,24,24,0,,,,sfu,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].test_r2,number,24,24,0,,-2.704562398963764,0.5552615392359342,0.5552615392359342,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].expectation,text,24,24,0,,,,expect skill,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,predictions[].band,text,24,24,0,,,,resolvable now,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,falsification,list,1,1,0,,,,"[""solar: FALSIFIED if fewer than half of the obs",VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,resolution_sources.solar,text,1,1,0,,,,"NOAA SWPC / NRCan Penticton F10.7 annual mean, s",VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,resolution_sources.magnetic,text,1,1,0,,,,GFZ Potsdam Kp annual mean,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,resolution_sources.atmospheric,text,1,1,0,,,,NASA GISTEMP v4 + 0.19 K offset to 1850-1900 bas,VOID,VOID,VOID,VOID,VOID,VOID
-Docs/forecast-2026.json,resolution_sources.oceanic,text,1,1,0,,,,"NOAA/NCEI 0-700m OHC anomaly, 10^22 J",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+Docs/forecast-2026.json,issued,number,1,1,0,,2026,2026,2026,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,initialised_from,number,1,1,0,,2024,2024,2024,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,interval_sigma,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,interval_basis,text,1,1,0,,,,held-out test RMSE from simulation/validation.py,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,model_has_enso,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].system,text,24,24,0,,,,solar,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].year,number,24,24,0,,2025,2030,2025,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].value,number,24,24,0,,1.4947569195900545,176.0357560402137,176.0357560402137,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].lower,number,24,24,0,,1.1742487936878474,122.03782546020963,122.03782546020963,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].upper,number,24,24,0,,1.8152650454922616,230.03368662021776,230.03368662021776,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].units,text,24,24,0,,,,sfu,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].test_r2,number,24,24,0,,-2.704562398963764,0.5552615392359342,0.5552615392359342,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].expectation,text,24,24,0,,,,expect skill,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,predictions[].band,text,24,24,0,,,,resolvable now,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,falsification,list,1,1,0,,,,"[""solar: FALSIFIED if fewer than half of the obs",VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,resolution_sources.solar,text,1,1,0,,,,"NOAA SWPC / NRCan Penticton F10.7 annual mean, s",VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,resolution_sources.magnetic,text,1,1,0,,,,GFZ Potsdam Kp annual mean,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,resolution_sources.atmospheric,text,1,1,0,,,,NASA GISTEMP v4 + 0.19 K offset to 1850-1900 bas,VOID,VOID,,VOID,VOID,VOID,VOID
+Docs/forecast-2026.json,resolution_sources.oceanic,text,1,1,0,,,,"NOAA/NCEI 0-700m OHC anomaly, 10^22 J",VOID,VOID,,VOID,VOID,VOID,VOID

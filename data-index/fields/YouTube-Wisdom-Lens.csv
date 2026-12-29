@@ -1,25 +1,25 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-coupling_cues.json,schema,text,1,1,0,,,,glyphai-coupling-cues/1,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,dispatch,text,1,1,0,,,,GLYPH-C1,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,principle,text,1,1,0,,,,Real events are coupled: every layer shares the ,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,statuses.OBSERVED,text,1,1,0,,,,the cue is drawn from field-observation practice,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,statuses.SECONDARY,text,1,1,0,,,,the cue or its mechanism rests on a cited second,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,statuses.DERIVED,text,1,1,0,,,,"the cue follows from stated physics (shared air,",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,statuses.PROPOSED,text,1,1,0,,,,a candidate cue with neither a field baseline no,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,timings,list,1,1,0,,,,"[""before"", ""during"", ""after""]",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,answers.yes,text,1,1,0,,,,the layer is visible and it reacts the way a rea,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,answers.no,text,1,1,0,,,,the layer is VISIBLE and the expected reaction i,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,answers.cannot_see,text,1,1,0,,,,"the layer is not in frame, the frame is too tigh",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,event_types,list,1,1,0,,,,"[""flood"", ""debris_flow"", ""earthquake"", ""wildfire",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].id,text,16,16,0,,,,C-BIRD-1,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].layer,text,16,16,0,,,,birds,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].question,text,16,16,0,,,,Do birds scatter in irregular takeoff BEFORE the,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].expected_if_real,text,16,16,0,,,,"panic flush, many directions, before the visible",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].typical_if_generated,text,16,16,0,,,,"calm formation (a perfect V), birds that never r",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].timing,text,16,16,0,,,,before,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].applies_to,list,16,16,0,,,,"[""flood"", ""debris_flow"", ""earthquake"", ""explosio",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].status,text,16,16,0,,,,OBSERVED,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].source,text,16,16,0,,,,field practice (dispatch GLYPH-C1),VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].mechanism.claim,text,16,16,0,,,,birds hear infrasound and feel ground vibration ,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].mechanism.status,text,16,16,0,,,,SECONDARY,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_cues.json,cues[].mechanism.source,text,16,15,0,none x1,,,"Kreithen & Quine 1979, J Comp Physiol 129:1-4 (i",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+coupling_cues.json,schema,text,1,1,0,,,,glyphai-coupling-cues/1,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,dispatch,text,1,1,0,,,,GLYPH-C1,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,principle,text,1,1,0,,,,Real events are coupled: every layer shares the ,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.OBSERVED,text,1,1,0,,,,the cue is drawn from field-observation practice,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.SECONDARY,text,1,1,0,,,,the cue or its mechanism rests on a cited second,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.DERIVED,text,1,1,0,,,,"the cue follows from stated physics (shared air,",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,statuses.PROPOSED,text,1,1,0,,,,a candidate cue with neither a field baseline no,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,timings,list,1,1,0,,,,"[""before"", ""during"", ""after""]",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,answers.yes,text,1,1,0,,,,the layer is visible and it reacts the way a rea,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,answers.no,text,1,1,0,,,,the layer is VISIBLE and the expected reaction i,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,answers.cannot_see,text,1,1,0,,,,"the layer is not in frame, the frame is too tigh",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,event_types,list,1,1,0,,,,"[""flood"", ""debris_flow"", ""earthquake"", ""wildfire",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].id,text,16,16,0,,,,C-BIRD-1,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].layer,text,16,16,0,,,,birds,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].question,text,16,16,0,,,,Do birds scatter in irregular takeoff BEFORE the,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].expected_if_real,text,16,16,0,,,,"panic flush, many directions, before the visible",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].typical_if_generated,text,16,16,0,,,,"calm formation (a perfect V), birds that never r",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].timing,text,16,16,0,,,,before,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].applies_to,list,16,16,0,,,,"[""flood"", ""debris_flow"", ""earthquake"", ""explosio",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].status,text,16,16,0,,,,OBSERVED,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].source,text,16,16,0,,,,field practice (dispatch GLYPH-C1),VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].mechanism.claim,text,16,16,0,,,,birds hear infrasound and feel ground vibration ,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].mechanism.status,text,16,16,0,,,,SECONDARY,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_cues.json,cues[].mechanism.source,text,16,15,0,none x1,,,"Kreithen & Quine 1979, J Comp Physiol 129:1-4 (i",VOID,VOID,,VOID,VOID,VOID,VOID

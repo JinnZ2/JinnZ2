@@ -1,28 +1,28 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-Bits/bits/bits/bits/pieces.json,id,text,10,10,0,,,,ANM001,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,species,text,10,10,0,,,,cuttlefish,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,category,text,10,10,0,,,,cephalopod,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,size_cm,number,10,10,0,,2,300,15,cm,the field's own name,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,links,list,10,10,0,,,,"[""ANM003"", ""ANM005""]",VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,musical_note,text,10,10,0,,,,F#4,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,orbit_radius,number,10,10,0,,1,75.102,1,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,spin,text,10,10,0,,,,up,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,behaviors,list,10,10,0,,,,"[""camouflage"", ""pattern signaling"", ""adaptive hu",VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/bits/pieces.json,description,text,10,10,0,,,,Partial intelligence; live multi-dimensional pat,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,id,text,10,10,0,,,,UNI001,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,category,text,10,10,0,,,,fastener,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,diameter_mm,number,10,10,0,,3,233,3,mm,the field's own name,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,length_mm,number,10,10,0,,5,377,5,mm,the field's own name,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,weight_g,number,10,10,0,,2,144,2,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,links,list,10,10,0,,,,"[""UNI004"", ""UNI007""]",VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,musical_note,text,10,10,0,,,,C4,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,orbit_radius,number,10,10,0,,1,75.102,1,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,spin,text,10,10,0,,,,up,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/bits/pieces.json,description,text,10,10,0,,,,Mandala node; phi ratio; covelent bond; harmonic,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,id,text,20,20,0,,,,PHI001,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,category,text,20,20,0,,,,fastener,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,diameter_mm,number,20,20,0,,3,28657,3,mm,the field's own name,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,length_mm,number,20,20,0,,5,46368,5,mm,the field's own name,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,weight_g,number,20,20,0,,2,17711,2,VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,links,list,20,20,0,,,,"[""PHI003"", ""PHI006""]",VOID,VOID,VOID,VOID,VOID,VOID
-Bits/bits/pieces.json,description,text,20,20,0,,,,Mandala node; phi ratio; covelent pairings.,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+Bits/bits/bits/bits/pieces.json,id,text,10,10,0,,,,ANM001,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,species,text,10,10,0,,,,cuttlefish,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,category,text,10,10,0,,,,cephalopod,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,size_cm,number,10,10,0,,2,300,15,VOID,VOID,cm,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,links,list,10,10,0,,,,"[""ANM003"", ""ANM005""]",VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,musical_note,text,10,10,0,,,,F#4,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,orbit_radius,number,10,10,0,,1,75.102,1,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,spin,text,10,10,0,,,,up,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,behaviors,list,10,10,0,,,,"[""camouflage"", ""pattern signaling"", ""adaptive hu",VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/bits/pieces.json,description,text,10,10,0,,,,Partial intelligence; live multi-dimensional pat,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,id,text,10,10,0,,,,UNI001,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,category,text,10,10,0,,,,fastener,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,diameter_mm,number,10,10,0,,3,233,3,VOID,VOID,mm,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,length_mm,number,10,10,0,,5,377,5,VOID,VOID,mm,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,weight_g,number,10,10,0,,2,144,2,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,links,list,10,10,0,,,,"[""UNI004"", ""UNI007""]",VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,musical_note,text,10,10,0,,,,C4,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,orbit_radius,number,10,10,0,,1,75.102,1,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,spin,text,10,10,0,,,,up,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/bits/pieces.json,description,text,10,10,0,,,,Mandala node; phi ratio; covelent bond; harmonic,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,id,text,20,20,0,,,,PHI001,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,category,text,20,20,0,,,,fastener,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,diameter_mm,number,20,20,0,,3,28657,3,VOID,VOID,mm,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,length_mm,number,20,20,0,,5,46368,5,VOID,VOID,mm,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,weight_g,number,20,20,0,,2,17711,2,VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,links,list,20,20,0,,,,"[""PHI003"", ""PHI006""]",VOID,VOID,,VOID,VOID,VOID,VOID
+Bits/bits/pieces.json,description,text,20,20,0,,,,Mandala node; phi ratio; covelent pairings.,VOID,VOID,,VOID,VOID,VOID,VOID

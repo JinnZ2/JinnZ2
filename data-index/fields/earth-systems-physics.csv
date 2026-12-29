@@ -1,685 +1,685 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-CLAIM_TABLE.earth.json,cid,text,15,15,0,,,,RW-01,VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.earth.json,statement,text,15,15,0,,,,Ringwoodite stores 0-3 wt% structural water acro,VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.earth.json,evidence,text,15,15,0,,,,MEASURED,VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.earth.json,unit,text,15,15,0,,,,wt_percent_H2O,VOID,VOID,VOID,VOID,unit of the predicted observable,claim_ledger.py:65
-CLAIM_TABLE.earth.json,sanity,list,15,15,0,,,,"[0.0, 3.0]",VOID,VOID,VOID,VOID,"(lo, hi) in unit",claim_ledger.py:66
-CLAIM_TABLE.earth.json,falsifier,text,15,15,0,,,,Hydrous ringwoodite inclusions / electrical cond,VOID,VOID,VOID,VOID,observation that would kill this claim,claim_ledger.py:67
-CLAIM_TABLE.earth.json,references,list,15,9,6,,,,"[""Pearson et al. 2014 (diamond inclusion, ~1.4 w",VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.earth.json,status,text,15,15,0,,,,SUPPORTED,VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.earth.json,note,text,15,7,8,,,,This is the honesty spine. Ringwoodite is the di,VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,format_version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,source,text,1,1,0,,,,"cascade_engine.py (BASELINE, SCENARIOS, KNOWN_LO",VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,rates,list,1,1,0,,,,"[""d(n_e)/dt=0_at_baseline"", ""d(B_surface)/dt=0_a",VOID,VOID,VOID,VOID,VOID,VOID
-CLAIM_TABLE.json,bounds,list,1,1,0,,,,"[""L0_em"", ""Earth_2024_ref"", ""m^-3"", ""T"", ""V/m"", ",VOID,VOID,VOID,VOID,3-tuple,CLAIM_SCHEMA.py:14
-CLAIM_TABLE.json,cond,list,1,1,0,,,,"[""unforced_reference"", ""variable=CO2_ppm"", ""laye",VOID,VOID,VOID,VOID,list of constraints,CLAIM_SCHEMA.py:15
-CLAIM_TABLE.json,rel,list,1,1,0,,,,"[""L0_em"", ""L1_mag"", ""L2_iono"", ""L3_atmo"", ""L4_hy",VOID,VOID,VOID,VOID,coupled claim IDs,CLAIM_SCHEMA.py:16
-CLAIM_TABLE.json,fail,list,1,1,0,,,,"[""forcing_applied"", ""scope_outside_2024_envelope",VOID,VOID,VOID,VOID,invalid_if conditions,CLAIM_SCHEMA.py:17
-CLAIM_TABLE.json,meas,list,1,1,0,,,,"[""BASELINE['n_e']"", ""BASELINE['B_surface']"", ""BA",VOID,VOID,VOID,VOID,how dX/dt is measured,CLAIM_SCHEMA.py:18
-CLAIM_TABLE.json,cycle_enum.*,text,7,7,0,,,,instantaneous,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,description,text,80,80,0,,,,Consecutive comfort choices at adjacent layers c,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.longest_comfort_streak,text,1,1,0,,,,> 3,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.institutional_blindness,text,2,2,0,,,,> 0.6,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.ratchet_depth,text,1,1,0,,,,>= 3,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,intervention,text,5,5,0,,,,Break the ratchet by re-imposing the original th,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,name,text+number,316,316,0,,-1.0,7.0,ratchet_failure,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.mutations.comfort_ratio,text,1,1,0,,,,== 1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.mutations.total_direct_sense_choices,text,1,1,0,,,,== 0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.find_override_failures(),text,1,1,0,,,,non-empty,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.cascade_risk,text,1,1,0,,,,> 0.7,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.time_to_failure,text,1,1,0,,,,< finite,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.epigenetic_events,text,1,1,0,,,,contains an activates_direct_sense entry with ma,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_criteria.mutations.last_direct_sense,text,1,1,0,,,,"recent node id, appearing after a long comfort s",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,correction,text,16,16,0,,,,Address the user's cognition as currently-live r,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_signal,text,7,7,0,,,,User describes direct physical acquisition durin,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,claim,text,19,19,0,,,,Archive location for preserved-medium proxies is,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,id,text,25,25,0,,,,ASB-01,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,refuted_by,text,9,9,0,,,,a proxy class whose preservation conditions are ,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,status,text,17,17,0,,,,MARKER,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,test,text,9,7,0,- x2,,,T-4,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,archive,text,7,7,0,,,,ice cores,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,predicted_bias_sign,number,7,7,0,,-1,-1,-1,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,preservation_condition,text,7,7,0,,,,"cold, dry, high accumulation",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,under_sampled_host,text,7,7,0,,,,"low latitude, low altitude",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,couplings,list,40,40,0,,,,"[""iono_critical_freq"", ""hf_propagation""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,green_range,list,40,40,0,,,,"[0, 8000000.0]",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,higher_is_worse,true/false,52,52,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,layer_key,text,40,40,0,,,,plasma_frequency_hz,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,notes,text+list,54,54,0,,,,Rising electron density raises plasma freq — HF ,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,parameter,text,40,40,0,,,,plasma_frequency_hz,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,rate_of_change,number,40,40,0,,-20000000000000.0,0.3,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,red_threshold,number,40,40,0,,-1,500000000000000.0,12000000.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,source_layer,number,40,40,0,,0,6,0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,units,text,81,81,0,,,,Hz,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,yellow_range,list,40,40,0,,,,"[8000000.0, 12000000.0]",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,layer,number,23,23,0,,-1,7,3,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,magnitude,number,23,23,0,,-21.0,10000000000000.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,variable,text,23,23,0,,,,CO2_ppm,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,annual_budget_high_USD,number,2,2,0,,50000000.0,10000000000.0,50000000.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,annual_budget_low_USD,number,2,2,0,,10000000.0,2000000000.0,10000000.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,capitalization_high_USD,number,2,2,0,,200000000.0,5000000000.0,200000000.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,capitalization_low_USD,number,2,2,0,,50000000.0,500000000.0,50000000.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,claimed_annual_CO2_tonnes,number,2,2,0,,0,275000,275000,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,is_sequestration,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,condition_words,list,3,3,0,,,,"[""if "", ""when "", ""given that "", ""in the case tha",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,consequence_words,list,3,3,0,,,,"[""then "", ""it follows that "", ""the result is "", ",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,example,text,20,20,0,,,,Crack in a hydraulic press frame. Bearing temper,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,boundary,text,24,24,0,,,,climate_change,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,direction,text,10,10,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,evidence,text,10,10,0,,,,observed,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,layers,list,20,20,0,,,,"[3, 4, 6]",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,mechanism,text,10,10,0,,,,Warming lowers O2 solubility (~15% of observed o,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,sign,text,10,10,0,,,,amplifying,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,timescale,text,20,20,0,,,,decades to centuries,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,role,text,5,5,0,,,,primary,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,why,text+number,10,10,0,,1.0,4.0,"gates anaerobic metabolism, N2O/CH4 production, ",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,value,text+number+list,65,64,1,null x1,0.0005,50000.0,0.0005,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,typical_effect,text,6,6,0,,,,activates_direct_sense,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,typical_magnitude,text,6,6,0,,,,0.4 - 0.8,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,conservation_law,text,5,3,2,null x2,,,first law of thermodynamics,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,physical_unit,text,5,3,2,null x2,,,joule,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,statement,text,5,5,0,,,,Energy cannot be created or destroyed,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,testable,true/false,5,5,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,chain_id,text,4,4,0,,,,mfg_plant_7,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraint_domain,text,4,4,0,,,,safety_signal,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,epigenetic_events[].effect,text,1,1,0,,,,activates_direct_sense,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,epigenetic_events[].factor,text,1,1,0,,,,regulatory_pressure,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,epigenetic_events[].magnitude,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,expected_pattern,text,4,4,0,,,,override_suppressed,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].actor_role,text,16,16,0,,,,press_operator,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].comfort_captured,number,16,16,0,,0.05,0.85,0.05,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].constraint_at_stake,text,16,16,0,,,,hydraulic_press_frame_integrity,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].ground_signal,number,16,16,0,,0.7,0.95,0.82,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].layer,number,16,16,0,,0,3,0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].mechanism,text,16,16,0,,,,direct_sense,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].reported_signal,number,16,16,0,,0.05,0.95,0.82,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,nodes[].tenure,number,16,16,0,,0.0,15.0,8.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,epigenetic_events,always empty,3,0,3,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,_excluded_keys,list,10,10,0,,,,"[""gain_function"", ""trigger""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,E_base_MJ,number,4,4,0,,5.0,7.0,5.0,MJ,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,layer_positions,text,4,3,0,none x1,,,low,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,recursive_r,number,4,4,0,,0.0,0.7,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,triggers,list,22,22,0,,,,"[""not peer reviewed"", ""not published"", ""not in t",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,dataset,text,16,16,0,,,,ERA5,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,source,text,26,26,0,,,,"C3S monthly bulletin, August 2026 (pub. Sep 2026",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].gameability,number,6,6,0,,0.1,0.8,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].gradient_alignment,number,6,6,0,,0.2,0.9,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].name,text,6,6,0,,,,procedure_reimbursement,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].outcome_coupling,number,6,6,0,,0.2,1.0,0.6,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].reward_basis,text,6,6,0,,,,proxy_metric,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].reward_distribution,number,6,6,0,,0.1,0.9,0.6,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,channels[].reward_latency,number,6,6,0,,0.2,0.7,0.4,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,what_happened,text,5,5,0,,,,Model inferred emotional state not present in in,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,failure_mode,text,16,16,0,,,,Optimizes local intervention success while under,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,goal,text,6,6,0,,,,Reduce immediate morbidity/mortality,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,limitations,list,6,6,0,,,,"[""Selection bias: patients filtered before inclu",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,method_structure,list,6,6,0,,,,"[""Randomized controlled trials (RCTs) when feasi",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,primary_unit,list,6,6,0,,,,"[""Patient outcomes (mortality, complications, re",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,question_answered,text,6,6,0,,,,Does this intervention work under controlled con,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,scope,text,6,6,0,,,,Acute human intervention under controlled condit,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,strengths,list,6,6,0,,,,"[""Strong control over variables in narrow contex",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,validation_loop,text,6,6,0,,,,Short to medium term (days to years); statistica,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,detection_hint,text,7,7,0,,,,delta < DELTA_THRESHOLD; reported_signal matches,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,is_comfort,true/false,7,7,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,reversibility,text,7,7,0,,,,n/a (not a distortion),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,r_high,number,5,5,0,,0.3,1.4,0.56,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,r_low,number,5,5,0,,0.04,0.23,0.11,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,hr,number,14,12,2,null x2,0.25,450.0,450.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,pb,number,14,13,1,null x1,0.1,350.0,350.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,provisional,true/false,12,12,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,regional,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,baseline_DU,number,1,1,0,,292.0,292.0,292.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,baseline_period,text,1,1,0,,,,1964-1980 mean,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,cv,text,2,2,0,,,,"extra-polar O3 column, 60N-60S, 11-yr mean",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,pb_rule,text,1,1,0,,,,5% reduction from baseline,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,pb_status,text,1,1,0,,,,PRELIMINARY,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,sourcing_rule,text,1,1,0,,,,carry NOT_IN_TEXT until a number is sourced from,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,value_note,text,1,1,0,,,,chart-only in the summary report; series ends 20,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,zone,text,2,2,0,,,,SAFE,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,correct_type,text,1,1,0,,,,bool or enum TRANSGRESSED_BY_PROXY — never float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,evidence.chemicals_and_mixtures_registered,number,1,1,0,,350000,350000,350000,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,evidence.fraction_never_measured_in_environment,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,evidence.fraction_structure_not_known_or_public,number,1,1,0,,0.3333333333333333,0.3333333333333333,0.3333333333333333,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,evidence.global_monitoring_of_toxic_pressure_on_biota,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,proxy,text,1,1,0,,,,release without adequate safety testing,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,what_it_masks,text,8,8,0,,,,Substituting moral judgment for thermodynamic as,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraint_id,text,10,10,0,,,,CP_001,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,cost_of_failure,text,10,10,0,,,,mill loss + downstream damage + recovery 2-3 yea,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,lag_time_weeks,number,10,10,0,,2.0,156.0,8.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,physical_trigger,text,10,10,0,,,,spring snowmelt + rain (April-May),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,problem_solved,text,10,10,0,,,,catastrophic flooding without storage,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,solution_mechanism,text,10,10,0,,,,"pond absorbs 8-month supply, releases Oct-Nov",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,system_id,text,13,13,0,,,,mill_pond_cascade,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,system_name,text,10,10,0,,,,Mill Pond Cascade Hydrology,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,validation,text,10,10,0,,,,"8 historical dam failures in region, avg repair ",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].constraint_id,text,10,10,0,,,,CP_001,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].cost_of_failure,text,10,10,0,,,,mill loss + downstream damage + recovery 2-3 yea,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].failure_mode,text,10,10,0,,,,breached dam or overtopping -> flash flood,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].lag_time_weeks,number,10,10,0,,2.0,156.0,8.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].name,text,10,10,0,,,,seasonal_flood_prevention,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].physical_trigger,text,10,10,0,,,,spring snowmelt + rain (April-May),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].problem_solved,text,10,10,0,,,,catastrophic flooding without storage,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].solution_mechanism,text,10,10,0,,,,"pond absorbs 8-month supply, releases Oct-Nov",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraints[].validation,text,10,10,0,,,,"8 historical dam failures in region, avg repair ",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.fish_population,text,1,1,0,,,,stable (contemporary notes),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.outflow_rate,text,1,1,0,,,,2-4 ft/sec (controlled),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.storage_duration,text,1,1,0,,,,8 months (April-November),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.water_level,text,1,1,0,,,,6-8 feet (seasonal),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,period,text,3,3,0,,,,1750-1920,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,region,text,3,3,0,,,,"Upper Midwest (Wisconsin, Minnesota)",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.burn_frequency,text,1,1,0,,,,3-7 year cycle by stand type,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.burn_timing,text,1,1,0,,,,phenology-indexed (plant indicators),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.fuel_load,text,1,1,0,,,,kept below crown-fire threshold,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.wildlife_response,text,1,1,0,,,,tracked across 1-2 seasons,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.baseflow_stability,text,1,1,0,,,,year-round flow even in drought,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.dam_density,text,1,1,0,,,,1 dam per 0.5-1 km of stream,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.riparian_biomass,text,1,1,0,,,,5-20x higher than current 'natural' baseline,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,measurements_recorded.water_table_elevation,text,1,1,0,,,,3-10 feet higher than post-extirpation,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,coupling_type,text,3,3,0,,,,magnetoelastic B₂ (off-diagonal strain couples t,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,freq_scaling,text,3,3,0,,,,~ K_eff / (M_s · R²),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,observability,text,3,3,0,,,,Microwave resonance + FMR in thin films; visible,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,order,number,3,3,0,,1,3,1,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,phonon_channel,text,3,3,0,,,,in-plane shear (transverse acoustic),VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,symmetry,text,3,3,0,,,,circular COM motion in-plane,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,typical_freq_GHz,text,3,3,0,,,,0.1 - 1,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,ordering_temperature_K,number,5,5,0,,18.5,278.0,29.5,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,rkky_relevant,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,skyrmion_radius_nm,number,5,5,0,,1.9,35.0,9.0,nm,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,stabilization_mechanism,text,5,5,0,,,,Dzyaloshinskii-Moriya interaction,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,type,text,5,5,0,,,,non-centrosymmetric,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,A_exchange_Jm,number,5,5,0,,2.5e-13,8.8e-12,8.2e-13,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,K_eff_Jm3,number,5,5,0,,10000.0,60000.0,14000.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,M_s_A_m,number,5,5,0,,152000.0,820000.0,152000.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,reference_T_K,number,5,5,0,,18.5,278.0,29.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,sound_speed_ms,number,5,5,0,,3600.0,4800.0,4450.0,ms,the field's own name,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,chapter,text,10,10,0,,,,Global Climate — atmospheric composition,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,drives,list,6,5,1,,,,"[""SURPLUS""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,is_self_reinforcing,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,label,text,6,6,0,,,,Legal ownership of capital,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,known_evidence,text,10,10,0,,,,Every industrial system ever measured shows mono,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,note,text,10,8,2,,,,Directional evidence strong. No RCT.,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,null_hypothesis,text,10,10,0,,,,Capital can sustain output indefinitely without ,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,required_measurement,text,10,10,0,,,,Equipment MTBF and output over time with vs. wit,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,verdict,text,15,15,0,,,,PASS,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,observed,text,5,5,0,,,,"'Certified' is a proxy, not a performance metric",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,phase,text,5,5,0,,,,DEFINE,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,requirement,text,5,5,0,,,,"Clear, measurable definition of quality (e.g. 'r",VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,answer,text,5,5,0,,,,Legal/financial system defines value by control ,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,question,text,5,5,0,,,,Why are CEOs rewarded more than mechanics?,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,constraint_feasibility,number,6,6,0,,0.2,0.9,0.3,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,credential_tested,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,emotion_integrated,number,6,6,0,,0.0,0.9,0.05,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,feedback_latency,number,6,6,0,,0.05,1.0,0.05,VOID,VOID,VOID,VOID,how fast consequence reaches the,ai_reference/glossary.md:387
-ai_reference/catalogs/*.jsonl,generalization_capacity,number,6,6,0,,0.2,0.85,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,incentive_field_coherence,number,6,6,0,,0.1,0.95,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,knowledge_transmission_resilience,number,6,6,0,,0.1,0.8,0.2,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,latency_quality,number,6,6,0,,0.1,0.95,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,maintainer_control,number,6,6,0,,0.0,1.0,0.05,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,meta_learning,number,6,6,0,,0.0,0.7,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,money_physics_coupling,number,6,6,0,,0.0,1.0,0.05,VOID,VOID,VOID,VOID,does the system's value accounting,ai_reference/glossary.md:400
-ai_reference/catalogs/*.jsonl,outcome_measurement,number,6,6,0,,0.15,1.0,0.15,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,scope_justification,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,signal_compression_efficiency,number,6,6,0,,0.1,0.95,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,signal_fidelity,number,6,6,0,,0.05,1.0,0.05,VOID,VOID,VOID,VOID,transduction steps between the physical,ai_reference/glossary.md:393
-ai_reference/catalogs/*.jsonl,substrate_intelligence,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/catalogs/*.jsonl,tek_integration,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,format_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,generator,text,1,1,0,,,,tools/export_ai_catalogs.py,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,regenerate_command,text,1,1,0,,,,python tools/export_ai_catalogs.py,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,notes,text,1,1,0,,,,Every file under ai_reference/catalogs/ is auto-,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.path,text,41,41,0,,,,catalogs/mechanisms.jsonl,VOID,VOID,VOID,VOID,relative path under ai_reference/,ai_reference/README.md:50
-ai_reference/index.json,catalogs.*.source_module,text,41,41,0,,,,constraint_accountability_chain,VOID,VOID,VOID,VOID,Python module the records came from,ai_reference/README.md:51
-ai_reference/index.json,catalogs.*.source_symbol,text,41,41,0,,,,MECHANISMS,VOID,VOID,VOID,VOID,name of the dict / list inside that module,ai_reference/README.md:52
-ai_reference/index.json,catalogs.*.description,text,41,41,0,,,,Seven decision mechanisms: direct_sense plus six,VOID,VOID,VOID,VOID,one-line plain-English summary,ai_reference/README.md:53
-ai_reference/index.json,catalogs.*.record_count,number,41,41,0,,2,40,7,VOID,VOID,VOID,VOID,number of records in the catalog,ai_reference/README.md:54
-ai_reference/index.json,catalogs.*.schema.name,text,41,41,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.is_comfort,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.description,text,11,11,0,,,,str,VOID,VOID,VOID,VOID,one-line plain-English summary,ai_reference/README.md:53
-ai_reference/index.json,catalogs.*.schema.example,text,3,3,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.detection_hint,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.reversibility,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.typical_effect,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.typical_magnitude,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.detection_criteria,text,1,1,0,,,,dict,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.intervention,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.chain_id,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.constraint_domain,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.nodes,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.epigenetic_events,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.expected_pattern,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.layer,text,1,1,0,,,,int,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.variable,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.magnitude,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.units,text,5,5,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.layers,text,2,2,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.timescale,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.value,text,7,7,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.parameter,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.green_range,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.yellow_range,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.red_threshold,text,1,1,0,,,,mixed,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.higher_is_worse,text,2,2,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.source_layer,text,1,1,0,,,,int,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.layer_key,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.couplings,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.rate_of_change,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.notes,text,5,5,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.r_low,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.r_high,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.capitalization_low_USD,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.capitalization_high_USD,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.annual_budget_low_USD,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.annual_budget_high_USD,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.claimed_annual_CO2_tonnes,text,1,1,0,,,,int,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.is_sequestration,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.E_base_MJ,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.layer_positions,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.recursive_r,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.statement,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.testable,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.physical_unit,text,1,1,0,,,,mixed,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.conservation_law,text,1,1,0,,,,mixed,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.triggers,text,4,4,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.what_it_masks,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.correction,text,3,3,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.what_happened,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.condition_words,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.consequence_words,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.scope,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.goal,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.primary_unit,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.method_structure,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.validation_loop,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.strengths,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.limitations,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.failure_mode,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.question_answered,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.channels,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.id,text,3,3,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.claim,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.null_hypothesis,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.required_measurement,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.known_evidence,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.verdict,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.note,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.why,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.question,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.answer,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.label,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.drives,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.is_self_reinforcing,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.phase,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.requirement,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.observed,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.maintainer_control,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.outcome_measurement,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.scope_justification,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.credential_tested,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.emotion_integrated,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.meta_learning,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.substrate_intelligence,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.tek_integration,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.feedback_latency,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,how fast consequence reaches the,ai_reference/glossary.md:387
-ai_reference/index.json,catalogs.*.schema.signal_fidelity,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,transduction steps between the physical,ai_reference/glossary.md:393
-ai_reference/index.json,catalogs.*.schema.money_physics_coupling,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,does the system's value accounting,ai_reference/glossary.md:400
-ai_reference/index.json,catalogs.*.schema.latency_quality,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.signal_compression_efficiency,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.incentive_field_coherence,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.knowledge_transmission_resilience,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.constraint_feasibility,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.generalization_capacity,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.type,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.skyrmion_radius_nm,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.ordering_temperature_K,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.stabilization_mechanism,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.rkky_relevant,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.order,text,1,1,0,,,,int,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.symmetry,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.typical_freq_GHz,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.freq_scaling,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.phonon_channel,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.coupling_type,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.observability,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.A_exchange_Jm,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.M_s_A_m,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.K_eff_Jm3,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.sound_speed_ms,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.reference_T_K,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.system_id,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.period,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.region,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.measurements_recorded,text,1,1,0,,,,dict,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.constraints,text,1,1,0,,,,list,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.system_name,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.constraint_id,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.physical_trigger,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.problem_solved,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.solution_mechanism,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.lag_time_weeks,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.cost_of_failure,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.validation,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.detection_signal,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.boundary,text,3,3,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.direction,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.sign,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.mechanism,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.evidence,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.pb,text,2,2,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.hr,text,2,2,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.provisional,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.regional,text,1,1,0,,,,bool,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.cv,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.value_note,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.baseline_DU,text,1,1,0,,,,float,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.baseline_period,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.pb_rule,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.pb_status,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.zone,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.sourcing_rule,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.status,text,3,3,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.proxy,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.correct_type,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.chapter,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.source,text,2,2,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.dataset,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.role,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.refuted_by,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.test,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.archive,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.preservation_condition,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.under_sampled_host,text,1,1,0,,,,str,VOID,VOID,VOID,VOID,VOID,VOID
-ai_reference/index.json,catalogs.*.schema.predicted_bias_sign,text,1,1,0,,,,int,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,schema,text,1,1,0,,,,atmospheric_instability claim table v1,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,note,text,1,1,0,,,,Each claim is a falsifiable hypothesis. model_va,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].id,text,6,6,0,,,,A1,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].statement,text,6,6,0,,,,Lower-tropospheric Eady growth rate falls monoto,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].mechanism,text,6,6,0,,,,Arctic amplification weakens lower-level dT/dy -,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].confidence,text,6,6,0,,,,robust,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].layer,text,6,6,0,,,,climate_state.apply_warming + instabilities.baro,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].verification_status,text,6,6,0,,,,reproduced_from_first_principles,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_deg,number,3,3,0,,45,45,45,degree of angle,the field's own name,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lower_sigma_w0_1e5,number,1,1,0,,0.851,0.851,0.851,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lower_sigma_w1_1e5,number,1,1,0,,0.424,0.424,0.424,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.upper_sigma_w0_1e5,number,1,1,0,,0.532,0.532,0.532,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.upper_sigma_w1_1e5,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.units,text,1,1,0,,,,1/s x1e5,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].falsification_condition,text,6,6,0,,,,ERA5 or radiosonde composites show lower-level E,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.crossover_w_star,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.method,text,1,1,0,,,,"sweep_warming 21 steps, lower vs upper baroclini",VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.*,number+true/false,8,8,0,,1.122,56.9,45,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_45_active_any_w,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_active_w0,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_active_w0p5,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_pv_grad_w0,number,1,1,0,,1.446e-12,1.446e-12,1.446e-12,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_pv_grad_w1,number,1,1,0,,-4.554e-12,-4.554e-12,-4.554e-12,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.units_pv_grad,text,1,1,0,,,,1/(m s),VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.modes_never_active,list,1,1,0,,,,"[""kelvin_helmholtz"", ""convective"", ""inertial"", """,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.gravity_wave_note,text,1,1,0,,,,baseline amplitude 8 m/s << saturation ~N/k; req,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.scope,text,1,1,0,,,,zonal_mean_background_only,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.co_activation_prob_w0p5,number,1,1,0,,0.019,0.019,0.019,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.co_activation_prob_w0p7,number,1,1,0,,0.12,0.12,0.12,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.n,number,1,1,0,,4000,4000,4000,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.rel_sigma,number,1,1,0,,0.12,0.12,0.12,VOID,VOID,VOID,VOID,VOID,VOID
-atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.seed,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,format_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,generated_by,text,1,1,0,,,,boundary_waters/export_ai_summary.py,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,license,text,1,1,0,,,,CC0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,purpose,text,1,1,0,,,,Machine-readable summary of the BWCA sulfide-min,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,one_line_finding,text,1,1,0,,,,"Value exits the state as ore, revenue, and divid",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.protected.peak_sulfate_mg_l,number,1,1,0,,0.0,0.0,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.protected.peak_forced_migrants,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.protected.peak_wells_contaminated,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.protected.peak_forest_acres_lost,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.protected.peak_liability_usd,number,1,1,0,,0.0,0.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.protected.peak_net_jobs,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.peak_sulfate_mg_l,number,1,1,0,,11.8,11.8,11.8,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.peak_forced_migrants,number,1,1,0,,3107,3107,3107,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.peak_wells_contaminated,number,1,1,0,,3059,3059,3059,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.peak_forest_acres_lost,number,1,1,0,,13748,13748,13748,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.peak_liability_usd,number,1,1,0,,0.0,0.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.peak_net_jobs,number,1,1,0,,-13440,-13440,-13440,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.final_population,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.school_open,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.hospital_open,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.insurance_available,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.outfitters_surviving,number,1,1,0,,16,16,16,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.outfitters_total,number,1,1,0,,22,22,22,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.lodges_surviving,number,1,1,0,,26,26,26,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.lodges_total,number,1,1,0,,35,35,35,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.bank_failure_risk,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.credit_contraction_pct,number,1,1,0,,27,27,27,percent,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.peatland_ch4_delta_co2e,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.proceed.secondary.cultural_transmission_viable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_sulfate_mg_l,number,1,1,0,,58.8,58.8,58.8,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_forced_migrants,number,1,1,0,,8060,8060,8060,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_wells_contaminated,number,1,1,0,,10416,10416,10416,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_forest_acres_lost,number,1,1,0,,68742,68742,68742,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_liability_usd,number,1,1,0,,1078000000000.0,1078000000000.0,1078000000000.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_net_jobs,number,1,1,0,,-17616,-17616,-17616,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.final_population,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.school_open,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.hospital_open,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.insurance_available,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.outfitters_surviving,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.outfitters_total,number,1,1,0,,22,22,22,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.lodges_surviving,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.lodges_total,number,1,1,0,,35,35,35,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.bank_failure_risk,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.credit_contraction_pct,number,1,1,0,,80,80,80,percent,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.peatland_ch4_delta_co2e,number,1,1,0,,285600,285600,285600,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.cultural_transmission_viable,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.composite_score_pct,number,1,1,0,,98,98,98,percent,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.TITLE.node,text,1,1,0,,,,Mineral lease + CRA reversal of PLO 7917,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.TITLE.description,text,1,1,0,,,,Legal access to the ore body. The lease is the t,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.TITLE.drives,text,1,1,0,,,,SURPLUS,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.SURPLUS.node,text,1,1,0,,,,Ore revenue — leaves state as concentrate + prof,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.SURPLUS.description,text,1,1,0,,,,Cu-Ni concentrate shipped to smelter (Chile/Asia,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.SURPLUS.drives,text,1,1,0,,,,POWER,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.POWER.node,text,1,1,0,,,,Corporate + political capital to maintain access,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.POWER.description,text,1,1,0,,,,"Mining revenue funds lobbying, campaign contribu",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.POWER.drives,text,1,1,0,,,,ENFORCE,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.ENFORCE.node,text,1,1,0,,,,CRA vote + regulatory capture + EA limitations,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.ENFORCE.description,text,1,1,0,,,,The CRA mechanism bypasses environmental analysi,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.ENFORCE.drives,text,1,1,0,,,,TITLE,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.CONSTRAINT.node,text,1,1,0,,,,"Physics — AMD thermodynamics, treaty law, commun",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.CONSTRAINT.description,text,1,1,0,,,,The external constraint that the loop suppresses,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.causal_loop.CONSTRAINT.drives,text,1,1,0,,,,Injects perturbation into ENFORCE when buffer br,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.value_leaves_state[].name,text,5,5,0,,,,Ore concentrate,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.value_leaves_state[].destination,text,5,5,0,,,,Smelter — likely Antofagasta operations in Chile,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.value_leaves_state[].duration,text,5,5,0,,,,20-year mine life,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.cost_stays[].name,text,6,6,0,,,,Acid rock drainage,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.cost_stays[].duration,text,6,6,0,,,,"Centuries to millennia (Singer-Stumm kinetics, m",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.cost_stays[].reversible,true/false,6,6,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.net_transfers[].category,text,7,7,0,,,,Mineral value,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.net_transfers[].direction,text,7,7,0,,,,"OUT of state, OUT of country",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.net_transfers[].time_asymmetry,text,7,7,0,,,,Extracted in 20 yr; geology took 1.1 Ga to form,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,extraction_topology.net_transfers[].falsifiable,text,7,7,0,,,,Show that refined Cu-Ni products will be manufac,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.trends_count,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.trends[].variable,text,10,10,0,,,,Annual mean temperature (NE Minnesota),VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.trends[].direction,text,10,10,0,,,,UP; MN is 2nd-fastest-warming state in the US,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.trends[].confidence,text,10,10,0,,,,Very high -- observational + multi-model agreeme,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.mitigation_breaks_count,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.breaks[].climate_shift,text,8,8,0,,,,"Mega-rain events, 4x since 2000",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.breaks[].mitigation_affected,text,8,8,0,,,,Dry-stack tailings + tailings pond freeboard + s,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.breaks[].timescale,text,8,8,0,,,,"Single event, operational life; baked into every",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.falsifiable_claims[].id,text,10,10,0,,,,TCB-1,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.falsifiable_claims[].claim,text,10,10,0,,,,The engineering design basis for Twin Metals' mi,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,climate_boundary.falsifiable_claims[].state,text,10,10,0,,,,UNFALSIFIED. Project documents long predate curr,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.well_analogs[].site,text,3,3,0,,,,"Picher, Oklahoma (Tar Creek Superfund)",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.well_analogs[].departure_fraction,number,3,3,0,,0.207,0.988,0.988,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.well_analogs[].timeframe_years,number,3,3,0,,4,10,10,yr,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.well_analogs[].population_before,number,3,3,0,,1640,102434,1640,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.well_analogs[].population_after,number,3,3,0,,20,81252,20,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.food_analogs[].site,text,2,2,0,,,,"Grassy Narrows First Nation, Ontario",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.food_analogs[].contaminant,text,2,2,0,,,,"Mercury (9,000-11,000 kg from Dryden Mill 1962-1",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.food_analogs[].notes,text,2,2,0,,,,Critical case: indigenous communities may NOT ou,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_WELLS.value,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_WELLS.analogs,list,1,1,0,,,,"[""Picher"", ""Flint"", ""Hinkley"", ""Grassy Narrows""]",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_MANOOMIN.value,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_MANOOMIN.analogs,list,1,1,0,,,,"[""Grassy Narrows"", ""MN wild rice 55 waters""]",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_CAP_FRAC.value,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_CAP_FRAC.analogs,list,1,1,0,,,,"[""Picher"", ""Flint"", ""Hinkley""]",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_LAG_YR.value,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_LAG_YR.analogs,list,1,1,0,,,,"[""BWCA-specific geology (constants.py)""]",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_THRESHOLD_MG_L.value,number,1,1,0,,40.0,40.0,40.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_THRESHOLD_MG_L.analogs,list,1,1,0,,,,"[""EPA secondary MCL"", ""Shield hydrogeology""]",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.first_nations_on_reserve_range_pct,list,1,1,0,,,,"[48, 100]",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.contaminated_sites_on_reserves_pct,number,1,1,0,,29.0,29.0,29.0,percent,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.reserves_land_mass_pct,number,1,1,0,,0.5,0.5,0.5,percent,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.source,text,1,1,0,,,,"PMC 2021 (First Nations food insecurity, 92 comm",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.key_finding,text,1,1,0,,,,29% of federal contaminated sites sit on 0.5% of,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.description,text,1,1,0,,,,Indigenous displacement from environmental conta,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.layer_sequence,list,1,1,0,,,,"[""1. Forced relocation to reserves (19th-20th ce",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.bwca_specific,text,1,1,0,,,,"Bois Forte (3,400), Grand Portage (1,100), Fond ",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.source,text,1,1,0,,,,1854 Treaty Authority; MN Indian Affairs; Lancet,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.value_leaves_state.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.value_leaves_state.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.value_leaves_state.note,text,1,1,0,,,,"Ore, revenue, dividends, expertise all exit MN. ",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.cost_stays_in_state.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.cost_stays_in_state.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.cost_stays_in_state.note,text,1,1,0,,,,"AMD, Hg, community collapse, treaty liability, p",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.time_asymmetry.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.time_asymmetry.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.time_asymmetry.note,text,1,1,0,,,,20-yr extraction window vs centuries-to-millenni,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.corporate_solvency_at_closure.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.corporate_solvency_at_closure.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.corporate_solvency_at_closure.note,text,1,1,0,,,,Historical pattern: hardrock mining companies ar,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.regulatory_capture_completeness.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.regulatory_capture_completeness.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.regulatory_capture_completeness.note,text,1,1,0,,,,CRA bypasses environmental analysis entirely. No,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.community_consent.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.community_consent.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.community_consent.note,text,1,1,0,,,,MCT declined task force. 1854 Treaty Authority i,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.wealth_consolidation_direction.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.wealth_consolidation_direction.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.wealth_consolidation_direction.note,text,1,1,0,,,,Luksic family (~$25B net worth) captures value; ,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.measurement_system_bias.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.measurement_system_bias.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.measurement_system_bias.note,text,1,1,0,,,,EA measures projected impacts against stationari,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.reversibility.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.reversibility.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.reversibility.note,text,1,1,0,,,,Every outflow is irreversible. Ore cannot be un-,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.extraction_pattern_match.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.extraction_pattern_match.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.extraction.extraction_pattern_match.note,text,1,1,0,,,,TITLE->SURPLUS->POWER->ENFORCE->TITLE loop is co,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.stationarity_failure.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.stationarity_failure.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.stationarity_failure.note,text,1,1,0,,,,Design inputs from a climate regime that no long,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.compound_hazard_neglect.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.compound_hazard_neglect.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.compound_hazard_neglect.note,text,1,1,0,,,,Wildfire x megarain x drought x grid-outage are ,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.wildfire_tailings_coupling.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.wildfire_tailings_coupling.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.wildfire_tailings_coupling.note,text,1,1,0,,,,Documented in analog watersheds; not assessed in,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.megarain_design_storm_obsolescence.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.megarain_design_storm_obsolescence.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.megarain_design_storm_obsolescence.note,text,1,1,0,,,,4x mega-rain increase since 2000; older IDF curv,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.drought_water_balance_fragility.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.drought_water_balance_fragility.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.drought_water_balance_fragility.note,text,1,1,0,,,,Drier summers break closed-loop assumption.,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.biome_transition_context.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.biome_transition_context.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.biome_transition_context.note,text,1,1,0,,,,Closure plan implicitly assumes boreal persisten,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.mercury_methylation_nonlinearity.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.mercury_methylation_nonlinearity.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.mercury_methylation_nonlinearity.note,text,1,1,0,,,,Warmer + stratified + sulfate = more MeHg per un,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.post_closure_window_vs_climate.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.post_closure_window_vs_climate.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.post_closure_window_vs_climate.note,text,1,1,0,,,,"500-10,000 yr liability window spans entire proj",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.base_rate_validity.score,number,1,1,0,,9,9,9,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.base_rate_validity.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.base_rate_validity.note,text,1,1,0,,,,Every probabilistic regulatory claim is a condit,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.CRA_bypass_of_climate_analysis.score,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.CRA_bypass_of_climate_analysis.of,number,1,1,0,,10,10,10,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,scoring.climate.CRA_bypass_of_climate_analysis.note,text,1,1,0,,,,No mechanism in the CRA to require updated analy,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/ai_summary.json,sources,list,1,1,0,,,,"[""US Forest Service 2022 Environmental Assessmen",VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/econ_proceed.csv,*,number+true/false,25000,25000,0,,0.0,895964176.1643835,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/econ_protected.csv,*,number+true/false,25500,25500,0,,0.0,3200000.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/econ_tailings_failure.csv,*,number+true/false,25397,25397,0,,0.0,928608000.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/extended_proceed.csv,*,number+true/false+text,35000,35000,0,,0.0,1254064912.537175,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/extended_protected.csv,*,number+true/false+text,35000,35000,0,,0.0,17079630.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/extended_tailings_failure.csv,*,number+true/false+text,34500,34500,0,,0.0,1419432000.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,cumulative_waste_Mt,number,500,500,0,,0.0,613.2,0.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,sulfate_mg_l,number,500,500,0,,0.0,11.750711914054373,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,7.285441386713711,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,manoomin_acres_lost,number,500,500,0,,0.0,2760.291093746677,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,ppm,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,"fraction, 0 to 1",the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,forest_acres_lost,number,500,500,0,,0.0,13748.332939443615,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,wells_contaminated,number,500,500,0,,0.0,3059.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,forced_migrants,number,500,500,0,,0.0,3107.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,1305.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,tourism_jobs_lost,number,500,500,0,,0.0,13317.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,lumber_jobs_lost,number,500,500,0,,0.0,123.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,net_jobs,number,500,500,0,,-13440.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,reservoir_km3_lost,number,500,500,0,,0.0,1.4570882773427416,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,users_losing_safe_water,number,500,500,0,,0.0,79904.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,d,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_proceed.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,cumulative_waste_Mt,number,500,500,0,,0.0,0.0,0.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,hg_ng_l,number,500,500,0,,0.0,0.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,methyl_hg_ng_l,number,500,500,0,,0.0,0.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,manoomin_acres_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,0.0,0.0,ppm,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,loon_mortality_frac,number,500,500,0,,0.0,0.0,0.0,"fraction, 0 to 1",the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,forest_acres_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,wells_contaminated,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,forced_migrants,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,mine_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,tourism_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,lumber_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,net_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,lake_superior_hg_loading,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,reservoir_km3_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,port_jobs_at_risk,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,users_losing_safe_water,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,d,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_protected.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,cumulative_waste_Mt,number,500,500,0,,0.0,3066.0,0.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,sulfate_mg_l,number,500,500,0,,0.0,58.753559570271854,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,36.42720693356855,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,manoomin_acres_lost,number,500,500,0,,0.0,18400.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,ppm,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,"fraction, 0 to 1",the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,forest_acres_lost,number,500,500,0,,0.0,68741.66469721806,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,wells_contaminated,number,500,500,0,,0.0,10416.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,forced_migrants,number,500,500,0,,0.0,8060.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,8700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,tourism_jobs_lost,number,500,500,0,,0.0,17000.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,lumber_jobs_lost,number,500,500,0,,0.0,616.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,net_jobs,number,500,500,0,,-17616.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,reservoir_km3_lost,number,500,500,0,,0.0,7.2854413867137096,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,users_losing_safe_water,number,500,500,0,,0.0,399524.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,total_breach_days,number,500,500,0,,0.0,140890.0,0,d,the field's own name,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-boundary_waters/output_tailings_failure.csv,liability_npv_usd,number,500,500,0,,0.0,1078000000000.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+CLAIM_TABLE.earth.json,cid,text,15,15,0,,,,RW-01,VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.earth.json,statement,text,15,15,0,,,,Ringwoodite stores 0-3 wt% structural water acro,VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.earth.json,evidence,text,15,15,0,,,,MEASURED,VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.earth.json,unit,text,15,15,0,,,,wt_percent_H2O,VOID,VOID,,VOID,VOID,unit of the predicted observable,claim_ledger.py:65
+CLAIM_TABLE.earth.json,sanity,list,15,15,0,,,,"[0.0, 3.0]",VOID,VOID,,VOID,VOID,"(lo, hi) in unit",claim_ledger.py:66
+CLAIM_TABLE.earth.json,falsifier,text,15,15,0,,,,Hydrous ringwoodite inclusions / electrical cond,VOID,VOID,,VOID,VOID,observation that would kill this claim,claim_ledger.py:67
+CLAIM_TABLE.earth.json,references,list,15,9,6,,,,"[""Pearson et al. 2014 (diamond inclusion, ~1.4 w",VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.earth.json,status,text,15,15,0,,,,SUPPORTED,VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.earth.json,note,text,15,7,8,,,,This is the honesty spine. Ringwoodite is the di,VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,format_version,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,source,text,1,1,0,,,,"cascade_engine.py (BASELINE, SCENARIOS, KNOWN_LO",VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,rates,list,1,1,0,,,,"[""d(n_e)/dt=0_at_baseline"", ""d(B_surface)/dt=0_a",VOID,VOID,,VOID,VOID,VOID,VOID
+CLAIM_TABLE.json,bounds,list,1,1,0,,,,"[""L0_em"", ""Earth_2024_ref"", ""m^-3"", ""T"", ""V/m"", ",VOID,VOID,,VOID,VOID,3-tuple,CLAIM_SCHEMA.py:14
+CLAIM_TABLE.json,cond,list,1,1,0,,,,"[""unforced_reference"", ""variable=CO2_ppm"", ""laye",VOID,VOID,,VOID,VOID,list of constraints,CLAIM_SCHEMA.py:15
+CLAIM_TABLE.json,rel,list,1,1,0,,,,"[""L0_em"", ""L1_mag"", ""L2_iono"", ""L3_atmo"", ""L4_hy",VOID,VOID,,VOID,VOID,coupled claim IDs,CLAIM_SCHEMA.py:16
+CLAIM_TABLE.json,fail,list,1,1,0,,,,"[""forcing_applied"", ""scope_outside_2024_envelope",VOID,VOID,,VOID,VOID,invalid_if conditions,CLAIM_SCHEMA.py:17
+CLAIM_TABLE.json,meas,list,1,1,0,,,,"[""BASELINE['n_e']"", ""BASELINE['B_surface']"", ""BA",VOID,VOID,,VOID,VOID,how dX/dt is measured,CLAIM_SCHEMA.py:18
+CLAIM_TABLE.json,cycle_enum.*,text,7,7,0,,,,instantaneous,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,description,text,80,80,0,,,,Consecutive comfort choices at adjacent layers c,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.longest_comfort_streak,text,1,1,0,,,,> 3,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.institutional_blindness,text,2,2,0,,,,> 0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.ratchet_depth,text,1,1,0,,,,>= 3,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,intervention,text,5,5,0,,,,Break the ratchet by re-imposing the original th,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,name,text+number,316,316,0,,-1.0,7.0,ratchet_failure,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.mutations.comfort_ratio,text,1,1,0,,,,== 1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.mutations.total_direct_sense_choices,text,1,1,0,,,,== 0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.find_override_failures(),text,1,1,0,,,,non-empty,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.cascade_risk,text,1,1,0,,,,> 0.7,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.phenotype.time_to_failure,text,1,1,0,,,,< finite,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.epigenetic_events,text,1,1,0,,,,contains an activates_direct_sense entry with ma,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_criteria.mutations.last_direct_sense,text,1,1,0,,,,"recent node id, appearing after a long comfort s",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,correction,text,16,16,0,,,,Address the user's cognition as currently-live r,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_signal,text,7,7,0,,,,User describes direct physical acquisition durin,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,claim,text,19,19,0,,,,Archive location for preserved-medium proxies is,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,id,text,25,25,0,,,,ASB-01,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,refuted_by,text,9,9,0,,,,a proxy class whose preservation conditions are ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,status,text,17,17,0,,,,MARKER,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,test,text,9,7,0,- x2,,,T-4,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,archive,text,7,7,0,,,,ice cores,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,predicted_bias_sign,number,7,7,0,,-1,-1,-1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,preservation_condition,text,7,7,0,,,,"cold, dry, high accumulation",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,under_sampled_host,text,7,7,0,,,,"low latitude, low altitude",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,couplings,list,40,40,0,,,,"[""iono_critical_freq"", ""hf_propagation""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,green_range,list,40,40,0,,,,"[0, 8000000.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,higher_is_worse,true/false,52,52,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,layer_key,text,40,40,0,,,,plasma_frequency_hz,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,notes,text+list,54,54,0,,,,Rising electron density raises plasma freq — HF ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,parameter,text,40,40,0,,,,plasma_frequency_hz,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,rate_of_change,number,40,40,0,,-20000000000000.0,0.3,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,red_threshold,number,40,40,0,,-1,500000000000000.0,12000000.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,source_layer,number,40,40,0,,0,6,0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,units,text,81,81,0,,,,Hz,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,yellow_range,list,40,40,0,,,,"[8000000.0, 12000000.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,layer,number,23,23,0,,-1,7,3,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,magnitude,number,23,23,0,,-21.0,10000000000000.0,100.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,variable,text,23,23,0,,,,CO2_ppm,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,annual_budget_high_USD,number,2,2,0,,50000000.0,10000000000.0,50000000.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,annual_budget_low_USD,number,2,2,0,,10000000.0,2000000000.0,10000000.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,capitalization_high_USD,number,2,2,0,,200000000.0,5000000000.0,200000000.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,capitalization_low_USD,number,2,2,0,,50000000.0,500000000.0,50000000.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,claimed_annual_CO2_tonnes,number,2,2,0,,0,275000,275000,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,is_sequestration,true/false,2,2,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,condition_words,list,3,3,0,,,,"[""if "", ""when "", ""given that "", ""in the case tha",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,consequence_words,list,3,3,0,,,,"[""then "", ""it follows that "", ""the result is "", ",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,example,text,20,20,0,,,,Crack in a hydraulic press frame. Bearing temper,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,boundary,text,24,24,0,,,,climate_change,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,direction,text,10,10,0,,,,bidirectional,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,evidence,text,10,10,0,,,,observed,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,layers,list,20,20,0,,,,"[3, 4, 6]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,mechanism,text,10,10,0,,,,Warming lowers O2 solubility (~15% of observed o,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,sign,text,10,10,0,,,,amplifying,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,timescale,text,20,20,0,,,,decades to centuries,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,role,text,5,5,0,,,,primary,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,why,text+number,10,10,0,,1.0,4.0,"gates anaerobic metabolism, N2O/CH4 production, ",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,value,text+number+list,65,64,1,null x1,0.0005,50000.0,0.0005,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,typical_effect,text,6,6,0,,,,activates_direct_sense,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,typical_magnitude,text,6,6,0,,,,0.4 - 0.8,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,conservation_law,text,5,3,2,null x2,,,first law of thermodynamics,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,physical_unit,text,5,3,2,null x2,,,joule,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,statement,text,5,5,0,,,,Energy cannot be created or destroyed,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,testable,true/false,5,5,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,chain_id,text,4,4,0,,,,mfg_plant_7,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraint_domain,text,4,4,0,,,,safety_signal,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,epigenetic_events[].effect,text,1,1,0,,,,activates_direct_sense,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,epigenetic_events[].factor,text,1,1,0,,,,regulatory_pressure,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,epigenetic_events[].magnitude,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,expected_pattern,text,4,4,0,,,,override_suppressed,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].actor_role,text,16,16,0,,,,press_operator,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].comfort_captured,number,16,16,0,,0.05,0.85,0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].constraint_at_stake,text,16,16,0,,,,hydraulic_press_frame_integrity,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].ground_signal,number,16,16,0,,0.7,0.95,0.82,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].layer,number,16,16,0,,0,3,0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].mechanism,text,16,16,0,,,,direct_sense,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].reported_signal,number,16,16,0,,0.05,0.95,0.82,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,nodes[].tenure,number,16,16,0,,0.0,15.0,8.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,epigenetic_events,always empty,3,0,3,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,_excluded_keys,list,10,10,0,,,,"[""gain_function"", ""trigger""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,E_base_MJ,number,4,4,0,,5.0,7.0,5.0,VOID,VOID,MJ,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,layer_positions,text,4,3,0,none x1,,,low,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,recursive_r,number,4,4,0,,0.0,0.7,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,triggers,list,22,22,0,,,,"[""not peer reviewed"", ""not published"", ""not in t",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,dataset,text,16,16,0,,,,ERA5,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,source,text,26,26,0,,,,"C3S monthly bulletin, August 2026 (pub. Sep 2026",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].gameability,number,6,6,0,,0.1,0.8,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].gradient_alignment,number,6,6,0,,0.2,0.9,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].name,text,6,6,0,,,,procedure_reimbursement,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].outcome_coupling,number,6,6,0,,0.2,1.0,0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].reward_basis,text,6,6,0,,,,proxy_metric,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].reward_distribution,number,6,6,0,,0.1,0.9,0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,channels[].reward_latency,number,6,6,0,,0.2,0.7,0.4,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,what_happened,text,5,5,0,,,,Model inferred emotional state not present in in,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,failure_mode,text,16,16,0,,,,Optimizes local intervention success while under,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,goal,text,6,6,0,,,,Reduce immediate morbidity/mortality,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,limitations,list,6,6,0,,,,"[""Selection bias: patients filtered before inclu",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,method_structure,list,6,6,0,,,,"[""Randomized controlled trials (RCTs) when feasi",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,primary_unit,list,6,6,0,,,,"[""Patient outcomes (mortality, complications, re",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,question_answered,text,6,6,0,,,,Does this intervention work under controlled con,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,scope,text,6,6,0,,,,Acute human intervention under controlled condit,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,strengths,list,6,6,0,,,,"[""Strong control over variables in narrow contex",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,validation_loop,text,6,6,0,,,,Short to medium term (days to years); statistica,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,detection_hint,text,7,7,0,,,,delta < DELTA_THRESHOLD; reported_signal matches,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,is_comfort,true/false,7,7,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,reversibility,text,7,7,0,,,,n/a (not a distortion),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,r_high,number,5,5,0,,0.3,1.4,0.56,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,r_low,number,5,5,0,,0.04,0.23,0.11,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,hr,number,14,12,2,null x2,0.25,450.0,450.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,pb,number,14,13,1,null x1,0.1,350.0,350.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,provisional,true/false,12,12,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,regional,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,baseline_DU,number,1,1,0,,292.0,292.0,292.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,baseline_period,text,1,1,0,,,,1964-1980 mean,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,cv,text,2,2,0,,,,"extra-polar O3 column, 60N-60S, 11-yr mean",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,pb_rule,text,1,1,0,,,,5% reduction from baseline,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,pb_status,text,1,1,0,,,,PRELIMINARY,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,sourcing_rule,text,1,1,0,,,,carry NOT_IN_TEXT until a number is sourced from,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,value_note,text,1,1,0,,,,chart-only in the summary report; series ends 20,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,zone,text,2,2,0,,,,SAFE,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,correct_type,text,1,1,0,,,,bool or enum TRANSGRESSED_BY_PROXY — never float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,evidence.chemicals_and_mixtures_registered,number,1,1,0,,350000,350000,350000,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,evidence.fraction_never_measured_in_environment,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,evidence.fraction_structure_not_known_or_public,number,1,1,0,,0.3333333333333333,0.3333333333333333,0.3333333333333333,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,evidence.global_monitoring_of_toxic_pressure_on_biota,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,proxy,text,1,1,0,,,,release without adequate safety testing,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,what_it_masks,text,8,8,0,,,,Substituting moral judgment for thermodynamic as,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraint_id,text,10,10,0,,,,CP_001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,cost_of_failure,text,10,10,0,,,,mill loss + downstream damage + recovery 2-3 yea,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,lag_time_weeks,number,10,10,0,,2.0,156.0,8.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,physical_trigger,text,10,10,0,,,,spring snowmelt + rain (April-May),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,problem_solved,text,10,10,0,,,,catastrophic flooding without storage,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,solution_mechanism,text,10,10,0,,,,"pond absorbs 8-month supply, releases Oct-Nov",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,system_id,text,13,13,0,,,,mill_pond_cascade,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,system_name,text,10,10,0,,,,Mill Pond Cascade Hydrology,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,validation,text,10,10,0,,,,"8 historical dam failures in region, avg repair ",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].constraint_id,text,10,10,0,,,,CP_001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].cost_of_failure,text,10,10,0,,,,mill loss + downstream damage + recovery 2-3 yea,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].failure_mode,text,10,10,0,,,,breached dam or overtopping -> flash flood,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].lag_time_weeks,number,10,10,0,,2.0,156.0,8.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].name,text,10,10,0,,,,seasonal_flood_prevention,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].physical_trigger,text,10,10,0,,,,spring snowmelt + rain (April-May),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].problem_solved,text,10,10,0,,,,catastrophic flooding without storage,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].solution_mechanism,text,10,10,0,,,,"pond absorbs 8-month supply, releases Oct-Nov",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraints[].validation,text,10,10,0,,,,"8 historical dam failures in region, avg repair ",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.fish_population,text,1,1,0,,,,stable (contemporary notes),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.outflow_rate,text,1,1,0,,,,2-4 ft/sec (controlled),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.storage_duration,text,1,1,0,,,,8 months (April-November),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.water_level,text,1,1,0,,,,6-8 feet (seasonal),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,period,text,3,3,0,,,,1750-1920,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,region,text,3,3,0,,,,"Upper Midwest (Wisconsin, Minnesota)",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.burn_frequency,text,1,1,0,,,,3-7 year cycle by stand type,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.burn_timing,text,1,1,0,,,,phenology-indexed (plant indicators),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.fuel_load,text,1,1,0,,,,kept below crown-fire threshold,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.wildlife_response,text,1,1,0,,,,tracked across 1-2 seasons,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.baseflow_stability,text,1,1,0,,,,year-round flow even in drought,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.dam_density,text,1,1,0,,,,1 dam per 0.5-1 km of stream,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.riparian_biomass,text,1,1,0,,,,5-20x higher than current 'natural' baseline,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,measurements_recorded.water_table_elevation,text,1,1,0,,,,3-10 feet higher than post-extirpation,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,coupling_type,text,3,3,0,,,,magnetoelastic B₂ (off-diagonal strain couples t,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,freq_scaling,text,3,3,0,,,,~ K_eff / (M_s · R²),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,observability,text,3,3,0,,,,Microwave resonance + FMR in thin films; visible,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,order,number,3,3,0,,1,3,1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,phonon_channel,text,3,3,0,,,,in-plane shear (transverse acoustic),VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,symmetry,text,3,3,0,,,,circular COM motion in-plane,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,typical_freq_GHz,text,3,3,0,,,,0.1 - 1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,ordering_temperature_K,number,5,5,0,,18.5,278.0,29.5,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,rkky_relevant,true/false,5,5,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,skyrmion_radius_nm,number,5,5,0,,1.9,35.0,9.0,VOID,VOID,nm,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,stabilization_mechanism,text,5,5,0,,,,Dzyaloshinskii-Moriya interaction,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,type,text,5,5,0,,,,non-centrosymmetric,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,A_exchange_Jm,number,5,5,0,,2.5e-13,8.8e-12,8.2e-13,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,K_eff_Jm3,number,5,5,0,,10000.0,60000.0,14000.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,M_s_A_m,number,5,5,0,,152000.0,820000.0,152000.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,reference_T_K,number,5,5,0,,18.5,278.0,29.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,sound_speed_ms,number,5,5,0,,3600.0,4800.0,4450.0,VOID,VOID,"ms, or m/s, or mS",VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,chapter,text,10,10,0,,,,Global Climate — atmospheric composition,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,drives,list,6,5,1,,,,"[""SURPLUS""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,is_self_reinforcing,true/false,6,6,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,label,text,6,6,0,,,,Legal ownership of capital,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,known_evidence,text,10,10,0,,,,Every industrial system ever measured shows mono,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,note,text,10,8,2,,,,Directional evidence strong. No RCT.,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,null_hypothesis,text,10,10,0,,,,Capital can sustain output indefinitely without ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,required_measurement,text,10,10,0,,,,Equipment MTBF and output over time with vs. wit,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,verdict,text,15,15,0,,,,PASS,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,observed,text,5,5,0,,,,"'Certified' is a proxy, not a performance metric",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,phase,text,5,5,0,,,,DEFINE,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,requirement,text,5,5,0,,,,"Clear, measurable definition of quality (e.g. 'r",VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,answer,text,5,5,0,,,,Legal/financial system defines value by control ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,question,text,5,5,0,,,,Why are CEOs rewarded more than mechanics?,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,constraint_feasibility,number,6,6,0,,0.2,0.9,0.3,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,credential_tested,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,emotion_integrated,number,6,6,0,,0.0,0.9,0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,feedback_latency,number,6,6,0,,0.05,1.0,0.05,VOID,VOID,,VOID,VOID,how fast consequence reaches the,ai_reference/glossary.md:387
+ai_reference/catalogs/*.jsonl,generalization_capacity,number,6,6,0,,0.2,0.85,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,incentive_field_coherence,number,6,6,0,,0.1,0.95,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,knowledge_transmission_resilience,number,6,6,0,,0.1,0.8,0.2,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,latency_quality,number,6,6,0,,0.1,0.95,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,maintainer_control,number,6,6,0,,0.0,1.0,0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,meta_learning,number,6,6,0,,0.0,0.7,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,money_physics_coupling,number,6,6,0,,0.0,1.0,0.05,VOID,VOID,,VOID,VOID,does the system's value accounting,ai_reference/glossary.md:400
+ai_reference/catalogs/*.jsonl,outcome_measurement,number,6,6,0,,0.15,1.0,0.15,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,scope_justification,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,signal_compression_efficiency,number,6,6,0,,0.1,0.95,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,signal_fidelity,number,6,6,0,,0.05,1.0,0.05,VOID,VOID,,VOID,VOID,transduction steps between the physical,ai_reference/glossary.md:393
+ai_reference/catalogs/*.jsonl,substrate_intelligence,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/catalogs/*.jsonl,tek_integration,number,6,6,0,,0.0,1.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,format_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,generator,text,1,1,0,,,,tools/export_ai_catalogs.py,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,regenerate_command,text,1,1,0,,,,python tools/export_ai_catalogs.py,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,notes,text,1,1,0,,,,Every file under ai_reference/catalogs/ is auto-,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.path,text,41,41,0,,,,catalogs/mechanisms.jsonl,VOID,VOID,,VOID,VOID,relative path under ai_reference/,ai_reference/README.md:50
+ai_reference/index.json,catalogs.*.source_module,text,41,41,0,,,,constraint_accountability_chain,VOID,VOID,,VOID,VOID,Python module the records came from,ai_reference/README.md:51
+ai_reference/index.json,catalogs.*.source_symbol,text,41,41,0,,,,MECHANISMS,VOID,VOID,,VOID,VOID,name of the dict / list inside that module,ai_reference/README.md:52
+ai_reference/index.json,catalogs.*.description,text,41,41,0,,,,Seven decision mechanisms: direct_sense plus six,VOID,VOID,,VOID,VOID,one-line plain-English summary,ai_reference/README.md:53
+ai_reference/index.json,catalogs.*.record_count,number,41,41,0,,2,40,7,VOID,VOID,,VOID,VOID,number of records in the catalog,ai_reference/README.md:54
+ai_reference/index.json,catalogs.*.schema.name,text,41,41,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.is_comfort,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.description,text,11,11,0,,,,str,VOID,VOID,,VOID,VOID,one-line plain-English summary,ai_reference/README.md:53
+ai_reference/index.json,catalogs.*.schema.example,text,3,3,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.detection_hint,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.reversibility,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.typical_effect,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.typical_magnitude,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.detection_criteria,text,1,1,0,,,,dict,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.intervention,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.chain_id,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.constraint_domain,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.nodes,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.epigenetic_events,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.expected_pattern,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.layer,text,1,1,0,,,,int,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.variable,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.magnitude,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.units,text,5,5,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.layers,text,2,2,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.timescale,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.value,text,7,7,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.parameter,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.green_range,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.yellow_range,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.red_threshold,text,1,1,0,,,,mixed,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.higher_is_worse,text,2,2,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.source_layer,text,1,1,0,,,,int,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.layer_key,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.couplings,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.rate_of_change,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.notes,text,5,5,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.r_low,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.r_high,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.capitalization_low_USD,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.capitalization_high_USD,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.annual_budget_low_USD,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.annual_budget_high_USD,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.claimed_annual_CO2_tonnes,text,1,1,0,,,,int,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.is_sequestration,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.E_base_MJ,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.layer_positions,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.recursive_r,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.statement,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.testable,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.physical_unit,text,1,1,0,,,,mixed,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.conservation_law,text,1,1,0,,,,mixed,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.triggers,text,4,4,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.what_it_masks,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.correction,text,3,3,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.what_happened,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.condition_words,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.consequence_words,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.scope,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.goal,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.primary_unit,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.method_structure,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.validation_loop,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.strengths,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.limitations,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.failure_mode,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.question_answered,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.channels,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.id,text,3,3,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.claim,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.null_hypothesis,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.required_measurement,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.known_evidence,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.verdict,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.note,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.why,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.question,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.answer,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.label,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.drives,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.is_self_reinforcing,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.phase,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.requirement,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.observed,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.maintainer_control,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.outcome_measurement,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.scope_justification,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.credential_tested,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.emotion_integrated,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.meta_learning,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.substrate_intelligence,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.tek_integration,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.feedback_latency,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,how fast consequence reaches the,ai_reference/glossary.md:387
+ai_reference/index.json,catalogs.*.schema.signal_fidelity,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,transduction steps between the physical,ai_reference/glossary.md:393
+ai_reference/index.json,catalogs.*.schema.money_physics_coupling,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,does the system's value accounting,ai_reference/glossary.md:400
+ai_reference/index.json,catalogs.*.schema.latency_quality,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.signal_compression_efficiency,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.incentive_field_coherence,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.knowledge_transmission_resilience,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.constraint_feasibility,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.generalization_capacity,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.type,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.skyrmion_radius_nm,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.ordering_temperature_K,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.stabilization_mechanism,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.rkky_relevant,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.order,text,1,1,0,,,,int,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.symmetry,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.typical_freq_GHz,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.freq_scaling,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.phonon_channel,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.coupling_type,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.observability,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.A_exchange_Jm,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.M_s_A_m,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.K_eff_Jm3,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.sound_speed_ms,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.reference_T_K,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.system_id,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.period,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.region,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.measurements_recorded,text,1,1,0,,,,dict,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.constraints,text,1,1,0,,,,list,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.system_name,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.constraint_id,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.physical_trigger,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.problem_solved,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.solution_mechanism,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.lag_time_weeks,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.cost_of_failure,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.validation,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.detection_signal,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.boundary,text,3,3,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.direction,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.sign,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.mechanism,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.evidence,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.pb,text,2,2,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.hr,text,2,2,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.provisional,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.regional,text,1,1,0,,,,bool,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.cv,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.value_note,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.baseline_DU,text,1,1,0,,,,float,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.baseline_period,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.pb_rule,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.pb_status,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.zone,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.sourcing_rule,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.status,text,3,3,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.proxy,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.correct_type,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.chapter,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.source,text,2,2,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.dataset,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.role,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.refuted_by,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.test,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.archive,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.preservation_condition,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.under_sampled_host,text,1,1,0,,,,str,VOID,VOID,,VOID,VOID,VOID,VOID
+ai_reference/index.json,catalogs.*.schema.predicted_bias_sign,text,1,1,0,,,,int,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,schema,text,1,1,0,,,,atmospheric_instability claim table v1,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,note,text,1,1,0,,,,Each claim is a falsifiable hypothesis. model_va,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].id,text,6,6,0,,,,A1,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].statement,text,6,6,0,,,,Lower-tropospheric Eady growth rate falls monoto,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].mechanism,text,6,6,0,,,,Arctic amplification weakens lower-level dT/dy -,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].confidence,text,6,6,0,,,,robust,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].layer,text,6,6,0,,,,climate_state.apply_warming + instabilities.baro,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].verification_status,text,6,6,0,,,,reproduced_from_first_principles,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_deg,number,3,3,0,,45,45,45,VOID,VOID,degree of angle,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lower_sigma_w0_1e5,number,1,1,0,,0.851,0.851,0.851,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lower_sigma_w1_1e5,number,1,1,0,,0.424,0.424,0.424,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.upper_sigma_w0_1e5,number,1,1,0,,0.532,0.532,0.532,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.upper_sigma_w1_1e5,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.units,text,1,1,0,,,,1/s x1e5,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].falsification_condition,text,6,6,0,,,,ERA5 or radiosonde composites show lower-level E,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.crossover_w_star,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.method,text,1,1,0,,,,"sweep_warming 21 steps, lower vs upper baroclini",VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.*,number+true/false,8,8,0,,1.122,56.9,45,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_45_active_any_w,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_active_w0,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_active_w0p5,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_pv_grad_w0,number,1,1,0,,1.446e-12,1.446e-12,1.446e-12,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.lat_60_pv_grad_w1,number,1,1,0,,-4.554e-12,-4.554e-12,-4.554e-12,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.units_pv_grad,text,1,1,0,,,,1/(m s),VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.modes_never_active,list,1,1,0,,,,"[""kelvin_helmholtz"", ""convective"", ""inertial"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.gravity_wave_note,text,1,1,0,,,,baseline amplitude 8 m/s << saturation ~N/k; req,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.scope,text,1,1,0,,,,zonal_mean_background_only,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.co_activation_prob_w0p5,number,1,1,0,,0.019,0.019,0.019,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.co_activation_prob_w0p7,number,1,1,0,,0.12,0.12,0.12,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.n,number,1,1,0,,4000,4000,4000,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.rel_sigma,number,1,1,0,,0.12,0.12,0.12,VOID,VOID,,VOID,VOID,VOID,VOID
+atmospheric_instability/CLAIM_TABLE.atmos.json,claims[].model_value.seed,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,format_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,generated_by,text,1,1,0,,,,boundary_waters/export_ai_summary.py,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,license,text,1,1,0,,,,CC0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,purpose,text,1,1,0,,,,Machine-readable summary of the BWCA sulfide-min,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,one_line_finding,text,1,1,0,,,,"Value exits the state as ore, revenue, and divid",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.protected.peak_sulfate_mg_l,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.protected.peak_forced_migrants,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.protected.peak_wells_contaminated,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.protected.peak_forest_acres_lost,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.protected.peak_liability_usd,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.protected.peak_net_jobs,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.peak_sulfate_mg_l,number,1,1,0,,11.8,11.8,11.8,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.peak_forced_migrants,number,1,1,0,,3107,3107,3107,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.peak_wells_contaminated,number,1,1,0,,3059,3059,3059,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.peak_forest_acres_lost,number,1,1,0,,13748,13748,13748,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.peak_liability_usd,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.peak_net_jobs,number,1,1,0,,-13440,-13440,-13440,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.final_population,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.school_open,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.hospital_open,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.insurance_available,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.outfitters_surviving,number,1,1,0,,16,16,16,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.outfitters_total,number,1,1,0,,22,22,22,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.lodges_surviving,number,1,1,0,,26,26,26,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.lodges_total,number,1,1,0,,35,35,35,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.bank_failure_risk,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.credit_contraction_pct,number,1,1,0,,27,27,27,VOID,VOID,percent,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.peatland_ch4_delta_co2e,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.proceed.secondary.cultural_transmission_viable,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_sulfate_mg_l,number,1,1,0,,58.8,58.8,58.8,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_forced_migrants,number,1,1,0,,8060,8060,8060,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_wells_contaminated,number,1,1,0,,10416,10416,10416,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_forest_acres_lost,number,1,1,0,,68742,68742,68742,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_liability_usd,number,1,1,0,,1078000000000.0,1078000000000.0,1078000000000.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.peak_net_jobs,number,1,1,0,,-17616,-17616,-17616,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.final_population,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.school_open,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.hospital_open,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.insurance_available,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.outfitters_surviving,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.outfitters_total,number,1,1,0,,22,22,22,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.lodges_surviving,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.lodges_total,number,1,1,0,,35,35,35,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.bank_failure_risk,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.credit_contraction_pct,number,1,1,0,,80,80,80,VOID,VOID,percent,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.peatland_ch4_delta_co2e,number,1,1,0,,285600,285600,285600,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scenarios.tailings_failure.secondary.cultural_transmission_viable,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.composite_score_pct,number,1,1,0,,98,98,98,VOID,VOID,percent,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.TITLE.node,text,1,1,0,,,,Mineral lease + CRA reversal of PLO 7917,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.TITLE.description,text,1,1,0,,,,Legal access to the ore body. The lease is the t,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.TITLE.drives,text,1,1,0,,,,SURPLUS,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.SURPLUS.node,text,1,1,0,,,,Ore revenue — leaves state as concentrate + prof,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.SURPLUS.description,text,1,1,0,,,,Cu-Ni concentrate shipped to smelter (Chile/Asia,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.SURPLUS.drives,text,1,1,0,,,,POWER,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.POWER.node,text,1,1,0,,,,Corporate + political capital to maintain access,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.POWER.description,text,1,1,0,,,,"Mining revenue funds lobbying, campaign contribu",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.POWER.drives,text,1,1,0,,,,ENFORCE,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.ENFORCE.node,text,1,1,0,,,,CRA vote + regulatory capture + EA limitations,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.ENFORCE.description,text,1,1,0,,,,The CRA mechanism bypasses environmental analysi,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.ENFORCE.drives,text,1,1,0,,,,TITLE,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.CONSTRAINT.node,text,1,1,0,,,,"Physics — AMD thermodynamics, treaty law, commun",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.CONSTRAINT.description,text,1,1,0,,,,The external constraint that the loop suppresses,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.causal_loop.CONSTRAINT.drives,text,1,1,0,,,,Injects perturbation into ENFORCE when buffer br,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.value_leaves_state[].name,text,5,5,0,,,,Ore concentrate,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.value_leaves_state[].destination,text,5,5,0,,,,Smelter — likely Antofagasta operations in Chile,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.value_leaves_state[].duration,text,5,5,0,,,,20-year mine life,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.cost_stays[].name,text,6,6,0,,,,Acid rock drainage,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.cost_stays[].duration,text,6,6,0,,,,"Centuries to millennia (Singer-Stumm kinetics, m",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.cost_stays[].reversible,true/false,6,6,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.net_transfers[].category,text,7,7,0,,,,Mineral value,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.net_transfers[].direction,text,7,7,0,,,,"OUT of state, OUT of country",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.net_transfers[].time_asymmetry,text,7,7,0,,,,Extracted in 20 yr; geology took 1.1 Ga to form,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,extraction_topology.net_transfers[].falsifiable,text,7,7,0,,,,Show that refined Cu-Ni products will be manufac,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.trends_count,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.trends[].variable,text,10,10,0,,,,Annual mean temperature (NE Minnesota),VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.trends[].direction,text,10,10,0,,,,UP; MN is 2nd-fastest-warming state in the US,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.trends[].confidence,text,10,10,0,,,,Very high -- observational + multi-model agreeme,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.mitigation_breaks_count,number,1,1,0,,8,8,8,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.breaks[].climate_shift,text,8,8,0,,,,"Mega-rain events, 4x since 2000",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.breaks[].mitigation_affected,text,8,8,0,,,,Dry-stack tailings + tailings pond freeboard + s,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.breaks[].timescale,text,8,8,0,,,,"Single event, operational life; baked into every",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.falsifiable_claims[].id,text,10,10,0,,,,TCB-1,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.falsifiable_claims[].claim,text,10,10,0,,,,The engineering design basis for Twin Metals' mi,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,climate_boundary.falsifiable_claims[].state,text,10,10,0,,,,UNFALSIFIED. Project documents long predate curr,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.well_analogs[].site,text,3,3,0,,,,"Picher, Oklahoma (Tar Creek Superfund)",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.well_analogs[].departure_fraction,number,3,3,0,,0.207,0.988,0.988,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.well_analogs[].timeframe_years,number,3,3,0,,4,10,10,VOID,VOID,yr,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.well_analogs[].population_before,number,3,3,0,,1640,102434,1640,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.well_analogs[].population_after,number,3,3,0,,20,81252,20,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.food_analogs[].site,text,2,2,0,,,,"Grassy Narrows First Nation, Ontario",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.food_analogs[].contaminant,text,2,2,0,,,,"Mercury (9,000-11,000 kg from Dryden Mill 1962-1",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.food_analogs[].notes,text,2,2,0,,,,Critical case: indigenous communities may NOT ou,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_WELLS.value,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_WELLS.analogs,list,1,1,0,,,,"[""Picher"", ""Flint"", ""Hinkley"", ""Grassy Narrows""]",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_MANOOMIN.value,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_WEIGHT_MANOOMIN.analogs,list,1,1,0,,,,"[""Grassy Narrows"", ""MN wild rice 55 waters""]",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_CAP_FRAC.value,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.MIGRATION_CAP_FRAC.analogs,list,1,1,0,,,,"[""Picher"", ""Flint"", ""Hinkley""]",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_LAG_YR.value,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_LAG_YR.analogs,list,1,1,0,,,,"[""BWCA-specific geology (constants.py)""]",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_THRESHOLD_MG_L.value,number,1,1,0,,40.0,40.0,40.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.parameter_derivation.WELL_CONTAMINATION_THRESHOLD_MG_L.analogs,list,1,1,0,,,,"[""EPA secondary MCL"", ""Shield hydrogeology""]",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.first_nations_on_reserve_range_pct,list,1,1,0,,,,"[48, 100]",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.contaminated_sites_on_reserves_pct,number,1,1,0,,29.0,29.0,29.0,VOID,VOID,percent,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.reserves_land_mass_pct,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,"percent, or a fraction: no value is above 1",VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.source,text,1,1,0,,,,"PMC 2021 (First Nations food insecurity, 92 comm",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_food_insecurity.key_finding,text,1,1,0,,,,29% of federal contaminated sites sit on 0.5% of,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.description,text,1,1,0,,,,Indigenous displacement from environmental conta,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.layer_sequence,list,1,1,0,,,,"[""1. Forced relocation to reserves (19th-20th ce",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.bwca_specific,text,1,1,0,,,,"Bois Forte (3,400), Grand Portage (1,100), Fond ",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,displacement_sources.indigenous_compounding.source,text,1,1,0,,,,1854 Treaty Authority; MN Indian Affairs; Lancet,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.value_leaves_state.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.value_leaves_state.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.value_leaves_state.note,text,1,1,0,,,,"Ore, revenue, dividends, expertise all exit MN. ",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.cost_stays_in_state.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.cost_stays_in_state.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.cost_stays_in_state.note,text,1,1,0,,,,"AMD, Hg, community collapse, treaty liability, p",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.time_asymmetry.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.time_asymmetry.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.time_asymmetry.note,text,1,1,0,,,,20-yr extraction window vs centuries-to-millenni,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.corporate_solvency_at_closure.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.corporate_solvency_at_closure.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.corporate_solvency_at_closure.note,text,1,1,0,,,,Historical pattern: hardrock mining companies ar,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.regulatory_capture_completeness.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.regulatory_capture_completeness.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.regulatory_capture_completeness.note,text,1,1,0,,,,CRA bypasses environmental analysis entirely. No,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.community_consent.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.community_consent.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.community_consent.note,text,1,1,0,,,,MCT declined task force. 1854 Treaty Authority i,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.wealth_consolidation_direction.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.wealth_consolidation_direction.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.wealth_consolidation_direction.note,text,1,1,0,,,,Luksic family (~$25B net worth) captures value; ,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.measurement_system_bias.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.measurement_system_bias.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.measurement_system_bias.note,text,1,1,0,,,,EA measures projected impacts against stationari,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.reversibility.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.reversibility.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.reversibility.note,text,1,1,0,,,,Every outflow is irreversible. Ore cannot be un-,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.extraction_pattern_match.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.extraction_pattern_match.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.extraction.extraction_pattern_match.note,text,1,1,0,,,,TITLE->SURPLUS->POWER->ENFORCE->TITLE loop is co,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.stationarity_failure.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.stationarity_failure.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.stationarity_failure.note,text,1,1,0,,,,Design inputs from a climate regime that no long,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.compound_hazard_neglect.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.compound_hazard_neglect.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.compound_hazard_neglect.note,text,1,1,0,,,,Wildfire x megarain x drought x grid-outage are ,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.wildfire_tailings_coupling.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.wildfire_tailings_coupling.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.wildfire_tailings_coupling.note,text,1,1,0,,,,Documented in analog watersheds; not assessed in,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.megarain_design_storm_obsolescence.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.megarain_design_storm_obsolescence.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.megarain_design_storm_obsolescence.note,text,1,1,0,,,,4x mega-rain increase since 2000; older IDF curv,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.drought_water_balance_fragility.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.drought_water_balance_fragility.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.drought_water_balance_fragility.note,text,1,1,0,,,,Drier summers break closed-loop assumption.,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.biome_transition_context.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.biome_transition_context.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.biome_transition_context.note,text,1,1,0,,,,Closure plan implicitly assumes boreal persisten,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.mercury_methylation_nonlinearity.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.mercury_methylation_nonlinearity.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.mercury_methylation_nonlinearity.note,text,1,1,0,,,,Warmer + stratified + sulfate = more MeHg per un,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.post_closure_window_vs_climate.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.post_closure_window_vs_climate.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.post_closure_window_vs_climate.note,text,1,1,0,,,,"500-10,000 yr liability window spans entire proj",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.base_rate_validity.score,number,1,1,0,,9,9,9,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.base_rate_validity.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.base_rate_validity.note,text,1,1,0,,,,Every probabilistic regulatory claim is a condit,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.CRA_bypass_of_climate_analysis.score,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.CRA_bypass_of_climate_analysis.of,number,1,1,0,,10,10,10,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,scoring.climate.CRA_bypass_of_climate_analysis.note,text,1,1,0,,,,No mechanism in the CRA to require updated analy,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/ai_summary.json,sources,list,1,1,0,,,,"[""US Forest Service 2022 Environmental Assessmen",VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/econ_proceed.csv,*,number+true/false,25000,25000,0,,0.0,895964176.1643835,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/econ_protected.csv,*,number+true/false,25500,25500,0,,0.0,3200000.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/econ_tailings_failure.csv,*,number+true/false,25397,25397,0,,0.0,928608000.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/extended_proceed.csv,*,number+true/false+text,35000,35000,0,,0.0,1254064912.537175,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/extended_protected.csv,*,number+true/false+text,35000,35000,0,,0.0,17079630.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/extended_tailings_failure.csv,*,number+true/false+text,34500,34500,0,,0.0,1419432000.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,cumulative_waste_Mt,number,500,500,0,,0.0,613.2,0.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,sulfate_mg_l,number,500,500,0,,0.0,11.750711914054373,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,7.285441386713711,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,manoomin_acres_lost,number,500,500,0,,0.0,2760.291093746677,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,VOID,VOID,ppm,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,VOID,VOID,"fraction, 0 to 1",VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,forest_acres_lost,number,500,500,0,,0.0,13748.332939443615,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,wells_contaminated,number,500,500,0,,0.0,3059.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,forced_migrants,number,500,500,0,,0.0,3107.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,1305.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,tourism_jobs_lost,number,500,500,0,,0.0,13317.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,lumber_jobs_lost,number,500,500,0,,0.0,123.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,net_jobs,number,500,500,0,,-13440.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,reservoir_km3_lost,number,500,500,0,,0.0,1.4570882773427416,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,users_losing_safe_water,number,500,500,0,,0.0,79904.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,VOID,VOID,d,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_proceed.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,cumulative_waste_Mt,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,hg_ng_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,methyl_hg_ng_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,manoomin_acres_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,ppm,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,loon_mortality_frac,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,"fraction, 0 to 1",VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,forest_acres_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,wells_contaminated,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,forced_migrants,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,mine_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,tourism_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,lumber_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,net_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,lake_superior_hg_loading,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,reservoir_km3_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,port_jobs_at_risk,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,users_losing_safe_water,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,VOID,VOID,d,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_protected.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,cumulative_waste_Mt,number,500,500,0,,0.0,3066.0,0.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,sulfate_mg_l,number,500,500,0,,0.0,58.753559570271854,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,36.42720693356855,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,manoomin_acres_lost,number,500,500,0,,0.0,18400.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,VOID,VOID,ppm,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,VOID,VOID,"fraction, 0 to 1",VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,forest_acres_lost,number,500,500,0,,0.0,68741.66469721806,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,wells_contaminated,number,500,500,0,,0.0,10416.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,forced_migrants,number,500,500,0,,0.0,8060.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,8700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,tourism_jobs_lost,number,500,500,0,,0.0,17000.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,lumber_jobs_lost,number,500,500,0,,0.0,616.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,net_jobs,number,500,500,0,,-17616.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,reservoir_km3_lost,number,500,500,0,,0.0,7.2854413867137096,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,users_losing_safe_water,number,500,500,0,,0.0,399524.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,total_breach_days,number,500,500,0,,0.0,140890.0,0,VOID,VOID,d,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+boundary_waters/output_tailings_failure.csv,liability_npv_usd,number,500,500,0,,0.0,1078000000000.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID

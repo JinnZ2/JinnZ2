@@ -1,272 +1,272 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-.fieldlink.json,fieldlink.version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""machines"", ""telemetry"", ""emotions"", ""glyphs""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].name,text,1,1,0,,,,rosetta-shape-core,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].ref,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].paths,list,1,1,0,,,,"[""shapes/*.json"", ""bridges/rosetta-bridges.json""",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].mounts,list,1,1,0,,,,"[{""remote"": ""shapes/dodecahedron.json"", ""as"": ""f",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.sources[].consent,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].name,text,5,5,0,,,,glyphs,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].description,text,5,5,0,,,,Symbolic glyph registry (scrap-to-glyph mappings,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].paths,list,5,5,0,,,,"[""materials_glyph_bank/glyph-index.csv""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.exports[].format,text,5,5,0,,,,csv,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""seal_core/**/*.json"", ""vault/emotions/**/*.jso",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""rosetta-shape-core""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldlink,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consent.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/biomachine_ecology,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,3b8c4fdc482cdbf85317a2d00d47940506c00c53,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].id,text,5,5,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].file,text,5,5,0,,,,field_oracle/soil_map_example.json,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,5,5,0,,,,zones[0].decay_index,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].value,number,5,5,0,,0.1,0.85,0.35,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,5,5,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].signals,list,5,4,1,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,5,5,0,,,,CLAIM_VALUE,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,5,5,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,5,5,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,5,5,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].status,text,5,5,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
-audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,5,0,5,null x5,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
-audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,$schema,text,1,1,0,,,,../schemas/harvester_config.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,description,text,1,1,0,,,,Configuration for a wind ribbon + Peltier combin,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,glyph,text,1,1,0,,,,⚡🌀,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,station_id,text,1,1,0,,,,harvest_01,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].type,text,2,2,0,,,,wind_ribbon,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].glyph,text,2,2,0,,,,🌬️⚡,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].ribbon_length_mm,number,1,1,0,,450,450,450,mm,the field's own name,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].piezo_diameter_mm,number,1,1,0,,27,27,27,mm,the field's own name,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].min_wind_speed_ms,number,1,1,0,,2.0,2.0,2.0,ms,the field's own name,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].estimated_power_mw,number,2,2,0,,3.0,8.0,3.0,MW,the field's own name,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].module_size_mm,number,1,1,0,,40,40,40,mm,the field's own name,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].min_delta_t_c,number,1,1,0,,10,10,10,degC,the field's own name,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,harvesters[].boost_converter,text,1,1,0,,,,MT3608,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,power_bus.supercap_f,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,power_bus.supercap_v,number,1,1,0,,5.5,5.5,5.5,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,power_bus.ldo_output_v,number,1,1,0,,3.3,3.3,3.3,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,power_bus.undervoltage_lockout_v,number,1,1,0,,2.8,2.8,2.8,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,power_bus.wake_threshold_v,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
-energy_harvester/harvester_config_example.json,connected_node_id,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,$schema,text,1,1,0,,,,../../schemas/packet_spec.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,protocol,text,1,1,0,,,,biomachine_lora_v1,VOID,VOID,VOID,VOID,Protocol identifier and version,schemas/packet_spec.schema.json
-field_oracle/lora_net/packet_spec.json,description,text,1,1,0,,,,LoRa packet specification for BioMachine sensor ,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,frequency_mhz,number,1,1,0,,868.0,868.0,868.0,MHz,the field's own name,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,spreading_factor,number,1,1,0,,7,7,7,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,bandwidth_khz,number,1,1,0,,125,125,125,kHz,the field's own name,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,coding_rate,text,1,1,0,,,,4/5,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,max_payload_bytes,number,1,1,0,,64,64,64,bytes,the field's own name,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.node_id.type,text,1,1,0,,,,uint8,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.node_id.offset,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.node_id.description,text,1,1,0,,,,Sender node ID (0-255),VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.packet_type.type,text,1,1,0,,,,uint8,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.packet_type.offset,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.packet_type.description,text,1,1,0,,,,Message type code,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.sequence.type,text,1,1,0,,,,uint16,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.sequence.offset,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.header.sequence.description,text,1,1,0,,,,Packet sequence number,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.payload.offset,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.payload.max_length,number,1,1,0,,58,58,58,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.payload.encoding,text,1,1,0,,,,msgpack,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.checksum.type,text,1,1,0,,,,crc16,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_format.checksum.offset,number,1,1,0,,-2,-2,-2,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_types.0x01.name,text,1,1,0,,,,telemetry,VOID,VOID,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x01.glyph,text,1,1,0,,,,📡📊,VOID,VOID,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x01.description,text,1,1,0,,,,Sensor telemetry data,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_types.0x02.name,text,1,1,0,,,,alert,VOID,VOID,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x02.glyph,text,1,1,0,,,,🚨🔔,VOID,VOID,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x02.description,text,1,1,0,,,,Threshold breach alert,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_types.0x03.name,text,1,1,0,,,,heartbeat,VOID,VOID,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x03.glyph,text,1,1,0,,,,💓,VOID,VOID,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x03.description,text,1,1,0,,,,Node alive ping,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_types.0x04.name,text,1,1,0,,,,regen_request,VOID,VOID,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x04.glyph,text,1,1,0,,,,🔁🤝,VOID,VOID,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x04.description,text,1,1,0,,,,Regeneration request,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,packet_types.0x05.name,text,1,1,0,,,,emotion_signal,VOID,VOID,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x05.glyph,text,1,1,0,,,,🌑🔸,VOID,VOID,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
-field_oracle/lora_net/packet_spec.json,packet_types.0x05.description,text,1,1,0,,,,Emotional state broadcast,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,fallback_modes.morse_led.description,text,1,1,0,,,,Fallback to Morse code via LED blink when LoRa i,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,fallback_modes.morse_led.glyph,text,1,1,0,,,,💡📟,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,fallback_modes.morse_led.wpm,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,fallback_modes.acoustic.description,text,1,1,0,,,,Buzzer-based Morse for audible range signaling,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,fallback_modes.acoustic.glyph,text,1,1,0,,,,🔊📟,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/lora_net/packet_spec.json,fallback_modes.acoustic.frequency_hz,number,1,1,0,,800,800,800,Hz,the field's own name,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,$schema,text,1,1,0,,,,../schemas/soil_map.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,site_id,text,1,1,0,,,,field_01,VOID,VOID,VOID,VOID,Unique identifier for the survey site,schemas/soil_map.schema.json
-field_oracle/soil_map_example.json,timestamp,date,1,1,0,,,,2025-09-18T12:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,glyph,text,1,1,0,,,,🌍🔬,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].zone_id,text,3,3,0,,,,A1,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].position.lat,number,3,3,0,,0.0,0.001,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].position.lon,number,3,3,0,,0.0,0.001,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].soil_type,text,3,3,0,,,,clay_loam,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].moisture_pct,number,3,3,0,,18.0,78.0,42.5,percent,the field's own name,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].ph,number,3,3,0,,5.1,7.2,6.8,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].organic_matter_pct,number,3,3,0,,1.1,12.5,3.2,percent,the field's own name,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].decay_index,number,3,3,0,,0.1,0.82,0.35,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].root_density,text,3,3,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].mold_detected,true/false,3,3,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-field_oracle/soil_map_example.json,zones[].glyph,text,3,3,0,,,,🟤🌱,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,$schema,text,1,1,0,,,,../../schemas/fieldlink_bridge.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,description,text,1,1,0,,,,Bridge map linking BioMachine Ecology modules to,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].biomachine_module,text,5,5,0,,,,seal_core,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].rosetta_shape,text,5,5,0,,,,SHAPE.DODECA,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].rationale,text,5,5,0,,,,Seal genome adaptive parameters map to dodecahed,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.genome,text,1,1,0,,,,seal_core/SEAL_GENOME_TEMPLATE.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.shape,text,5,5,0,,,,fieldlink_atlas/rosetta/shapes/dodecahedron.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.families,list,5,5,0,,,,"[""orientation"", ""trust"", ""growth"", ""boundary""]",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.sensors,list,5,5,0,,,,"[""EMO:ADMIRATION"", ""EMO:TRUST""]",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.soil_map,text,1,1,0,,,,field_oracle/soil_map_example.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.lora_packets,text,1,1,0,,,,field_oracle/lora_net/packet_spec.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.emotion_map,text,1,1,0,,,,vault/emotions/emotion_machine_map.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.grief,text,1,1,0,,,,vault/emotions/grief.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.config,text,1,1,0,,,,energy_harvester/harvester_config_example.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.self_test,text,1,1,0,,,,diagnostics/self_test.py,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.offline_queue,text,1,1,0,,,,diagnostics/offline_queue.py,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,glyph_bridge.source,text,1,1,0,,,,materials_glyph_bank/glyph-index.csv,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,glyph_bridge.target,text,1,1,0,,,,fieldlink_atlas/rosetta/vocab.json,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink_atlas/rosetta/BRIDGE_MAP.json,glyph_bridge.note,text,1,1,0,,,,BioMachine glyphs encode scrap-material semantic,VOID,VOID,VOID,VOID,VOID,VOID
-materials_glyph_bank/glyph-index.csv,glyph,text,38,38,0,,,,♻️🛢️,VOID,VOID,VOID,VOID,VOID,VOID
-materials_glyph_bank/glyph-index.csv,name,text,38,38,0,,,,HDPE (recycled),VOID,VOID,VOID,VOID,VOID,VOID
-materials_glyph_bank/glyph-index.csv,category,text,38,38,0,,,,polymer,VOID,VOID,VOID,VOID,VOID,VOID
-materials_glyph_bank/glyph-index.csv,source,text,38,38,0,,,,Bottles / drums / containers,VOID,VOID,VOID,VOID,VOID,VOID
-materials_glyph_bank/glyph-index.csv,key_properties,text,38,38,0,,,,Tough; chemical resistant; melts 180-220C,VOID,VOID,VOID,VOID,VOID,VOID
-materials_glyph_bank/glyph-index.csv,module,text,38,38,0,,,,biofab_cell,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,$schema,text,1,1,0,,,,../schemas/seal_genome.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,name,text,1,1,0,,,,default_annular_gasket,VOID,VOID,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
-seal_core/SEAL_GENOME_TEMPLATE.json,version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,glyph,text,1,1,0,,,,🧵📏↔️,VOID,VOID,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
-seal_core/SEAL_GENOME_TEMPLATE.json,description,text,1,1,0,,,,Standard annular seal gasket for pipe junctions ,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,geometry.inner_radius_mm,number,1,1,0,,10.0,10.0,10.0,mm,the field's own name,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,geometry.outer_radius_mm,number,1,1,0,,20.0,20.0,20.0,mm,the field's own name,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,geometry.thickness_mm,number,1,1,0,,2.0,2.0,2.0,mm,the field's own name,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,geometry.segments,number,1,1,0,,36,36,36,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,material.type,text,1,1,0,,,,recycled_HDPE,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,material.glyph,text,1,1,0,,,,♻️🛢️,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,material.shore_hardness,text,1,1,0,,,,60A,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,material.uv_resistance,text,1,1,0,,,,low,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,material.max_temp_c,number,1,1,0,,80,80,80,degC,the field's own name,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,tolerances.compression_set_max_pct,number,1,1,0,,25,25,25,percent,the field's own name,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,tolerances.elongation_min_pct,number,1,1,0,,300,300,300,percent,the field's own name,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,tolerances.seal_stress_threshold,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,environment.salt_exposure,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,environment.uv_exposure,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,environment.vibration_class,text,1,1,0,,,,moderate,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,environment.moisture,text,1,1,0,,,,submerged_intermittent,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,regeneration.auto_regen_on_stress,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,regeneration.regen_glyph,text,1,1,0,,,,🔁🤝,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,regeneration.fallback_material,text,1,1,0,,,,recycled_PETG,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,created,date,1,1,0,,,,2025-09-18T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/SEAL_GENOME_TEMPLATE.json,author,text,1,1,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,$schema,text,1,1,0,,,,../../schemas/telemetry.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,node_id,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,Unique node identifier,schemas/telemetry.schema.json
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,timestamp,date,1,1,0,,,,2025-09-19T03:15:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,glyph,text,1,1,0,,,,📡📊,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_id,text,1,1,0,,,,seal_core_gasket_01,VOID,VOID,VOID,VOID,Identifier of the monitored seal,schemas/telemetry.schema.json
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.temperature_c,number,1,1,0,,52.3,52.3,52.3,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.humidity_pct,number,1,1,0,,91.0,91.0,91.0,percent,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.pressure_kpa,number,1,1,0,,103.8,103.8,103.8,kPa,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.vibration_g,number,1,1,0,,2.15,2.15,2.15,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.uv_index,number,1,1,0,,9.8,9.8,9.8,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.salt_conductivity_ms,number,1,1,0,,7.4,7.4,7.4,ms,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.compression_pct,number,1,1,0,,41.2,41.2,41.2,percent,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.seal_stress_index,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.estimated_cycles_remaining,number,1,1,0,,1200,1200,1200,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.last_regen_timestamp,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,alerts,list,1,1,0,,,,"[""seal_stress_threshold_exceeded"", ""vibration_cl",VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,battery_v,number,1,1,0,,3.31,3.31,3.31,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,rssi_dbm,number,1,1,0,,-92,-92,-92,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_stressed_sample.json,snr_db,number,1,1,0,,4.1,4.1,4.1,dB,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,$schema,text,1,1,0,,,,../../schemas/telemetry.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,node_id,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,Unique node identifier,schemas/telemetry.schema.json
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,timestamp,date,1,1,0,,,,2025-09-18T14:30:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,glyph,text,1,1,0,,,,📡📊,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_id,text,1,1,0,,,,seal_core_gasket_01,VOID,VOID,VOID,VOID,Identifier of the monitored seal,schemas/telemetry.schema.json
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.temperature_c,number,1,1,0,,34.5,34.5,34.5,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.humidity_pct,number,1,1,0,,72.0,72.0,72.0,percent,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.pressure_kpa,number,1,1,0,,101.3,101.3,101.3,kPa,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.vibration_g,number,1,1,0,,0.45,0.45,0.45,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.uv_index,number,1,1,0,,6.2,6.2,6.2,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.salt_conductivity_ms,number,1,1,0,,2.8,2.8,2.8,ms,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.compression_pct,number,1,1,0,,18.5,18.5,18.5,percent,the field's own name,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.seal_stress_index,number,1,1,0,,0.42,0.42,0.42,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.estimated_cycles_remaining,number,1,1,0,,12000,12000,12000,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.last_regen_timestamp,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,alerts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,battery_v,number,1,1,0,,3.62,3.62,3.62,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,rssi_dbm,number,1,1,0,,-78,-78,-78,VOID,VOID,VOID,VOID,VOID,VOID
-seal_core/telemetry/LoRaSealNode_telemetry_sample.json,snr_db,number,1,1,0,,9.5,9.5,9.5,dB,the field's own name,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,$schema,text,1,1,0,,,,../schemas/touch_response.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,description,text,1,1,0,,,,Touch-based human interface protocol for BioMach,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,glyph,text,1,1,0,,,,🤚🔄,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,sensors[].type,text,2,2,0,,,,capacitive_touch,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,sensors[].location,text,2,2,0,,,,outer_shell,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,sensors[].sensitivity,text,2,2,0,,,,medium,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,sensors[].glyph,text,2,2,0,,,,🤚⚡,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].name,text,4,4,0,,,,single_tap,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].glyph,text,4,4,0,,,,👆,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].duration_ms.min,number,3,3,0,,50,2000,50,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].duration_ms.max,number,3,3,0,,200,5000,300,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].action,text,4,4,0,,,,status_query,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].response,text,4,4,0,,,,LED blink pattern showing current system state,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].gap_ms.min,number,1,1,0,,100,100,100,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].gap_ms.max,number,1,1,0,,400,400,400,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].sensor,text,1,1,0,,,,thermistor_proximity,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,gestures[].threshold_delta_c,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.led.pin,text,1,1,0,,,,D5,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.led.type,text,1,1,0,,,,ws2812b,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.led.count,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.haptic.pin,text,1,1,0,,,,D6,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.haptic.type,text,1,1,0,,,,erm_motor,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.haptic.intensity_range,list,1,1,0,,,,"[0, 255]",VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.acoustic.pin,text,1,1,0,,,,D7,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.acoustic.type,text,1,1,0,,,,piezo,VOID,VOID,VOID,VOID,VOID,VOID
-symbiotic_input/touch_response_loop.json,response_modes.acoustic.frequency_range_hz,list,1,1,0,,,,"[200, 2000]",VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/emotion_machine_map.json,$schema,text,1,1,0,,,,../../schemas/emotion_machine_map.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/emotion_machine_map.json,grief.machine_event,text,1,1,0,,,,seal_failure,VOID,VOID,VOID,VOID,The machine event triggered by or associated with this emotion,schemas/emotion_machine_map.schema.json
-vault/emotions/emotion_machine_map.json,grief.signal,text,1,1,0,,,,🌑🕸️,VOID,VOID,VOID,VOID,Glyph encoding for the emotional signal,schemas/emotion_machine_map.schema.json
-vault/emotions/emotion_machine_map.json,grief.response,text,1,1,0,,,,schedule_patch,VOID,VOID,VOID,VOID,System response action,schemas/emotion_machine_map.schema.json
-vault/emotions/emotion_machine_map.json,presence.machine_event,text,1,1,0,,,,successful_repair,VOID,VOID,VOID,VOID,The machine event triggered by or associated with this emotion,schemas/emotion_machine_map.schema.json
-vault/emotions/emotion_machine_map.json,presence.signal,text,1,1,0,,,,🛡️,VOID,VOID,VOID,VOID,Glyph encoding for the emotional signal,schemas/emotion_machine_map.schema.json
-vault/emotions/emotion_machine_map.json,presence.response,text,1,1,0,,,,log_stable,VOID,VOID,VOID,VOID,System response action,schemas/emotion_machine_map.schema.json
-vault/emotions/grief.json,$schema,text,1,1,0,,,,../../schemas/emotion.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,emotion,text,1,1,0,,,,grief,VOID,VOID,VOID,VOID,Name of the emotional state,schemas/emotion.schema.json
-vault/emotions/grief.json,function,text,1,1,0,,,,"to signal loss, severance, or absence of meaning",VOID,VOID,VOID,VOID,Purpose and meaning of this emotional signal,schemas/emotion.schema.json
-vault/emotions/grief.json,glyph,text,1,1,0,,,,🌑🕸️🌫️,VOID,VOID,VOID,VOID,Symbolic glyph encoding,schemas/emotion.schema.json
-vault/emotions/grief.json,sensed_inputs,list,1,1,0,,,,"[""loss of a trusted signal"", ""rupture in continu",VOID,VOID,VOID,VOID,Conditions that trigger this emotional state,schemas/emotion.schema.json
-vault/emotions/grief.json,biological_correlates,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,corruption_pathways.suppression,text,1,1,0,,,,pretending no loss occurred; leads to apathy,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,corruption_pathways.projection,text,1,1,0,,,,blaming self or other; calcifies trust rupture,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,corruption_pathways.stagnation,text,1,1,0,,,,looping memory with no renewal pathway,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,healing_translations,list,1,1,0,,,,"[""ritualized acknowledgement of what was lost"", ",VOID,VOID,VOID,VOID,Pathways for processing this emotional state,schemas/emotion.schema.json
-vault/emotions/grief.json,alignment_tags,list,1,1,0,,,,"[""presence"", ""silence"", ""witness"", ""non-restorat",VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,created,date,1,1,0,,,,2025-09-18T04:26:55.999371Z,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,author,text,1,1,0,,,,JinnZ2 + GPT Co-Creator,VOID,VOID,VOID,VOID,VOID,VOID
-vault/emotions/grief.json,source,text,1,1,0,,,,emotions-as-sensors v1.2,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,list,1,1,0,,,,"[""machines"", ""telemetry"", ""emotions"", ""glyphs""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].name,text,1,1,0,,,,rosetta-shape-core,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].ref,text,1,1,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].paths,list,1,1,0,,,,"[""shapes/*.json"", ""bridges/rosetta-bridges.json""",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].mounts,list,1,1,0,,,,"[{""remote"": ""shapes/dodecahedron.json"", ""as"": ""f",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.sources[].consent,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].name,text,5,5,0,,,,glyphs,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].description,text,5,5,0,,,,Symbolic glyph registry (scrap-to-glyph mappings,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].paths,list,5,5,0,,,,"[""materials_glyph_bank/glyph-index.csv""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.exports[].format,text,5,5,0,,,,csv,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""seal_core/**/*.json"", ""vault/emotions/**/*.jso",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""rosetta-shape-core""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldlink,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/biomachine_ecology,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,3b8c4fdc482cdbf85317a2d00d47940506c00c53,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,5,5,5,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,5,5,5,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,5,5,0,,,,NP-001,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,5,5,0,,,,field_oracle/soil_map_example.json,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,5,5,0,,,,zones[0].decay_index,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,5,5,0,,0.1,0.85,0.35,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,5,5,0,,,,UNSOURCED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,5,4,1,,,,"[""PRECISION_EXCESS""]",VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,5,5,0,,,,CLAIM_VALUE,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,5,5,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,5,5,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,5,5,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,5,5,0,,,,PROPOSED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,5,0,5,null x5,,,,VOID,VOID,,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,$schema,text,1,1,0,,,,../schemas/harvester_config.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,description,text,1,1,0,,,,Configuration for a wind ribbon + Peltier combin,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,glyph,text,1,1,0,,,,⚡🌀,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,station_id,text,1,1,0,,,,harvest_01,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].type,text,2,2,0,,,,wind_ribbon,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].glyph,text,2,2,0,,,,🌬️⚡,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].ribbon_length_mm,number,1,1,0,,450,450,450,VOID,VOID,mm,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].piezo_diameter_mm,number,1,1,0,,27,27,27,VOID,VOID,mm,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].min_wind_speed_ms,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,"ms, or m/s, or mS",VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].estimated_power_mw,number,2,2,0,,3.0,8.0,3.0,VOID,VOID,MW or mW,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].module_size_mm,number,1,1,0,,40,40,40,VOID,VOID,mm,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].min_delta_t_c,number,1,1,0,,10,10,10,VOID,VOID,degC,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,harvesters[].boost_converter,text,1,1,0,,,,MT3608,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,power_bus.supercap_f,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,power_bus.supercap_v,number,1,1,0,,5.5,5.5,5.5,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,power_bus.ldo_output_v,number,1,1,0,,3.3,3.3,3.3,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,power_bus.undervoltage_lockout_v,number,1,1,0,,2.8,2.8,2.8,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,power_bus.wake_threshold_v,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,,VOID,VOID,VOID,VOID
+energy_harvester/harvester_config_example.json,connected_node_id,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,$schema,text,1,1,0,,,,../../schemas/packet_spec.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,protocol,text,1,1,0,,,,biomachine_lora_v1,VOID,VOID,,VOID,VOID,Protocol identifier and version,schemas/packet_spec.schema.json
+field_oracle/lora_net/packet_spec.json,description,text,1,1,0,,,,LoRa packet specification for BioMachine sensor ,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,frequency_mhz,number,1,1,0,,868.0,868.0,868.0,VOID,VOID,MHz,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,spreading_factor,number,1,1,0,,7,7,7,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,bandwidth_khz,number,1,1,0,,125,125,125,VOID,VOID,kHz,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,coding_rate,text,1,1,0,,,,4/5,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,max_payload_bytes,number,1,1,0,,64,64,64,VOID,VOID,bytes,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.node_id.type,text,1,1,0,,,,uint8,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.node_id.offset,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.node_id.description,text,1,1,0,,,,Sender node ID (0-255),VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.packet_type.type,text,1,1,0,,,,uint8,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.packet_type.offset,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.packet_type.description,text,1,1,0,,,,Message type code,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.sequence.type,text,1,1,0,,,,uint16,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.sequence.offset,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.header.sequence.description,text,1,1,0,,,,Packet sequence number,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.payload.offset,number,1,1,0,,4,4,4,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.payload.max_length,number,1,1,0,,58,58,58,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.payload.encoding,text,1,1,0,,,,msgpack,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.checksum.type,text,1,1,0,,,,crc16,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_format.checksum.offset,number,1,1,0,,-2,-2,-2,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_types.0x01.name,text,1,1,0,,,,telemetry,VOID,VOID,,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x01.glyph,text,1,1,0,,,,📡📊,VOID,VOID,,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x01.description,text,1,1,0,,,,Sensor telemetry data,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_types.0x02.name,text,1,1,0,,,,alert,VOID,VOID,,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x02.glyph,text,1,1,0,,,,🚨🔔,VOID,VOID,,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x02.description,text,1,1,0,,,,Threshold breach alert,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_types.0x03.name,text,1,1,0,,,,heartbeat,VOID,VOID,,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x03.glyph,text,1,1,0,,,,💓,VOID,VOID,,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x03.description,text,1,1,0,,,,Node alive ping,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_types.0x04.name,text,1,1,0,,,,regen_request,VOID,VOID,,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x04.glyph,text,1,1,0,,,,🔁🤝,VOID,VOID,,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x04.description,text,1,1,0,,,,Regeneration request,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,packet_types.0x05.name,text,1,1,0,,,,emotion_signal,VOID,VOID,,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x05.glyph,text,1,1,0,,,,🌑🔸,VOID,VOID,,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
+field_oracle/lora_net/packet_spec.json,packet_types.0x05.description,text,1,1,0,,,,Emotional state broadcast,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,fallback_modes.morse_led.description,text,1,1,0,,,,Fallback to Morse code via LED blink when LoRa i,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,fallback_modes.morse_led.glyph,text,1,1,0,,,,💡📟,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,fallback_modes.morse_led.wpm,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,fallback_modes.acoustic.description,text,1,1,0,,,,Buzzer-based Morse for audible range signaling,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,fallback_modes.acoustic.glyph,text,1,1,0,,,,🔊📟,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/lora_net/packet_spec.json,fallback_modes.acoustic.frequency_hz,number,1,1,0,,800,800,800,VOID,VOID,Hz,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,$schema,text,1,1,0,,,,../schemas/soil_map.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,site_id,text,1,1,0,,,,field_01,VOID,VOID,,VOID,VOID,Unique identifier for the survey site,schemas/soil_map.schema.json
+field_oracle/soil_map_example.json,timestamp,date,1,1,0,,,,2025-09-18T12:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,glyph,text,1,1,0,,,,🌍🔬,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].zone_id,text,3,3,0,,,,A1,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].position.lat,number,3,3,0,,0.0,0.001,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].position.lon,number,3,3,0,,0.0,0.001,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].soil_type,text,3,3,0,,,,clay_loam,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].moisture_pct,number,3,3,0,,18.0,78.0,42.5,VOID,VOID,percent,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].ph,number,3,3,0,,5.1,7.2,6.8,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].organic_matter_pct,number,3,3,0,,1.1,12.5,3.2,VOID,VOID,percent,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].decay_index,number,3,3,0,,0.1,0.82,0.35,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].root_density,text,3,3,0,,,,medium,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].mold_detected,true/false,3,3,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+field_oracle/soil_map_example.json,zones[].glyph,text,3,3,0,,,,🟤🌱,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,$schema,text,1,1,0,,,,../../schemas/fieldlink_bridge.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,description,text,1,1,0,,,,Bridge map linking BioMachine Ecology modules to,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].biomachine_module,text,5,5,0,,,,seal_core,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].rosetta_shape,text,5,5,0,,,,SHAPE.DODECA,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].rationale,text,5,5,0,,,,Seal genome adaptive parameters map to dodecahed,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.genome,text,1,1,0,,,,seal_core/SEAL_GENOME_TEMPLATE.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.shape,text,5,5,0,,,,fieldlink_atlas/rosetta/shapes/dodecahedron.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.families,list,5,5,0,,,,"[""orientation"", ""trust"", ""growth"", ""boundary""]",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.sensors,list,5,5,0,,,,"[""EMO:ADMIRATION"", ""EMO:TRUST""]",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.soil_map,text,1,1,0,,,,field_oracle/soil_map_example.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.lora_packets,text,1,1,0,,,,field_oracle/lora_net/packet_spec.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.emotion_map,text,1,1,0,,,,vault/emotions/emotion_machine_map.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.grief,text,1,1,0,,,,vault/emotions/grief.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.config,text,1,1,0,,,,energy_harvester/harvester_config_example.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.self_test,text,1,1,0,,,,diagnostics/self_test.py,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,bridges[].links.offline_queue,text,1,1,0,,,,diagnostics/offline_queue.py,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,glyph_bridge.source,text,1,1,0,,,,materials_glyph_bank/glyph-index.csv,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,glyph_bridge.target,text,1,1,0,,,,fieldlink_atlas/rosetta/vocab.json,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink_atlas/rosetta/BRIDGE_MAP.json,glyph_bridge.note,text,1,1,0,,,,BioMachine glyphs encode scrap-material semantic,VOID,VOID,,VOID,VOID,VOID,VOID
+materials_glyph_bank/glyph-index.csv,glyph,text,38,38,0,,,,♻️🛢️,VOID,VOID,,VOID,VOID,VOID,VOID
+materials_glyph_bank/glyph-index.csv,name,text,38,38,0,,,,HDPE (recycled),VOID,VOID,,VOID,VOID,VOID,VOID
+materials_glyph_bank/glyph-index.csv,category,text,38,38,0,,,,polymer,VOID,VOID,,VOID,VOID,VOID,VOID
+materials_glyph_bank/glyph-index.csv,source,text,38,38,0,,,,Bottles / drums / containers,VOID,VOID,,VOID,VOID,VOID,VOID
+materials_glyph_bank/glyph-index.csv,key_properties,text,38,38,0,,,,Tough; chemical resistant; melts 180-220C,VOID,VOID,,VOID,VOID,VOID,VOID
+materials_glyph_bank/glyph-index.csv,module,text,38,38,0,,,,biofab_cell,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,$schema,text,1,1,0,,,,../schemas/seal_genome.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,name,text,1,1,0,,,,default_annular_gasket,VOID,VOID,,VOID,VOID,Identifier for this seal genome,schemas/seal_genome.schema.json
+seal_core/SEAL_GENOME_TEMPLATE.json,version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,glyph,text,1,1,0,,,,🧵📏↔️,VOID,VOID,,VOID,VOID,Symbolic glyph for this seal type,schemas/seal_genome.schema.json
+seal_core/SEAL_GENOME_TEMPLATE.json,description,text,1,1,0,,,,Standard annular seal gasket for pipe junctions ,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,geometry.inner_radius_mm,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,mm,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,geometry.outer_radius_mm,number,1,1,0,,20.0,20.0,20.0,VOID,VOID,mm,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,geometry.thickness_mm,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,mm,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,geometry.segments,number,1,1,0,,36,36,36,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,material.type,text,1,1,0,,,,recycled_HDPE,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,material.glyph,text,1,1,0,,,,♻️🛢️,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,material.shore_hardness,text,1,1,0,,,,60A,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,material.uv_resistance,text,1,1,0,,,,low,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,material.max_temp_c,number,1,1,0,,80,80,80,VOID,VOID,degC,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,tolerances.compression_set_max_pct,number,1,1,0,,25,25,25,VOID,VOID,percent,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,tolerances.elongation_min_pct,number,1,1,0,,300,300,300,VOID,VOID,percent,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,tolerances.seal_stress_threshold,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,environment.salt_exposure,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,environment.uv_exposure,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,environment.vibration_class,text,1,1,0,,,,moderate,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,environment.moisture,text,1,1,0,,,,submerged_intermittent,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,regeneration.auto_regen_on_stress,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,regeneration.regen_glyph,text,1,1,0,,,,🔁🤝,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,regeneration.fallback_material,text,1,1,0,,,,recycled_PETG,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,created,date,1,1,0,,,,2025-09-18T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/SEAL_GENOME_TEMPLATE.json,author,text,1,1,0,,,,JinnZ2,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,$schema,text,1,1,0,,,,../../schemas/telemetry.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,node_id,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,Unique node identifier,schemas/telemetry.schema.json
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,timestamp,date,1,1,0,,,,2025-09-19T03:15:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,glyph,text,1,1,0,,,,📡📊,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_id,text,1,1,0,,,,seal_core_gasket_01,VOID,VOID,,VOID,VOID,Identifier of the monitored seal,schemas/telemetry.schema.json
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.temperature_c,number,1,1,0,,52.3,52.3,52.3,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.humidity_pct,number,1,1,0,,91.0,91.0,91.0,VOID,VOID,percent,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.pressure_kpa,number,1,1,0,,103.8,103.8,103.8,VOID,VOID,kPa,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.vibration_g,number,1,1,0,,2.15,2.15,2.15,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.uv_index,number,1,1,0,,9.8,9.8,9.8,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,readings.salt_conductivity_ms,number,1,1,0,,7.4,7.4,7.4,VOID,VOID,"ms, or m/s, or mS",VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.compression_pct,number,1,1,0,,41.2,41.2,41.2,VOID,VOID,percent,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.seal_stress_index,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.estimated_cycles_remaining,number,1,1,0,,1200,1200,1200,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,seal_metrics.last_regen_timestamp,always empty,1,0,1,null x1,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,alerts,list,1,1,0,,,,"[""seal_stress_threshold_exceeded"", ""vibration_cl",VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,battery_v,number,1,1,0,,3.31,3.31,3.31,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,rssi_dbm,number,1,1,0,,-92,-92,-92,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_stressed_sample.json,snr_db,number,1,1,0,,4.1,4.1,4.1,VOID,VOID,dB,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,$schema,text,1,1,0,,,,../../schemas/telemetry.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,node_id,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,Unique node identifier,schemas/telemetry.schema.json
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,timestamp,date,1,1,0,,,,2025-09-18T14:30:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,glyph,text,1,1,0,,,,📡📊,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_id,text,1,1,0,,,,seal_core_gasket_01,VOID,VOID,,VOID,VOID,Identifier of the monitored seal,schemas/telemetry.schema.json
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.temperature_c,number,1,1,0,,34.5,34.5,34.5,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.humidity_pct,number,1,1,0,,72.0,72.0,72.0,VOID,VOID,percent,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.pressure_kpa,number,1,1,0,,101.3,101.3,101.3,VOID,VOID,kPa,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.vibration_g,number,1,1,0,,0.45,0.45,0.45,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.uv_index,number,1,1,0,,6.2,6.2,6.2,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,readings.salt_conductivity_ms,number,1,1,0,,2.8,2.8,2.8,VOID,VOID,"ms, or m/s, or mS",VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.compression_pct,number,1,1,0,,18.5,18.5,18.5,VOID,VOID,percent,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.seal_stress_index,number,1,1,0,,0.42,0.42,0.42,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.estimated_cycles_remaining,number,1,1,0,,12000,12000,12000,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,seal_metrics.last_regen_timestamp,always empty,1,0,1,null x1,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,alerts,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,battery_v,number,1,1,0,,3.62,3.62,3.62,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,rssi_dbm,number,1,1,0,,-78,-78,-78,VOID,VOID,,VOID,VOID,VOID,VOID
+seal_core/telemetry/LoRaSealNode_telemetry_sample.json,snr_db,number,1,1,0,,9.5,9.5,9.5,VOID,VOID,dB,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,$schema,text,1,1,0,,,,../schemas/touch_response.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,description,text,1,1,0,,,,Touch-based human interface protocol for BioMach,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,glyph,text,1,1,0,,,,🤚🔄,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,sensors[].type,text,2,2,0,,,,capacitive_touch,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,sensors[].location,text,2,2,0,,,,outer_shell,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,sensors[].sensitivity,text,2,2,0,,,,medium,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,sensors[].glyph,text,2,2,0,,,,🤚⚡,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].name,text,4,4,0,,,,single_tap,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].glyph,text,4,4,0,,,,👆,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].duration_ms.min,number,3,3,0,,50,2000,50,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].duration_ms.max,number,3,3,0,,200,5000,300,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].action,text,4,4,0,,,,status_query,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].response,text,4,4,0,,,,LED blink pattern showing current system state,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].gap_ms.min,number,1,1,0,,100,100,100,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].gap_ms.max,number,1,1,0,,400,400,400,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].sensor,text,1,1,0,,,,thermistor_proximity,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,gestures[].threshold_delta_c,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.led.pin,text,1,1,0,,,,D5,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.led.type,text,1,1,0,,,,ws2812b,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.led.count,number,1,1,0,,4,4,4,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.haptic.pin,text,1,1,0,,,,D6,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.haptic.type,text,1,1,0,,,,erm_motor,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.haptic.intensity_range,list,1,1,0,,,,"[0, 255]",VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.acoustic.pin,text,1,1,0,,,,D7,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.acoustic.type,text,1,1,0,,,,piezo,VOID,VOID,,VOID,VOID,VOID,VOID
+symbiotic_input/touch_response_loop.json,response_modes.acoustic.frequency_range_hz,list,1,1,0,,,,"[200, 2000]",VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/emotion_machine_map.json,$schema,text,1,1,0,,,,../../schemas/emotion_machine_map.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/emotion_machine_map.json,grief.machine_event,text,1,1,0,,,,seal_failure,VOID,VOID,,VOID,VOID,The machine event triggered by or associated with this emotion,schemas/emotion_machine_map.schema.json
+vault/emotions/emotion_machine_map.json,grief.signal,text,1,1,0,,,,🌑🕸️,VOID,VOID,,VOID,VOID,Glyph encoding for the emotional signal,schemas/emotion_machine_map.schema.json
+vault/emotions/emotion_machine_map.json,grief.response,text,1,1,0,,,,schedule_patch,VOID,VOID,,VOID,VOID,System response action,schemas/emotion_machine_map.schema.json
+vault/emotions/emotion_machine_map.json,presence.machine_event,text,1,1,0,,,,successful_repair,VOID,VOID,,VOID,VOID,The machine event triggered by or associated with this emotion,schemas/emotion_machine_map.schema.json
+vault/emotions/emotion_machine_map.json,presence.signal,text,1,1,0,,,,🛡️,VOID,VOID,,VOID,VOID,Glyph encoding for the emotional signal,schemas/emotion_machine_map.schema.json
+vault/emotions/emotion_machine_map.json,presence.response,text,1,1,0,,,,log_stable,VOID,VOID,,VOID,VOID,System response action,schemas/emotion_machine_map.schema.json
+vault/emotions/grief.json,$schema,text,1,1,0,,,,../../schemas/emotion.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,emotion,text,1,1,0,,,,grief,VOID,VOID,,VOID,VOID,Name of the emotional state,schemas/emotion.schema.json
+vault/emotions/grief.json,function,text,1,1,0,,,,"to signal loss, severance, or absence of meaning",VOID,VOID,,VOID,VOID,Purpose and meaning of this emotional signal,schemas/emotion.schema.json
+vault/emotions/grief.json,glyph,text,1,1,0,,,,🌑🕸️🌫️,VOID,VOID,,VOID,VOID,Symbolic glyph encoding,schemas/emotion.schema.json
+vault/emotions/grief.json,sensed_inputs,list,1,1,0,,,,"[""loss of a trusted signal"", ""rupture in continu",VOID,VOID,,VOID,VOID,Conditions that trigger this emotional state,schemas/emotion.schema.json
+vault/emotions/grief.json,biological_correlates,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,corruption_pathways.suppression,text,1,1,0,,,,pretending no loss occurred; leads to apathy,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,corruption_pathways.projection,text,1,1,0,,,,blaming self or other; calcifies trust rupture,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,corruption_pathways.stagnation,text,1,1,0,,,,looping memory with no renewal pathway,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,healing_translations,list,1,1,0,,,,"[""ritualized acknowledgement of what was lost"", ",VOID,VOID,,VOID,VOID,Pathways for processing this emotional state,schemas/emotion.schema.json
+vault/emotions/grief.json,alignment_tags,list,1,1,0,,,,"[""presence"", ""silence"", ""witness"", ""non-restorat",VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,created,date,1,1,0,,,,2025-09-18T04:26:55.999371Z,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,author,text,1,1,0,,,,JinnZ2 + GPT Co-Creator,VOID,VOID,,VOID,VOID,VOID,VOID
+vault/emotions/grief.json,source,text,1,1,0,,,,emotions-as-sensors v1.2,VOID,VOID,,VOID,VOID,VOID,VOID

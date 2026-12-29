@@ -1,22 +1,22 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-apphosting.yaml,runConfig,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,$schema,text,1,1,0,,,,https://ui.shadcn.com/schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,style,text,1,1,0,,,,default,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,rsc,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,tsx,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,tailwind.config,text,1,1,0,,,,tailwind.config.ts,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,tailwind.css,text,1,1,0,,,,src/app/globals.css,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,tailwind.baseColor,text,1,1,0,,,,neutral,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,tailwind.cssVariables,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,tailwind.prefix,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,aliases.components,text,1,1,0,,,,@/components,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,aliases.utils,text,1,1,0,,,,@/lib/utils,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,aliases.ui,text,1,1,0,,,,@/components/ui,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,aliases.lib,text,1,1,0,,,,@/lib,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,aliases.hooks,text,1,1,0,,,,@/hooks,VOID,VOID,VOID,VOID,VOID,VOID
-components.json,iconLibrary,text,1,1,0,,,,lucide,VOID,VOID,VOID,VOID,VOID,VOID
-skills-lock.json,version,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-skills-lock.json,skills.developing-genkit-js.source,text,1,1,0,,,,genkit-ai/skills,VOID,VOID,VOID,VOID,VOID,VOID
-skills-lock.json,skills.developing-genkit-js.ref,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-skills-lock.json,skills.developing-genkit-js.sourceType,text,1,1,0,,,,github,VOID,VOID,VOID,VOID,VOID,VOID
-skills-lock.json,skills.developing-genkit-js.computedHash,text,1,1,0,,,,3e09c0258b269a48146071a23d46ce3e19e3d2004c645d13,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+apphosting.yaml,runConfig,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,$schema,text,1,1,0,,,,https://ui.shadcn.com/schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,style,text,1,1,0,,,,default,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,rsc,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,tsx,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,tailwind.config,text,1,1,0,,,,tailwind.config.ts,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,tailwind.css,text,1,1,0,,,,src/app/globals.css,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,tailwind.baseColor,text,1,1,0,,,,neutral,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,tailwind.cssVariables,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,tailwind.prefix,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,aliases.components,text,1,1,0,,,,@/components,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,aliases.utils,text,1,1,0,,,,@/lib/utils,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,aliases.ui,text,1,1,0,,,,@/components/ui,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,aliases.lib,text,1,1,0,,,,@/lib,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,aliases.hooks,text,1,1,0,,,,@/hooks,VOID,VOID,,VOID,VOID,VOID,VOID
+components.json,iconLibrary,text,1,1,0,,,,lucide,VOID,VOID,,VOID,VOID,VOID,VOID
+skills-lock.json,version,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+skills-lock.json,skills.developing-genkit-js.source,text,1,1,0,,,,genkit-ai/skills,VOID,VOID,,VOID,VOID,VOID,VOID
+skills-lock.json,skills.developing-genkit-js.ref,text,1,1,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+skills-lock.json,skills.developing-genkit-js.sourceType,text,1,1,0,,,,github,VOID,VOID,,VOID,VOID,VOID,VOID
+skills-lock.json,skills.developing-genkit-js.computedHash,text,1,1,0,,,,3e09c0258b269a48146071a23d46ce3e19e3d2004c645d13,VOID,VOID,,VOID,VOID,VOID,VOID

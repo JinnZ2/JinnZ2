@@ -7,7 +7,8 @@
 
 CLONES_DIR holds one git checkout per repo. Python standard library only; read-only on the clones.
 What it will not do: guess. A unit, a method or a meaning is written only when a file says it,
-and the column beside it names that file. Otherwise the slot reads VOID.
+and the column beside it names that file. Otherwise the slot reads VOID. What a field's name suggests
+about its unit goes in its own column, name_suggests, and never counts as a unit.
 """
 import csv, hashlib, io, json, os, re, subprocess, sys
 from collections import Counter, OrderedDict
@@ -50,8 +51,24 @@ MAX_CSV_BYTES = 1_000_000
 NO_COPY = re.compile(r"(^|/)(data/training|number-provenance[^/]*|test-discovery|schedules|snapshots|manifest[^/]*|AI_[A-Z]+)(/|\.|$)")
 
 
-def unit_from_name(field):
-    last = field.replace("[]", "").split(".")[-1].lower()
+# Letters that stand for more than one unit in these repos. The hint says so instead of choosing.
+TWO_READINGS = {"ms": "ms, or m/s, or mS", "MW": "MW or mW", "Mt": "Mt (million tonnes) or t (metric tonne)"}
+
+
+def unit_from_name(field, lo=None, hi=None):
+    """what the name suggests. A hint, never written in the units column."""
+    parts = field.replace("[]", "").split(".")
+    if re.search(r"_per_|_M[23]$", parts[-1]) or any(p.startswith("corr") for p in parts) or parts[-2:] == ["polynomial", "max_deg"]:
+        return None                          # a rate, a model number, a table of correlations, the degree of a polynomial
+    u = _unit_from_suffix(parts[-1].lower())
+    if u == "percent" and hi is not None and 0 < hi <= 1:
+        return "percent, or a fraction: no value is above 1"
+    if u and u.startswith("fraction") and hi is not None and hi > 1:
+        return "fraction, but a value is above 1"
+    return TWO_READINGS.get(u, u)
+
+
+def _unit_from_suffix(last):
     for suf, u in NAME_UNITS.items():
         if last.endswith(suf) or last == suf[1:]:
             if last == suf[1:] and len(suf) < 5:
@@ -361,7 +378,7 @@ def load_read_defs(here):
 DS_COLS = ["repo", "dataset", "files", "format", "records", "what_it_is", "kind", "kind_from", "read_beside",
            "commit", "sha256", "plain_copy", "warning"]
 F_COLS = ["repo", "dataset", "field", "type", "records_with_field", "filled", "left_empty", "missing_marks",
-          "lowest", "highest", "example", "units", "units_from", "how_obtained", "how_from", "meaning", "meaning_from"]
+          "lowest", "highest", "example", "units", "units_from", "name_suggests", "how_obtained", "how_from", "meaning", "meaning_from"]
 L_COLS = ["repo", "path", "why"]
 
 
@@ -432,9 +449,8 @@ def index_repo(root, repo, defs, out_dir):
             d = defs.get((repo, name, k), {})
             base = k.replace("[]", "").split(".")[-1]
             u, uf = d.get("units"), d.get("from")
-            if not u:
-                u = unit_from_name(k) if F.types.get("number") or "utc" in k.lower() else None
-                uf = "the field's own name" if u else VOID
+            uf = uf if u else VOID
+            hint = None if u or not (F.types.get("number") or "utc" in k.lower()) else unit_from_name(k, F.lo, F.hi)
             m, mf = d.get("meaning"), d.get("from")
             if not m:
                 hit = find_text(tdesc, os.path.dirname(paths[0]), base) or schema_text(objs, group[k.replace("[]", "").rpartition(".")[0]], base)
@@ -442,11 +458,11 @@ def index_repo(root, repo, defs, out_dir):
                     m, mf = hit
                     q = UNIT_IN_TEXT.search(m)
                     if q and not d.get("units") and F.types.get("number"):
-                        u, uf = q[1], mf
+                        u, uf, hint = q[1], mf, None
             fl.append([repo, name, k, "+".join(t for t, _ in F.types.most_common()) or "always empty", F.seen, F.filled, F.empty,
                        "; ".join(f"{a} x{b}" for a, b in F.missing.most_common(4)),
                        "" if F.lo is None else repr(F.lo), "" if F.hi is None else repr(F.hi), F.sample or "",
-                       u or VOID, uf or VOID, d.get("how") or VOID, d.get("from") if d.get("how") else VOID, m or VOID, mf if m else VOID])
+                       u or VOID, uf or VOID, hint or "", d.get("how") or VOID, d.get("from") if d.get("how") else VOID, m or VOID, mf if m else VOID])
     return ds, fl, left
 
 
@@ -479,7 +495,8 @@ def cmd_index(root, out, only):
     fk = {(x[0], x[1], x[2]) for x in FL}
     lostf = sorted(k for k in defs if k[2] and k not in fk)
     print(f"repos {len(repos)}  datasets {len(DS)}  fields {len(FL)}  left out {len(LO)}  csv copies {sum(bool(d[11]) for d in DS)}")
-    print(f"units filled {sum(x[11] != VOID for x in FL)}  how filled {sum(x[13] != VOID for x in FL)}  meaning filled {sum(x[15] != VOID for x in FL)}")
+    print(f"units stated {sum(x[11] != VOID for x in FL)}  only suggested by a name {sum(x[13] != '' for x in FL)}  "
+          f"how filled {sum(x[14] != VOID for x in FL)}  meaning filled {sum(x[16] != VOID for x in FL)}")
     for x in lost + lostf:
         print("DEFINITION WITH NO DATA:", x)
     return 1 if lost or lostf else 0
@@ -505,6 +522,9 @@ def selftest():
     ok = []
     ok.append(unit_from_name("sulfate_mg_l") == "mg/L" and unit_from_name("a.site_elev_m") == "m" and unit_from_name("beam") is None)
     ok.append(unit_from_name("team") is None and unit_from_name("comma") is None and unit_from_name("kg") is None)
+    ok.append(unit_from_name("wind_speed_ms") == "ms, or m/s, or mS" and unit_from_name("gwh_per_km") is None
+              and unit_from_name("x.no_M3") is None and unit_from_name("corr_spearman.a.pub_days") is None
+              and unit_from_name("a_pct", 0.1, 0.9) != "percent" and unit_from_name("a_pct", 0.1, 30) == "percent")
     with tempfile.TemporaryDirectory() as t:
         rows = [{"a": 1, "b": "x,\"y\"\nz"}, {"a": None, "c": [1, 2]}, {"b": ""}]
         p = os.path.join(t, "q", "r.csv")

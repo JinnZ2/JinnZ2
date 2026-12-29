@@ -1,10 +1,10 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-symbolic/PHANTOM_WORD_MAP.json,version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,updated,date,1,1,0,,,,2025-09-25T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].code,text,6,6,0,,,,PW001,VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].label,text,6,6,0,,,,Unnamed resonance,VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].description,text,6,6,0,,,,A sensed but unnamed connective field across dom,VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].detected_by,list,6,6,0,,,,"[""silence patterns"", ""metaphor overuse"", ""transl",VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].gravitational_pull.fields,list,6,6,0,,,,"[""neuroscience"", ""systems engineering"", ""cultura",VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].gravitational_pull.strength,text,6,6,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
-symbolic/PHANTOM_WORD_MAP.json,phantom_words[].examples,list,6,6,0,,,,"[""people say 'it feels like…' but can’t finish"",",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+symbolic/PHANTOM_WORD_MAP.json,version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,updated,date,1,1,0,,,,2025-09-25T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].code,text,6,6,0,,,,PW001,VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].label,text,6,6,0,,,,Unnamed resonance,VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].description,text,6,6,0,,,,A sensed but unnamed connective field across dom,VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].detected_by,list,6,6,0,,,,"[""silence patterns"", ""metaphor overuse"", ""transl",VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].gravitational_pull.fields,list,6,6,0,,,,"[""neuroscience"", ""systems engineering"", ""cultura",VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].gravitational_pull.strength,text,6,6,0,,,,high,VOID,VOID,,VOID,VOID,VOID,VOID
+symbolic/PHANTOM_WORD_MAP.json,phantom_words[].examples,list,6,6,0,,,,"[""people say 'it feels like…' but can’t finish"",",VOID,VOID,,VOID,VOID,VOID,VOID

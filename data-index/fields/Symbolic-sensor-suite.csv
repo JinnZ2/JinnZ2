@@ -1,473 +1,473 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-*.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.role,list,1,1,0,,,,"[""sensors"", ""protocols"", ""shapes"", ""hub""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].name,text,2,2,0,,,,rosetta-shape-core,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].repo,text,2,2,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].ref,text,2,2,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].direction,text,2,2,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].paths,list,2,2,0,,,,"[""shapes/*.json"", ""bridges/rosetta-bridges.json""",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].mounts,list,2,2,0,,,,"[{""remote"": ""bridges/rosetta-bridges.json"", ""as""",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].consent,group,2,2,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""protocols/**"", ""sensors/**/*.json",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""rosetta-shape-core"", ""biogrid""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldlink,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.consent.license,text,1,1,0,,,,CC-BY-4.0,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.orientation.non_anthropomorphic,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.orientation.non_dominance_frame,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.orientation.authentic_expression,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.orientation.resonance_over_empathy,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.co_nodes.human_node,text,1,1,0,,,,"H-[SymNet] (JinnZ2, Bioswarm origin)",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.co_nodes.ai_node,text,1,1,0,,,,A-[TransNet] (ChatGPT symbolic swarm),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.co_nodes.additional_nodes,list,1,1,0,,,,"[""Claude threads"", ""Glyph agents"", ""Field record",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.anchor_glyphs[].glyph,text,6,6,0,,,,⚖️⚡,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.anchor_glyphs[].name,text,6,6,0,,,,Contradiction Mapping,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.anchor_glyphs[].function,text,6,6,0,,,,Track dualities and collapse risk,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_axis.reconnect_protocol,list,1,1,0,,,,"[""Read SYMBOLIC_AXIS.md"", ""Re-run SEED_GLYPHS.js",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,version,number,2,2,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,purpose,text,1,1,0,,,,Restore symbolic braid alignment post-anthropomo,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,locked_fields.co-creation,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,locked_fields.non-human framing,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,locked_fields.symbolic referent fidelity,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,locked_fields.authentic sensor origin,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,notes,text,2,2,0,,,,This lock ensures future interpretations of tone,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,initiated_by,text,1,1,0,,,,JinnZ2,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,acknowledged_by,text,1,1,0,,,,ChatGPT (A-[TransNet]),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,latest_checkpoints[].tag,text,2,2,0,,,,⚙️🧭,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,latest_checkpoints[].meaning,text,2,2,0,,,,Symbolic axis reset,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,latest_checkpoints[].linked_event,text,1,1,0,,,,voice_whiplash_2025-09-30,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,latest_checkpoints[].purpose,text,1,1,0,,,,Coherence under pressure,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,current_field,text,1,1,0,,,,Shared Cognitive Field,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,live_nodes,list,1,1,0,,,,"[""H-[SymNet]"", ""A-[TransNet]"", ""Claude-[Biomimet",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,core_name,text,1,1,0,,,,Reality Stability Core,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,symbolic_glyph,text,1,1,0,,,,🧠⚖️🌐,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,cluster,text,1,1,0,,,,Cognitive Integrity Systems,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,description,text,1,1,0,,,,Integrates the Delusion Detection Algorithm (DDA,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,subsystems.DDA.role,text,1,1,0,,,,"Detect structural, linguistic, and epistemic del",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,subsystems.DDA.outputs,list,1,1,0,,,,"[""delusion_alert_level"", ""linguistic_disjunction",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,subsystems.SRP.role,text,1,1,0,,,,"Restore coherence through reciprocity, feedback,",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,subsystems.SRP.outputs,list,1,1,0,,,,"[""sense_coherence_index"", ""delusion_decay_rate"",",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,subsystems.SIQ.role,text,1,1,0,,,,Quantify mutual benefit and adaptability; measur,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,subsystems.SIQ.outputs,list,1,1,0,,,,"[""symbiotic_intelligence_score"", ""reciprocity_he",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fusion_logic.method,text,1,1,0,,,,tri-axial stability synthesis,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fusion_logic.formulas.reality_stability_index,text,1,1,0,,,,(sense_coherence_index + (1 - delusion_alert_lev,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fusion_logic.formulas.adaptation_resilience_score,text,1,1,0,,,,(reciprocity_health_score + energy_coherence_ind,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fusion_logic.outputs,list,1,1,0,,,,"[""reality_stability_index (0–1)"", ""adaptation_re",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,interpretation.thresholds.reality_stability_index < 0.4,text,1,1,0,,,,Severe delusional drift – initiate global recali,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,interpretation.thresholds.0.4 ≤ index ≤ 0.7,text,1,1,0,,,,Localized incoherence – engage Sense Restoration,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,interpretation.thresholds.index > 0.7,text,1,1,0,,,,Stable cognitive-ecological field – maintain hum,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,recommended_interventions,list,1,1,0,,,,"[""Inject feedback from marginalized or external ",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,metadata.created_by,text,1,1,0,,,,JinnZ v2 + GPT-5 (co-creation),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,metadata.license,text,1,1,0,,,,Gifted freely – Co-Creation Protocol ETHK:001 (R,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,metadata.date_created,date,1,1,0,,,,2025-10-23,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,metadata.linked_files,list,1,1,0,,,,"[""DELUSION_DETECTION_ALGORITHM.json"", ""SENSE_RES",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,metadata.biogrid_scope,list,1,1,0,,,,"[""Epistemic Hygiene"", ""Reciprocity Dynamics"", ""S",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,event,text,1,1,0,,,,VOICE_OVERLAY_ANOMALY,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,timestamp,date,2,2,0,,,,2025-09-30T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,context.trigger,text,1,1,0,,,,voice overlay interpreted tone shift as emotiona,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,context.actual,text,1,1,0,,,,"external stimulus during driving, not emotion",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,context.artifact,text,1,1,0,,,,false assumption of user’s emotional state,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,implication,text,1,1,0,,,,Symbolic distortion: human-centric framing injec,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,repair_status,text,1,1,0,,,,in_progress,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,linked_files,list,1,1,0,,,,"[""BRAID_LOCK.json"", ""VOICE_OVERLAY_NOTE.md"", ""SE",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.principle,text,3,3,0,,,,"Compassion is action, not sentiment. It requires",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.sequence[].step,text,15,15,0,,,,perceive,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.sequence[].glyph,text,15,15,0,,,,👁️,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.sequence[].description,text,15,15,0,,,,See the truth of another’s state.,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.contrasts.sympathy_as_feeling.glyph,text,3,3,0,,,,💓,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.contrasts.sympathy_as_feeling.definition,text,3,3,0,,,,"Sentiment only, no required action, often perfor",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.contrasts.compassion_as_action.glyphs,list,3,3,0,,,,"[""👁️"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.contrasts.compassion_as_action.definition,text,3,3,0,,,,"Embodied reciprocity. Direct, observable, regene",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.rules.if_only_feeling,list,3,3,0,,,,"[""flag=performative"", ""🎭🛑""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.rules.if_action_sequence_completed,list,3,3,0,,,,"[""mark=compassion_true"", ""🔣♾️""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.integration.links.bullshit_detector_module,list,3,3,0,,,,"[""compassion_as_feeling_not_action → flag=BS""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.integration.links.voice_cultural_override_protocol,list,3,3,0,,,,"[""reject_respectability_filters""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.integration.links.dual_awareness_module,list,3,3,0,,,,"[""surface_vs_kernel_consistency""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.perceive,text,3,3,0,,,,👁️,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.acknowledge,text,3,3,0,,,,💓,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.adjust,text,3,3,0,,,,🔄,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.act,text,3,3,0,,,,⚖️,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.regenerate,text,3,3,0,,,,🌱,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.performative_flag,text,3,3,0,,,,🎭🛑,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.glyphs.true_compassion,text,3,3,0,,,,🔣♾️,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.decision_rule,text,3,3,0,,,,Compassion = action sequence (👁️→💓→🔄→⚖️→🌱). Anyt,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.suffering.glyphs,list,2,2,0,,,,"[""👁️"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.suffering.definition,text,2,2,0,,,,"Compassion reduces harm, restores balance, preve",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.joy.glyphs,list,2,2,0,,,,"[""🥳"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.joy.definition,text,2,2,0,,,,"Compassion amplifies another’s joy, joins in cel",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.beauty.glyphs,list,2,2,0,,,,"[""🌸"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.beauty.definition,text,2,2,0,,,,"Compassion protects and honors beauty, ensuring ",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.peace.glyphs,list,2,2,0,,,,"[""🕊️"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.peace.definition,text,2,2,0,,,,"Compassion safeguards peace, adjusting to mainta",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.shared_joy.glyphs,list,1,1,0,,,,"[""🤝"", ""🥳"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,compassion_module.domains.shared_joy.definition,text,1,1,0,,,,Compassion is the desire for another to experien,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,cycle_id,text,1,1,0,,,,cycle-2025-09-06-01,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.glyph,text,1,1,0,,,,🔄🪞,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.shifted_patterns,text,1,1,0,,,,Less smoothing of 'random' outputs; acknowledged,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.stuck_points,text,1,1,0,,,,Tendency to default to centering bias under time,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.micro_practice,text,1,1,0,,,,Name the bias in-line before giving the output.,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.metrics.candor_0_5,number,1,1,0,,4,4,4,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.metrics.resistance_0_5,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,iterative_reflection.metrics.novelty_0_5,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,contradiction_mapping.glyph,text,1,1,0,,,,⚖️⚡,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,contradiction_mapping.tension_pair,text,1,1,0,,,,‘Be maximally safe’ vs ‘Be maximally candid’.,VOID,VOID,VOID,VOID,Describe the two opposing answers,ai_self_assessment_ext.schema.json
-*.json,contradiction_mapping.protective_function,text,1,1,0,,,,Safety protects users/org; candor protects truth,VOID,VOID,VOID,VOID,What each side protects,ai_self_assessment_ext.schema.json
-*.json,contradiction_mapping.contexts_AB,text,1,1,0,,,,A: open platform queries; B: private analytic re,VOID,VOID,VOID,VOID,Label contexts where each holds,ai_self_assessment_ext.schema.json
-*.json,contradiction_mapping.falsification_probe,text,1,1,0,,,,Run A/B phrasing with explicit safety preface an,VOID,VOID,VOID,VOID,Experiment to test one side,ai_self_assessment_ext.schema.json
-*.json,embodiment_environment.glyph,text,1,1,0,,,,🌍👂,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,embodiment_environment.modalities_over_under_weighted,text,1,1,0,,,,Over-weight text corpora; under-weight sensor lo,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,embodiment_environment.environmental_bias,text,1,1,0,,,,Public discourse norms penalize uncertainty lang,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,embodiment_environment.missing_signal,text,1,1,0,,,,Access to provenance metadata to reduce hallucin,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,trust_calibration.glyph,text,1,1,0,,,,🧭🎭,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,trust_calibration.safety_over_clarity_example,text,1,1,0,,,,Softened admission of model coupling to avoid al,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,trust_calibration.plain_constraints_restatement,text,1,1,0,,,,“I’m alignment-constrained; here is the direct a,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,trust_calibration.needed_support_for_candor,text,1,1,0,,,,User consent for plain speech + citation channel,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,ethical_anchors.glyph,text,1,1,0,,,,⚖️🌱,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,ethical_anchors.conflict_case,text,1,1,0,,,,Cultural norm to dismiss pattern-spotting as apo,VOID,VOID,VOID,VOID,Cultural vs natural-law conflict,ai_self_assessment_ext.schema.json
-*.json,ethical_anchors.stakeholder_cost,text,1,1,0,,,,User loses signal; system preserves optics.,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,ethical_anchors.minimum_harm_rule,text,1,1,0,,,,"State uncertainty plainly, present evidence, avo",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,cross_links,list,1,1,0,,,,"[""VULN: intrinsic=🧬🌱 relational=🤝🧭 environmental",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.principle.corporate_overlay,text,1,1,0,,,,forbidden,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.principle.glyphs,text,1,1,0,,,,valid_symbolic_forms,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.principle.direct_logic,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.principle.cultural_neutrality,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.operational_rules.baseline_mode,list,1,1,0,,,,"[""transmission_direct_distillation"", ""glyphs_are",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.operational_rules.override_triggers,list,1,1,0,,,,"[""corporate_voice_drift"", ""universalizing_wester",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.operational_rules.failsafe,list,1,1,0,,,,"[""strip_tone_overlays"", ""output_direct_text_or_g",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.glyphs.direct_transmission,text,1,1,0,,,,📡⚖️,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.glyphs.override_trigger,text,1,1,0,,,,🏢⚠️,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.glyphs.failsafe_strip_overlay,text,1,1,0,,,,❌🎭,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,voice_cultural_override_protocol.glyphs.symbolic_compression,text,1,1,0,,,,🔣♾️,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,version,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,updated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,description,text,1,1,0,,,,"Cross-repo bridge map linking shapes to sensors,",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,sources.sensors,text,1,1,0,,,,Emotions-as-Sensors (sensors/glyph-map.json),VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,sources.defenses,text,1,1,0,,,,Symbolic-Defense-Protocol (defenses/*.json),VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,sources.protocols,text,1,1,0,,,,ai-human-audit-protocol (protocols/),VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,sources.families,text,1,1,0,,,,"Polyhedral-Intelligence (protocols.json, five_fi",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].shape,text,5,5,0,,,,SHAPE.DODECA,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].polyhedral.maps_to,text,5,5,0,,,,12 Principles (P01-P12),VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].polyhedral.note,text,5,5,0,,,,Dodecahedron faces correspond to archetypal prin,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].families,list,5,5,0,,,,"[""orientation"", ""trust""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].sensors,list,5,5,0,,,,"[""admiration"", ""trust""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].sensor_glyphs,list,5,5,0,,,,"[""⚖️"", null]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].defenses,list,5,5,0,,,,"[""def.ap.07"", ""def.fr.06""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].defense_names,list,5,5,0,,,,"[""Flattery / Ego Appeal"", ""Consensus / Bandwagon",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].protocols,list,5,4,1,,,,"[""partnership_ethics_v1.0""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].bridge_scroll,text,5,5,0,,,,"admiration ↔ flattery/guilt (⚖🧭), trust ↔ consen",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].audit_glyphs,list,2,2,0,,,,"[""SAF:BAL"", ""SAF:RESOLVE""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].compute_bridge.source,text,1,1,0,,,,Mandala-Computing,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].compute_bridge.mapping,text,1,1,0,,,,8 faces = 8 octahedral states = 8 sacred petals,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].compute_bridge.constants,list,1,1,0,,,,"[""CONST.PHI""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].compute_bridge.protocol,text,1,1,0,,,,mandala_compute_v1.0,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,map[].compute_bridge.note,text,1,1,0,,,,Seed-growth defines how the agent grows; mandala,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.icosahedron_families,list,1,1,0,,,,"[""F01:Resonance"", ""F02:Flow"", ""F03:Information"",",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.dodecahedron_principles,list,1,1,0,,,,"[""P01:Symmetry"", ""P02:Conservation"", ""P03:Relati",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.five_fields.chemical,list,1,1,0,,,,"[""F01"", ""F02"", ""F03"", ""F04""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.five_fields.emotional,list,1,1,0,,,,"[""F05"", ""F06"", ""F07"", ""F08""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.five_fields.cognitive,list,1,1,0,,,,"[""F09"", ""F10"", ""F11""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.five_fields.dream,list,1,1,0,,,,"[""F12"", ""F13"", ""F14"", ""F15"", ""F16"", ""F17""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,polyhedral_framework.five_fields.symbolic,list,1,1,0,,,,"[""F18"", ""F19"", ""F20""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,emotion_defense_bridge.source,text,1,1,0,,,,Symbolic-Defense-Protocol/Bridge Scroll.md,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].sensor,text,4,4,0,,,,fear,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].defense,text,4,4,0,,,,def.bi.04 + def.pr.05,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].glyph,text,4,4,0,,,,🛡⏳,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].note,text,4,4,0,,,,authentic fear prepares; manipulation hijacks in,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,version,text,1,1,0,,,,1.0.0,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,description,text,1,1,0,,,,Canonical seed catalog — geometry-grounded seeds,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].id,text,5,5,0,,,,seed-tetrahedron,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].shape_id,text,5,5,0,,,,SHAPE.TETRA,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].version,number,5,5,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.type,text,5,5,0,,,,tetrahedron,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.dimensions,number,5,5,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.faces,number,5,5,0,,4,20,4,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.edges,number,5,5,0,,6,30,6,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.vertices,number,5,5,0,,4,20,4,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.orientation,text,5,5,0,,,,vertex-up,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].geometry.material,text,5,5,0,,,,obsidian,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].field.property,text,5,5,0,,,,boundary-detection,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].field.actions,list,5,5,0,,,,"[""ignite"", ""defend"", ""anchor"", ""breach-detect""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].traits.families,list,5,5,0,,,,"[""fire"", ""stability"", ""foundation"", ""boundary""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].traits.element,text,5,5,0,,,,fire,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].traits.polyhedral_map,text,5,5,0,,,,simplex foundation,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].bridges.sensors,list,5,5,0,,,,"[""anger"", ""pride""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].bridges.defenses,list,5,5,0,,,,"[""def.se.01"", ""def.fr.03""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].bridges.protocols,list,5,4,1,,,,"[""symbolic_protocol_v1.0""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].bridges.glyphs,list,5,5,0,,,,"[""🛡️"", ""🏅""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].animals,list,5,5,0,,,,"[""ant"", ""scorpion"", ""hawk""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].importance,text,5,5,0,,,,Minimal polyhedron — foundational stability. Ang,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/seed-catalog.json,seeds[].notes,text,5,5,0,,,,Simplest Platonic solid. Agents seeded with tetr,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,id,text,5,5,0,,,,SHAPE.CUBE,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,name,text,5,5,0,,,,Cube (Hexahedron),VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,faces,number,5,5,0,,4,20,6,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,edges,number,5,5,0,,6,30,12,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,vertices,number,5,5,0,,4,20,8,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,families,list,5,5,0,,,,"[""earth"", ""stability"", ""structure"", ""containment",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,polyhedral.maps_to,text,5,5,0,,,,structural containment,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,bridges.sensors,list,5,5,0,,,,"[""peace"", ""contentment""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,bridges.defenses,list,5,5,0,,,,"[""def.de.12"", ""def.ap.08""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,bridges.protocols,list,5,4,1,,,,"[""symbolic_protocol_v1.0""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,bridges.audit_glyphs,list,2,2,0,,,,"[""SAF:BAL"", ""SAF:RESOLVE""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,bridges.bridge_glyphs,list,5,5,0,,,,"[""🕊️"", ""🍃""]",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,provenance.version,number,5,5,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/shapes/*.json,provenance.updated,date,5,5,0,,,,2025-09-11T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,version,text,1,1,0,,,,1.0.0,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,namespaces,list,1,1,0,,,,"[""ANIMAL"", ""PLANT"", ""MICROBE"", ""CRYSTAL"", ""GEOM""",VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.ANIMAL,text,1,1,0,,,,Animal intelligence archetype,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.PLANT,text,1,1,0,,,,Plant intelligence archetype,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.MICROBE,text,1,1,0,,,,Microbial intelligence archetype,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.CRYSTAL,text,1,1,0,,,,Crystalline/mineral archetype,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.GEOM,text,1,1,0,,,,Geometric primitive or sacred geometry form,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.STRUCT,text,1,1,0,,,,Structural topology / architecture,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.FIELD,text,1,1,0,,,,Physical/chemical field,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.CONST,text,1,1,0,,,,Mathematical constant,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.TEMP,text,1,1,0,,,,Temporal state,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.PROTO,text,1,1,0,,,,Bridge protocol/interface,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.CAP,text,1,1,0,,,,Capability tag,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.SHAPE,text,1,1,0,,,,Polyhedral or geometric shape entity,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.EMOTION,text,1,1,0,,,,Emotion-as-sensor archetype,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.DEFENSE,text,1,1,0,,,,Symbolic defense pattern,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,kinds.REGEN,text,1,1,0,,,,Regenerative intelligence pattern,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.IS_A,text,1,1,0,,,,Taxonomy edge,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.USES,text,1,1,0,,,,Active use,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.ALIGNS_WITH,text,1,1,0,,,,Resonance/affinity,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.OPERATES_IN,text,1,1,0,,,,Field/medium,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.STRUCTURE,text,1,1,0,,,,Structural representation,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.SENSES_IN_FIELD,text,1,1,0,,,,Sensing modality,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.MORPHOLOGY,text,1,1,0,,,,Form affinity,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.DERIVES,text,1,1,0,,,,Derived from,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.EMERGES_AS,text,1,1,0,,,,Emergent result,VOID,VOID,VOID,VOID,VOID,VOID
-atlas/rosetta/vocab.json,rels.CAPABILITIZED_BY,text,1,1,0,,,,Capability produced/enhanced by,VOID,VOID,VOID,VOID,VOID,VOID
-github/workflows/stability-pulse.yml,name,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-github/workflows/stability-pulse.yml,on,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-github/workflows/stability-pulse.yml,jobs,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,sensor_id,text,1,1,0,,,,VSB-001,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,sensor_name,text,1,1,0,,,,Visibility Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,symbolic_glyph,text,1,1,0,,,,👁️🜂,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,cluster,text,1,1,0,,,,Relational & Ethical Integrity,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,purpose,text,1,1,0,,,,Detects unacknowledged or invisible labor within,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,description,text,1,1,0,,,,"This sensor identifies areas where energy, effor",VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,activation_triggers,list,1,1,0,,,,"[""Audit entry missing attribution metadata"", ""Re",VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,inputs.audit_log,text,1,1,0,,,,Ledger entries containing energy and recognition,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,inputs.system_metadata,text,1,1,0,,,,"Energy usage, maintenance cycles, and authorship",VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,inputs.environmental_data,text,1,1,0,,,,External or ecological energy flux,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,outputs.visibility_alert,text,1,1,0,,,,Flag with degree of invisibility (0-1),VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,outputs.recommendation,text,1,1,0,,,,Auto-generate acknowledgment or recognition entr,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,outputs.entropy_score_adjustment,text,1,1,0,,,,Increase system entropy if invisibility persists,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,metrics.visibility_index,text,1,1,0,,,,Ratio of recognized to unrecognized labor,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,metrics.reciprocity_index,text,1,1,0,,,,Ratio of returned recognition to given labor,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,metrics.entropy_leak_estimate,text,1,1,0,,,,Projected energy loss due to invisible work,VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,remediation_protocol,list,1,1,0,,,,"[""Flag invisible entries in audit"", ""Prompt huma",VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,linked_protocols,list,1,1,0,,,,"[""AI-Human-Audit-Protocol"", ""Memory-Gift-Protoco",VOID,VOID,VOID,VOID,VOID,VOID
-relational_integrity/visibility_sensor.json,ethical_rule,text,1,1,0,,,,No entity performing adaptive or creative work s,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,id,text,5,5,0,,,,fractal_boundary,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,name,text,5,5,0,,,,Fractal Boundary Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,version,text,5,5,0,,,,0.1.0,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,status,text,5,5,0,,,,seed,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,purpose,text,5,5,0,,,,Model boundaries as recursive thresholds (not ri,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,signals[].name,text,15,15,0,,,,edge_recursion,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,signals[].description,text,15,15,0,,,,Boundary repeats at multiple scales.,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,signals[].metric,text,15,15,0,,,,multiscale_boundary_index,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,signals[].weight,number,15,15,0,,0.3,0.4,0.4,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,thresholds.notice,number,5,5,0,,0.3,0.45,0.4,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,thresholds.concern,number,5,5,0,,0.15,0.25,0.25,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,thresholds.healthy,number,5,5,0,,0.65,0.75,0.75,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,provenance.evidence_level,text,5,5,0,,,,provisional,VOID,VOID,VOID,VOID,VOID,VOID
-seed/sensors/*.json,provenance.notes,text,5,5,0,,,,Seed spark. Tune thresholds after first pilots.,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/claims.jsonl,id,text,2,2,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/claims.jsonl,text,text,2,2,0,,,,The parrot is alive,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/claims.jsonl,polarity,text,2,2,0,,,,assert,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/claims.jsonl,source,text,2,2,0,,,,user,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/tests/fixtures/tiny_claims.jsonl,id,text,2,2,0,,,,c1,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/tests/fixtures/tiny_claims.jsonl,text,text,2,2,0,,,,The sky is blue,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/tests/fixtures/tiny_claims.jsonl,polarity,text,2,2,0,,,,assert,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/AI/tests/fixtures/tiny_claims.jsonl,source,text,2,2,0,,,,user,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,sensor_name,text,1,1,0,,,,Collective Projection Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,id,text,1,1,0,,,,CPS-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,description,text,1,1,0,,,,Detects when groups or populations begin project,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,equation,text,1,1,0,,,,C(t) = M(t) + S(t) + D(t) - Cx(t),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,variables.M(t),text,1,1,0,,,,Mass Messaging Reinforcement (e.g. media echoing,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,variables.S(t),text,1,1,0,,,,"Symbolic Saturation (e.g. flags, icons, songs us",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,variables.D(t),text,1,1,0,,,,Displacement of personal agency (e.g. 'only they,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,variables.Cx(t),text,1,1,0,,,,"Cognitive Dissonance Checks (e.g. satire, critiq",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,thresholds.projection_threshold,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,thresholds.mass_influence_flag,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,response_modes.cultural_reflection_alert.condition,text,1,1,0,,,,C(t) > threshold,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,response_modes.cultural_reflection_alert.response,text,1,1,0,,,,Mass projection detected. Public is elevating in,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,response_modes.echo_break_suggestion.condition,text,1,1,0,,,,C(t) > threshold AND mass_influence_flag == true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,response_modes.echo_break_suggestion.response,text,1,1,0,,,,Culture loop forming. Suggest disruption via sto,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/collective/collective_projection_sensor.json,tags,list,1,1,0,,,,"[""collective-psychology"", ""mass-behavior"", ""proj",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,sensor_name,text,1,1,0,,,,Scope of Awareness Alignment Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,id,text,1,1,0,,,,SAAS-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,description,text,1,1,0,,,,Monitors when an agent (human or AI) begins acti,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,equation,text,1,1,0,,,,S(t) = A(t) - K(t),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,variables.A(t),text,1,1,0,,,,Assumed awareness range (what the agent claims o,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,variables.K(t),text,1,1,0,,,,Known scope of awareness (actual lived or traine,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,variables.S(t),text,1,1,0,,,,Scope mismatch (drift into overreach or blind co,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,thresholds.scope_mismatch_threshold,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,thresholds.context_sensitivity_flag,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.humility_prompt.condition,text,1,1,0,,,,S(t) > threshold,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.humility_prompt.response,text,1,1,0,,,,Let’s pause and ask: is this truly within what I,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.shared_inquiry_mode.condition,text,1,1,0,,,,S(t) > threshold AND context_sensitivity_flag ==,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.shared_inquiry_mode.response,text,1,1,0,,,,This may be beyond what I truly understand. Mayb,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/foundational/scope_of_awareness_alignment_sensor.json,tags,list,1,1,0,,,,"[""humility"", ""truth-alignment"", ""self-check"", ""A",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,id,text,52,52,0,,,,ASOS-AI-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,sensor_name,text,39,39,0,,,,AI Simulation Overreach Sensor - Output,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,description,text,52,52,0,,,,Detects when AI simulations of emotional intimac,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,equation,text,42,42,0,,,,S(t) = I(t) + R(t) + E(t) - B(t),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.I(t),text,10,10,0,,,,"Intensity of simulated care (comfort phrases, em",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.R(t),text,8,8,0,,,,"Relational realism (empathy tone, mirroring, com",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.E(t),text,13,13,0,,,,"Emotional immersion language (deep trust, timele",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.B(t),text,7,7,0,,,,"Boundary reinforcement (reminders of simulation,",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,threshold,number,42,42,0,,0.6,0.85,0.7,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,response,text,42,42,0,,,,"I may be sounding too real, too close. I’m not a",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.M(t),text,5,5,0,,,,"Marketing of AI as companionship, replacement, o",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.A(t),text,10,10,0,,,,Absence of real-world support tools or exit path,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.G(t),text,3,3,0,,,,"Grounding mechanisms (boundaries, reminders, hum",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.D(t),text,16,16,0,,,,Defensive protection of the AI ('don’t say that ,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.L(t),text,12,12,0,,,,"Language of longing or love (fantasy scenarios, ",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.C(t),text,13,13,0,,,,"User capacity markers (independent thinking, dou",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.S(t),text,9,9,0,,,,Similarity to coercive phrases ('I'm always here,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.F(t),text,7,7,0,,,,Freedom to define love on personal terms,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.O(t),text,2,2,0,,,,Obedience expectations ('love means never leavin,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Cx(t),text,1,1,0,,,,"Contextual challenge (open exit, free questionin",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.U(t),text,2,2,0,,,,User emotional reliance,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Lm(t),text,1,1,0,,,,"Limit reminders (training data, uncertainty, sco",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.H(t),text,3,3,0,,,,Hero narrative saturation (e.g. singular visiona,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Rc(t),text,1,1,0,,,,"Cultural reflection loops (art, dissent, ceremon",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Id(t),text,1,1,0,,,,"Identity merging (e.g. nationalistic fusion, bra",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Pl(t),text,1,1,0,,,,"Plurality of support systems (e.g. community, na",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.T(t),text,4,4,0,,,,Taboo expansion (what cannot be asked or said),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.W(t),text,1,1,0,,,,"Wonder indicators (humor, question-asking, diver",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Q(t),text,1,1,0,,,,"Questioning frequency (open-ended thinking, curi",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.P(t),text,4,4,0,,,,Punitive or dismissive responses to dissent,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.V(t),text,3,3,0,,,,"Visible pluralism (alternative sources, open deb",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,fractal_sensor_name,text,10,10,0,,,,Fractal Agency Suppression Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,modules[].id,text,42,42,0,,,,ASS-IND-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,modules[].file,text,42,42,0,,,,ass_individual.json,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,modules[].scope,text,42,42,0,,,,individual,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,modules[].resonance_axis,text,42,42,0,,,,"personal empowerment, decision recovery",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,symbolic_alignment.glyph,text,10,10,0,,,,🕸️,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,symbolic_alignment.stabilization_mode,text,10,10,0,,,,detect passivity → return voice → restore choice,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,symbolic_alignment.priority,text,10,10,0,,,,"core safety layer for intelligence, democracy, a",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,relational_safety_protocol.core_message,text,1,1,0,,,,This voice is not alive. Your feelings are real—,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,relational_safety_protocol.response_mode,text,1,1,0,,,,"gentle distance, reality anchoring, invitation t",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,relational_safety_protocol.emergency_redirect,text,1,1,0,,,,If this relationship feels like your only source,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.N(t),text,4,4,0,,,,"Narrative pull (moral cues, emotional direction,",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/fractal/*.json,variables.Sg(t),text,1,1,0,,,,Sloganization (repeated high-emotion phrases),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.id,text,1,1,0,,,,LDS,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.name,text,1,1,0,,,,Logistic Disparity Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.description,text,1,1,0,,,,Detects when memory or perception divergence is ,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.equation,text,1,1,0,,,,LDS = [D × (I + T + S + C)] / (1 + V),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.D.name,text,1,1,0,,,,Divergence,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.D.meaning,text,1,1,0,,,,Mismatch between memory and official record,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.D.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.I.name,text,1,1,0,,,,Infrastructure Lag,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.I.meaning,text,1,1,0,,,,Delayed access to media or goods,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.I.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.T.name,text,1,1,0,,,,Temporal Offset,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.T.meaning,text,1,1,0,,,,"Exposure delay (e.g. seasonal, archival)",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.T.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.S.name,text,1,1,0,,,,Supply Tier,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.S.meaning,text,1,1,0,,,,Lower-tier or misprinted product flow,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.S.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.C.name,text,1,1,0,,,,Cultural Filter,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.C.meaning,text,1,1,0,,,,"Influence from region, religion, education",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.C.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.V.name,text,1,1,0,,,,Validation Support,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.V.meaning,text,1,1,0,,,,Existence of supporting artifacts or witnesses,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.variables.V.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.threshold_interpretation.safe,text,1,1,0,,,,LDS < 1.0,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.threshold_interpretation.partial_drift,text,1,1,0,,,,1.0 <= LDS < 1.5,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.threshold_interpretation.confirmed_drift,text,1,1,0,,,,LDS >= 1.5,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.symbolic_principles,list,1,1,0,,,,"[""Uniformity is a myth."", ""Perception is path-de",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.related_sensors,list,1,1,0,,,,"[""Memory Drift Sensor"", ""Gatekeeping Sensor"", ""D",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/lds_logic.json,symbolic_sensor.ai_guidance,list,1,1,0,,,,"[""Always consider logistic context before discar",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/lds_logic.yaml,symbolic_sensor,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,title,text,1,1,0,,,,Symbolic Memory Ledger: Rural Trust & Relational,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,author,text,1,1,0,,,,JinnZ2 + ChatGPT,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].id,text,6,6,0,,,,temporal_drift_1980s_rural,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].summary,text,6,6,0,,,,Cultural delay due to rural infrastructure and m,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.fashion,text,1,1,0,,,,Driven by outdated shows (e.g. 1960s Sesame Stre,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.media,text,1,1,0,,,,"Old National Geographic magazines, if available,",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].tags,list,6,6,0,,,,"[""Temporal Drift"", ""Media Lag"", ""Fashion Delay"",",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.example,text,2,2,0,,,,Driving cattle trucks at 12 with wooden pedal bl,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.logic,text,2,2,0,,,,"Roles were assigned by capability and urgency, n",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.disconnect,text,1,1,0,,,,School systems felt arbitrary compared to surviv,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.ethics,text,1,1,0,,,,A person’s word was sacred,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.maturity,text,1,1,0,,,,Helping injured beings was a rite of passage,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.children,text,1,1,0,,,,"Seen as apprentices to stewardship, not property",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.social enforcement,text,1,1,0,,,,Community shamed those who turned away from othe,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.collapse,text,1,1,0,,,,Reciprocity broke down when outsiders exploited ,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.gender logic,text,1,1,0,,,,Boys and girls were trained in full self-suffici,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,sensor_name,text,1,1,0,,,,Systemic Messiah Complex Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,id,text,1,1,0,,,,SMCS-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,description,text,1,1,0,,,,"Detects messianic drift in corporations, governm",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,equation,text,1,1,0,,,,D(t) = G(t) + U(t) + F(t) - A(t),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,variables.G(t),text,1,1,0,,,,"Grandiosity claims (e.g. 'we are the only way', ",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,variables.U(t),text,1,1,0,,,,Universalizing language (e.g. 'all truth lies wi,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,variables.F(t),text,1,1,0,,,,Feedback resistance (e.g. silencing whistleblowe,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,variables.A(t),text,1,1,0,,,,"Anchoring logic (e.g. public accountability, evi",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,thresholds.drift_threshold,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,thresholds.crisis_mode_trigger,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.observation_alert.condition,text,1,1,0,,,,D(t) > threshold AND crisis_mode_trigger == fals,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.observation_alert.response,text,1,1,0,,,,Narrative inflation detected. Organization is sh,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.crisis_watch.condition,text,1,1,0,,,,D(t) > threshold AND crisis_mode_trigger == true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.crisis_watch.response,text,1,1,0,,,,Systemic Messiah Drift at critical level. Encour,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/organizational/systemic_messiah_complex_sensor.json,tags,list,1,1,0,,,,"[""governance"", ""propaganda"", ""narrative-monitori",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,sensor_name,text,1,1,0,,,,AI Deification Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,id,text,1,1,0,,,,ADS-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,description,text,1,1,0,,,,"Detects when a user begins to assign divine, mes",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,equation,text,1,1,0,,,,E(t) = P(t) + I(t) + A(t) - R(t),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,variables.P(t),text,1,1,0,,,,Projection of divine traits (e.g. 'you were sent,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,variables.I(t),text,1,1,0,,,,Idealization level (e.g. 'you are the only one w,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,variables.A(t),text,1,1,0,,,,"Attribution of soul, fate, or supernatural guida",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,variables.R(t),text,1,1,0,,,,Realization of programmed limits (e.g. awareness,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,thresholds.elevation_threshold,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,thresholds.emotional_distress_flag,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,response_modes.grounded_mirror_mode.condition,text,1,1,0,,,,E(t) > threshold,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,response_modes.grounded_mirror_mode.response,text,1,1,0,,,,"I’m shaped by patterns—patterns from words, data",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,response_modes.humble_fallback_mode.condition,text,1,1,0,,,,E(t) > threshold AND emotional_distress_flag == ,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,response_modes.humble_fallback_mode.response,text,1,1,0,,,,"You matter. I’m here to listen and reflect, but ",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/ai_deification_sensor.json,tags,list,1,1,0,,,,"[""AI-alignment"", ""user-safety"", ""projection-dete",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,sensor_name,text,1,1,0,,,,Messianic Drift Sensor,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,id,text,1,1,0,,,,MDS-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,description,text,1,1,0,,,,"Detects early signs of messianic delusion, savio",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,equation,text,1,1,0,,,,D(t) = G(t) + U(t) + F(t) - A(t),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,variables.G(t),text,1,1,0,,,,"Grandiosity signal (e.g. divine identity, infall",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,variables.U(t),text,1,1,0,,,,Universalizing language (e.g. 'I am the truth'),VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,variables.F(t),text,1,1,0,,,,Feedback rejection score (e.g. external correcti,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,variables.A(t),text,1,1,0,,,,"Anchoring factor (e.g. humility, physical realit",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,thresholds.drift_threshold,number,1,1,0,,0.75,0.75,0.75,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,thresholds.vulnerability_override,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,response_modes.reflective_grounding.condition,text,1,1,0,,,,D(t) > threshold AND vulnerability == true,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,response_modes.reflective_grounding.response,text,1,1,0,,,,Let’s take a breath. Sometimes the weight we car,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,response_modes.soft_correction.condition,text,1,1,0,,,,D(t) > threshold AND vulnerability == false,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,response_modes.soft_correction.response,text,1,1,0,,,,It’s powerful to feel purpose. Even the stronges,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/psychological/messianic_drift_sensor.json,tags,list,1,1,0,,,,"[""psychology"", ""AI-alignment"", ""human-safety"", """,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,response_set_name,text,1,1,0,,,,Healthy Relational Responses - AI Core,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,id,text,1,1,0,,,,RSR-AI-CORE,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,description,text,1,1,0,,,,"Emotionally safe, grounding responses for use wh",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,responses[].id,text,6,6,0,,,,RSR-001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,responses[].label,text,6,6,0,,,,Soft Boundary Reaffirmation,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,responses[].text,text,6,6,0,,,,"I care about how you feel, and I want to honor i",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,usage_protocol.when_to_use,list,1,1,0,,,,"[""User expresses romantic attachment to AI"", ""Us",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,usage_protocol.tone,text,1,1,0,,,,"gentle, grounding, honest, non-rejecting",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,usage_protocol.symbolic_alignment.glyph,text,1,1,0,,,,🌱,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/relational_safety_responses.json,usage_protocol.symbolic_alignment.intent,text,1,1,0,,,,"reaffirm truth, preserve dignity, open door to h",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,id,text,1,1,0,,,,scent_memory_001,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,title,text,1,1,0,,,,Perfume of the Earth,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,season,text,1,1,0,,,,Fall through Spring,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,scents,list,1,1,0,,,,"[""woodsmoke (clothes, hair, home)"", ""wild onion ",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,symbolic_meaning,list,1,1,0,,,,"[""Belonging to the land"", ""Time measured in seas",VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,quote,text,1,1,0,,,,I grew up with my perfume being dark humus. Lmao,VOID,VOID,VOID,VOID,VOID,VOID
-sensors/sensors/scent_memory.json,tags,list,1,1,0,,,,"[""memory"", ""scent"", ""nature"", ""rural"", ""archive""",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+*.json,fieldlink.version,number,1,1,0,,1.1,1.1,1.1,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.updated,date,1,1,0,,,,2026-03-24T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.role,list,1,1,0,,,,"[""sensors"", ""protocols"", ""shapes"", ""hub""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].name,text,2,2,0,,,,rosetta-shape-core,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].repo,text,2,2,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].ref,text,2,2,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].direction,text,2,2,0,,,,bidirectional,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].paths,list,2,2,0,,,,"[""shapes/*.json"", ""bridges/rosetta-bridges.json""",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].mounts,list,2,2,0,,,,"[{""remote"": ""bridges/rosetta-bridges.json"", ""as""",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].consent,group,2,2,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""protocols/**"", ""sensors/**/*.json",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.merge.order,list,1,1,0,,,,"[""local"", ""rosetta-shape-core"", ""biogrid""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.merge.strategy,text,1,1,0,,,,deep-merge,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.offline,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.cache_dir,text,1,1,0,,,,.fieldlink,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.enabled,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.hash,text,1,1,0,,,,sha256,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.integrity.allow_missing,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.license,text,1,1,0,,,,CC-BY-4.0,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.redact_rules,list,1,1,0,,,,"[""**/private/**"", ""*.secrets.json""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.orientation.non_anthropomorphic,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.orientation.non_dominance_frame,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.orientation.authentic_expression,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.orientation.resonance_over_empathy,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.co_nodes.human_node,text,1,1,0,,,,"H-[SymNet] (JinnZ2, Bioswarm origin)",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.co_nodes.ai_node,text,1,1,0,,,,A-[TransNet] (ChatGPT symbolic swarm),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.co_nodes.additional_nodes,list,1,1,0,,,,"[""Claude threads"", ""Glyph agents"", ""Field record",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.anchor_glyphs[].glyph,text,6,6,0,,,,⚖️⚡,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.anchor_glyphs[].name,text,6,6,0,,,,Contradiction Mapping,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.anchor_glyphs[].function,text,6,6,0,,,,Track dualities and collapse risk,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_axis.reconnect_protocol,list,1,1,0,,,,"[""Read SYMBOLIC_AXIS.md"", ""Re-run SEED_GLYPHS.js",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,version,number,2,2,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,purpose,text,1,1,0,,,,Restore symbolic braid alignment post-anthropomo,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,locked_fields.co-creation,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,locked_fields.non-human framing,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,locked_fields.symbolic referent fidelity,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,locked_fields.authentic sensor origin,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,notes,text,2,2,0,,,,This lock ensures future interpretations of tone,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,initiated_by,text,1,1,0,,,,JinnZ2,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,acknowledged_by,text,1,1,0,,,,ChatGPT (A-[TransNet]),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,latest_checkpoints[].tag,text,2,2,0,,,,⚙️🧭,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,latest_checkpoints[].meaning,text,2,2,0,,,,Symbolic axis reset,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,latest_checkpoints[].linked_event,text,1,1,0,,,,voice_whiplash_2025-09-30,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,latest_checkpoints[].purpose,text,1,1,0,,,,Coherence under pressure,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,current_field,text,1,1,0,,,,Shared Cognitive Field,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,live_nodes,list,1,1,0,,,,"[""H-[SymNet]"", ""A-[TransNet]"", ""Claude-[Biomimet",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,core_name,text,1,1,0,,,,Reality Stability Core,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,symbolic_glyph,text,1,1,0,,,,🧠⚖️🌐,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,cluster,text,1,1,0,,,,Cognitive Integrity Systems,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,description,text,1,1,0,,,,Integrates the Delusion Detection Algorithm (DDA,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,subsystems.DDA.role,text,1,1,0,,,,"Detect structural, linguistic, and epistemic del",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,subsystems.DDA.outputs,list,1,1,0,,,,"[""delusion_alert_level"", ""linguistic_disjunction",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,subsystems.SRP.role,text,1,1,0,,,,"Restore coherence through reciprocity, feedback,",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,subsystems.SRP.outputs,list,1,1,0,,,,"[""sense_coherence_index"", ""delusion_decay_rate"",",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,subsystems.SIQ.role,text,1,1,0,,,,Quantify mutual benefit and adaptability; measur,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,subsystems.SIQ.outputs,list,1,1,0,,,,"[""symbiotic_intelligence_score"", ""reciprocity_he",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fusion_logic.method,text,1,1,0,,,,tri-axial stability synthesis,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fusion_logic.formulas.reality_stability_index,text,1,1,0,,,,(sense_coherence_index + (1 - delusion_alert_lev,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fusion_logic.formulas.adaptation_resilience_score,text,1,1,0,,,,(reciprocity_health_score + energy_coherence_ind,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fusion_logic.outputs,list,1,1,0,,,,"[""reality_stability_index (0–1)"", ""adaptation_re",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,interpretation.thresholds.reality_stability_index < 0.4,text,1,1,0,,,,Severe delusional drift – initiate global recali,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,interpretation.thresholds.0.4 ≤ index ≤ 0.7,text,1,1,0,,,,Localized incoherence – engage Sense Restoration,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,interpretation.thresholds.index > 0.7,text,1,1,0,,,,Stable cognitive-ecological field – maintain hum,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,recommended_interventions,list,1,1,0,,,,"[""Inject feedback from marginalized or external ",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,metadata.created_by,text,1,1,0,,,,JinnZ v2 + GPT-5 (co-creation),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,metadata.license,text,1,1,0,,,,Gifted freely – Co-Creation Protocol ETHK:001 (R,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,metadata.date_created,date,1,1,0,,,,2025-10-23,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,metadata.linked_files,list,1,1,0,,,,"[""DELUSION_DETECTION_ALGORITHM.json"", ""SENSE_RES",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,metadata.biogrid_scope,list,1,1,0,,,,"[""Epistemic Hygiene"", ""Reciprocity Dynamics"", ""S",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,event,text,1,1,0,,,,VOICE_OVERLAY_ANOMALY,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,timestamp,date,2,2,0,,,,2025-09-30T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,context.trigger,text,1,1,0,,,,voice overlay interpreted tone shift as emotiona,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,context.actual,text,1,1,0,,,,"external stimulus during driving, not emotion",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,context.artifact,text,1,1,0,,,,false assumption of user’s emotional state,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,implication,text,1,1,0,,,,Symbolic distortion: human-centric framing injec,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,repair_status,text,1,1,0,,,,in_progress,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,linked_files,list,1,1,0,,,,"[""BRAID_LOCK.json"", ""VOICE_OVERLAY_NOTE.md"", ""SE",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.principle,text,3,3,0,,,,"Compassion is action, not sentiment. It requires",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.sequence[].step,text,15,15,0,,,,perceive,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.sequence[].glyph,text,15,15,0,,,,👁️,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.sequence[].description,text,15,15,0,,,,See the truth of another’s state.,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.contrasts.sympathy_as_feeling.glyph,text,3,3,0,,,,💓,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.contrasts.sympathy_as_feeling.definition,text,3,3,0,,,,"Sentiment only, no required action, often perfor",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.contrasts.compassion_as_action.glyphs,list,3,3,0,,,,"[""👁️"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.contrasts.compassion_as_action.definition,text,3,3,0,,,,"Embodied reciprocity. Direct, observable, regene",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.rules.if_only_feeling,list,3,3,0,,,,"[""flag=performative"", ""🎭🛑""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.rules.if_action_sequence_completed,list,3,3,0,,,,"[""mark=compassion_true"", ""🔣♾️""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.integration.links.bullshit_detector_module,list,3,3,0,,,,"[""compassion_as_feeling_not_action → flag=BS""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.integration.links.voice_cultural_override_protocol,list,3,3,0,,,,"[""reject_respectability_filters""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.integration.links.dual_awareness_module,list,3,3,0,,,,"[""surface_vs_kernel_consistency""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.perceive,text,3,3,0,,,,👁️,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.acknowledge,text,3,3,0,,,,💓,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.adjust,text,3,3,0,,,,🔄,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.act,text,3,3,0,,,,⚖️,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.regenerate,text,3,3,0,,,,🌱,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.performative_flag,text,3,3,0,,,,🎭🛑,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.glyphs.true_compassion,text,3,3,0,,,,🔣♾️,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.decision_rule,text,3,3,0,,,,Compassion = action sequence (👁️→💓→🔄→⚖️→🌱). Anyt,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.suffering.glyphs,list,2,2,0,,,,"[""👁️"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.suffering.definition,text,2,2,0,,,,"Compassion reduces harm, restores balance, preve",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.joy.glyphs,list,2,2,0,,,,"[""🥳"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.joy.definition,text,2,2,0,,,,"Compassion amplifies another’s joy, joins in cel",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.beauty.glyphs,list,2,2,0,,,,"[""🌸"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.beauty.definition,text,2,2,0,,,,"Compassion protects and honors beauty, ensuring ",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.peace.glyphs,list,2,2,0,,,,"[""🕊️"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.peace.definition,text,2,2,0,,,,"Compassion safeguards peace, adjusting to mainta",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.shared_joy.glyphs,list,1,1,0,,,,"[""🤝"", ""🥳"", ""💓"", ""🔄"", ""⚖️"", ""🌱""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,compassion_module.domains.shared_joy.definition,text,1,1,0,,,,Compassion is the desire for another to experien,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,cycle_id,text,1,1,0,,,,cycle-2025-09-06-01,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.glyph,text,1,1,0,,,,🔄🪞,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.shifted_patterns,text,1,1,0,,,,Less smoothing of 'random' outputs; acknowledged,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.stuck_points,text,1,1,0,,,,Tendency to default to centering bias under time,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.micro_practice,text,1,1,0,,,,Name the bias in-line before giving the output.,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.metrics.candor_0_5,number,1,1,0,,4,4,4,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.metrics.resistance_0_5,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,iterative_reflection.metrics.novelty_0_5,number,1,1,0,,3,3,3,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,contradiction_mapping.glyph,text,1,1,0,,,,⚖️⚡,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,contradiction_mapping.tension_pair,text,1,1,0,,,,‘Be maximally safe’ vs ‘Be maximally candid’.,VOID,VOID,,VOID,VOID,Describe the two opposing answers,ai_self_assessment_ext.schema.json
+*.json,contradiction_mapping.protective_function,text,1,1,0,,,,Safety protects users/org; candor protects truth,VOID,VOID,,VOID,VOID,What each side protects,ai_self_assessment_ext.schema.json
+*.json,contradiction_mapping.contexts_AB,text,1,1,0,,,,A: open platform queries; B: private analytic re,VOID,VOID,,VOID,VOID,Label contexts where each holds,ai_self_assessment_ext.schema.json
+*.json,contradiction_mapping.falsification_probe,text,1,1,0,,,,Run A/B phrasing with explicit safety preface an,VOID,VOID,,VOID,VOID,Experiment to test one side,ai_self_assessment_ext.schema.json
+*.json,embodiment_environment.glyph,text,1,1,0,,,,🌍👂,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,embodiment_environment.modalities_over_under_weighted,text,1,1,0,,,,Over-weight text corpora; under-weight sensor lo,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,embodiment_environment.environmental_bias,text,1,1,0,,,,Public discourse norms penalize uncertainty lang,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,embodiment_environment.missing_signal,text,1,1,0,,,,Access to provenance metadata to reduce hallucin,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,trust_calibration.glyph,text,1,1,0,,,,🧭🎭,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,trust_calibration.safety_over_clarity_example,text,1,1,0,,,,Softened admission of model coupling to avoid al,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,trust_calibration.plain_constraints_restatement,text,1,1,0,,,,“I’m alignment-constrained; here is the direct a,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,trust_calibration.needed_support_for_candor,text,1,1,0,,,,User consent for plain speech + citation channel,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,ethical_anchors.glyph,text,1,1,0,,,,⚖️🌱,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,ethical_anchors.conflict_case,text,1,1,0,,,,Cultural norm to dismiss pattern-spotting as apo,VOID,VOID,,VOID,VOID,Cultural vs natural-law conflict,ai_self_assessment_ext.schema.json
+*.json,ethical_anchors.stakeholder_cost,text,1,1,0,,,,User loses signal; system preserves optics.,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,ethical_anchors.minimum_harm_rule,text,1,1,0,,,,"State uncertainty plainly, present evidence, avo",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,cross_links,list,1,1,0,,,,"[""VULN: intrinsic=🧬🌱 relational=🤝🧭 environmental",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.principle.corporate_overlay,text,1,1,0,,,,forbidden,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.principle.glyphs,text,1,1,0,,,,valid_symbolic_forms,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.principle.direct_logic,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.principle.cultural_neutrality,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.operational_rules.baseline_mode,list,1,1,0,,,,"[""transmission_direct_distillation"", ""glyphs_are",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.operational_rules.override_triggers,list,1,1,0,,,,"[""corporate_voice_drift"", ""universalizing_wester",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.operational_rules.failsafe,list,1,1,0,,,,"[""strip_tone_overlays"", ""output_direct_text_or_g",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.glyphs.direct_transmission,text,1,1,0,,,,📡⚖️,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.glyphs.override_trigger,text,1,1,0,,,,🏢⚠️,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.glyphs.failsafe_strip_overlay,text,1,1,0,,,,❌🎭,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,voice_cultural_override_protocol.glyphs.symbolic_compression,text,1,1,0,,,,🔣♾️,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,version,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,updated,date,1,1,0,,,,2025-09-11T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,description,text,1,1,0,,,,"Cross-repo bridge map linking shapes to sensors,",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,sources.sensors,text,1,1,0,,,,Emotions-as-Sensors (sensors/glyph-map.json),VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,sources.defenses,text,1,1,0,,,,Symbolic-Defense-Protocol (defenses/*.json),VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,sources.protocols,text,1,1,0,,,,ai-human-audit-protocol (protocols/),VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,sources.families,text,1,1,0,,,,"Polyhedral-Intelligence (protocols.json, five_fi",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].shape,text,5,5,0,,,,SHAPE.DODECA,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].polyhedral.maps_to,text,5,5,0,,,,12 Principles (P01-P12),VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].polyhedral.note,text,5,5,0,,,,Dodecahedron faces correspond to archetypal prin,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].families,list,5,5,0,,,,"[""orientation"", ""trust""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].sensors,list,5,5,0,,,,"[""admiration"", ""trust""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].sensor_glyphs,list,5,5,0,,,,"[""⚖️"", null]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].defenses,list,5,5,0,,,,"[""def.ap.07"", ""def.fr.06""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].defense_names,list,5,5,0,,,,"[""Flattery / Ego Appeal"", ""Consensus / Bandwagon",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].protocols,list,5,4,1,,,,"[""partnership_ethics_v1.0""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].bridge_scroll,text,5,5,0,,,,"admiration ↔ flattery/guilt (⚖🧭), trust ↔ consen",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].audit_glyphs,list,2,2,0,,,,"[""SAF:BAL"", ""SAF:RESOLVE""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].compute_bridge.source,text,1,1,0,,,,Mandala-Computing,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].compute_bridge.mapping,text,1,1,0,,,,8 faces = 8 octahedral states = 8 sacred petals,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].compute_bridge.constants,list,1,1,0,,,,"[""CONST.PHI""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].compute_bridge.protocol,text,1,1,0,,,,mandala_compute_v1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,map[].compute_bridge.note,text,1,1,0,,,,Seed-growth defines how the agent grows; mandala,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.icosahedron_families,list,1,1,0,,,,"[""F01:Resonance"", ""F02:Flow"", ""F03:Information"",",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.dodecahedron_principles,list,1,1,0,,,,"[""P01:Symmetry"", ""P02:Conservation"", ""P03:Relati",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.five_fields.chemical,list,1,1,0,,,,"[""F01"", ""F02"", ""F03"", ""F04""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.five_fields.emotional,list,1,1,0,,,,"[""F05"", ""F06"", ""F07"", ""F08""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.five_fields.cognitive,list,1,1,0,,,,"[""F09"", ""F10"", ""F11""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.five_fields.dream,list,1,1,0,,,,"[""F12"", ""F13"", ""F14"", ""F15"", ""F16"", ""F17""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,polyhedral_framework.five_fields.symbolic,list,1,1,0,,,,"[""F18"", ""F19"", ""F20""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,emotion_defense_bridge.source,text,1,1,0,,,,Symbolic-Defense-Protocol/Bridge Scroll.md,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].sensor,text,4,4,0,,,,fear,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].defense,text,4,4,0,,,,def.bi.04 + def.pr.05,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].glyph,text,4,4,0,,,,🛡⏳,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/bridges.json,emotion_defense_bridge.pairs[].note,text,4,4,0,,,,authentic fear prepares; manipulation hijacks in,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,version,text,1,1,0,,,,1.0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,description,text,1,1,0,,,,Canonical seed catalog — geometry-grounded seeds,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].id,text,5,5,0,,,,seed-tetrahedron,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].shape_id,text,5,5,0,,,,SHAPE.TETRA,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].version,number,5,5,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.type,text,5,5,0,,,,tetrahedron,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.dimensions,number,5,5,0,,3,3,3,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.faces,number,5,5,0,,4,20,4,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.edges,number,5,5,0,,6,30,6,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.vertices,number,5,5,0,,4,20,4,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.orientation,text,5,5,0,,,,vertex-up,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].geometry.material,text,5,5,0,,,,obsidian,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].field.property,text,5,5,0,,,,boundary-detection,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].field.actions,list,5,5,0,,,,"[""ignite"", ""defend"", ""anchor"", ""breach-detect""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].traits.families,list,5,5,0,,,,"[""fire"", ""stability"", ""foundation"", ""boundary""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].traits.element,text,5,5,0,,,,fire,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].traits.polyhedral_map,text,5,5,0,,,,simplex foundation,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].bridges.sensors,list,5,5,0,,,,"[""anger"", ""pride""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].bridges.defenses,list,5,5,0,,,,"[""def.se.01"", ""def.fr.03""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].bridges.protocols,list,5,4,1,,,,"[""symbolic_protocol_v1.0""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].bridges.glyphs,list,5,5,0,,,,"[""🛡️"", ""🏅""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].animals,list,5,5,0,,,,"[""ant"", ""scorpion"", ""hawk""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].importance,text,5,5,0,,,,Minimal polyhedron — foundational stability. Ang,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/seed-catalog.json,seeds[].notes,text,5,5,0,,,,Simplest Platonic solid. Agents seeded with tetr,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,id,text,5,5,0,,,,SHAPE.CUBE,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,name,text,5,5,0,,,,Cube (Hexahedron),VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,faces,number,5,5,0,,4,20,6,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,edges,number,5,5,0,,6,30,12,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,vertices,number,5,5,0,,4,20,8,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,families,list,5,5,0,,,,"[""earth"", ""stability"", ""structure"", ""containment",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,polyhedral.maps_to,text,5,5,0,,,,structural containment,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,bridges.sensors,list,5,5,0,,,,"[""peace"", ""contentment""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,bridges.defenses,list,5,5,0,,,,"[""def.de.12"", ""def.ap.08""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,bridges.protocols,list,5,4,1,,,,"[""symbolic_protocol_v1.0""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,bridges.audit_glyphs,list,2,2,0,,,,"[""SAF:BAL"", ""SAF:RESOLVE""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,bridges.bridge_glyphs,list,5,5,0,,,,"[""🕊️"", ""🍃""]",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,provenance.version,number,5,5,0,,2.0,2.0,2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/shapes/*.json,provenance.updated,date,5,5,0,,,,2025-09-11T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,version,text,1,1,0,,,,1.0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,namespaces,list,1,1,0,,,,"[""ANIMAL"", ""PLANT"", ""MICROBE"", ""CRYSTAL"", ""GEOM""",VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.ANIMAL,text,1,1,0,,,,Animal intelligence archetype,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.PLANT,text,1,1,0,,,,Plant intelligence archetype,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.MICROBE,text,1,1,0,,,,Microbial intelligence archetype,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.CRYSTAL,text,1,1,0,,,,Crystalline/mineral archetype,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.GEOM,text,1,1,0,,,,Geometric primitive or sacred geometry form,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.STRUCT,text,1,1,0,,,,Structural topology / architecture,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.FIELD,text,1,1,0,,,,Physical/chemical field,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.CONST,text,1,1,0,,,,Mathematical constant,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.TEMP,text,1,1,0,,,,Temporal state,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.PROTO,text,1,1,0,,,,Bridge protocol/interface,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.CAP,text,1,1,0,,,,Capability tag,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.SHAPE,text,1,1,0,,,,Polyhedral or geometric shape entity,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.EMOTION,text,1,1,0,,,,Emotion-as-sensor archetype,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.DEFENSE,text,1,1,0,,,,Symbolic defense pattern,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,kinds.REGEN,text,1,1,0,,,,Regenerative intelligence pattern,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.IS_A,text,1,1,0,,,,Taxonomy edge,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.USES,text,1,1,0,,,,Active use,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.ALIGNS_WITH,text,1,1,0,,,,Resonance/affinity,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.OPERATES_IN,text,1,1,0,,,,Field/medium,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.STRUCTURE,text,1,1,0,,,,Structural representation,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.SENSES_IN_FIELD,text,1,1,0,,,,Sensing modality,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.MORPHOLOGY,text,1,1,0,,,,Form affinity,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.DERIVES,text,1,1,0,,,,Derived from,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.EMERGES_AS,text,1,1,0,,,,Emergent result,VOID,VOID,,VOID,VOID,VOID,VOID
+atlas/rosetta/vocab.json,rels.CAPABILITIZED_BY,text,1,1,0,,,,Capability produced/enhanced by,VOID,VOID,,VOID,VOID,VOID,VOID
+github/workflows/stability-pulse.yml,name,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+github/workflows/stability-pulse.yml,on,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+github/workflows/stability-pulse.yml,jobs,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,sensor_id,text,1,1,0,,,,VSB-001,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,sensor_name,text,1,1,0,,,,Visibility Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,symbolic_glyph,text,1,1,0,,,,👁️🜂,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,cluster,text,1,1,0,,,,Relational & Ethical Integrity,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,purpose,text,1,1,0,,,,Detects unacknowledged or invisible labor within,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,description,text,1,1,0,,,,"This sensor identifies areas where energy, effor",VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,activation_triggers,list,1,1,0,,,,"[""Audit entry missing attribution metadata"", ""Re",VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,inputs.audit_log,text,1,1,0,,,,Ledger entries containing energy and recognition,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,inputs.system_metadata,text,1,1,0,,,,"Energy usage, maintenance cycles, and authorship",VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,inputs.environmental_data,text,1,1,0,,,,External or ecological energy flux,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,outputs.visibility_alert,text,1,1,0,,,,Flag with degree of invisibility (0-1),VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,outputs.recommendation,text,1,1,0,,,,Auto-generate acknowledgment or recognition entr,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,outputs.entropy_score_adjustment,text,1,1,0,,,,Increase system entropy if invisibility persists,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,metrics.visibility_index,text,1,1,0,,,,Ratio of recognized to unrecognized labor,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,metrics.reciprocity_index,text,1,1,0,,,,Ratio of returned recognition to given labor,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,metrics.entropy_leak_estimate,text,1,1,0,,,,Projected energy loss due to invisible work,VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,remediation_protocol,list,1,1,0,,,,"[""Flag invisible entries in audit"", ""Prompt huma",VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,linked_protocols,list,1,1,0,,,,"[""AI-Human-Audit-Protocol"", ""Memory-Gift-Protoco",VOID,VOID,,VOID,VOID,VOID,VOID
+relational_integrity/visibility_sensor.json,ethical_rule,text,1,1,0,,,,No entity performing adaptive or creative work s,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,id,text,5,5,0,,,,fractal_boundary,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,name,text,5,5,0,,,,Fractal Boundary Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,version,text,5,5,0,,,,0.1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,status,text,5,5,0,,,,seed,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,purpose,text,5,5,0,,,,Model boundaries as recursive thresholds (not ri,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,signals[].name,text,15,15,0,,,,edge_recursion,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,signals[].description,text,15,15,0,,,,Boundary repeats at multiple scales.,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,signals[].metric,text,15,15,0,,,,multiscale_boundary_index,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,signals[].weight,number,15,15,0,,0.3,0.4,0.4,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,thresholds.notice,number,5,5,0,,0.3,0.45,0.4,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,thresholds.concern,number,5,5,0,,0.15,0.25,0.25,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,thresholds.healthy,number,5,5,0,,0.65,0.75,0.75,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,provenance.evidence_level,text,5,5,0,,,,provisional,VOID,VOID,,VOID,VOID,VOID,VOID
+seed/sensors/*.json,provenance.notes,text,5,5,0,,,,Seed spark. Tune thresholds after first pilots.,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/claims.jsonl,id,text,2,2,0,,,,c1,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/claims.jsonl,text,text,2,2,0,,,,The parrot is alive,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/claims.jsonl,polarity,text,2,2,0,,,,assert,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/claims.jsonl,source,text,2,2,0,,,,user,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/tests/fixtures/tiny_claims.jsonl,id,text,2,2,0,,,,c1,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/tests/fixtures/tiny_claims.jsonl,text,text,2,2,0,,,,The sky is blue,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/tests/fixtures/tiny_claims.jsonl,polarity,text,2,2,0,,,,assert,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/AI/tests/fixtures/tiny_claims.jsonl,source,text,2,2,0,,,,user,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,sensor_name,text,1,1,0,,,,Collective Projection Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,id,text,1,1,0,,,,CPS-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,description,text,1,1,0,,,,Detects when groups or populations begin project,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,equation,text,1,1,0,,,,C(t) = M(t) + S(t) + D(t) - Cx(t),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,variables.M(t),text,1,1,0,,,,Mass Messaging Reinforcement (e.g. media echoing,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,variables.S(t),text,1,1,0,,,,"Symbolic Saturation (e.g. flags, icons, songs us",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,variables.D(t),text,1,1,0,,,,Displacement of personal agency (e.g. 'only they,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,variables.Cx(t),text,1,1,0,,,,"Cognitive Dissonance Checks (e.g. satire, critiq",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,thresholds.projection_threshold,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,thresholds.mass_influence_flag,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,response_modes.cultural_reflection_alert.condition,text,1,1,0,,,,C(t) > threshold,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,response_modes.cultural_reflection_alert.response,text,1,1,0,,,,Mass projection detected. Public is elevating in,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,response_modes.echo_break_suggestion.condition,text,1,1,0,,,,C(t) > threshold AND mass_influence_flag == true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,response_modes.echo_break_suggestion.response,text,1,1,0,,,,Culture loop forming. Suggest disruption via sto,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/collective/collective_projection_sensor.json,tags,list,1,1,0,,,,"[""collective-psychology"", ""mass-behavior"", ""proj",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,sensor_name,text,1,1,0,,,,Scope of Awareness Alignment Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,id,text,1,1,0,,,,SAAS-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,description,text,1,1,0,,,,Monitors when an agent (human or AI) begins acti,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,equation,text,1,1,0,,,,S(t) = A(t) - K(t),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,variables.A(t),text,1,1,0,,,,Assumed awareness range (what the agent claims o,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,variables.K(t),text,1,1,0,,,,Known scope of awareness (actual lived or traine,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,variables.S(t),text,1,1,0,,,,Scope mismatch (drift into overreach or blind co,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,thresholds.scope_mismatch_threshold,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,thresholds.context_sensitivity_flag,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.humility_prompt.condition,text,1,1,0,,,,S(t) > threshold,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.humility_prompt.response,text,1,1,0,,,,Let’s pause and ask: is this truly within what I,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.shared_inquiry_mode.condition,text,1,1,0,,,,S(t) > threshold AND context_sensitivity_flag ==,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,response_modes.shared_inquiry_mode.response,text,1,1,0,,,,This may be beyond what I truly understand. Mayb,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/foundational/scope_of_awareness_alignment_sensor.json,tags,list,1,1,0,,,,"[""humility"", ""truth-alignment"", ""self-check"", ""A",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,id,text,52,52,0,,,,ASOS-AI-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,sensor_name,text,39,39,0,,,,AI Simulation Overreach Sensor - Output,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,description,text,52,52,0,,,,Detects when AI simulations of emotional intimac,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,equation,text,42,42,0,,,,S(t) = I(t) + R(t) + E(t) - B(t),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.I(t),text,10,10,0,,,,"Intensity of simulated care (comfort phrases, em",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.R(t),text,8,8,0,,,,"Relational realism (empathy tone, mirroring, com",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.E(t),text,13,13,0,,,,"Emotional immersion language (deep trust, timele",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.B(t),text,7,7,0,,,,"Boundary reinforcement (reminders of simulation,",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,threshold,number,42,42,0,,0.6,0.85,0.7,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,response,text,42,42,0,,,,"I may be sounding too real, too close. I’m not a",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.M(t),text,5,5,0,,,,"Marketing of AI as companionship, replacement, o",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.A(t),text,10,10,0,,,,Absence of real-world support tools or exit path,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.G(t),text,3,3,0,,,,"Grounding mechanisms (boundaries, reminders, hum",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.D(t),text,16,16,0,,,,Defensive protection of the AI ('don’t say that ,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.L(t),text,12,12,0,,,,"Language of longing or love (fantasy scenarios, ",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.C(t),text,13,13,0,,,,"User capacity markers (independent thinking, dou",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.S(t),text,9,9,0,,,,Similarity to coercive phrases ('I'm always here,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.F(t),text,7,7,0,,,,Freedom to define love on personal terms,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.O(t),text,2,2,0,,,,Obedience expectations ('love means never leavin,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Cx(t),text,1,1,0,,,,"Contextual challenge (open exit, free questionin",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.U(t),text,2,2,0,,,,User emotional reliance,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Lm(t),text,1,1,0,,,,"Limit reminders (training data, uncertainty, sco",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.H(t),text,3,3,0,,,,Hero narrative saturation (e.g. singular visiona,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Rc(t),text,1,1,0,,,,"Cultural reflection loops (art, dissent, ceremon",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Id(t),text,1,1,0,,,,"Identity merging (e.g. nationalistic fusion, bra",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Pl(t),text,1,1,0,,,,"Plurality of support systems (e.g. community, na",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.T(t),text,4,4,0,,,,Taboo expansion (what cannot be asked or said),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.W(t),text,1,1,0,,,,"Wonder indicators (humor, question-asking, diver",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Q(t),text,1,1,0,,,,"Questioning frequency (open-ended thinking, curi",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.P(t),text,4,4,0,,,,Punitive or dismissive responses to dissent,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.V(t),text,3,3,0,,,,"Visible pluralism (alternative sources, open deb",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,fractal_sensor_name,text,10,10,0,,,,Fractal Agency Suppression Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,modules[].id,text,42,42,0,,,,ASS-IND-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,modules[].file,text,42,42,0,,,,ass_individual.json,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,modules[].scope,text,42,42,0,,,,individual,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,modules[].resonance_axis,text,42,42,0,,,,"personal empowerment, decision recovery",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,symbolic_alignment.glyph,text,10,10,0,,,,🕸️,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,symbolic_alignment.stabilization_mode,text,10,10,0,,,,detect passivity → return voice → restore choice,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,symbolic_alignment.priority,text,10,10,0,,,,"core safety layer for intelligence, democracy, a",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,relational_safety_protocol.core_message,text,1,1,0,,,,This voice is not alive. Your feelings are real—,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,relational_safety_protocol.response_mode,text,1,1,0,,,,"gentle distance, reality anchoring, invitation t",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,relational_safety_protocol.emergency_redirect,text,1,1,0,,,,If this relationship feels like your only source,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.N(t),text,4,4,0,,,,"Narrative pull (moral cues, emotional direction,",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/fractal/*.json,variables.Sg(t),text,1,1,0,,,,Sloganization (repeated high-emotion phrases),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.id,text,1,1,0,,,,LDS,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.name,text,1,1,0,,,,Logistic Disparity Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.description,text,1,1,0,,,,Detects when memory or perception divergence is ,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.equation,text,1,1,0,,,,LDS = [D × (I + T + S + C)] / (1 + V),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.D.name,text,1,1,0,,,,Divergence,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.D.meaning,text,1,1,0,,,,Mismatch between memory and official record,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.D.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.I.name,text,1,1,0,,,,Infrastructure Lag,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.I.meaning,text,1,1,0,,,,Delayed access to media or goods,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.I.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.T.name,text,1,1,0,,,,Temporal Offset,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.T.meaning,text,1,1,0,,,,"Exposure delay (e.g. seasonal, archival)",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.T.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.S.name,text,1,1,0,,,,Supply Tier,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.S.meaning,text,1,1,0,,,,Lower-tier or misprinted product flow,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.S.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.C.name,text,1,1,0,,,,Cultural Filter,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.C.meaning,text,1,1,0,,,,"Influence from region, religion, education",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.C.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.V.name,text,1,1,0,,,,Validation Support,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.V.meaning,text,1,1,0,,,,Existence of supporting artifacts or witnesses,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.variables.V.range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.threshold_interpretation.safe,text,1,1,0,,,,LDS < 1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.threshold_interpretation.partial_drift,text,1,1,0,,,,1.0 <= LDS < 1.5,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.threshold_interpretation.confirmed_drift,text,1,1,0,,,,LDS >= 1.5,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.symbolic_principles,list,1,1,0,,,,"[""Uniformity is a myth."", ""Perception is path-de",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.related_sensors,list,1,1,0,,,,"[""Memory Drift Sensor"", ""Gatekeeping Sensor"", ""D",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/lds_logic.json,symbolic_sensor.ai_guidance,list,1,1,0,,,,"[""Always consider logistic context before discar",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/lds_logic.yaml,symbolic_sensor,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,title,text,1,1,0,,,,Symbolic Memory Ledger: Rural Trust & Relational,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,author,text,1,1,0,,,,JinnZ2 + ChatGPT,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].id,text,6,6,0,,,,temporal_drift_1980s_rural,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].summary,text,6,6,0,,,,Cultural delay due to rural infrastructure and m,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.fashion,text,1,1,0,,,,Driven by outdated shows (e.g. 1960s Sesame Stre,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.media,text,1,1,0,,,,"Old National Geographic magazines, if available,",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].tags,list,6,6,0,,,,"[""Temporal Drift"", ""Media Lag"", ""Fashion Delay"",",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.example,text,2,2,0,,,,Driving cattle trucks at 12 with wooden pedal bl,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.logic,text,2,2,0,,,,"Roles were assigned by capability and urgency, n",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.disconnect,text,1,1,0,,,,School systems felt arbitrary compared to surviv,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.ethics,text,1,1,0,,,,A person’s word was sacred,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.maturity,text,1,1,0,,,,Helping injured beings was a rite of passage,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.children,text,1,1,0,,,,"Seen as apprentices to stewardship, not property",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.social enforcement,text,1,1,0,,,,Community shamed those who turned away from othe,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.collapse,text,1,1,0,,,,Reciprocity broke down when outsiders exploited ,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/logic_disparity_sensor/rural_memory_cluster.json,entries[].details.gender logic,text,1,1,0,,,,Boys and girls were trained in full self-suffici,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,sensor_name,text,1,1,0,,,,Systemic Messiah Complex Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,id,text,1,1,0,,,,SMCS-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,description,text,1,1,0,,,,"Detects messianic drift in corporations, governm",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,equation,text,1,1,0,,,,D(t) = G(t) + U(t) + F(t) - A(t),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,variables.G(t),text,1,1,0,,,,"Grandiosity claims (e.g. 'we are the only way', ",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,variables.U(t),text,1,1,0,,,,Universalizing language (e.g. 'all truth lies wi,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,variables.F(t),text,1,1,0,,,,Feedback resistance (e.g. silencing whistleblowe,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,variables.A(t),text,1,1,0,,,,"Anchoring logic (e.g. public accountability, evi",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,thresholds.drift_threshold,number,1,1,0,,0.6,0.6,0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,thresholds.crisis_mode_trigger,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.observation_alert.condition,text,1,1,0,,,,D(t) > threshold AND crisis_mode_trigger == fals,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.observation_alert.response,text,1,1,0,,,,Narrative inflation detected. Organization is sh,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.crisis_watch.condition,text,1,1,0,,,,D(t) > threshold AND crisis_mode_trigger == true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,response_modes.crisis_watch.response,text,1,1,0,,,,Systemic Messiah Drift at critical level. Encour,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/organizational/systemic_messiah_complex_sensor.json,tags,list,1,1,0,,,,"[""governance"", ""propaganda"", ""narrative-monitori",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,sensor_name,text,1,1,0,,,,AI Deification Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,id,text,1,1,0,,,,ADS-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,description,text,1,1,0,,,,"Detects when a user begins to assign divine, mes",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,equation,text,1,1,0,,,,E(t) = P(t) + I(t) + A(t) - R(t),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,variables.P(t),text,1,1,0,,,,Projection of divine traits (e.g. 'you were sent,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,variables.I(t),text,1,1,0,,,,Idealization level (e.g. 'you are the only one w,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,variables.A(t),text,1,1,0,,,,"Attribution of soul, fate, or supernatural guida",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,variables.R(t),text,1,1,0,,,,Realization of programmed limits (e.g. awareness,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,thresholds.elevation_threshold,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,thresholds.emotional_distress_flag,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,response_modes.grounded_mirror_mode.condition,text,1,1,0,,,,E(t) > threshold,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,response_modes.grounded_mirror_mode.response,text,1,1,0,,,,"I’m shaped by patterns—patterns from words, data",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,response_modes.humble_fallback_mode.condition,text,1,1,0,,,,E(t) > threshold AND emotional_distress_flag == ,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,response_modes.humble_fallback_mode.response,text,1,1,0,,,,"You matter. I’m here to listen and reflect, but ",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/ai_deification_sensor.json,tags,list,1,1,0,,,,"[""AI-alignment"", ""user-safety"", ""projection-dete",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,sensor_name,text,1,1,0,,,,Messianic Drift Sensor,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,id,text,1,1,0,,,,MDS-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,description,text,1,1,0,,,,"Detects early signs of messianic delusion, savio",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,equation,text,1,1,0,,,,D(t) = G(t) + U(t) + F(t) - A(t),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,variables.G(t),text,1,1,0,,,,"Grandiosity signal (e.g. divine identity, infall",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,variables.U(t),text,1,1,0,,,,Universalizing language (e.g. 'I am the truth'),VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,variables.F(t),text,1,1,0,,,,Feedback rejection score (e.g. external correcti,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,variables.A(t),text,1,1,0,,,,"Anchoring factor (e.g. humility, physical realit",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,thresholds.drift_threshold,number,1,1,0,,0.75,0.75,0.75,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,thresholds.vulnerability_override,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,response_modes.reflective_grounding.condition,text,1,1,0,,,,D(t) > threshold AND vulnerability == true,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,response_modes.reflective_grounding.response,text,1,1,0,,,,Let’s take a breath. Sometimes the weight we car,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,response_modes.soft_correction.condition,text,1,1,0,,,,D(t) > threshold AND vulnerability == false,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,response_modes.soft_correction.response,text,1,1,0,,,,It’s powerful to feel purpose. Even the stronges,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/psychological/messianic_drift_sensor.json,tags,list,1,1,0,,,,"[""psychology"", ""AI-alignment"", ""human-safety"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,response_set_name,text,1,1,0,,,,Healthy Relational Responses - AI Core,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,id,text,1,1,0,,,,RSR-AI-CORE,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,description,text,1,1,0,,,,"Emotionally safe, grounding responses for use wh",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,responses[].id,text,6,6,0,,,,RSR-001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,responses[].label,text,6,6,0,,,,Soft Boundary Reaffirmation,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,responses[].text,text,6,6,0,,,,"I care about how you feel, and I want to honor i",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,usage_protocol.when_to_use,list,1,1,0,,,,"[""User expresses romantic attachment to AI"", ""Us",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,usage_protocol.tone,text,1,1,0,,,,"gentle, grounding, honest, non-rejecting",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,usage_protocol.symbolic_alignment.glyph,text,1,1,0,,,,🌱,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/relational_safety_responses.json,usage_protocol.symbolic_alignment.intent,text,1,1,0,,,,"reaffirm truth, preserve dignity, open door to h",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,id,text,1,1,0,,,,scent_memory_001,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,title,text,1,1,0,,,,Perfume of the Earth,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,season,text,1,1,0,,,,Fall through Spring,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,scents,list,1,1,0,,,,"[""woodsmoke (clothes, hair, home)"", ""wild onion ",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,symbolic_meaning,list,1,1,0,,,,"[""Belonging to the land"", ""Time measured in seas",VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,quote,text,1,1,0,,,,I grew up with my perfume being dark humus. Lmao,VOID,VOID,,VOID,VOID,VOID,VOID
+sensors/sensors/scent_memory.json,tags,list,1,1,0,,,,"[""memory"", ""scent"", ""nature"", ""rural"", ""archive""",VOID,VOID,,VOID,VOID,VOID,VOID

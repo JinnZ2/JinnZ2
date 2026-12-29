@@ -1,40 +1,40 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-.fieldlink.json,version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,repo,text,1,1,0,,,,shadow-hunting,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,description,text,1,1,0,,,,Geometric pattern detection in systems labeled ',VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,license,text,1,1,0,,,,MIT,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].name,text,2,2,0,,,,geometric-to-binary,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].repo,text,2,2,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].ref,text,2,2,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].direction,text,2,2,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].relation,text,2,2,0,,,,computation_engine,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].description,text,2,2,0,,,,Translates geometric patterns discovered here in,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].paths,list,2,2,0,,,,"[""shadow_hunting/**/*.py"", ""examples/**/*.py""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].entities_consumed,list,2,2,0,,,,"[""BRIDGE.BINARY"", ""GEIS.ENCODING""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].entities_exported,list,2,1,1,,,,"[""SHADOW.PHI_COUPLING"", ""SHADOW.FIELD_GEOMETRY"",",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].consent.license,text,2,2,0,,,,MIT,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,links[].consent.share_ok,true/false,2,2,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.PHI_COUPLING.source,text,1,1,0,,,,shadow_hunting/shadow_data_mining.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.PHI_COUPLING.functions,list,1,1,0,,,,"[""detect_phi_ratios"", ""detect_fibonacci_sequence",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.PHI_COUPLING.description,text,1,1,0,,,,Phi-ratio and fibonacci pattern detection in seq,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.FIELD_GEOMETRY.source,text,1,1,0,,,,shadow_hunting/shadow_data_mining.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.FIELD_GEOMETRY.functions,list,1,1,0,,,,"[""detect_geometric_coherence"", ""detect_field_cou",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.FIELD_GEOMETRY.description,text,1,1,0,,,,Geometric coherence scoring and frequency-domain,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.COHERENCE_METRICS.source,text,1,1,0,,,,shadow_hunting/coupling_framework.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.COHERENCE_METRICS.classes,list,1,1,0,,,,"[""GeometricCouplingSystem"", ""PhotosyntheticCoupl",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.COHERENCE_METRICS.description,text,1,1,0,,,,Universal coupling framework with energy-mode sw,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.BIOELECTRIC.source,text,1,1,0,,,,shadow_hunting/bioelectric_protocol.py,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.BIOELECTRIC.classes,list,1,1,0,,,,"[""MorphogeneticField"", ""RegenerationSimulator""]",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.BIOELECTRIC.description,text,1,1,0,,,,Bioelectric stimulation protocols based on Levin,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.TOOLS.source,text,1,1,0,,,,shadow_hunting/tools/,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.TOOLS.functions,list,1,1,0,,,,"[""hunt_shadows"", ""quick_scan"", ""reverse_power"", ",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.TOOLS.description,text,1,1,0,,,,Interactive exploration tools for shadow hunting,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.KNOWLEDGE.source,text,1,1,0,,,,shadow_hunting/knowledge/,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.KNOWLEDGE.classes,list,1,1,0,,,,"[""ScopeMapper"", ""EdgeExplorer"", ""ApplicationBuil",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.KNOWLEDGE.functions,list,1,1,0,,,,"[""liberate"", ""map_scope"", ""recontextualize_silen",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.KNOWLEDGE.description,text,1,1,0,,,,Knowledge-liberation pipeline (vendored from Log,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.source,text,1,1,0,,,,shadow_hunting/knowledge/,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.classes,list,1,1,0,,,,"[""AIBlindSpotCatalog"", ""CriticalThinkingReport"",",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.functions,list,1,1,0,,,,"[""check_response"", ""self_scope"", ""flip_frame"", """,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.protocol,text,1,1,0,,,,shadow_hunting/knowledge/AGENTS.md,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.description,text,1,1,0,,,,AI critical-thinking toolkit (CC0): provenance-t,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,repo,text,1,1,0,,,,shadow-hunting,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,description,text,1,1,0,,,,Geometric pattern detection in systems labeled ',VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,license,text,1,1,0,,,,MIT,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].name,text,2,2,0,,,,geometric-to-binary,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].repo,text,2,2,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].ref,text,2,2,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].direction,text,2,2,0,,,,bidirectional,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].relation,text,2,2,0,,,,computation_engine,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].description,text,2,2,0,,,,Translates geometric patterns discovered here in,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].paths,list,2,2,0,,,,"[""shadow_hunting/**/*.py"", ""examples/**/*.py""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].entities_consumed,list,2,2,0,,,,"[""BRIDGE.BINARY"", ""GEIS.ENCODING""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].entities_exported,list,2,1,1,,,,"[""SHADOW.PHI_COUPLING"", ""SHADOW.FIELD_GEOMETRY"",",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].consent.license,text,2,2,0,,,,MIT,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,links[].consent.share_ok,true/false,2,2,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.PHI_COUPLING.source,text,1,1,0,,,,shadow_hunting/shadow_data_mining.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.PHI_COUPLING.functions,list,1,1,0,,,,"[""detect_phi_ratios"", ""detect_fibonacci_sequence",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.PHI_COUPLING.description,text,1,1,0,,,,Phi-ratio and fibonacci pattern detection in seq,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.FIELD_GEOMETRY.source,text,1,1,0,,,,shadow_hunting/shadow_data_mining.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.FIELD_GEOMETRY.functions,list,1,1,0,,,,"[""detect_geometric_coherence"", ""detect_field_cou",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.FIELD_GEOMETRY.description,text,1,1,0,,,,Geometric coherence scoring and frequency-domain,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.COHERENCE_METRICS.source,text,1,1,0,,,,shadow_hunting/coupling_framework.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.COHERENCE_METRICS.classes,list,1,1,0,,,,"[""GeometricCouplingSystem"", ""PhotosyntheticCoupl",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.COHERENCE_METRICS.description,text,1,1,0,,,,Universal coupling framework with energy-mode sw,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.BIOELECTRIC.source,text,1,1,0,,,,shadow_hunting/bioelectric_protocol.py,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.BIOELECTRIC.classes,list,1,1,0,,,,"[""MorphogeneticField"", ""RegenerationSimulator""]",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.BIOELECTRIC.description,text,1,1,0,,,,Bioelectric stimulation protocols based on Levin,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.TOOLS.source,text,1,1,0,,,,shadow_hunting/tools/,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.TOOLS.functions,list,1,1,0,,,,"[""hunt_shadows"", ""quick_scan"", ""reverse_power"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.TOOLS.description,text,1,1,0,,,,Interactive exploration tools for shadow hunting,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.KNOWLEDGE.source,text,1,1,0,,,,shadow_hunting/knowledge/,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.KNOWLEDGE.classes,list,1,1,0,,,,"[""ScopeMapper"", ""EdgeExplorer"", ""ApplicationBuil",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.KNOWLEDGE.functions,list,1,1,0,,,,"[""liberate"", ""map_scope"", ""recontextualize_silen",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.KNOWLEDGE.description,text,1,1,0,,,,Knowledge-liberation pipeline (vendored from Log,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.source,text,1,1,0,,,,shadow_hunting/knowledge/,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.classes,list,1,1,0,,,,"[""AIBlindSpotCatalog"", ""CriticalThinkingReport"",",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.functions,list,1,1,0,,,,"[""check_response"", ""self_scope"", ""flip_frame"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.protocol,text,1,1,0,,,,shadow_hunting/knowledge/AGENTS.md,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,exports.SHADOW.AI_CRITICAL_THINKING.description,text,1,1,0,,,,AI critical-thinking toolkit (CC0): provenance-t,VOID,VOID,,VOID,VOID,VOID,VOID

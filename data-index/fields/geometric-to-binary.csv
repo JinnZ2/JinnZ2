@@ -1,184 +1,184 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-*.json,fieldlink.version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.updated,date,1,1,0,,,,2026-04-23T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.role,list,1,1,0,,,,"[""physics-layer"", ""equation-registry"", ""morphism",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.repo,text,1,1,0,,,,https://github.com/JinnZ2/geometric-to-binary,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.description,text,1,1,0,,,,"SymPy equation registry (90 equations, 23 domain",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].name,text,1,1,0,,,,computational-bridge,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].ref,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].direction,text,1,1,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].relation,text,1,1,0,,,,silicon_compilation_layer,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].paths,list,1,1,0,,,,"[""bridge_contract_manifest.json"", ""cross_repo_br",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].mounts,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].exports,list,1,1,0,,,,"[{""local"": ""physics_playground.py"", ""as"": ""physi",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].entities_consumed,list,1,1,0,,,,"[""SILICON.STATE"", ""SILICON.REGIME_BLEND"", ""GEOME",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].entities_exported,list,1,1,0,,,,"[""REGISTRY.EQUATION"", ""GRAPH.MORPHISM"", ""MORPHIS",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].interface,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].canonical_entry_points,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.sources[].consent,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.layer_map._comment,text,1,1,0,,,,Division of responsibility between the two repos,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.layer_map.this_repo_owns,list,1,1,0,,,,"[""equation_registry"", ""morphism_graph"", ""propell",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.layer_map.bridge_repo_owns,list,1,1,0,,,,"[""geometry_to_silicon_rigorous"", ""silicon_to_gra",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map._comment,text,1,1,0,,,,DRAFT — human review requested. Maps this repo's,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.acoustics.bridge_domains,list,1,1,0,,,,"[""sound""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.acoustics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.electromagnetism.bridge_domains,list,1,1,0,,,,"[""electric"", ""magnetic"", ""light""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.electromagnetism.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.optics.bridge_domains,list,1,1,0,,,,"[""light"", ""wave""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.optics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.fluid_dynamics.bridge_domains,list,1,1,0,,,,"[""pressure"", ""wave""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.fluid_dynamics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.thermodynamics.bridge_domains,list,1,1,0,,,,"[""thermal""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.thermodynamics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.statistical.bridge_domains,list,1,1,0,,,,"[""thermal""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.statistical.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.general_relativity.bridge_domains,list,1,1,0,,,,"[""gravity""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.general_relativity.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.astrophysics.bridge_domains,list,1,1,0,,,,"[""gravity""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.astrophysics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.cosmology.bridge_domains,list,1,1,0,,,,"[""gravity""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.cosmology.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.classical_mechanics.bridge_domains,list,1,1,0,,,,"[""wave"", ""gravity"", ""pressure""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.classical_mechanics.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.relativity.bridge_domains,list,1,1,0,,,,"[""wave"", ""light""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.relativity.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.plasma_physics.bridge_domains,list,1,1,0,,,,"[""electric"", ""magnetic"", ""thermal""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.plasma_physics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.condensed_matter.bridge_domains,list,1,1,0,,,,"[""electric"", ""magnetic"", ""geometric_fiber""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.condensed_matter.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.nuclear_physics.bridge_domains,list,1,1,0,,,,"[""chemical""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.nuclear_physics.confidence,text,1,1,0,,,,loose,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.high_energy_string.bridge_domains,list,1,1,0,,,,"[""geometric_fiber""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.high_energy_string.confidence,text,1,1,0,,,,loose,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.quantum.bridge_domains,list,1,1,0,,,,"[""wave"", ""geometric_fiber""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.quantum.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.nonlinear_dynamics.bridge_domains,list,1,1,0,,,,"[""cyclic"", ""vortex""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.nonlinear_dynamics.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.biophysics.bridge_domains,list,1,1,0,,,,"[""chemical"", ""biomachine""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.biophysics.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.molecular_biology.bridge_domains,list,1,1,0,,,,"[""chemical""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.molecular_biology.confidence,text,1,1,0,,,,sharp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.population_dynamics.bridge_domains,list,1,1,0,,,,"[""community"", ""resilience"", ""coop""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.population_dynamics.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.ecology_systems.bridge_domains,list,1,1,0,,,,"[""resilience"", ""coop""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.ecology_systems.confidence,text,1,1,0,,,,partial,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.neuroscience.bridge_domains,list,1,1,0,,,,"[""consciousness"", ""emotion""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.neuroscience.confidence,text,1,1,0,,,,loose,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.information_theory.bridge_domains,list,1,1,0,,,,"[""cyclic"", ""geometric_fiber""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.physics_to_bridge_domain_map.information_theory.confidence,text,1,1,0,,,,loose,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.consent.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,rates,list,1,1,0,,,,"[""Z=rhov_s"", ""(d2p)/(dt^2)=v_s^2(d2p)/(dx^2)"", """,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,bounds,list,1,1,0,,,,"[""scalar,stationary,acoustic"", ""scalar,stationar",VOID,VOID,VOID,VOID,3-tuple,CLAIM_SCHEMA.py:17
-*.json,cond,list,1,1,0,,,,"[""domain=acoustics"", ""domain=ecology_systems"", """,VOID,VOID,VOID,VOID,list of constraints,CLAIM_SCHEMA.py:18
-*.json,rel,list,1,1,0,,,,"[""acoustic_wave_equation"", ""continuity_1d"", ""wav",VOID,VOID,VOID,VOID,coupled claim IDs,CLAIM_SCHEMA.py:19
-*.json,fail,list,1,1,0,,,,"[""form_invalid"", ""classical_limit_hbar_to_0"", ""f",VOID,VOID,VOID,VOID,invalid_if conditions,CLAIM_SCHEMA.py:20
-*.json,meas,list,1,1,0,,,,"[""Z"", ""rho"", ""v_s"", ""p"", ""B"", ""B_0"", ""A"", ""E_a"",",VOID,VOID,VOID,VOID,how dX/dt is measured,CLAIM_SCHEMA.py:21
-*.json,schema,text,1,1,0,,,,claims v1 (see CLAIM_SCHEMA.py); every entry is ,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,domain,text,1,1,0,,,,modern_mathematical_models,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,level,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,module,text,1,1,0,,,,modern_sims.py,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,note,list,1,1,0,,,,"[""This is the symbolic surface of modern_sims.py",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,claims[].id,text,12,12,0,,,,koopman_lift,VOID,VOID,VOID,VOID,"8-char id, e.g. ""mulch_h2o""",CLAIM_SCHEMA.py:15
-*.json,claims[].claim,text,12,12,0,,,,d(observable)/dt = Koopman_operator(observable):,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,claims[].scope,text,12,12,0,,,,dissipative ODEs away from fixed-point degenerac,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,claims[].sim,text,12,12,0,,,,koopman_dmd,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,claims[].anchor,text,12,12,0,,,,van_der_pol,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,claims[].morphism,text,12,12,0,,,,nonlinear_to_linear_observable_lift,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,schema_version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_comment,text,1,1,0,,,,Sensor → PhysicsDomain mapping for the geometric,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,tiers.1_minimal,list,1,1,0,,,,"[""soil_moisture"", ""temp_ambient"", ""temp_soil_inf",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,tiers.2_spectrum,list,1,1,0,,,,"[""light_spectrum"", ""atmosphere"", ""uv_sensor""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,tiers.3_rf,list,1,1,0,,,,"[""rf_spectrum_scanner""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,epi_taxonomy._comment,text,1,1,0,,,,Mirrors the precedent set by JinnZ2/JinnZ2/Rando,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,epi_taxonomy.measured,text,1,1,0,,,,Direct physical reading of a measurable physical,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,epi_taxonomy.measured_inferred_id,text,1,1,0,,,,Reading is direct but identification of subject ,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,epi_taxonomy.measured_needs_interpretation,text,1,1,0,,,,Reading is direct but spectral/contextual interp,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.soil_moisture.hardware,text,1,1,0,,,,capacitive probe (1-wire or analog-to-USB),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.soil_moisture.physics_domains,list,1,1,0,,,,"[""fluid_dynamics"", ""biophysics""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.soil_moisture.log_fields,list,1,1,0,,,,"[""timestamp"", ""raw_ohms"", ""inferred_water_conten",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.soil_moisture.epi,text,1,1,0,,,,measured,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.soil_moisture.epi_confidence,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.soil_moisture.tier,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_ambient.hardware,text,1,1,0,,,,DS18B20 (-55°C to +125°C),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_ambient.physics_domains,list,1,1,0,,,,"[""thermodynamics""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_ambient.log_fields,list,1,1,0,,,,"[""timestamp"", ""location"", ""celsius""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_ambient.epi,text,1,1,0,,,,measured,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_ambient.epi_confidence,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_ambient.tier,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_soil_infrared.hardware,text,1,1,0,,,,MLX90614 IR (non-contact),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_soil_infrared.physics_domains,list,1,1,0,,,,"[""thermodynamics"", ""optics""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_soil_infrared.log_fields,list,1,1,0,,,,"[""timestamp"", ""target_temp"", ""ambient_ref""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_soil_infrared.epi,text,1,1,0,,,,measured,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_soil_infrared.epi_confidence,number,1,1,0,,0.9,0.9,0.9,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.temp_soil_infrared.tier,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.motion_acoustic.hardware,text,1,1,0,,,,PIR motion + USB microphone,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.motion_acoustic.physics_domains,list,1,1,0,,,,"[""acoustics"", ""ecology_systems"", ""neuroscience""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.motion_acoustic.log_fields,list,1,1,0,,,,"[""timestamp"", ""motion_event"", ""audio_file_hash""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.motion_acoustic.epi,text,1,1,0,,,,measured_inferred_id,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.motion_acoustic.epi_confidence,number,1,1,0,,0.75,0.75,0.75,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.motion_acoustic.tier,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.light_spectrum.hardware,text,1,1,0,,,,AS7341 (9-channel VIS+NIR),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.light_spectrum.physics_domains,list,1,1,0,,,,"[""optics"", ""molecular_biology""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.light_spectrum.log_fields,list,1,1,0,,,,"[""timestamp"", ""wavelength_channels"", ""inferred_p",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.light_spectrum.epi,text,1,1,0,,,,measured,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.light_spectrum.epi_confidence,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.light_spectrum.tier,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.atmosphere.hardware,text,1,1,0,,,,BME680 (temp/humidity/pressure/gas),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.atmosphere.physics_domains,list,1,1,0,,,,"[""thermodynamics"", ""fluid_dynamics"", ""molecular_",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.atmosphere.log_fields,list,1,1,0,,,,"[""timestamp"", ""temperature"", ""humidity"", ""pressu",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.atmosphere.epi,text,1,1,0,,,,measured,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.atmosphere.epi_confidence,number,1,1,0,,0.88,0.88,0.88,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.atmosphere.tier,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.uv_sensor.hardware,text,1,1,0,,,,VEML6075 (UVA+UVB),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.uv_sensor.physics_domains,list,1,1,0,,,,"[""optics"", ""biophysics""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.uv_sensor.log_fields,list,1,1,0,,,,"[""timestamp"", ""uva"", ""uvb"", ""uv_index""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.uv_sensor.epi,text,1,1,0,,,,measured,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.uv_sensor.epi_confidence,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.uv_sensor.tier,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.rf_spectrum_scanner.hardware,text,1,1,0,,,,RTL-SDR dongle (24 MHz – 1766 MHz),VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.rf_spectrum_scanner.physics_domains,list,1,1,0,,,,"[""electromagnetism"", ""information_theory""]",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.rf_spectrum_scanner.log_fields,list,1,1,0,,,,"[""timestamp"", ""frequency_ranges"", ""power_levels""",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.rf_spectrum_scanner.epi,text,1,1,0,,,,measured_needs_interpretation,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.rf_spectrum_scanner.epi_confidence,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,sensors.rf_spectrum_scanner.tier,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_field_link._comment,text,1,1,0,,,,How this file plugs into the rest of the stack. ,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_field_link.drivers_repo,text,1,1,0,,,,https://github.com/JinnZ2/Symbolic-sensor-suite,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_field_link.rf_interpretation,text,1,1,0,,,,https://github.com/JinnZ2/Noise-as-Information-S,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_field_link.transmission_layer,list,1,1,0,,,,"[""https://github.com/JinnZ2/TRDAP"", ""https://git",VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_field_link.bridge_contract,text,1,1,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,VOID,VOID,VOID,VOID
-*.json,_field_link.consumed_by_sim,text,1,1,0,,,,connections_sims.py:sensor_activation_paths,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/geometric-to-binary,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,d45cde3a7be72b51bd793a0a8fba3fa3c53cc9a8,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].id,text,8,8,0,,,,NP-001,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].file,text,8,8,0,,,,sensors_to_physics.json,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,8,8,0,,,,sensors.soil_moisture.epi_confidence,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].value,number,8,8,0,,0.65,0.95,0.85,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,8,8,0,,,,UNSOURCED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].signals,list,8,5,3,,,,"[""PRECISION_EXCESS""]",VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,8,8,0,,,,CLAIM_VALUE,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,8,8,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,8,8,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,8,8,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].status,text,8,8,0,,,,PROPOSED,VOID,VOID,VOID,VOID,VOID,VOID
-audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
-audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,8,0,8,null x8,,,,VOID,VOID,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
-audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+*.json,fieldlink.version,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.updated,date,1,1,0,,,,2026-04-23T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.role,list,1,1,0,,,,"[""physics-layer"", ""equation-registry"", ""morphism",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.repo,text,1,1,0,,,,https://github.com/JinnZ2/geometric-to-binary,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.description,text,1,1,0,,,,"SymPy equation registry (90 equations, 23 domain",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].name,text,1,1,0,,,,computational-bridge,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].ref,text,1,1,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].direction,text,1,1,0,,,,bidirectional,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].relation,text,1,1,0,,,,silicon_compilation_layer,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].paths,list,1,1,0,,,,"[""bridge_contract_manifest.json"", ""cross_repo_br",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].mounts,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].exports,list,1,1,0,,,,"[{""local"": ""physics_playground.py"", ""as"": ""physi",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].entities_consumed,list,1,1,0,,,,"[""SILICON.STATE"", ""SILICON.REGIME_BLEND"", ""GEOME",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].entities_exported,list,1,1,0,,,,"[""REGISTRY.EQUATION"", ""GRAPH.MORPHISM"", ""MORPHIS",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].interface,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].canonical_entry_points,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.sources[].consent,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.layer_map._comment,text,1,1,0,,,,Division of responsibility between the two repos,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.layer_map.this_repo_owns,list,1,1,0,,,,"[""equation_registry"", ""morphism_graph"", ""propell",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.layer_map.bridge_repo_owns,list,1,1,0,,,,"[""geometry_to_silicon_rigorous"", ""silicon_to_gra",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map._comment,text,1,1,0,,,,DRAFT — human review requested. Maps this repo's,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.acoustics.bridge_domains,list,1,1,0,,,,"[""sound""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.acoustics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.electromagnetism.bridge_domains,list,1,1,0,,,,"[""electric"", ""magnetic"", ""light""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.electromagnetism.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.optics.bridge_domains,list,1,1,0,,,,"[""light"", ""wave""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.optics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.fluid_dynamics.bridge_domains,list,1,1,0,,,,"[""pressure"", ""wave""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.fluid_dynamics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.thermodynamics.bridge_domains,list,1,1,0,,,,"[""thermal""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.thermodynamics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.statistical.bridge_domains,list,1,1,0,,,,"[""thermal""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.statistical.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.general_relativity.bridge_domains,list,1,1,0,,,,"[""gravity""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.general_relativity.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.astrophysics.bridge_domains,list,1,1,0,,,,"[""gravity""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.astrophysics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.cosmology.bridge_domains,list,1,1,0,,,,"[""gravity""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.cosmology.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.classical_mechanics.bridge_domains,list,1,1,0,,,,"[""wave"", ""gravity"", ""pressure""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.classical_mechanics.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.relativity.bridge_domains,list,1,1,0,,,,"[""wave"", ""light""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.relativity.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.plasma_physics.bridge_domains,list,1,1,0,,,,"[""electric"", ""magnetic"", ""thermal""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.plasma_physics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.condensed_matter.bridge_domains,list,1,1,0,,,,"[""electric"", ""magnetic"", ""geometric_fiber""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.condensed_matter.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.nuclear_physics.bridge_domains,list,1,1,0,,,,"[""chemical""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.nuclear_physics.confidence,text,1,1,0,,,,loose,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.high_energy_string.bridge_domains,list,1,1,0,,,,"[""geometric_fiber""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.high_energy_string.confidence,text,1,1,0,,,,loose,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.quantum.bridge_domains,list,1,1,0,,,,"[""wave"", ""geometric_fiber""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.quantum.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.nonlinear_dynamics.bridge_domains,list,1,1,0,,,,"[""cyclic"", ""vortex""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.nonlinear_dynamics.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.biophysics.bridge_domains,list,1,1,0,,,,"[""chemical"", ""biomachine""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.biophysics.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.molecular_biology.bridge_domains,list,1,1,0,,,,"[""chemical""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.molecular_biology.confidence,text,1,1,0,,,,sharp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.population_dynamics.bridge_domains,list,1,1,0,,,,"[""community"", ""resilience"", ""coop""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.population_dynamics.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.ecology_systems.bridge_domains,list,1,1,0,,,,"[""resilience"", ""coop""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.ecology_systems.confidence,text,1,1,0,,,,partial,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.neuroscience.bridge_domains,list,1,1,0,,,,"[""consciousness"", ""emotion""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.neuroscience.confidence,text,1,1,0,,,,loose,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.information_theory.bridge_domains,list,1,1,0,,,,"[""cyclic"", ""geometric_fiber""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.physics_to_bridge_domain_map.information_theory.confidence,text,1,1,0,,,,loose,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.offline,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.license,text,1,1,0,,,,CC0-1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,fieldlink.consent.share_ok,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,rates,list,1,1,0,,,,"[""Z=rhov_s"", ""(d2p)/(dt^2)=v_s^2(d2p)/(dx^2)"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,bounds,list,1,1,0,,,,"[""scalar,stationary,acoustic"", ""scalar,stationar",VOID,VOID,,VOID,VOID,3-tuple,CLAIM_SCHEMA.py:17
+*.json,cond,list,1,1,0,,,,"[""domain=acoustics"", ""domain=ecology_systems"", """,VOID,VOID,,VOID,VOID,list of constraints,CLAIM_SCHEMA.py:18
+*.json,rel,list,1,1,0,,,,"[""acoustic_wave_equation"", ""continuity_1d"", ""wav",VOID,VOID,,VOID,VOID,coupled claim IDs,CLAIM_SCHEMA.py:19
+*.json,fail,list,1,1,0,,,,"[""form_invalid"", ""classical_limit_hbar_to_0"", ""f",VOID,VOID,,VOID,VOID,invalid_if conditions,CLAIM_SCHEMA.py:20
+*.json,meas,list,1,1,0,,,,"[""Z"", ""rho"", ""v_s"", ""p"", ""B"", ""B_0"", ""A"", ""E_a"",",VOID,VOID,,VOID,VOID,how dX/dt is measured,CLAIM_SCHEMA.py:21
+*.json,schema,text,1,1,0,,,,claims v1 (see CLAIM_SCHEMA.py); every entry is ,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,domain,text,1,1,0,,,,modern_mathematical_models,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,level,number,1,1,0,,6,6,6,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,module,text,1,1,0,,,,modern_sims.py,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,note,list,1,1,0,,,,"[""This is the symbolic surface of modern_sims.py",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,claims[].id,text,12,12,0,,,,koopman_lift,VOID,VOID,,VOID,VOID,"8-char id, e.g. ""mulch_h2o""",CLAIM_SCHEMA.py:15
+*.json,claims[].claim,text,12,12,0,,,,d(observable)/dt = Koopman_operator(observable):,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,claims[].scope,text,12,12,0,,,,dissipative ODEs away from fixed-point degenerac,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,claims[].sim,text,12,12,0,,,,koopman_dmd,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,claims[].anchor,text,12,12,0,,,,van_der_pol,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,claims[].morphism,text,12,12,0,,,,nonlinear_to_linear_observable_lift,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,schema_version,number,1,1,0,,0.1,0.1,0.1,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_comment,text,1,1,0,,,,Sensor → PhysicsDomain mapping for the geometric,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,tiers.1_minimal,list,1,1,0,,,,"[""soil_moisture"", ""temp_ambient"", ""temp_soil_inf",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,tiers.2_spectrum,list,1,1,0,,,,"[""light_spectrum"", ""atmosphere"", ""uv_sensor""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,tiers.3_rf,list,1,1,0,,,,"[""rf_spectrum_scanner""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,epi_taxonomy._comment,text,1,1,0,,,,Mirrors the precedent set by JinnZ2/JinnZ2/Rando,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,epi_taxonomy.measured,text,1,1,0,,,,Direct physical reading of a measurable physical,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,epi_taxonomy.measured_inferred_id,text,1,1,0,,,,Reading is direct but identification of subject ,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,epi_taxonomy.measured_needs_interpretation,text,1,1,0,,,,Reading is direct but spectral/contextual interp,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.soil_moisture.hardware,text,1,1,0,,,,capacitive probe (1-wire or analog-to-USB),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.soil_moisture.physics_domains,list,1,1,0,,,,"[""fluid_dynamics"", ""biophysics""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.soil_moisture.log_fields,list,1,1,0,,,,"[""timestamp"", ""raw_ohms"", ""inferred_water_conten",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.soil_moisture.epi,text,1,1,0,,,,measured,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.soil_moisture.epi_confidence,number,1,1,0,,0.85,0.85,0.85,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.soil_moisture.tier,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_ambient.hardware,text,1,1,0,,,,DS18B20 (-55°C to +125°C),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_ambient.physics_domains,list,1,1,0,,,,"[""thermodynamics""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_ambient.log_fields,list,1,1,0,,,,"[""timestamp"", ""location"", ""celsius""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_ambient.epi,text,1,1,0,,,,measured,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_ambient.epi_confidence,number,1,1,0,,0.95,0.95,0.95,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_ambient.tier,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_soil_infrared.hardware,text,1,1,0,,,,MLX90614 IR (non-contact),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_soil_infrared.physics_domains,list,1,1,0,,,,"[""thermodynamics"", ""optics""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_soil_infrared.log_fields,list,1,1,0,,,,"[""timestamp"", ""target_temp"", ""ambient_ref""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_soil_infrared.epi,text,1,1,0,,,,measured,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_soil_infrared.epi_confidence,number,1,1,0,,0.9,0.9,0.9,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.temp_soil_infrared.tier,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.motion_acoustic.hardware,text,1,1,0,,,,PIR motion + USB microphone,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.motion_acoustic.physics_domains,list,1,1,0,,,,"[""acoustics"", ""ecology_systems"", ""neuroscience""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.motion_acoustic.log_fields,list,1,1,0,,,,"[""timestamp"", ""motion_event"", ""audio_file_hash""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.motion_acoustic.epi,text,1,1,0,,,,measured_inferred_id,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.motion_acoustic.epi_confidence,number,1,1,0,,0.75,0.75,0.75,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.motion_acoustic.tier,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.light_spectrum.hardware,text,1,1,0,,,,AS7341 (9-channel VIS+NIR),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.light_spectrum.physics_domains,list,1,1,0,,,,"[""optics"", ""molecular_biology""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.light_spectrum.log_fields,list,1,1,0,,,,"[""timestamp"", ""wavelength_channels"", ""inferred_p",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.light_spectrum.epi,text,1,1,0,,,,measured,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.light_spectrum.epi_confidence,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.light_spectrum.tier,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.atmosphere.hardware,text,1,1,0,,,,BME680 (temp/humidity/pressure/gas),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.atmosphere.physics_domains,list,1,1,0,,,,"[""thermodynamics"", ""fluid_dynamics"", ""molecular_",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.atmosphere.log_fields,list,1,1,0,,,,"[""timestamp"", ""temperature"", ""humidity"", ""pressu",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.atmosphere.epi,text,1,1,0,,,,measured,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.atmosphere.epi_confidence,number,1,1,0,,0.88,0.88,0.88,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.atmosphere.tier,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.uv_sensor.hardware,text,1,1,0,,,,VEML6075 (UVA+UVB),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.uv_sensor.physics_domains,list,1,1,0,,,,"[""optics"", ""biophysics""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.uv_sensor.log_fields,list,1,1,0,,,,"[""timestamp"", ""uva"", ""uvb"", ""uv_index""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.uv_sensor.epi,text,1,1,0,,,,measured,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.uv_sensor.epi_confidence,number,1,1,0,,0.7,0.7,0.7,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.uv_sensor.tier,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.rf_spectrum_scanner.hardware,text,1,1,0,,,,RTL-SDR dongle (24 MHz – 1766 MHz),VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.rf_spectrum_scanner.physics_domains,list,1,1,0,,,,"[""electromagnetism"", ""information_theory""]",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.rf_spectrum_scanner.log_fields,list,1,1,0,,,,"[""timestamp"", ""frequency_ranges"", ""power_levels""",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.rf_spectrum_scanner.epi,text,1,1,0,,,,measured_needs_interpretation,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.rf_spectrum_scanner.epi_confidence,number,1,1,0,,0.65,0.65,0.65,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,sensors.rf_spectrum_scanner.tier,number,1,1,0,,3,3,3,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_field_link._comment,text,1,1,0,,,,How this file plugs into the rest of the stack. ,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_field_link.drivers_repo,text,1,1,0,,,,https://github.com/JinnZ2/Symbolic-sensor-suite,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_field_link.rf_interpretation,text,1,1,0,,,,https://github.com/JinnZ2/Noise-as-Information-S,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_field_link.transmission_layer,list,1,1,0,,,,"[""https://github.com/JinnZ2/TRDAP"", ""https://git",VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_field_link.bridge_contract,text,1,1,0,,,,https://github.com/JinnZ2/Geometric-to-Binary-Co,VOID,VOID,,VOID,VOID,VOID,VOID
+*.json,_field_link.consumed_by_sim,text,1,1,0,,,,connections_sims.py:sensor_activation_paths,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.repo,text,1,1,0,,,,JinnZ2/geometric-to-binary,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.base_commit,text,1,1,0,,,,d45cde3a7be72b51bd793a0a8fba3fa3c53cc9a8,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.date,date,1,1,0,,,,2026-12-01,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.scanner,text,1,1,0,,,,numcheck.py (copy in JinnZ2/Living-Intelligence-,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.status,text,1,1,0,,,,PROPOSED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.counts.UNSOURCED,number,1,1,0,,8,8,8,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.kind_hint_counts.CLAIM_VALUE,number,1,1,0,,8,8,8,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.values,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.computed_output_excluded.files,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.values_edited,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.efficiency_scope_missing,number,1,1,0,,0,0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,summary.slots_added_2026_12_01,list,1,1,0,,,,"[""boundary"", ""environment_window""]",VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].id,text,8,8,0,,,,NP-001,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].file,text,8,8,0,,,,sensors_to_physics.json,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].json_path,text,8,8,0,,,,sensors.soil_moisture.epi_confidence,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].value,number,8,8,0,,0.65,0.95,0.85,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].candidate_class,text,8,8,0,,,,UNSOURCED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].signals,list,8,5,3,,,,"[""PRECISION_EXCESS""]",VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].kind_hint,text,8,8,0,,,,CLAIM_VALUE,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].source_present,true/false,8,8,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].suspected_origin,text,8,8,0,,,,PATTERN_FILL_SUSPECTED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reference_condition,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].units,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].method,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].rationale,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].fill_condition,text,8,8,0,,,,CLAIM_VALUE: source + method + reference conditi,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].reviewer,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].review_outcome,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].status,text,8,8,0,,,,PROPOSED,VOID,VOID,,VOID,VOID,VOID,VOID
+audit/number-provenance-2026-12-01/register.json,rows[].boundary,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,"where total_in is counted from and to. What sits outside it (waste heat, restarts, landfill, upkeep) is unregistered by the number",audit/number-provenance-2026-12-01/README.md:31
+audit/number-provenance-2026-12-01/register.json,rows[].environment_window,always empty,8,0,8,null x8,,,,VOID,VOID,,VOID,VOID,"the conditions the number holds in (temperature, season, load, range) and that the environment must stay within for it to apply",audit/number-provenance-2026-12-01/README.md:32
+audit/number-provenance-2026-12-01/register.json,computed_output_files,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID

@@ -35,7 +35,8 @@ Missing values look like this in the data. They are not the same thing:
 | `0` | a real zero: it was counted or measured, and it was nothing |
 
 In this index itself, most units and meanings are VOID. That is the honest state of the record: no file states them yet.
-Of 64,472 columns, a meaning was found for 2,609, a unit for 801, and a method for 51.
+Of 64,472 columns, a file states the unit of 46, and a method for 51. A meaning was found for 2,609: 45 written by a reader, 2,564
+matched by the program to a description near the data. For 737 more the name suggests a unit; that is a hint, and the unit stays VOID.
 
 ## Is a number measured? Check `kind` first
 
@@ -75,7 +76,8 @@ Of 64,472 columns, a meaning was found for 2,609, a unit for 801, and a method f
 | `type` | number, text, date, true/false, list |
 | `records_with_field`, `filled`, `left_empty`, `missing_marks` | counts: how often it appears, holds a value, is empty, or holds a missing-value word |
 | `lowest`, `highest`, `example` | what is in it now |
-| `units`, `units_from` | the unit, and the file and line that says so. `the field's own name` = read off a name such as `sulfate_mg_l` |
+| `units`, `units_from` | the unit, and the file that says so |
+| `name_suggests` | what the name looks like it means, for example `sulfate_mg_l` looks like mg/L. **Nobody has checked it. Not a unit.** The same letters can mean two things: `wind_speed_ms` is metres per second, `burst_ms` is milliseconds |
 | `how_obtained`, `how_from` | instrument, count, copy or calculation, and the file that says so |
 | `meaning`, `meaning_from` | what the column holds, and the file (and line) that says so |
 
@@ -83,6 +85,7 @@ Of 64,472 columns, a meaning was found for 2,609, a unit for 801, and a method f
 
 | file | what it holds |
 |---|---|
+| `review_sample.csv` | the rows a reviewer is asked to check, picked by a fixed rule and not by the writer |
 | `definitions.jsonl` | the entries a reader wrote by hand, each naming its source. Add to this file, not to the tables |
 | `damaged.csv` | 84 lines: files that do not parse as JSON, or tables with rows of the wrong length. Their content is still in the original, readable by eye |
 | `left_out.csv` | every data file **not** indexed, with the reason |
@@ -102,7 +105,8 @@ python3 build_index.py check CLONES_DIR .     # reads each CSV copy back and com
 ```text
 OBSERVED   439 CSV copies read back equal to their originals, value for value
 OBSERVED   three econ_ tables: rerunning the model gives the same rows, so the repairs rest on the program, not on a guess
-DERIVED    a unit read off a name is only as good as the name
+DERIVED    name_suggests is only as good as the name. An earlier version of this index wrote those 755 hints as units, and at
+           least 17 were wrong or had two readings; they were moved out of the units column on 2026-12-29
 OPEN       kind, unit and method are VOID for most datasets: a reader has to open each one
 OPEN       YAML files: only top-level names are read (no YAML reader in the Python standard library)
 OPEN       a meaning taken from a comment or a list near the data may belong to a like-named column: check meaning_from

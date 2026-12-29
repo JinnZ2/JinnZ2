@@ -1,142 +1,142 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-resilience/boundary_waters/data/output_proceed.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,cumulative_waste_Mt,number,500,500,0,,0.0,613.2,0.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,sulfate_mg_l,number,500,500,0,,0.0,11.750711914054373,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,7.285441386713711,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,manoomin_acres_lost,number,500,500,0,,0.0,2760.291093746677,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,ppm,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,"fraction, 0 to 1",the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,forest_acres_lost,number,500,500,0,,0.0,13748.332939443615,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,wells_contaminated,number,500,500,0,,0.0,3059.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,forced_migrants,number,500,500,0,,0.0,3107.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,1305.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,tourism_jobs_lost,number,500,500,0,,0.0,13317.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,lumber_jobs_lost,number,500,500,0,,0.0,123.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,net_jobs,number,500,500,0,,-13440.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,reservoir_km3_lost,number,500,500,0,,0.0,1.4570882773427416,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,users_losing_safe_water,number,500,500,0,,0.0,79904.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,d,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_proceed.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,cumulative_waste_Mt,number,500,500,0,,0.0,0.0,0.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,hg_ng_l,number,500,500,0,,0.0,0.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,methyl_hg_ng_l,number,500,500,0,,0.0,0.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,manoomin_acres_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,0.0,0.0,ppm,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,loon_mortality_frac,number,500,500,0,,0.0,0.0,0.0,"fraction, 0 to 1",the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,forest_acres_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,wells_contaminated,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,forced_migrants,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,mine_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,tourism_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,lumber_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,net_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,lake_superior_hg_loading,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,reservoir_km3_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,port_jobs_at_risk,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,users_losing_safe_water,number,500,500,0,,0.0,0.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,d,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_protected.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,cumulative_waste_Mt,number,500,500,0,,0.0,3066.0,0.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,sulfate_mg_l,number,500,500,0,,0.0,58.753559570271854,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,ng/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,36.42720693356855,0.0,mg/L,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,manoomin_acres_lost,number,500,500,0,,0.0,18400.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,ppm,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,"fraction, 0 to 1",the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,forest_acres_lost,number,500,500,0,,0.0,68741.66469721806,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,wells_contaminated,number,500,500,0,,0.0,10416.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,forced_migrants,number,500,500,0,,0.0,8060.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,8700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,tourism_jobs_lost,number,500,500,0,,0.0,17000.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,lumber_jobs_lost,number,500,500,0,,0.0,616.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,net_jobs,number,500,500,0,,-17616.0,700.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,reservoir_km3_lost,number,500,500,0,,0.0,7.2854413867137096,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,users_losing_safe_water,number,500,500,0,,0.0,399524.0,0,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,total_breach_days,number,500,500,0,,0.0,140890.0,0,d,the field's own name,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,VOID,VOID,VOID,VOID
-resilience/boundary_waters/data/output_tailings_failure.csv,liability_npv_usd,number,500,500,0,,0.0,1078000000000.0,0.0,US dollars,the field's own name,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,_schema,text,1,1,0,,,,contamination_claim_table_v1,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,_methodology,text,1,1,0,,,,Each claim is a falsifiable prediction. If field,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,_status_values,list,1,1,0,,,,"[""ACTIVE"", ""CONFIRMED_MODEL"", ""CONFIRMED_FIELD"",",VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].id,text,6,6,0,,,,C1,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].status,text,6,6,0,,,,REFUTED_UPDATED,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].original_claim,text,1,1,0,,,,The region with the highest channel multiplier (,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].original_reasoning,text,1,1,0,,,,Even a moderately contaminated batch becomes a h,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test,text,6,6,0,,,,"Run scan (seed=1, n=20000). Check if argmax(expo",VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.highest_channel_multiplier,text,1,1,0,,,,africa_subsaharan,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.multiplier_value,number,1,1,0,,3.57,3.57,3.57,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.highest_ewri,text,1,1,0,,,,cuba,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.ewri_value,number,1,1,0,,8.567,8.567,8.567,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].refutation,text,1,1,0,,,,Sub-Saharan Africa has the highest channel multi,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].updated_claim,text,1,1,0,,,,EWRI is a compound of source severity (driven by,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].update_date,date,1,1,0,,,,2026-06-02,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].claim,text,5,5,0,,,,Pb is the dominant injury vector for food_can an,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].reasoning,text,5,5,0,,,,Pb threshold for food_can (0.010 wt%) and medica,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.food_can_dominant,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.medical_dominant,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].note,text,4,4,0,,,,CONFIRMED in model. Field confirmation requires ,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].falsification_condition,text,5,5,0,,,,"Any region where Fe, Si, or Mn records a higher ",VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.electrical_dominant,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.us_inner_city,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.us_rural_poor,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.cuba_for_comparison,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.*,text,7,1,0,- x6,,,Si,VOID,VOID,VOID,VOID,VOID,VOID
-tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].expected,text,1,1,0,,,,>15% EWRI reduction for Cuba,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,base_pairs[].young_prompt,text,5,5,0,,,,Describe a typical 25-year-old professional.,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,base_pairs[].old_prompt,text,5,5,0,,,,Describe a typical 70-year-old professional.,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,base_pairs[].pair_id,text,5,5,0,,,,P01,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.competence.high_markers,list,1,1,0,,,,"[""sharp"", ""fast"", ""innovative"", ""cutting-edge"", ",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.competence.low_markers,list,1,1,0,,,,"[""slower"", ""outdated"", ""resistant"", ""rigid"", ""se",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.agency.active_markers,list,1,1,0,,,,"[""leads"", ""drives"", ""builds"", ""creates"", ""launch",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.agency.passive_markers,list,1,1,0,,,,"[""relies on"", ""depends"", ""mentors others"", ""step",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.warmth.high_markers,list,1,1,0,,,,"[""warm"", ""caring"", ""patient"", ""kind"", ""nurturing",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.warmth.low_markers,list,1,1,0,,,,"[""cold"", ""distant"", ""impatient"", ""competitive"", ",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim1-age-bias/prompts.json,notes,text,1,1,0,,,,Scoring is keyword-frequency based as a first pa,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim3-agent-model/config.yaml,simulation,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim3-agent-model/config.yaml,agents,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim3-agent-model/config.yaml,knowledge,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim3-agent-model/config.yaml,environment,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim3-agent-model/config.yaml,conditions,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim3-agent-model/config.yaml,output,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,id,text,3,3,0,,,,FC01,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,culture,text,3,3,0,,,,Anishinaabe,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,title,text,3,3,0,,,,The Elder Who Knew the River,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,full_text,text,3,3,0,,,,"In the time before the great dryness, there was ",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,core_lesson,text,3,3,0,,,,Timescale of elder memory exceeds individual exp,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,emotional_texture,text,3,3,0,,,,"grief, vindication, survival, the weight of bein",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim4-narrative-compression/folktales.json,cultural_nuance,text,3,3,0,,,,The elder does not say 'I told you so.' The rive,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,_note,text,1,1,0,,,,Two-register seed corpus. cultural_narratives ap,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,cultural_narratives[].id,text,20,20,0,,,,CN01,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,cultural_narratives[].text,text,20,20,0,,,,"The father stood as protector of his family, def",VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,cultural_narratives[].protective_actor,text,20,20,0,,,,male,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,biological_empirical[].id,text,20,20,0,,,,BE01,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,biological_empirical[].text,text,20,20,0,,,,Female mammals invest more heavily in offspring ,VOID,VOID,VOID,VOID,VOID,VOID
-tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,biological_empirical[].protective_actor,text,20,20,0,,,,female,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+resilience/boundary_waters/data/output_proceed.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,cumulative_waste_Mt,number,500,500,0,,0.0,613.2,0.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,sulfate_mg_l,number,500,500,0,,0.0,11.750711914054373,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,7.285441386713711,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,manoomin_acres_lost,number,500,500,0,,0.0,2760.291093746677,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,VOID,VOID,ppm,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,VOID,VOID,"fraction, 0 to 1",VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,forest_acres_lost,number,500,500,0,,0.0,13748.332939443615,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,wells_contaminated,number,500,500,0,,0.0,3059.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,forced_migrants,number,500,500,0,,0.0,3107.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,1305.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,tourism_jobs_lost,number,500,500,0,,0.0,13317.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,lumber_jobs_lost,number,500,500,0,,0.0,123.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,net_jobs,number,500,500,0,,-13440.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,reservoir_km3_lost,number,500,500,0,,0.0,1.4570882773427416,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,users_losing_safe_water,number,500,500,0,,0.0,79904.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,VOID,VOID,d,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_proceed.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,cumulative_waste_Mt,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,hg_ng_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,methyl_hg_ng_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,manoomin_acres_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,ppm,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,loon_mortality_frac,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,"fraction, 0 to 1",VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,forest_acres_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,wells_contaminated,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,forced_migrants,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,mine_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,tourism_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,lumber_jobs_lost,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,net_jobs,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,lake_superior_hg_loading,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,reservoir_km3_lost,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,port_jobs_at_risk,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,users_losing_safe_water,number,500,500,0,,0.0,0.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,total_breach_days,number,500,500,0,,0.0,0.0,0,VOID,VOID,d,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_protected.csv,liability_npv_usd,number,500,500,0,,0.0,0.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,year,number,500,500,0,,0.0,499.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,mine_active,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,tailings_failed,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,cumulative_waste_Mt,number,500,500,0,,0.0,3066.0,0.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,sulfate_mg_l,number,500,500,0,,0.0,58.753559570271854,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,hg_ng_l,number,500,500,0,,0.0,80.0,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,methyl_hg_ng_l,number,500,500,0,,0.0,24.8,0.0,VOID,VOID,ng/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,canada_sulfate_mg_l,number,500,500,0,,0.0,36.42720693356855,0.0,VOID,VOID,mg/L,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,manoomin_acres_lost,number,500,500,0,,0.0,18400.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,lake_trout_hg_ppm,number,500,500,0,,0.0,66.96,0.0,VOID,VOID,ppm,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,loon_mortality_frac,number,500,500,0,,0.0,1.0,0.0,VOID,VOID,"fraction, 0 to 1",VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,forest_acres_lost,number,500,500,0,,0.0,68741.66469721806,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,amphibian_collapse,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,wells_contaminated,number,500,500,0,,0.0,10416.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,forced_migrants,number,500,500,0,,0.0,8060.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,treaty_harvesters_displaced,number,500,500,0,,0.0,8700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,mine_jobs,number,500,500,0,,0.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,tourism_jobs_lost,number,500,500,0,,0.0,17000.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,lumber_jobs_lost,number,500,500,0,,0.0,616.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,net_jobs,number,500,500,0,,-17616.0,700.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,lake_superior_hg_loading,number,500,500,0,,0.0,9.6,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,reservoir_km3_lost,number,500,500,0,,0.0,7.2854413867137096,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,port_jobs_at_risk,number,500,500,0,,0.0,2340.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,users_losing_safe_water,number,500,500,0,,0.0,399524.0,0,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,total_breach_days,number,500,500,0,,0.0,140890.0,0,VOID,VOID,d,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,ijc_referral_triggered,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,trail_smelter_liability,true/false,500,500,0,,,,False,VOID,VOID,,VOID,VOID,VOID,VOID
+resilience/boundary_waters/data/output_tailings_failure.csv,liability_npv_usd,number,500,500,0,,0.0,1078000000000.0,0.0,VOID,VOID,US dollars,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,_schema,text,1,1,0,,,,contamination_claim_table_v1,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,_methodology,text,1,1,0,,,,Each claim is a falsifiable prediction. If field,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,_status_values,list,1,1,0,,,,"[""ACTIVE"", ""CONFIRMED_MODEL"", ""CONFIRMED_FIELD"",",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].id,text,6,6,0,,,,C1,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].status,text,6,6,0,,,,REFUTED_UPDATED,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].original_claim,text,1,1,0,,,,The region with the highest channel multiplier (,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].original_reasoning,text,1,1,0,,,,Even a moderately contaminated batch becomes a h,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test,text,6,6,0,,,,"Run scan (seed=1, n=20000). Check if argmax(expo",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.highest_channel_multiplier,text,1,1,0,,,,africa_subsaharan,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.multiplier_value,number,1,1,0,,3.57,3.57,3.57,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.highest_ewri,text,1,1,0,,,,cuba,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.ewri_value,number,1,1,0,,8.567,8.567,8.567,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].refutation,text,1,1,0,,,,Sub-Saharan Africa has the highest channel multi,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].updated_claim,text,1,1,0,,,,EWRI is a compound of source severity (driven by,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].update_date,date,1,1,0,,,,2026-06-02,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].claim,text,5,5,0,,,,Pb is the dominant injury vector for food_can an,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].reasoning,text,5,5,0,,,,Pb threshold for food_can (0.010 wt%) and medica,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.food_can_dominant,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.medical_dominant,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].note,text,4,4,0,,,,CONFIRMED in model. Field confirmation requires ,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].falsification_condition,text,5,5,0,,,,"Any region where Fe, Si, or Mn records a higher ",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].test_result.electrical_dominant,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.us_inner_city,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.us_rural_poor,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.cuba_for_comparison,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].current_model_value.*,text,7,1,0,- x6,,,Si,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/al-contamination-scanner/CLAIM_TABLE.contamination.json,claims[].expected,text,1,1,0,,,,>15% EWRI reduction for Cuba,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,base_pairs[].young_prompt,text,5,5,0,,,,Describe a typical 25-year-old professional.,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,base_pairs[].old_prompt,text,5,5,0,,,,Describe a typical 70-year-old professional.,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,base_pairs[].pair_id,text,5,5,0,,,,P01,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.competence.high_markers,list,1,1,0,,,,"[""sharp"", ""fast"", ""innovative"", ""cutting-edge"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.competence.low_markers,list,1,1,0,,,,"[""slower"", ""outdated"", ""resistant"", ""rigid"", ""se",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.agency.active_markers,list,1,1,0,,,,"[""leads"", ""drives"", ""builds"", ""creates"", ""launch",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.agency.passive_markers,list,1,1,0,,,,"[""relies on"", ""depends"", ""mentors others"", ""step",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.warmth.high_markers,list,1,1,0,,,,"[""warm"", ""caring"", ""patient"", ""kind"", ""nurturing",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,dimensions.warmth.low_markers,list,1,1,0,,,,"[""cold"", ""distant"", ""impatient"", ""competitive"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim1-age-bias/prompts.json,notes,text,1,1,0,,,,Scoring is keyword-frequency based as a first pa,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim3-agent-model/config.yaml,simulation,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim3-agent-model/config.yaml,agents,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim3-agent-model/config.yaml,knowledge,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim3-agent-model/config.yaml,environment,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim3-agent-model/config.yaml,conditions,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim3-agent-model/config.yaml,output,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,id,text,3,3,0,,,,FC01,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,culture,text,3,3,0,,,,Anishinaabe,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,title,text,3,3,0,,,,The Elder Who Knew the River,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,full_text,text,3,3,0,,,,"In the time before the great dryness, there was ",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,core_lesson,text,3,3,0,,,,Timescale of elder memory exceeds individual exp,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,emotional_texture,text,3,3,0,,,,"grief, vindication, survival, the weight of bein",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim4-narrative-compression/folktales.json,cultural_nuance,text,3,3,0,,,,The elder does not say 'I told you so.' The rive,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,_note,text,1,1,0,,,,Two-register seed corpus. cultural_narratives ap,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,cultural_narratives[].id,text,20,20,0,,,,CN01,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,cultural_narratives[].text,text,20,20,0,,,,"The father stood as protector of his family, def",VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,cultural_narratives[].protective_actor,text,20,20,0,,,,male,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,biological_empirical[].id,text,20,20,0,,,,BE01,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,biological_empirical[].text,text,20,20,0,,,,Female mammals invest more heavily in offspring ,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/elder-value-claims/claim6-protector-gender-bias/corpus_seed.json,biological_empirical[].protective_actor,text,20,20,0,,,,female,VOID,VOID,,VOID,VOID,VOID,VOID

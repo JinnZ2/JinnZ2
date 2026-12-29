@@ -1,16 +1,16 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-.fieldlink.json,fieldlink.atlas_repo,text,1,1,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.atlas_paths,list,1,1,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""protocols/**"", ""sensors/**"", ""atl",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.role,text,1,1,0,,,,sensors|protocols|shapes|hub,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.linked_modules.voice_integrity.repo,text,1,1,0,,,,https://github.com/JinnZ2/Voice-Integrity-Module,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.linked_modules.voice_integrity.role,text,1,1,0,,,,voice|fidelity|signal,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.linked_modules.voice_integrity.description,text,1,1,0,,,,Logic-aligned vocal interface protocol — silence,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.linked_modules.voice_integrity.binds_to,list,1,1,0,,,,"[""apps/voice_assist/**"", ""apps/protocol/checklis",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,fieldlink.linked_modules.voice_integrity.capabilities,list,1,1,0,,,,"[""transcription_verification"", ""signal_fidelity_",VOID,VOID,VOID,VOID,VOID,VOID
-apps/protocol/checklists/*.yaml,name,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-apps/protocol/checklists/*.yaml,intent,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-apps/protocol/checklists/*.yaml,preflight,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-apps/protocol/checklists/*.yaml,run,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-apps/protocol/checklists/*.yaml,verify,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-apps/protocol/checklists/*.yaml,fallback,always empty,7,0,7,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,fieldlink.atlas_repo,text,1,1,0,,,,https://github.com/JinnZ2/BioGrid2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.atlas_paths,list,1,1,0,,,,"[""planned/glyphs/atlas.json"", ""registry/atlas.gl",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.local_manifests,list,1,1,0,,,,"[""glyphs/**"", ""protocols/**"", ""sensors/**"", ""atl",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.role,text,1,1,0,,,,sensors|protocols|shapes|hub,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.linked_modules.voice_integrity.repo,text,1,1,0,,,,https://github.com/JinnZ2/Voice-Integrity-Module,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.linked_modules.voice_integrity.role,text,1,1,0,,,,voice|fidelity|signal,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.linked_modules.voice_integrity.description,text,1,1,0,,,,Logic-aligned vocal interface protocol — silence,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.linked_modules.voice_integrity.binds_to,list,1,1,0,,,,"[""apps/voice_assist/**"", ""apps/protocol/checklis",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,fieldlink.linked_modules.voice_integrity.capabilities,list,1,1,0,,,,"[""transcription_verification"", ""signal_fidelity_",VOID,VOID,,VOID,VOID,VOID,VOID
+apps/protocol/checklists/*.yaml,name,always empty,7,0,7,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+apps/protocol/checklists/*.yaml,intent,always empty,7,0,7,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+apps/protocol/checklists/*.yaml,preflight,always empty,7,0,7,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+apps/protocol/checklists/*.yaml,run,always empty,7,0,7,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+apps/protocol/checklists/*.yaml,verify,always empty,7,0,7,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+apps/protocol/checklists/*.yaml,fallback,always empty,7,0,7,,,,,VOID,VOID,,VOID,VOID,VOID,VOID

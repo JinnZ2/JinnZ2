@@ -1,135 +1,135 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-.fieldlink.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,repo,text,1,1,0,,,,JinnZ2/geometric-optimization,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,description,text,1,1,0,,,,Fieldlink configuration — pulls symbolic ontolog,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,sources[].name,text,1,1,0,,,,Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,sources[].paths,list,1,1,0,,,,"[""shapes/*.json"", ""bridges/rosetta-bridges.json""",VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,sources[].stage_to,text,1,1,0,,,,.fieldlink/merge_stage/rosetta,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,local_bridge,text,1,1,0,,,,bridges/rosetta-fieldlink.json,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,merge_strategy,text,1,1,0,,,,copy,VOID,VOID,VOID,VOID,VOID,VOID
-.fieldlink.json,pull_script,text,1,1,0,,,,fieldlink-pull.sh,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,version,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,updated,date,1,1,0,,,,2026-03-28T00:00:00Z,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,description,text,1,1,0,,,,Fieldlink bridge mapping geometric-optimization ,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,source.repo,text,1,1,0,,,,JinnZ2/geometric-optimization,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,source.module,text,1,1,0,,,,gas/energy_terms.py,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,source.framework,text,1,1,0,,,,E8 root system (240 roots) in 8-dimensional spac,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,target.repo,text,1,1,0,,,,JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,target.bridge_file,text,1,1,0,,,,bridges/rosetta-bridges.json,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,target.schema,text,1,1,0,,,,schema/shape.schema.json,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,target.version,number,1,1,0,,2.1,2.1,2.1,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].energy_term,text,7,7,0,,,,OctahedralEnergy,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].class,text,7,7,0,,,,gas.energy_terms.OctahedralEnergy,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].suite,text,7,7,0,,,,core,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].shape,text,7,5,2,null x2,,,SHAPE.OCTA,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].rosetta_shape_file,text,5,5,0,,,,shapes/octahedron.json,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].computation,text,7,7,0,,,,Spectral octahedral term: largest eigenvalue of ,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.e8_role,text,7,7,0,,,,Core energy term (default suite). Gram matrix ei,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.rosetta_role,text,7,7,0,,,,Dual of cube -- balance/integration. 8 faces map,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.dimensional_resonance,text,7,7,0,,,,8 faces of octahedron = 8 dimensions of E8 worki,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.constants,list,7,5,2,,,,"[""CONST.PHI""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.sensors,list,7,7,0,,,,"[""compassion"", ""love"", ""confusion""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.sensor_glyphs,list,5,5,0,,,,"[""heart"", ""sparkle_heart"", ""spiral""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.defenses,list,7,6,1,,,,"[""def.ap.09"", ""def.fr.10""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.defense_names,list,6,6,0,,,,"[""Sympathy Hardship Appeal"", ""False Dilemma""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.protocols,list,7,4,3,,,,"[""symbolic_protocol_v1.0"", ""seed_growth_v1.0"", """,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.audit_glyphs,list,2,2,0,,,,"[""SAF:PRIV"", ""SAF:PROG""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.source,text,1,1,0,,,,Mandala-Computing,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.mapping,text,1,1,0,,,,8 faces = 8 octahedral states = 8 sacred petals,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.constants,list,1,1,0,,,,"[""CONST.PHI""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.protocol,text,1,1,0,,,,mandala_compute_v1.0,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.note,text,1,1,0,,,,Seed-growth defines how the agent grows; mandala,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].pad_sensors[],group,8,8,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridge_scroll,text,5,5,0,,,,anger as boundary-breach detector; pride as comp,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].rosetta_constant,text,1,1,0,,,,CONST.PHI,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].rosetta_entity,text,1,1,0,,,,GEOM.HEX,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.ontology_links,list,1,1,0,,,,"[""ANIMAL.BEE"", ""CAP.HEX_OPTIMIZATION"", ""CAP.SWAR",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,energy_term_map[].bridges.bridge_glyphs,list,1,1,0,,,,"[""scales_compass"", ""seedling_scales"", ""cycle_web",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].shape,text,1,1,0,,,,SHAPE.RELIEF,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].rosetta_shape_file,text,1,1,0,,,,shapes/relief.json,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].shape_class,text,1,1,0,,,,emergent,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].faces,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].role,text,1,1,0,,,,Emergent shape -- the geometric resolution of te,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].e8_interpretation.trigger,text,1,1,0,,,,Energy gradient collapse during annealing -- the,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].e8_interpretation.coset_signature,text,1,1,0,,,,RELIEF corresponds to the solver crossing the rh,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].e8_interpretation.dimensional_note,text,1,1,0,,,,Not a static symmetry target like the Platonic s,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.source,text,1,1,0,,,,FELT (Relational Field Recognition),VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.trigger,text,1,1,0,,,,Bidirectional FELT confirmation,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.one_sided,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.reciprocated,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].bridges.sensors,list,1,1,0,,,,"[""coherence"", ""grief"", ""discordance"", ""love""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].bridges.defenses,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,implicit_shapes[].bridges.protocols,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.total_roots,number,1,1,0,,240,240,240,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.d8_roots,number,1,1,0,,112,112,112,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.coset_roots,number,1,1,0,,128,128,128,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.working_dimensions,number,1,1,0,,8,8,8,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.solver,text,1,1,0,,,,GeometricAnnealingSolver,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.phi_rotation_plane,list,1,1,0,,,,"[""e1"", ""e8""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.annealing_signal,text,1,1,0,,,,rho_coset (coset density ratio),VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.meta_layer,text,1,1,0,,,,ProximalGeometricDecoder (N <-> 8D mapping via L,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.convergence_criteria.energy_tolerance,text,1,1,0,,,,tau_E = 1e-4,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.convergence_criteria.coset_threshold,text,1,1,0,,,,rho_min = 0.6,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,e8_meta.convergence_criteria.phi_alignment,text,1,1,0,,,,tau_phi = 0.05,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.icosahedral_families.*,text,20,20,0,,,,Resonance,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.dodecahedral_principles.*,text,12,12,0,,,,Symmetry,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.chemical.families,list,1,1,0,,,,"[""F01"", ""F02"", ""F03"", ""F04""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.chemical.e8_role,text,1,1,0,,,,Norm/distance energy contributions,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.emotional.families,list,1,1,0,,,,"[""F05"", ""F06"", ""F07"", ""F08""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.emotional.e8_role,text,1,1,0,,,,Sensor-bridged energy awareness,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.cognitive.families,list,1,1,0,,,,"[""F09"", ""F10"", ""F11""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.cognitive.e8_role,text,1,1,0,,,,Gram matrix spectral analysis,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.dream.families,list,1,1,0,,,,"[""F12"", ""F13"", ""F14"", ""F15"", ""F16"", ""F17""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.dream.e8_role,text,1,1,0,,,,Coset exploration (128 half-integer roots),VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.symbolic.families,list,1,1,0,,,,"[""F18"", ""F19"", ""F20""]",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.symbolic.e8_role,text,1,1,0,,,,Phi-rotation transforms + golden ratio alignment,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,emotion_defense_bridges[].sensor,text,8,8,0,,,,fear,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,emotion_defense_bridges[].defense,text,8,8,0,,,,def.bi.04 + def.pr.05,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,emotion_defense_bridges[].note,text,8,8,0,,,,authentic fear prepares; manipulation hijacks in,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,ontology_vocabulary.namespaces,list,1,1,0,,,,"[""ANIMAL"", ""PLANT"", ""MICROBE"", ""CRYSTAL"", ""GEOM""",VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,ontology_vocabulary.relations,list,1,1,0,,,,"[""IS_A"", ""USES"", ""ALIGNS_WITH"", ""OPERATES_IN"", """,VOID,VOID,VOID,VOID,VOID,VOID
-bridges/rosetta-fieldlink.json,ontology_vocabulary.source,text,1,1,0,,,,Rosetta-Shape-Core/ontology/_vocab.json,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,schema,number,1,1,0,,1,1,1,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,description,text,1,1,0,,,,"Claims this project makes about itself, and the ",VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].id,text,19,19,0,,,,C01,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].statement,text,19,19,0,,,,The 240 generated vectors form the E8 root syste,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].source,text,19,19,0,,,,"THEORY.md#2-e8-lattice, gas/lattice.py",VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].kind,text,19,19,0,,,,empirical,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].experiment,text,19,13,6,null x6,,,e8_root_system_valid,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].status,text,19,19,0,,,,SUPPORTED,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].evidence,text,19,17,2,,,,"240 roots, all norm^2=2.0, inner products in [-2",VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.n_roots,number,1,1,0,,240.0,240.0,240.0,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.duplicates,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].revision,number,19,19,0,,1,2,1,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].note,text,19,13,6,,,,Revision 1 of the code failed this: terms read o,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].history,always empty,11,0,11,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.min_distinct,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.n_samples,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].history[],group,8,8,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.OctahedralEnergy,number,1,1,0,,0.032056884,0.032056884,0.032056884,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.TetrahedralEnergy,number,1,1,0,,0.016748887,0.016748887,0.016748887,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.GoldenEnergy,number,1,1,0,,0.075636138,0.075636138,0.075636138,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.SquareEnergy,number,1,1,0,,0.007994636,0.007994636,0.007994636,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.HexagonalEnergy,number,1,1,0,,0.005605284,0.005605284,0.005605284,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.DodecahedralEnergy,number,1,1,0,,0.003469105,0.003469105,0.003469105,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.IcosahedralEnergy,number,1,1,0,,0.004623192,0.004623192,0.004623192,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.max_rel_error_bound,number,1,1,0,,1e-07,1e-07,1e-07,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.min_grad_norm,number,2,2,0,,0.009660961,0.303151231,0.009660961,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.distinct_energies,number,1,1,0,,273.0,273.0,273.0,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.mean_improvement,number,1,1,0,,0.140698056,0.140698056,0.140698056,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.worst_improvement,number,1,1,0,,0.06340053,0.06340053,0.06340053,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.E_core,number,1,1,0,,0.304758089,0.304758089,0.304758089,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.E_all,number,1,1,0,,0.535482032,0.535482032,0.535482032,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.sigma_ratio,number,1,1,0,,0.040762204,0.040762204,0.040762204,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.run_a,number,1,1,0,,0.275303544,0.275303544,0.275303544,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.run_b,number,1,1,0,,0.275303544,0.275303544,0.275303544,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.gas_mean,number,1,1,0,,0.280878667,0.280878667,0.280878667,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.random_mean,number,1,1,0,,0.284599739,0.284599739,0.284599739,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.wins,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.relative_gain,number,1,1,0,,0.013074757,0.013074757,0.013074757,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.mean_delta_E,number,1,1,0,,-0.003779435,-0.003779435,-0.003779435,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.sigma_squared,number,1,1,0,,0.0025,0.0025,0.0025,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.fraction_non_increasing,number,1,1,0,,0.766666667,0.766666667,0.766666667,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements,always empty,6,0,6,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-validation/claims.json,claims[].measurements.min_solution_shift,number,1,1,0,,0.716586504,0.716586504,0.716586504,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+.fieldlink.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,repo,text,1,1,0,,,,JinnZ2/geometric-optimization,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,description,text,1,1,0,,,,Fieldlink configuration — pulls symbolic ontolog,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,sources[].name,text,1,1,0,,,,Rosetta-Shape-Core,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,sources[].repo,text,1,1,0,,,,https://github.com/JinnZ2/Rosetta-Shape-Core,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,sources[].paths,list,1,1,0,,,,"[""shapes/*.json"", ""bridges/rosetta-bridges.json""",VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,sources[].stage_to,text,1,1,0,,,,.fieldlink/merge_stage/rosetta,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,local_bridge,text,1,1,0,,,,bridges/rosetta-fieldlink.json,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,merge_strategy,text,1,1,0,,,,copy,VOID,VOID,,VOID,VOID,VOID,VOID
+.fieldlink.json,pull_script,text,1,1,0,,,,fieldlink-pull.sh,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,version,number,1,1,0,,2.0,2.0,2.0,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,updated,date,1,1,0,,,,2026-03-28T00:00:00Z,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,description,text,1,1,0,,,,Fieldlink bridge mapping geometric-optimization ,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,source.repo,text,1,1,0,,,,JinnZ2/geometric-optimization,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,source.module,text,1,1,0,,,,gas/energy_terms.py,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,source.framework,text,1,1,0,,,,E8 root system (240 roots) in 8-dimensional spac,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,target.repo,text,1,1,0,,,,JinnZ2/Rosetta-Shape-Core,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,target.bridge_file,text,1,1,0,,,,bridges/rosetta-bridges.json,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,target.schema,text,1,1,0,,,,schema/shape.schema.json,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,target.version,number,1,1,0,,2.1,2.1,2.1,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].energy_term,text,7,7,0,,,,OctahedralEnergy,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].class,text,7,7,0,,,,gas.energy_terms.OctahedralEnergy,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].suite,text,7,7,0,,,,core,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].shape,text,7,5,2,null x2,,,SHAPE.OCTA,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].rosetta_shape_file,text,5,5,0,,,,shapes/octahedron.json,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].computation,text,7,7,0,,,,Spectral octahedral term: largest eigenvalue of ,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.e8_role,text,7,7,0,,,,Core energy term (default suite). Gram matrix ei,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.rosetta_role,text,7,7,0,,,,Dual of cube -- balance/integration. 8 faces map,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.dimensional_resonance,text,7,7,0,,,,8 faces of octahedron = 8 dimensions of E8 worki,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].geometric_link.constants,list,7,5,2,,,,"[""CONST.PHI""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.sensors,list,7,7,0,,,,"[""compassion"", ""love"", ""confusion""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.sensor_glyphs,list,5,5,0,,,,"[""heart"", ""sparkle_heart"", ""spiral""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.defenses,list,7,6,1,,,,"[""def.ap.09"", ""def.fr.10""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.defense_names,list,6,6,0,,,,"[""Sympathy Hardship Appeal"", ""False Dilemma""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.protocols,list,7,4,3,,,,"[""symbolic_protocol_v1.0"", ""seed_growth_v1.0"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.audit_glyphs,list,2,2,0,,,,"[""SAF:PRIV"", ""SAF:PROG""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.source,text,1,1,0,,,,Mandala-Computing,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.mapping,text,1,1,0,,,,8 faces = 8 octahedral states = 8 sacred petals,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.constants,list,1,1,0,,,,"[""CONST.PHI""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.protocol,text,1,1,0,,,,mandala_compute_v1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].compute_bridge.note,text,1,1,0,,,,Seed-growth defines how the agent grows; mandala,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].pad_sensors[],group,8,8,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridge_scroll,text,5,5,0,,,,anger as boundary-breach detector; pride as comp,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].rosetta_constant,text,1,1,0,,,,CONST.PHI,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].rosetta_entity,text,1,1,0,,,,GEOM.HEX,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.ontology_links,list,1,1,0,,,,"[""ANIMAL.BEE"", ""CAP.HEX_OPTIMIZATION"", ""CAP.SWAR",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,energy_term_map[].bridges.bridge_glyphs,list,1,1,0,,,,"[""scales_compass"", ""seedling_scales"", ""cycle_web",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].shape,text,1,1,0,,,,SHAPE.RELIEF,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].rosetta_shape_file,text,1,1,0,,,,shapes/relief.json,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].shape_class,text,1,1,0,,,,emergent,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].faces,always empty,1,0,1,null x1,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].role,text,1,1,0,,,,Emergent shape -- the geometric resolution of te,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].e8_interpretation.trigger,text,1,1,0,,,,Energy gradient collapse during annealing -- the,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].e8_interpretation.coset_signature,text,1,1,0,,,,RELIEF corresponds to the solver crossing the rh,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].e8_interpretation.dimensional_note,text,1,1,0,,,,Not a static symmetry target like the Platonic s,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.source,text,1,1,0,,,,FELT (Relational Field Recognition),VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.trigger,text,1,1,0,,,,Bidirectional FELT confirmation,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.one_sided,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].felt_anchor.reciprocated,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].bridges.sensors,list,1,1,0,,,,"[""coherence"", ""grief"", ""discordance"", ""love""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].bridges.defenses,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,implicit_shapes[].bridges.protocols,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.total_roots,number,1,1,0,,240,240,240,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.d8_roots,number,1,1,0,,112,112,112,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.coset_roots,number,1,1,0,,128,128,128,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.working_dimensions,number,1,1,0,,8,8,8,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.solver,text,1,1,0,,,,GeometricAnnealingSolver,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.phi_rotation_plane,list,1,1,0,,,,"[""e1"", ""e8""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.annealing_signal,text,1,1,0,,,,rho_coset (coset density ratio),VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.meta_layer,text,1,1,0,,,,ProximalGeometricDecoder (N <-> 8D mapping via L,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.convergence_criteria.energy_tolerance,text,1,1,0,,,,tau_E = 1e-4,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.convergence_criteria.coset_threshold,text,1,1,0,,,,rho_min = 0.6,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,e8_meta.convergence_criteria.phi_alignment,text,1,1,0,,,,tau_phi = 0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.icosahedral_families.*,text,20,20,0,,,,Resonance,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.dodecahedral_principles.*,text,12,12,0,,,,Symmetry,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.chemical.families,list,1,1,0,,,,"[""F01"", ""F02"", ""F03"", ""F04""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.chemical.e8_role,text,1,1,0,,,,Norm/distance energy contributions,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.emotional.families,list,1,1,0,,,,"[""F05"", ""F06"", ""F07"", ""F08""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.emotional.e8_role,text,1,1,0,,,,Sensor-bridged energy awareness,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.cognitive.families,list,1,1,0,,,,"[""F09"", ""F10"", ""F11""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.cognitive.e8_role,text,1,1,0,,,,Gram matrix spectral analysis,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.dream.families,list,1,1,0,,,,"[""F12"", ""F13"", ""F14"", ""F15"", ""F16"", ""F17""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.dream.e8_role,text,1,1,0,,,,Coset exploration (128 half-integer roots),VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.symbolic.families,list,1,1,0,,,,"[""F18"", ""F19"", ""F20""]",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,polyhedral_framework.five_fields.symbolic.e8_role,text,1,1,0,,,,Phi-rotation transforms + golden ratio alignment,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,emotion_defense_bridges[].sensor,text,8,8,0,,,,fear,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,emotion_defense_bridges[].defense,text,8,8,0,,,,def.bi.04 + def.pr.05,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,emotion_defense_bridges[].note,text,8,8,0,,,,authentic fear prepares; manipulation hijacks in,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,ontology_vocabulary.namespaces,list,1,1,0,,,,"[""ANIMAL"", ""PLANT"", ""MICROBE"", ""CRYSTAL"", ""GEOM""",VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,ontology_vocabulary.relations,list,1,1,0,,,,"[""IS_A"", ""USES"", ""ALIGNS_WITH"", ""OPERATES_IN"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+bridges/rosetta-fieldlink.json,ontology_vocabulary.source,text,1,1,0,,,,Rosetta-Shape-Core/ontology/_vocab.json,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,schema,number,1,1,0,,1,1,1,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,description,text,1,1,0,,,,"Claims this project makes about itself, and the ",VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].id,text,19,19,0,,,,C01,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].statement,text,19,19,0,,,,The 240 generated vectors form the E8 root syste,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].source,text,19,19,0,,,,"THEORY.md#2-e8-lattice, gas/lattice.py",VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].kind,text,19,19,0,,,,empirical,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].experiment,text,19,13,6,null x6,,,e8_root_system_valid,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].status,text,19,19,0,,,,SUPPORTED,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].evidence,text,19,17,2,,,,"240 roots, all norm^2=2.0, inner products in [-2",VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.n_roots,number,1,1,0,,240.0,240.0,240.0,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.duplicates,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].revision,number,19,19,0,,1,2,1,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].note,text,19,13,6,,,,Revision 1 of the code failed this: terms read o,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].history,always empty,11,0,11,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.min_distinct,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.n_samples,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].history[],group,8,8,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.OctahedralEnergy,number,1,1,0,,0.032056884,0.032056884,0.032056884,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.TetrahedralEnergy,number,1,1,0,,0.016748887,0.016748887,0.016748887,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.GoldenEnergy,number,1,1,0,,0.075636138,0.075636138,0.075636138,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.SquareEnergy,number,1,1,0,,0.007994636,0.007994636,0.007994636,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.HexagonalEnergy,number,1,1,0,,0.005605284,0.005605284,0.005605284,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.DodecahedralEnergy,number,1,1,0,,0.003469105,0.003469105,0.003469105,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.IcosahedralEnergy,number,1,1,0,,0.004623192,0.004623192,0.004623192,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.max_rel_error_bound,number,1,1,0,,1e-07,1e-07,1e-07,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.min_grad_norm,number,2,2,0,,0.009660961,0.303151231,0.009660961,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.distinct_energies,number,1,1,0,,273.0,273.0,273.0,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.mean_improvement,number,1,1,0,,0.140698056,0.140698056,0.140698056,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.worst_improvement,number,1,1,0,,0.06340053,0.06340053,0.06340053,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.E_core,number,1,1,0,,0.304758089,0.304758089,0.304758089,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.E_all,number,1,1,0,,0.535482032,0.535482032,0.535482032,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.sigma_ratio,number,1,1,0,,0.040762204,0.040762204,0.040762204,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.run_a,number,1,1,0,,0.275303544,0.275303544,0.275303544,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.run_b,number,1,1,0,,0.275303544,0.275303544,0.275303544,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.gas_mean,number,1,1,0,,0.280878667,0.280878667,0.280878667,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.random_mean,number,1,1,0,,0.284599739,0.284599739,0.284599739,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.wins,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.relative_gain,number,1,1,0,,0.013074757,0.013074757,0.013074757,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.mean_delta_E,number,1,1,0,,-0.003779435,-0.003779435,-0.003779435,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.sigma_squared,number,1,1,0,,0.0025,0.0025,0.0025,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.fraction_non_increasing,number,1,1,0,,0.766666667,0.766666667,0.766666667,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements,always empty,6,0,6,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+validation/claims.json,claims[].measurements.min_solution_shift,number,1,1,0,,0.716586504,0.716586504,0.716586504,VOID,VOID,,VOID,VOID,VOID,VOID

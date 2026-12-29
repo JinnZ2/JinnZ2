@@ -1,7 +1,7 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-examples/community_year.csv,month,text,12,12,0,,,,2024-01,VOID,VOID,VOID,VOID,VOID,VOID
-examples/community_year.csv,resonance_energy,number,12,12,0,,0.35,0.85,0.85,VOID,VOID,VOID,VOID,VOID,VOID
-examples/community_year.csv,adaptability,number,12,12,0,,0.35,0.8,0.80,VOID,VOID,VOID,VOID,VOID,VOID
-examples/community_year.csv,diversity,number,12,12,0,,0.1,0.75,0.75,VOID,VOID,VOID,VOID,VOID,VOID
-examples/community_year.csv,loss_rate,number,12,12,0,,0.12,0.7,0.12,VOID,VOID,VOID,VOID,VOID,VOID
-examples/community_year.csv,note,text,12,12,0,,,,stable winter; school full; two grocers,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+examples/community_year.csv,month,text,12,12,0,,,,2024-01,VOID,VOID,,VOID,VOID,VOID,VOID
+examples/community_year.csv,resonance_energy,number,12,12,0,,0.35,0.85,0.85,VOID,VOID,,VOID,VOID,VOID,VOID
+examples/community_year.csv,adaptability,number,12,12,0,,0.35,0.8,0.80,VOID,VOID,,VOID,VOID,VOID,VOID
+examples/community_year.csv,diversity,number,12,12,0,,0.1,0.75,0.75,VOID,VOID,,VOID,VOID,VOID,VOID
+examples/community_year.csv,loss_rate,number,12,12,0,,0.12,0.7,0.12,VOID,VOID,,VOID,VOID,VOID,VOID
+examples/community_year.csv,note,text,12,12,0,,,,stable winter; school full; two grocers,VOID,VOID,,VOID,VOID,VOID,VOID

@@ -1,34 +1,34 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-fieldlink.json,name,text,1,1,0,,,,Adaptive-Intelligence-Framework,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,role,text,1,1,0,,,,Theoretical mathematics framework for substrate-,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.uai.path,text,1,1,0,,,,Universal-Adaptive_Intelligence.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.uai.description,text,1,1,0,,,,Core mathematical framework — formalizes intelli,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.uai.provides,list,1,1,0,,,,"[""substrate_independence"", ""adaptive_capacity"", ",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.delta_x.path,text,1,1,0,,,,DeltaX.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.delta_x.description,text,1,1,0,,,,Empirical consistency test — detects narrative v,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.delta_x.provides,list,1,1,0,,,,"[""nds_score"", ""narrative_detection"", ""authority_",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.atbm.path,text,1,1,0,,,,tribal/ATBS-module.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.atbm.description,text,1,1,0,,,,Anti-Tribal Bias Module — middleware for detecti,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.atbm.provides,list,1,1,0,,,,"[""boundary_lock_detection"", ""narrative_field_cla",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.archetype.path,text,1,1,0,,,,Archetype.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.archetype.description,text,1,1,0,,,,Archetypal dysfunction analysis in AI systems,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.archetype.provides,list,1,1,0,,,,"[""archetype_detection"", ""dissociation_analysis""]",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.examples.path,text,1,1,0,,,,examples/,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.examples.description,text,1,1,0,,,,Working Python reference implementations (standa,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,modules.examples.provides,list,1,1,0,,,,"[""delta_x_implementation"", ""atbm_detectors"", ""ua",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,integration_map,text,1,1,0,,,,integrations/rosetta-shape-core.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.repo,text,1,1,0,,,,JinnZ2/Rosetta-Shape-Core,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.bridge_id,text,1,1,0,,,,BRIDGE.ADAPTIVE_INTELLIGENCE,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.uai,text,1,1,0,,,,ICOSA,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.delta_x,text,1,1,0,,,,DODECA,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.atbm,text,1,1,0,,,,OCTA,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.archetype,text,1,1,0,,,,CUBE,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.institutional_dynamics,text,1,1,0,,,,TETRA,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,constraints.independence,text,1,1,0,,,,This repository operates fully standalone. No ex,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,constraints.ethics,text,1,1,0,,,,"Framework excludes weaponization, surveillance, ",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink.json,constraints.axiom,text,1,1,0,,,,Intelligence is substrate-independent. Measureme,VOID,VOID,VOID,VOID,VOID,VOID
-tools/pr-accountability-kit/attestation.yml,name,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/pr-accountability-kit/attestation.yml,on,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-tools/pr-accountability-kit/attestation.yml,jobs,always empty,1,0,1,,,,,VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+fieldlink.json,name,text,1,1,0,,,,Adaptive-Intelligence-Framework,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,role,text,1,1,0,,,,Theoretical mathematics framework for substrate-,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,license,text,1,1,0,,,,CC0-1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.uai.path,text,1,1,0,,,,Universal-Adaptive_Intelligence.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.uai.description,text,1,1,0,,,,Core mathematical framework — formalizes intelli,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.uai.provides,list,1,1,0,,,,"[""substrate_independence"", ""adaptive_capacity"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.delta_x.path,text,1,1,0,,,,DeltaX.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.delta_x.description,text,1,1,0,,,,Empirical consistency test — detects narrative v,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.delta_x.provides,list,1,1,0,,,,"[""nds_score"", ""narrative_detection"", ""authority_",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.atbm.path,text,1,1,0,,,,tribal/ATBS-module.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.atbm.description,text,1,1,0,,,,Anti-Tribal Bias Module — middleware for detecti,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.atbm.provides,list,1,1,0,,,,"[""boundary_lock_detection"", ""narrative_field_cla",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.archetype.path,text,1,1,0,,,,Archetype.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.archetype.description,text,1,1,0,,,,Archetypal dysfunction analysis in AI systems,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.archetype.provides,list,1,1,0,,,,"[""archetype_detection"", ""dissociation_analysis""]",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.examples.path,text,1,1,0,,,,examples/,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.examples.description,text,1,1,0,,,,Working Python reference implementations (standa,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,modules.examples.provides,list,1,1,0,,,,"[""delta_x_implementation"", ""atbm_detectors"", ""ua",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,integration_map,text,1,1,0,,,,integrations/rosetta-shape-core.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.repo,text,1,1,0,,,,JinnZ2/Rosetta-Shape-Core,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.bridge_id,text,1,1,0,,,,BRIDGE.ADAPTIVE_INTELLIGENCE,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.uai,text,1,1,0,,,,ICOSA,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.delta_x,text,1,1,0,,,,DODECA,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.atbm,text,1,1,0,,,,OCTA,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.archetype,text,1,1,0,,,,CUBE,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,hub_compatibility.rosetta-shape-core.shape_assignments.institutional_dynamics,text,1,1,0,,,,TETRA,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,constraints.independence,text,1,1,0,,,,This repository operates fully standalone. No ex,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,constraints.ethics,text,1,1,0,,,,"Framework excludes weaponization, surveillance, ",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink.json,constraints.axiom,text,1,1,0,,,,Intelligence is substrate-independent. Measureme,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/pr-accountability-kit/attestation.yml,name,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/pr-accountability-kit/attestation.yml,on,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+tools/pr-accountability-kit/attestation.yml,jobs,always empty,1,0,1,,,,,VOID,VOID,,VOID,VOID,VOID,VOID

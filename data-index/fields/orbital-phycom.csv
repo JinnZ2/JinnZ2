@@ -1,298 +1,298 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-ai/navigation.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,project,text,1,1,0,,,,orbital-phycom,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,description,text,1,1,0,,,,Physics-Based Communications via Orbital Deviati,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,entry_point,text,1,1,0,,,,ai/README.md,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.description,text,1,1,0,,,,Orbital mechanics and seed expansion engines (fo,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.orbital_dynamics.py,text,1,1,0,,,,Orbital propagation with J2 perturbation + segme,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.seed_expander.py,text,1,1,0,,,,3-satellite constellation seed expansion (VNB fr,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.noise_model.py,text,1,1,0,,,,Phase-rate noise sources + link budget analysis,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.seed_recovery.py,text,1,1,0,,,,Inverse problem: noisy observations to seed reco,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.detection.py,text,1,1,0,,,,"Signal detectability analysis (ROC, matched filt",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.physics_constants.py,text,1,1,0,,,,"Fundamental constants (SI units, includes J2)",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.celestrak.py,text,1,1,0,,,,TLE harvesting from CelesTrak catalog,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.debris_tracker.py,text,1,1,0,,,,Orbital debris tracking via SGP4,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.files.drag_force.py,text,1,1,0,,,,Exponential atmosphere + drag acceleration,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.key_classes,list,1,1,0,,,,"[""OrbitalSimulator"", ""ThreeSatelliteExpander"", """,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.core.dependencies,list,1,1,0,,,,"[""numpy"", ""scipy"", ""matplotlib""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.atmospheric.description,text,1,1,0,,,,Atmospheric seed expansion and thermal dynamics,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.atmospheric.files.thermal_dynamics.py,text,1,1,0,,,,AtmosphericSimulator + AtmosphericSeedExpander,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.atmospheric.files.ground_calibration.py,text,1,1,0,,,,GroundThermalController + GroundAtmosphericCoupl,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.atmospheric.builds_on,list,1,1,0,,,,"[""core""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.description,text,1,1,0,,,,Biogeochemical nutrient cycling and narrative de,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.nutrient_constants.py,text,1,1,0,,,,"Physical constants for N, P, K, soil, agricultur",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.nitrogen_fixation.py,text,1,1,0,,,,"Lightning, bacterial, atmospheric, compost N pat",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.phosphorus_recovery.py,text,1,1,0,,,,"Sewage, food waste, dump, rock P recovery",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.potassium_cycling.py,text,1,1,0,,,,"Weathering, ocean spray, ash, rock dust, human w",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.soil_biology.py,text,1,1,0,,,,"SOM restoration, microbial biomass, yield improv",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.local_capacity.py,text,1,1,0,,,,Integrated food security calculator (Liebig's la,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.files.narrative_detector.py,text,1,1,0,,,,Narrative vs physics claim analysis,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.nutrient_cycling.builds_on,list,1,1,0,,,,"[""core""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.robotics.description,text,1,1,0,,,,Hydrodynamic joint mechanics,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.robotics.files.synovial_joint.py,text,1,1,0,,,,GeometricSeedController + HydrodynamicJointSimul,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.robotics.files.joint_visualization.py,text,1,1,0,,,,Joint pattern comparison visualization,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.robotics.builds_on,list,1,1,0,,,,"[""core""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.simulations.description,text,1,1,0,,,,Executable demonstrations (run these to see the ,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.simulations.files.01_basic_orbital_sim.py,text,1,1,0,,,,2-satellite system (~30 sec),VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.simulations.files.02_three_satellite_demo.py,text,1,1,0,,,,3-satellite harmonic network (~2 min),VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.simulations.files.03_full_pipeline_demo.py,text,1,1,0,,,,Full encode/noise/detect/recover pipeline (~3-5 ,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.simulations.files.04_ground_atmospheric_coupling.py,text,1,1,0,,,,Ground-atmospheric coupling demo,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.simulations.builds_on,list,1,1,0,,,,"[""core"", ""atmospheric""]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.description,text,1,1,0,,,,Orbital thermal ecosystem architecture (JSON spe,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.Thermopylae-cascade.json,text,1,1,0,,,,Cascade thermal model,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.Thermopylae-platform.json,text,1,1,0,,,,Platform specification,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.Thermopylae-sim.json,text,1,1,0,,,,Simulation configuration,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.Thermopylae-swarm.json,text,1,1,0,,,,Swarm dynamics,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.bootstrap-economics.json,text,1,1,0,,,,Economic bootstrap model,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.orbital-evolution.json,text,1,1,0,,,,Orbital evolution parameters,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.space-data-center.md,text,1,1,0,,,,Space data center design,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.thermal-comms.json,text,1,1,0,,,,Thermal communications spec,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.Thermopylae.files.thermal-phase.json,text,1,1,0,,,,Thermal phase model,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.fieldlink.description,text,1,1,0,,,,Cross-repository connections to companion projec,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.fieldlink.files.nexus_emergency_management.fieldlink.json,text,1,1,0,,,,Link to Nexus-emergency-management repo,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.fieldlink.files.infrastructure_assistance.fieldlink.json,text,1,1,0,,,,Link to Infrastructure-assistance repo,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.description,text,1,1,0,,,,Pre-computed reference datasets for AI agents - ,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.path,text,1,1,0,,,,ai/training/data,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.files.reference_seeds.json,text,1,1,0,,,,Catalog of canonical 15-value seeds with descrip,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.files.seed_output_pairs.json,text,1,1,0,,,,Pre-computed forward model outputs for each cano,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.files.exercise_solutions.json,text,1,1,0,,,,Reference answers for training exercises,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.files.exploration_snapshot.json,text,1,1,0,,,,Pre-computed solution space map (4 dimensions),VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,modules.ai_training_data.files.generate_training_data.py,text,1,1,0,,,,Regenerate all datasets deterministically (RNG s,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,learning_path[].step,number,11,11,0,,1,11,1,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,learning_path[].action,text,11,11,0,,,,Read ai/safety_boundaries.md,VOID,VOID,VOID,VOID,VOID,VOID
-ai/navigation.json,learning_path[].why,text,11,11,0,,,,Understand safe operating limits,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,schema_version,number,4,4,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,description,text,4,4,0,,,,Reference solutions for training exercises in ..,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex01_seed_expansion_basics.question,text,1,1,0,,,,Does a 0.01 perturbation to seed[0] produce meas,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex01_seed_expansion_basics.answer,text,1,1,0,,,,Yes,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex01_seed_expansion_basics.max_phase_rate_deviation,number,1,1,0,,0.0012345730210654438,0.0012345730210654438,0.0012345730210654438,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex01_seed_expansion_basics.is_deterministic,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex01_seed_expansion_basics.insight,text,1,1,0,,,,The mapping is deterministic and sensitive to sm,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.question,text,1,1,0,,,,How does SNR scale with noise amplitude?,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.answer,text,1,1,0,,,,"SNR = signal / noise, linear in 1/noise",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.total_noise_std,number,1,1,0,,0.5146124312708547,0.5146124312708547,0.5146124312708547,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-06,number,1,1,0,,1000.0000000000001,1000.0000000000001,1000.0000000000001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-05,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-04,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-03,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex02_noise_sensitivity.insight,text,1,1,0,,,,Matched filtering provides ~sqrt(N) SNR improvem,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.question,text,1,1,0,,,,What is the minimum delta-V for reliable detecti,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.answer,text,1,1,0,,,,Depends on noise floor and Pfa target,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_0.10mm_s,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_0.50mm_s,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_1.00mm_s,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_2.00mm_s,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_5.00mm_s,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex03_detection_threshold.insight,text,1,1,0,,,,Detection probability rises sharply once SNR exc,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.question,text,1,1,0,,,,Why do prime harmonic ratios minimize channel cr,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.answer,text,1,1,0,,,,"Co-prime periods have maximum LCM, so satellites",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.prime_ratios_25.ratios,list,1,1,0,,,,"[2, 3, 5]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.prime_ratios_25.lcm,number,1,1,0,,30,30,30,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.prime_ratios_25.independent,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.non_prime_246.ratios,list,1,1,0,,,,"[2, 4, 6]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.non_prime_246.lcm,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.non_prime_246.independent,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex04_constellation_geometry.insight,text,1,1,0,,,,Prime ratios produce longer repeat periods = mor,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.question,text,1,1,0,,,,Can a seed be recovered from its own clean outpu,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.answer,text,1,1,0,,,,"Yes, with correlation ~1.0",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.self_correlation,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.bottleneck,text,1,1,0,,,,Recovery degrades rapidly with noise; codebook a,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.insight,text,1,1,0,,,,"Seed recovery is the bottleneck, not detection o",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,generated_by,text,1,1,0,,,,ai/training/explore_solution_space.py,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.num_seeds,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.seed_dimension,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.satellites,number,1,1,0,,3,3,3,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.values_per_satellite,number,1,1,0,,5,5,5,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.components,list,1,1,0,,,,"[""prograde"", ""retrograde"", ""outward"", ""inward"", ",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.value_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.sensitivity[],group,10,10,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.delta_v_stats.min_m_s,number,1,1,0,,0.0016043115034939052,0.0016043115034939052,0.0016043115034939052,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.delta_v_stats.max_m_s,number,1,1,0,,0.002613593797010454,0.002613593797010454,0.002613593797010454,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.delta_v_stats.mean_m_s,number,1,1,0,,0.0021264955640913543,0.0021264955640913543,0.0021264955640913543,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.seed_space.delta_v_stats.std_m_s,number,1,1,0,,0.00030579098243810045,0.00030579098243810045,0.00030579098243810045,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.noise_space.true_delta_v_m_s,number,1,1,0,,0.002442486556186603,0.002442486556186603,0.002442486556186603,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.noise_space.num_levels,number,1,1,0,,12,12,12,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.noise_space.noise_range_m_s,list,1,1,0,,,,"[9.999999999999999e-06, 0.01]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.noise_space.recovery_results[],group,12,12,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.noise_space.recovery_threshold_snr,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.noise_space.recoverable_fraction,number,1,1,0,,0.3333333333333333,0.3333333333333333,0.3333333333333333,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.detection_space.num_points,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.detection_space.delta_v_range_mm_s,list,1,1,0,,,,"[0.1, 5.0]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.detection_space.noise_floor_mm_s,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.detection_space.detection_results[],group,15,15,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.detection_space.stealth_boundary_mm_s,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.constellation_space.altitude_ref_km,number,1,1,0,,500.0,500.0,500.0,km,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.constellation_space.num_configurations,number,1,1,0,,6,6,6,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,results.constellation_space.configurations[],group,6,6,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seed_format.length,number,1,1,0,,15,15,15,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seed_format.structure,text,1,1,0,,,,3 satellites x 5 components,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seed_format.components,list,1,1,0,,,,"[""prograde"", ""retrograde"", ""outward"", ""inward"", ",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seed_format.value_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seed_format.note,text,1,1,0,,,,6th component (south) derived by normalization: ,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.neutral.values,list,1,1,0,,,,"[0.16666666666666666, 0.16666666666666666, 0.166",VOID,VOID,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
-ai/training/data/*.json,seeds.neutral.description,text,1,1,0,,,,Uniform allocation - each of 6 directions gets e,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.neutral.expected_behavior,text,1,1,0,,,,"Low signal energy, near-baseline phase rates",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.neutral.use_case,text,1,1,0,,,,Baseline reference for detection analysis,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.prograde_heavy.values,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.6, 0.0, 0.1, 0.0, 0",VOID,VOID,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
-ai/training/data/*.json,seeds.prograde_heavy.description,text,1,1,0,,,,All satellites push prograde - raises all orbits,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.prograde_heavy.expected_behavior,text,1,1,0,,,,"Large positive range-rate change, high detectabi",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.prograde_heavy.use_case,text,1,1,0,,,,"High-SNR reference, easy detection test",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.retrograde_heavy.values,list,1,1,0,,,,"[0.0, 0.6, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
-ai/training/data/*.json,seeds.retrograde_heavy.description,text,1,1,0,,,,All satellites push retrograde - lowers all orbi,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.retrograde_heavy.expected_behavior,text,1,1,0,,,,"Large negative range-rate change, mirror of prog",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.retrograde_heavy.use_case,text,1,1,0,,,,Sign symmetry validation,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.differential.values,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
-ai/training/data/*.json,seeds.differential.description,text,1,1,0,,,,Satellites maneuver differently - creates relati,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.differential.expected_behavior,text,1,1,0,,,,Strong differential phase rates between pairs,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.differential.use_case,text,1,1,0,,,,Test multi-channel independence,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.radial_push.values,list,1,1,0,,,,"[0.1, 0.1, 0.6, 0.0, 0.1, 0.1, 0.1, 0.6, 0.0, 0.",VOID,VOID,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
-ai/training/data/*.json,seeds.radial_push.description,text,1,1,0,,,,All satellites push radially outward.,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.radial_push.expected_behavior,text,1,1,0,,,,"Altitude excursion, returns to original orbit pe",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.radial_push.use_case,text,1,1,0,,,,Test radial vs tangential response,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.test_message_alpha.values,list,1,1,0,,,,"[0.6, 0.0, 0.2, 0.0, 0.2, 0.2, 0.2, 0.2, 0.2, 0.",VOID,VOID,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
-ai/training/data/*.json,seeds.test_message_alpha.description,text,1,1,0,,,,The standard test seed used across core module q,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.test_message_alpha.expected_behavior,text,1,1,0,,,,Mixed signal - each satellite has distinct profi,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,seeds.test_message_alpha.use_case,text,1,1,0,,,,Canonical regression test vector,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,generation_params.harmonics,list,1,1,0,,,,"[2, 3, 5]",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,generation_params.include_j2,true/false,1,1,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,generation_params.steps,number,1,1,0,,2,2,2,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,generation_params.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,generation_params.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.seed,list,1,1,0,,,,"[0.16666666666666666, 0.16666666666666666, 0.166",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.num_samples,number,1,1,0,,62,62,62,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.duration_seconds,number,1,1,0,,600.0,600.0,600.0,s,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.821352913626, 63244.57083837518, 916",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53347772532, 142592.7911122898, 1978",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.neutral.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47891922056, 205649.16714372256, 28",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.seed,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.6, 0.0, 0.1, 0.0, 0",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.num_samples,number,1,1,0,,62,62,62,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.duration_seconds,number,1,1,0,,600.0,600.0,600.0,s,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.821286223025, 63244.570459346054, 91",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53320499226, 142592.7895279075, 1978",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.prograde_heavy.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47858252052, 205649.1651871935, 289",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.seed,list,1,1,0,,,,"[0.0, 0.6, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.num_samples,number,1,1,0,,62,62,62,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.duration_seconds,number,1,1,0,,600.0,600.0,600.0,s,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.821350108552, 63244.570952029404, 91",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53353031879, 142592.7919102585, 1978",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.retrograde_heavy.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47896560939, 205649.16804191138, 28",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.seed,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.num_samples,number,1,1,0,,62,62,62,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.duration_seconds,number,1,1,0,,600.0,600.0,600.0,s,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.81544267259, 63244.560389449325, 916",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.006283185307179587, 75195.54420149006, 142592",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.differential.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.006283185307179587, 107108.48152462544, 20564",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.seed,list,1,1,0,,,,"[0.1, 0.1, 0.6, 0.0, 0.1, 0.1, 0.1, 0.6, 0.0, 0.",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.num_samples,number,1,1,0,,62,62,62,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.duration_seconds,number,1,1,0,,600.0,600.0,600.0,s,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.82114442667, 63244.57004225109, 9161",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53281730738, 142592.78875305035, 197",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.radial_push.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47804828796, 205649.1639687038, 289",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.seed,list,1,1,0,,,,"[0.6, 0.0, 0.2, 0.0, 0.2, 0.2, 0.2, 0.2, 0.2, 0.",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.num_samples,number,1,1,0,,62,62,62,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.duration_seconds,number,1,1,0,,600.0,600.0,600.0,s,the field's own name,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.012566370614359173, 32330.83099158658, 63244.",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.downsampled_phase_rates_BC,list,1,1,0,,,,"[-0.025132741228718346, 75195.50779162857, 14259",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/data/*.json,pairs.test_message_alpha.downsampled_phase_rates_AC,list,1,1,0,,,,"[-0.012566370614359173, 107108.46208065443, 2056",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].id,text,6,6,0,,,,ex01,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].title,text,6,6,0,,,,Seed Expansion Basics,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].difficulty,text,6,6,0,,,,beginner,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].description,text,6,6,0,,,,Generate an orbital schedule from a single seed ,VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].steps,list,6,6,0,,,,"[""Read core/seed_expander.py and identify the Th",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].key_files,list,6,6,0,,,,"[""core/seed_expander.py"", ""core/physics_constant",VOID,VOID,VOID,VOID,VOID,VOID
-ai/training/exercises.json,exercises[].expected_insight,text,6,6,0,,,,Small seed changes produce measurably different ,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,op.name,text,3,3,0,,,,default,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,op.dv,number,3,3,0,,0.001,0.002,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,op.steps,number,3,3,0,,3,6,3,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,op.period,number,3,3,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,op.n_interior,number,3,3,0,,256,256,256,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,pool,number,3,3,0,,472,472,472,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,n_samples,number,3,3,0,,93,186,93,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,sigma,number,3,3,0,,0.5146124312708547,0.5146124312708547,0.5146124312708547,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,seconds,number,3,3,0,,25.0,59.9,25.0,s,the field's own name,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].M,number,21,21,0,,2,128,2,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].log2M,number,21,21,0,,1.0,7.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].dmin_over_sigma,number,21,21,0,,2.329826891020313,326.09426488583784,29.499753637442033,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].symbol_error_rate,number,21,21,0,,0.0,0.22,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].errors,number,21,21,0,,0,88,0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].trials,number,21,21,0,,400,400,400,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results.json,rows[].bits_lower_bound,number,21,21,0,,1.0,7.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,op.name,text,3,3,0,,,,default_wide,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,op.dv,number,3,3,0,,0.001,0.002,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,op.steps,number,3,3,0,,3,6,3,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,op.period,number,3,3,0,,300.0,300.0,300.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,op.n_interior,number,3,3,0,,1024,1024,1024,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,pool,number,3,3,0,,1240,1240,1240,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,n_samples,number,3,3,0,,93,186,93,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,sigma,number,3,3,0,,0.5146124312708547,0.5146124312708547,0.5146124312708547,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,seconds,number,3,3,0,,64.3,116.2,64.3,s,the field's own name,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].M,number,15,15,0,,64,1024,64,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].log2M,number,15,15,0,,6.0,10.0,6.0,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].dmin_over_sigma,number,15,15,0,,0.6192790928360112,22.623744198370282,3.7354705125495555,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].symbol_error_rate,number,15,15,0,,0.0,0.875,0.05,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].errors,number,15,15,0,,0,350,20,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].trials,number,15,15,0,,400,400,400,VOID,VOID,VOID,VOID,VOID,VOID
-experiments/net9_codebook_results_wide.json,rows[].bits_lower_bound,number,15,15,0,,0.7076689307732416,8.95229518540472,5.414739046709048,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,fieldlink_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,name,text,1,1,0,,,,Infrastructure-assistance,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,description,text,1,1,0,,,,Helpful resources for resilience when infrastruc,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,repository.url,text,1,1,0,,,,https://github.com/JinnZ2/Infrastructure-assista,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,repository.default_branch,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,repository.language,text,1,1,0,,,,TypeScript,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,relationship.type,text,1,1,0,,,,companion,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,relationship.direction,text,1,1,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,relationship.shared_concepts,list,1,1,0,,,,"[""infrastructure-resilience"", ""decay-detection"",",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,relationship.integration_points,list,1,1,0,,,,"[""Infrastructure decay monitoring can leverage o",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,entry_points[].path,text,1,1,0,,,,README.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,entry_points[].description,text,1,1,0,,,,Project overview and quickstart,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/infrastructure_assistance.fieldlink.json,tags,list,1,1,0,,,,"[""infrastructure"", ""resilience"", ""decay"", ""assis",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,fieldlink_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,name,text,1,1,0,,,,Nexus-emergency-management,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,description,text,1,1,0,,,,Emergency management interface and resources for,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,repository.url,text,1,1,0,,,,https://github.com/JinnZ2/Nexus-emergency-manage,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,repository.default_branch,text,1,1,0,,,,main,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,repository.language,text,1,1,0,,,,TypeScript,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,relationship.type,text,1,1,0,,,,companion,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,relationship.direction,text,1,1,0,,,,bidirectional,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,relationship.shared_concepts,list,1,1,0,,,,"[""orbital-awareness"", ""real-time-monitoring"", ""r",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,relationship.integration_points,list,1,1,0,,,,"[""Orbital PHYCOM stealth comms can serve as back",VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,entry_points[].path,text,1,1,0,,,,README.md,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,entry_points[].description,text,1,1,0,,,,Project overview and quickstart,VOID,VOID,VOID,VOID,VOID,VOID
-fieldlink/nexus_emergency_management.fieldlink.json,tags,list,1,1,0,,,,"[""emergency"", ""management"", ""nexus"", ""resilience",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+ai/navigation.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,project,text,1,1,0,,,,orbital-phycom,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,description,text,1,1,0,,,,Physics-Based Communications via Orbital Deviati,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,entry_point,text,1,1,0,,,,ai/README.md,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.description,text,1,1,0,,,,Orbital mechanics and seed expansion engines (fo,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.orbital_dynamics.py,text,1,1,0,,,,Orbital propagation with J2 perturbation + segme,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.seed_expander.py,text,1,1,0,,,,3-satellite constellation seed expansion (VNB fr,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.noise_model.py,text,1,1,0,,,,Phase-rate noise sources + link budget analysis,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.seed_recovery.py,text,1,1,0,,,,Inverse problem: noisy observations to seed reco,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.detection.py,text,1,1,0,,,,"Signal detectability analysis (ROC, matched filt",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.physics_constants.py,text,1,1,0,,,,"Fundamental constants (SI units, includes J2)",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.celestrak.py,text,1,1,0,,,,TLE harvesting from CelesTrak catalog,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.debris_tracker.py,text,1,1,0,,,,Orbital debris tracking via SGP4,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.files.drag_force.py,text,1,1,0,,,,Exponential atmosphere + drag acceleration,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.key_classes,list,1,1,0,,,,"[""OrbitalSimulator"", ""ThreeSatelliteExpander"", """,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.core.dependencies,list,1,1,0,,,,"[""numpy"", ""scipy"", ""matplotlib""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.atmospheric.description,text,1,1,0,,,,Atmospheric seed expansion and thermal dynamics,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.atmospheric.files.thermal_dynamics.py,text,1,1,0,,,,AtmosphericSimulator + AtmosphericSeedExpander,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.atmospheric.files.ground_calibration.py,text,1,1,0,,,,GroundThermalController + GroundAtmosphericCoupl,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.atmospheric.builds_on,list,1,1,0,,,,"[""core""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.description,text,1,1,0,,,,Biogeochemical nutrient cycling and narrative de,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.nutrient_constants.py,text,1,1,0,,,,"Physical constants for N, P, K, soil, agricultur",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.nitrogen_fixation.py,text,1,1,0,,,,"Lightning, bacterial, atmospheric, compost N pat",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.phosphorus_recovery.py,text,1,1,0,,,,"Sewage, food waste, dump, rock P recovery",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.potassium_cycling.py,text,1,1,0,,,,"Weathering, ocean spray, ash, rock dust, human w",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.soil_biology.py,text,1,1,0,,,,"SOM restoration, microbial biomass, yield improv",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.local_capacity.py,text,1,1,0,,,,Integrated food security calculator (Liebig's la,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.files.narrative_detector.py,text,1,1,0,,,,Narrative vs physics claim analysis,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.nutrient_cycling.builds_on,list,1,1,0,,,,"[""core""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.robotics.description,text,1,1,0,,,,Hydrodynamic joint mechanics,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.robotics.files.synovial_joint.py,text,1,1,0,,,,GeometricSeedController + HydrodynamicJointSimul,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.robotics.files.joint_visualization.py,text,1,1,0,,,,Joint pattern comparison visualization,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.robotics.builds_on,list,1,1,0,,,,"[""core""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.simulations.description,text,1,1,0,,,,Executable demonstrations (run these to see the ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.simulations.files.01_basic_orbital_sim.py,text,1,1,0,,,,2-satellite system (~30 sec),VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.simulations.files.02_three_satellite_demo.py,text,1,1,0,,,,3-satellite harmonic network (~2 min),VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.simulations.files.03_full_pipeline_demo.py,text,1,1,0,,,,Full encode/noise/detect/recover pipeline (~3-5 ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.simulations.files.04_ground_atmospheric_coupling.py,text,1,1,0,,,,Ground-atmospheric coupling demo,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.simulations.builds_on,list,1,1,0,,,,"[""core"", ""atmospheric""]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.description,text,1,1,0,,,,Orbital thermal ecosystem architecture (JSON spe,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.Thermopylae-cascade.json,text,1,1,0,,,,Cascade thermal model,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.Thermopylae-platform.json,text,1,1,0,,,,Platform specification,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.Thermopylae-sim.json,text,1,1,0,,,,Simulation configuration,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.Thermopylae-swarm.json,text,1,1,0,,,,Swarm dynamics,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.bootstrap-economics.json,text,1,1,0,,,,Economic bootstrap model,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.orbital-evolution.json,text,1,1,0,,,,Orbital evolution parameters,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.space-data-center.md,text,1,1,0,,,,Space data center design,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.thermal-comms.json,text,1,1,0,,,,Thermal communications spec,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.Thermopylae.files.thermal-phase.json,text,1,1,0,,,,Thermal phase model,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.fieldlink.description,text,1,1,0,,,,Cross-repository connections to companion projec,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.fieldlink.files.nexus_emergency_management.fieldlink.json,text,1,1,0,,,,Link to Nexus-emergency-management repo,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.fieldlink.files.infrastructure_assistance.fieldlink.json,text,1,1,0,,,,Link to Infrastructure-assistance repo,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.description,text,1,1,0,,,,Pre-computed reference datasets for AI agents - ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.path,text,1,1,0,,,,ai/training/data,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.files.reference_seeds.json,text,1,1,0,,,,Catalog of canonical 15-value seeds with descrip,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.files.seed_output_pairs.json,text,1,1,0,,,,Pre-computed forward model outputs for each cano,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.files.exercise_solutions.json,text,1,1,0,,,,Reference answers for training exercises,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.files.exploration_snapshot.json,text,1,1,0,,,,Pre-computed solution space map (4 dimensions),VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,modules.ai_training_data.files.generate_training_data.py,text,1,1,0,,,,Regenerate all datasets deterministically (RNG s,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,learning_path[].step,number,11,11,0,,1,11,1,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,learning_path[].action,text,11,11,0,,,,Read ai/safety_boundaries.md,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/navigation.json,learning_path[].why,text,11,11,0,,,,Understand safe operating limits,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,schema_version,number,4,4,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,description,text,4,4,0,,,,Reference solutions for training exercises in ..,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex01_seed_expansion_basics.question,text,1,1,0,,,,Does a 0.01 perturbation to seed[0] produce meas,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex01_seed_expansion_basics.answer,text,1,1,0,,,,Yes,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex01_seed_expansion_basics.max_phase_rate_deviation,number,1,1,0,,0.0012345730210654438,0.0012345730210654438,0.0012345730210654438,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex01_seed_expansion_basics.is_deterministic,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex01_seed_expansion_basics.insight,text,1,1,0,,,,The mapping is deterministic and sensitive to sm,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.question,text,1,1,0,,,,How does SNR scale with noise amplitude?,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.answer,text,1,1,0,,,,"SNR = signal / noise, linear in 1/noise",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.total_noise_std,number,1,1,0,,0.5146124312708547,0.5146124312708547,0.5146124312708547,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-06,number,1,1,0,,1000.0000000000001,1000.0000000000001,1000.0000000000001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-05,number,1,1,0,,100.0,100.0,100.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-04,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.snr_table.noise_1e-03,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex02_noise_sensitivity.insight,text,1,1,0,,,,Matched filtering provides ~sqrt(N) SNR improvem,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.question,text,1,1,0,,,,What is the minimum delta-V for reliable detecti,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.answer,text,1,1,0,,,,Depends on noise floor and Pfa target,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_0.10mm_s,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_0.50mm_s,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_1.00mm_s,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_2.00mm_s,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.detection_table.dv_5.00mm_s,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex03_detection_threshold.insight,text,1,1,0,,,,Detection probability rises sharply once SNR exc,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.question,text,1,1,0,,,,Why do prime harmonic ratios minimize channel cr,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.answer,text,1,1,0,,,,"Co-prime periods have maximum LCM, so satellites",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.prime_ratios_25.ratios,list,1,1,0,,,,"[2, 3, 5]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.prime_ratios_25.lcm,number,1,1,0,,30,30,30,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.prime_ratios_25.independent,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.non_prime_246.ratios,list,1,1,0,,,,"[2, 4, 6]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.non_prime_246.lcm,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.non_prime_246.independent,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex04_constellation_geometry.insight,text,1,1,0,,,,Prime ratios produce longer repeat periods = mor,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.question,text,1,1,0,,,,Can a seed be recovered from its own clean outpu,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.answer,text,1,1,0,,,,"Yes, with correlation ~1.0",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.self_correlation,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.bottleneck,text,1,1,0,,,,Recovery degrades rapidly with noise; codebook a,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,solutions.ex05_end_to_end_pipeline.insight,text,1,1,0,,,,"Seed recovery is the bottleneck, not detection o",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,generated_by,text,1,1,0,,,,ai/training/explore_solution_space.py,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.num_seeds,number,1,1,0,,15,15,15,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.seed_dimension,number,1,1,0,,15,15,15,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.satellites,number,1,1,0,,3,3,3,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.values_per_satellite,number,1,1,0,,5,5,5,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.components,list,1,1,0,,,,"[""prograde"", ""retrograde"", ""outward"", ""inward"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.value_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.sensitivity[],group,10,10,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.delta_v_stats.min_m_s,number,1,1,0,,0.0016043115034939052,0.0016043115034939052,0.0016043115034939052,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.delta_v_stats.max_m_s,number,1,1,0,,0.002613593797010454,0.002613593797010454,0.002613593797010454,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.delta_v_stats.mean_m_s,number,1,1,0,,0.0021264955640913543,0.0021264955640913543,0.0021264955640913543,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.seed_space.delta_v_stats.std_m_s,number,1,1,0,,0.00030579098243810045,0.00030579098243810045,0.00030579098243810045,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.noise_space.true_delta_v_m_s,number,1,1,0,,0.002442486556186603,0.002442486556186603,0.002442486556186603,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.noise_space.num_levels,number,1,1,0,,12,12,12,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.noise_space.noise_range_m_s,list,1,1,0,,,,"[9.999999999999999e-06, 0.01]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.noise_space.recovery_results[],group,12,12,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.noise_space.recovery_threshold_snr,number,1,1,0,,10.0,10.0,10.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.noise_space.recoverable_fraction,number,1,1,0,,0.3333333333333333,0.3333333333333333,0.3333333333333333,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.detection_space.num_points,number,1,1,0,,15,15,15,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.detection_space.delta_v_range_mm_s,list,1,1,0,,,,"[0.1, 5.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.detection_space.noise_floor_mm_s,number,1,1,0,,0.3,0.3,0.3,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.detection_space.detection_results[],group,15,15,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.detection_space.stealth_boundary_mm_s,number,1,1,0,,0.8,0.8,0.8,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.constellation_space.altitude_ref_km,number,1,1,0,,500.0,500.0,500.0,VOID,VOID,km,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.constellation_space.num_configurations,number,1,1,0,,6,6,6,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,results.constellation_space.configurations[],group,6,6,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seed_format.length,number,1,1,0,,15,15,15,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seed_format.structure,text,1,1,0,,,,3 satellites x 5 components,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seed_format.components,list,1,1,0,,,,"[""prograde"", ""retrograde"", ""outward"", ""inward"", ",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seed_format.value_range,list,1,1,0,,,,"[0.0, 1.0]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seed_format.note,text,1,1,0,,,,6th component (south) derived by normalization: ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.neutral.values,list,1,1,0,,,,"[0.16666666666666666, 0.16666666666666666, 0.166",VOID,VOID,,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
+ai/training/data/*.json,seeds.neutral.description,text,1,1,0,,,,Uniform allocation - each of 6 directions gets e,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.neutral.expected_behavior,text,1,1,0,,,,"Low signal energy, near-baseline phase rates",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.neutral.use_case,text,1,1,0,,,,Baseline reference for detection analysis,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.prograde_heavy.values,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.6, 0.0, 0.1, 0.0, 0",VOID,VOID,,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
+ai/training/data/*.json,seeds.prograde_heavy.description,text,1,1,0,,,,All satellites push prograde - raises all orbits,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.prograde_heavy.expected_behavior,text,1,1,0,,,,"Large positive range-rate change, high detectabi",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.prograde_heavy.use_case,text,1,1,0,,,,"High-SNR reference, easy detection test",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.retrograde_heavy.values,list,1,1,0,,,,"[0.0, 0.6, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
+ai/training/data/*.json,seeds.retrograde_heavy.description,text,1,1,0,,,,All satellites push retrograde - lowers all orbi,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.retrograde_heavy.expected_behavior,text,1,1,0,,,,"Large negative range-rate change, mirror of prog",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.retrograde_heavy.use_case,text,1,1,0,,,,Sign symmetry validation,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.differential.values,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
+ai/training/data/*.json,seeds.differential.description,text,1,1,0,,,,Satellites maneuver differently - creates relati,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.differential.expected_behavior,text,1,1,0,,,,Strong differential phase rates between pairs,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.differential.use_case,text,1,1,0,,,,Test multi-channel independence,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.radial_push.values,list,1,1,0,,,,"[0.1, 0.1, 0.6, 0.0, 0.1, 0.1, 0.1, 0.6, 0.0, 0.",VOID,VOID,,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
+ai/training/data/*.json,seeds.radial_push.description,text,1,1,0,,,,All satellites push radially outward.,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.radial_push.expected_behavior,text,1,1,0,,,,"Altitude excursion, returns to original orbit pe",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.radial_push.use_case,text,1,1,0,,,,Test radial vs tangential response,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.test_message_alpha.values,list,1,1,0,,,,"[0.6, 0.0, 0.2, 0.0, 0.2, 0.2, 0.2, 0.2, 0.2, 0.",VOID,VOID,,VOID,VOID,"Uniform allocation, ~zero net delta-V",ai/training/data/generate_training_data.py:45
+ai/training/data/*.json,seeds.test_message_alpha.description,text,1,1,0,,,,The standard test seed used across core module q,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.test_message_alpha.expected_behavior,text,1,1,0,,,,Mixed signal - each satellite has distinct profi,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,seeds.test_message_alpha.use_case,text,1,1,0,,,,Canonical regression test vector,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,generation_params.harmonics,list,1,1,0,,,,"[2, 3, 5]",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,generation_params.include_j2,true/false,1,1,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,generation_params.steps,number,1,1,0,,2,2,2,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,generation_params.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,generation_params.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.seed,list,1,1,0,,,,"[0.16666666666666666, 0.16666666666666666, 0.166",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.num_samples,number,1,1,0,,62,62,62,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.duration_seconds,number,1,1,0,,600.0,600.0,600.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.821352913626, 63244.57083837518, 916",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53347772532, 142592.7911122898, 1978",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.neutral.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47891922056, 205649.16714372256, 28",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.seed,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.6, 0.0, 0.1, 0.0, 0",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.num_samples,number,1,1,0,,62,62,62,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.duration_seconds,number,1,1,0,,600.0,600.0,600.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.821286223025, 63244.570459346054, 91",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53320499226, 142592.7895279075, 1978",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.prograde_heavy.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47858252052, 205649.1651871935, 289",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.seed,list,1,1,0,,,,"[0.0, 0.6, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.num_samples,number,1,1,0,,62,62,62,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.duration_seconds,number,1,1,0,,600.0,600.0,600.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.821350108552, 63244.570952029404, 91",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53353031879, 142592.7919102585, 1978",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.retrograde_heavy.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47896560939, 205649.16804191138, 28",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.seed,list,1,1,0,,,,"[0.6, 0.0, 0.1, 0.0, 0.15, 0.0, 0.6, 0.1, 0.0, 0",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.num_samples,number,1,1,0,,62,62,62,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.duration_seconds,number,1,1,0,,600.0,600.0,600.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.81544267259, 63244.560389449325, 916",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.006283185307179587, 75195.54420149006, 142592",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.differential.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.006283185307179587, 107108.48152462544, 20564",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.seed,list,1,1,0,,,,"[0.1, 0.1, 0.6, 0.0, 0.1, 0.1, 0.1, 0.6, 0.0, 0.",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.num_samples,number,1,1,0,,62,62,62,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.duration_seconds,number,1,1,0,,600.0,600.0,600.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.0, 32330.82114442667, 63244.57004225109, 9161",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.downsampled_phase_rates_BC,list,1,1,0,,,,"[0.0, 75195.53281730738, 142592.78875305035, 197",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.radial_push.downsampled_phase_rates_AC,list,1,1,0,,,,"[0.0, 107108.47804828796, 205649.1639687038, 289",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.seed,list,1,1,0,,,,"[0.6, 0.0, 0.2, 0.0, 0.2, 0.2, 0.2, 0.2, 0.2, 0.",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.num_samples,number,1,1,0,,62,62,62,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.duration_seconds,number,1,1,0,,600.0,600.0,600.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.symbol_period,number,1,1,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.delta_v_scale,number,1,1,0,,0.001,0.001,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.channel_stats.AB,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.channel_stats.BC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.channel_stats.AC,group,1,1,0,,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.downsampled_times,list,1,1,0,,,,"[0.0, 30.0, 60.0, 90.0, 120.0, 150.0, 180.0, 210",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.downsampled_phase_rates_AB,list,1,1,0,,,,"[0.012566370614359173, 32330.83099158658, 63244.",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.downsampled_phase_rates_BC,list,1,1,0,,,,"[-0.025132741228718346, 75195.50779162857, 14259",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/data/*.json,pairs.test_message_alpha.downsampled_phase_rates_AC,list,1,1,0,,,,"[-0.012566370614359173, 107108.46208065443, 2056",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,schema_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].id,text,6,6,0,,,,ex01,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].title,text,6,6,0,,,,Seed Expansion Basics,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].difficulty,text,6,6,0,,,,beginner,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].description,text,6,6,0,,,,Generate an orbital schedule from a single seed ,VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].steps,list,6,6,0,,,,"[""Read core/seed_expander.py and identify the Th",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].key_files,list,6,6,0,,,,"[""core/seed_expander.py"", ""core/physics_constant",VOID,VOID,,VOID,VOID,VOID,VOID
+ai/training/exercises.json,exercises[].expected_insight,text,6,6,0,,,,Small seed changes produce measurably different ,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,op.name,text,3,3,0,,,,default,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,op.dv,number,3,3,0,,0.001,0.002,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,op.steps,number,3,3,0,,3,6,3,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,op.period,number,3,3,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,op.n_interior,number,3,3,0,,256,256,256,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,pool,number,3,3,0,,472,472,472,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,n_samples,number,3,3,0,,93,186,93,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,sigma,number,3,3,0,,0.5146124312708547,0.5146124312708547,0.5146124312708547,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,seconds,number,3,3,0,,25.0,59.9,25.0,VOID,VOID,s,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].M,number,21,21,0,,2,128,2,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].log2M,number,21,21,0,,1.0,7.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].dmin_over_sigma,number,21,21,0,,2.329826891020313,326.09426488583784,29.499753637442033,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].symbol_error_rate,number,21,21,0,,0.0,0.22,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].errors,number,21,21,0,,0,88,0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].trials,number,21,21,0,,400,400,400,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results.json,rows[].bits_lower_bound,number,21,21,0,,1.0,7.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,op.name,text,3,3,0,,,,default_wide,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,op.dv,number,3,3,0,,0.001,0.002,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,op.steps,number,3,3,0,,3,6,3,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,op.period,number,3,3,0,,300.0,300.0,300.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,op.n_interior,number,3,3,0,,1024,1024,1024,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,pool,number,3,3,0,,1240,1240,1240,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,n_samples,number,3,3,0,,93,186,93,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,sigma,number,3,3,0,,0.5146124312708547,0.5146124312708547,0.5146124312708547,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,seconds,number,3,3,0,,64.3,116.2,64.3,VOID,VOID,s,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].M,number,15,15,0,,64,1024,64,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].log2M,number,15,15,0,,6.0,10.0,6.0,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].dmin_over_sigma,number,15,15,0,,0.6192790928360112,22.623744198370282,3.7354705125495555,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].symbol_error_rate,number,15,15,0,,0.0,0.875,0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].errors,number,15,15,0,,0,350,20,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].trials,number,15,15,0,,400,400,400,VOID,VOID,,VOID,VOID,VOID,VOID
+experiments/net9_codebook_results_wide.json,rows[].bits_lower_bound,number,15,15,0,,0.7076689307732416,8.95229518540472,5.414739046709048,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,fieldlink_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,name,text,1,1,0,,,,Infrastructure-assistance,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,description,text,1,1,0,,,,Helpful resources for resilience when infrastruc,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,repository.url,text,1,1,0,,,,https://github.com/JinnZ2/Infrastructure-assista,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,repository.default_branch,text,1,1,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,repository.language,text,1,1,0,,,,TypeScript,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,relationship.type,text,1,1,0,,,,companion,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,relationship.direction,text,1,1,0,,,,bidirectional,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,relationship.shared_concepts,list,1,1,0,,,,"[""infrastructure-resilience"", ""decay-detection"",",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,relationship.integration_points,list,1,1,0,,,,"[""Infrastructure decay monitoring can leverage o",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,entry_points[].path,text,1,1,0,,,,README.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,entry_points[].description,text,1,1,0,,,,Project overview and quickstart,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/infrastructure_assistance.fieldlink.json,tags,list,1,1,0,,,,"[""infrastructure"", ""resilience"", ""decay"", ""assis",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,fieldlink_version,number,1,1,0,,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,name,text,1,1,0,,,,Nexus-emergency-management,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,description,text,1,1,0,,,,Emergency management interface and resources for,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,repository.url,text,1,1,0,,,,https://github.com/JinnZ2/Nexus-emergency-manage,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,repository.default_branch,text,1,1,0,,,,main,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,repository.language,text,1,1,0,,,,TypeScript,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,relationship.type,text,1,1,0,,,,companion,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,relationship.direction,text,1,1,0,,,,bidirectional,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,relationship.shared_concepts,list,1,1,0,,,,"[""orbital-awareness"", ""real-time-monitoring"", ""r",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,relationship.integration_points,list,1,1,0,,,,"[""Orbital PHYCOM stealth comms can serve as back",VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,entry_points[].path,text,1,1,0,,,,README.md,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,entry_points[].description,text,1,1,0,,,,Project overview and quickstart,VOID,VOID,,VOID,VOID,VOID,VOID
+fieldlink/nexus_emergency_management.fieldlink.json,tags,list,1,1,0,,,,"[""emergency"", ""management"", ""nexus"", ""resilience",VOID,VOID,,VOID,VOID,VOID,VOID

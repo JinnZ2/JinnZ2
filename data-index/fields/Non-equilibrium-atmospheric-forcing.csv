@@ -1,224 +1,224 @@
-dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,how_obtained,how_from,meaning,meaning_from
-coupling_config.json,simulation_metadata.project_name,text,1,1,0,,,,Non-Equilibrium Atmospheric Forcing,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,simulation_metadata.lead_analyst_persona,text,1,1,0,,,,Logistics-Integrated INTJ,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,simulation_metadata.model_type,text,1,1,0,,,,Complexity-Based Phase Transition,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,simulation_metadata.last_updated,date,1,1,0,,,,2026-08-17,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,simulation_metadata.version,text,1,1,0,,,,"2.2 — chemical/geomagnetic/orbital domains, plus",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,simulation_metadata.supersedes,text,1,1,0,,,,legacy/coupling_config.2025-12-16.json,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.generated_by,text,1,1,0,,,,reproduce.py --write,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_source,text,1,1,0,,,,Accumulation-with-coupling.py,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.note,text,1,1,0,,,,projected_time_series and threshold_crossings ar,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_parameters.base_reentries_per_year,number,1,1,0,,730,730,730,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_parameters.al2o3_kg_per_satellite,number,1,1,0,,30,30,30,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_parameters.growth_rate,number,1,1,0,,0.15,0.15,0.15,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_parameters.solar_activity_index,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_parameters.residence_time_years,number,1,1,0,,5,5,5,yr,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.model_parameters.start_year,number,1,1,0,,2025,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.incipient.year,number,1,1,0,,2040,2040,2040,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.incipient.burden_mt,number,1,1,0,,687.0,687.0,687.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.incipient.chi,number,1,1,0,,0.57,0.57,0.57,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.systemic_fragility.year,number,1,1,0,,2043,2043,2043,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.systemic_fragility.burden_mt,number,1,1,0,,1044.8,1044.8,1044.8,Mt,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.systemic_fragility.chi,number,1,1,0,,1.95,1.95,1.95,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.pre_cascade.year,number,1,1,0,,2054,2054,2054,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.pre_cascade.burden_mt,number,1,1,0,,4860.8,4860.8,4860.8,Mt,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.pre_cascade.chi,number,1,1,0,,3.04,3.04,3.04,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.cascade_failure.year,number,1,1,0,,2069,2069,2069,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.cascade_failure.burden_mt,number,1,1,0,,39552.2,39552.2,39552.2,Mt,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,provenance.threshold_crossings.cascade_failure.chi,number,1,1,0,,5.06,5.06,5.06,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.al2o3_residence_time_years,number,1,1,0,,5,5,5,yr,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.al2o3_residence_time_range,text,1,1,0,,,,"3-10 years (Plane 2012, Megner et al. 2008)",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.al2o3_residence_time_note,text,1,1,0,,,,Corrected from 30yr; based on meteor smoke parti,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.al2o3_residence_time_conflict,text,1,1,0,,,,CONTESTED. Ferreira et al. 2024 — the source of ,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.critical_mass_threshold_mt,number,1,1,0,,1000.0,1000.0,1000.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.critical_mass_threshold_note,text,1,1,0,,,,Speculative — no observational constraint (U-2),VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,atmospheric_parameters.coupling_resonance_note,text,1,1,0,,,,"Removed. Proton gyrofrequency ~760 Hz, electron ",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds._note,text,1,1,0,,,,chi_max of each regime is the floor of the next.,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.nominal.chi_min,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.nominal.chi_max,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.nominal.economic_impact,text,1,1,0,,,,Baseline,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.incipient.chi_min,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.incipient.chi_max,number,1,1,0,,1.5,1.5,1.5,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.incipient.economic_impact,text,1,1,0,,,,Increased Insurance Premiums,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.systemic_fragility.chi_min,number,1,1,0,,1.5,1.5,1.5,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.systemic_fragility.chi_max,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.systemic_fragility.economic_impact,text,1,1,0,,,,JIT Logistics Stutter,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.pre_cascade.chi_min,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.pre_cascade.chi_max,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.pre_cascade.economic_impact,text,1,1,0,,,,Sustained PNT degradation,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.cascade_failure.chi_min,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.cascade_failure.chi_max,always empty,1,0,1,null x1,,,,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,risk_thresholds.cascade_failure.economic_impact,text,1,1,0,,,,Grid/GPS Decoupling,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,projected_time_series[].year,number,5,5,0,,2025,2045,2025,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,projected_time_series[].burden_mt,number,5,5,0,,21.9,1381.7,21.9,Mt,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,projected_time_series[].chi,number,5,5,0,,0.001,2.105,0.001,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,projected_time_series[].regime,text,5,5,0,,,,Nominal,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,chemical_parameters.gamma_o3_on_al2o3,number,1,1,0,,1e-05,1e-05,1e-05,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,chemical_parameters.gamma_o3_range,text,1,1,0,,,,1e-6 to 1e-4 (Rossi 2003),VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,chemical_parameters.so2_enhancement_factor,number,1,1,0,,2.5,2.5,2.5,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,chemical_parameters.so2_enhancement_note,text,1,1,0,,,,Multiplicative increase in gamma when SO2 is ads,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,chemical_parameters.mechanism_note,text,1,1,0,,,,Ferreira et al. 2024 report that Al2O3 does not ,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,chemical_parameters.confidence,text,1,1,0,,,,"MEDIUM for catalysis rates, LOW for SAI synergy ",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,geomagnetic_parameters.dipole_decay_rate_per_century,number,1,1,0,,-0.05,-0.05,-0.05,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,geomagnetic_parameters.dipole_decay_note,text,1,1,0,,,,"~5%/century, accelerating (Finlay et al. IGRF-13",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,geomagnetic_parameters.saa_min_field_fraction,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,geomagnetic_parameters.saa_growth_rate_per_decade,number,1,1,0,,0.07,0.07,0.07,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,geomagnetic_parameters.shielding_exponent,number,1,1,0,,1.7,1.7,1.7,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,geomagnetic_parameters.confidence,text,1,1,0,,,,"HIGH for field evolution, LOW for EPP-particle c",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.annual_meteoric_input_tons,number,1,1,0,,19710,19710,19710,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.natural_al2o3_fraction,number,1,1,0,,0.02,0.02,0.02,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.natural_al2o3_tons_per_year,number,1,1,0,,394,394,394,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.solar_cycle_length_years,number,1,1,0,,11,11,11,yr,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.solar_cycle_25_max_year,number,1,1,0,,2025,2025,2025,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.note,text,1,1,0,,,,Natural meteoric Al2O3 (~400 t/yr) >> current sa,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.context_note,text,1,1,0,,,,"Baseline offset, NOT a competing source. The sat",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,orbital_parameters.confidence,text,1,1,0,,,,"HIGH for meteoric input, LOW for close-pass scen",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,species_inventory.see,text,1,1,0,,,,species_inventory.json,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,species_inventory.note,text,1,1,0,,,,"Al2O3 is 1 of 13 known species, across 1 of 2 em",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.see,text,1,1,0,,,,enso_state.json,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.as_of,date,1,1,0,,,,2026-08-21,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.alert_status,text,1,1,0,,,,El Nino Advisory,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.nino34_weekly_c,number,1,1,0,,2.7,2.7,2.7,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.nino34_weekly_centered_on,date,1,1,0,,,,2026-08-12,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.oni_mjj_2026_c,number,1,1,0,,1.39,1.39,1.39,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.very_strong_ond_2026_pct,number,1,1,0,,81,81,81,percent,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.historic_event_ond_2026_pct,number,1,1,0,,69,69,69,percent,the field's own name,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.wired_into_model,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.note,text,1,1,0,,,,A very strong and possibly record El Nino is dev,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.attribution_note,text,1,1,0,,,,"The model puts chi at ~0.003 across 2026-27, a f",VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.staleness_warning,text,1,1,0,,,,ENSO figures are revised monthly and go stale fa,VOID,VOID,VOID,VOID,VOID,VOID
-coupling_config.json,enso_parameters.confidence,text,1,1,0,,,,"MEDIUM for the reported state (search summaries,",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.purpose,text,1,1,0,,,,Current ENSO state and the mechanisms by which i,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.why_this_file_exists,text,1,1,0,,,,This repo had no ENSO content of any kind before,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.reading_this_file,text,1,1,0,,,,Every quantitative field carries a `status`. Not,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.status_values.sourced,text,1,1,0,,,,From a named external product. See `reference`.,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.status_values.mechanism_established,text,1,1,0,,,,The physical mechanism is standard in the litera,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.status_values.unquantified,text,1,1,0,,,,Known or suspected to matter; no number in this ,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.status_values.speculative,text,1,1,0,,,,"Plausible, unestablished. Never cite.",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.last_updated,date,1,1,0,,,,2026-08-21,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,_schema.verification_warning,text,1,1,0,,,,Gathered by web search on 2026-08-21. NOAA CPC (,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.citation,text,1,1,0,,,,"NOAA Climate Prediction Center, El Nino/Southern",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.url,text,1,1,0,,,,https://www.cpc.ncep.noaa.gov/products/analysis_,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.issued,text,1,1,0,,,,August 2026 (exact issue date not recoverable fr,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.iri_quick_look_2026_08.citation,text,1,1,0,,,,"IRI/Columbia, ENSO Forecast Quick Look, August 2",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.iri_quick_look_2026_08.url,text,1,1,0,,,,https://iri.columbia.edu/our-expertise/climate/f,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.iri_quick_look_2026_08.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.enso_complexity_forecast_2026.citation,text,1,1,0,,,,"""Climate network and complexity based ENSO forec",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.enso_complexity_forecast_2026.url,text,1,1,0,,,,https://arxiv.org/html/2602.14773v1,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.enso_complexity_forecast_2026.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,references.enso_complexity_forecast_2026.note,text,1,1,0,,,,POINTER ONLY — contents not read; arxiv.org was ,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.as_of,date,1,1,0,,,,2026-08-21,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.alert_status,text,1,1,0,,,,El Nino Advisory,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.alert_status_status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.phase,text,1,1,0,,,,"El Nino, strengthening",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_weekly_c.value,number,1,1,0,,2.7,2.7,2.7,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_weekly_c.centered_on,date,1,1,0,,,,2026-08-12,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_weekly_c.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_weekly_c.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_monthly_july_2026_c.value,number,1,1,0,,2.03,2.03,2.03,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_monthly_july_2026_c.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_monthly_july_2026_c.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.value,number,1,1,0,,1.51,1.51,1.51,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.season,text,1,1,0,,,,May-July 2026,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.oni_mjj_2026_c.value,number,1,1,0,,1.39,1.39,1.39,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.oni_mjj_2026_c.season,text,1,1,0,,,,May-July 2026,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.oni_mjj_2026_c.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.oni_mjj_2026_c.reference,text,1,1,0,,,,iri_quick_look_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.indices.oni_mjj_2026_c.note,text,1,1,0,,,,ONI and the raw Nino-3.4 seasonal mean are diffe,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.value,number,1,1,0,,90,90,90,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.comparator,text,1,1,0,,,,greater than,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_ond_2026_pct.value,number,1,1,0,,81,81,81,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_ond_2026_pct.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.very_strong_ond_2026_pct.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.historic_event_ond_2026_pct.value,number,1,1,0,,69,69,69,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.historic_event_ond_2026_pct.definition,text,1,1,0,,,,"three-month RONI >= +2.5 C, which would exceed e",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.historic_event_ond_2026_pct.status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.outlook.historic_event_ond_2026_pct.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.conflicting_figure_not_reconciled.claim,text,1,1,0,,,,roughly 60% chance of reaching 'strong' (Nino-3.,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.conflicting_figure_not_reconciled.source,text,1,1,0,,,,an earlier search summary on 2026-08-21,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.conflicting_figure_not_reconciled.problem,text,1,1,0,,,,Inconsistent with the >90% very-strong and 81% O,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.conflicting_figure_not_reconciled.resolution,text,1,1,0,,,,NOT resolved. The internally consistent set (90 ,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.as_of,date,1,1,0,,,,2026-08-21,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.observation,text,1,1,0,,,,Exceptional subsurface heat anomaly in the centr,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.peak_anomaly_c,number,1,1,0,,11.1,11.1,11.1,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.peak_anomaly_status,text,1,1,0,,,,secondary_source_only,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.peak_anomaly_note,text,1,1,0,,,,The +11.1 C figure is reported by secondary news,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.firmer_corroboration,text,1,1,0,,,,Australian Bureau of Meteorology reports equator,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.phase_change_question,text,1,1,0,,,,"Open, and the sharpest question in this file. No",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.why_it_matters_here,text,1,1,0,,,,This repo has no mechanism that reads subsurface,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.audit_flags,list,1,1,0,,,,"[""depth exclusion — surface-only products miss t",VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,current_state.subsurface_structure.status,text,1,1,0,,,,unquantified,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].id,text,5,5,0,,,,brewer_dobson_transport,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].name,text,5,5,0,,,,Brewer-Dobson circulation / tropical upwelling m,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].description,text,5,5,0,,,,El Nino is associated with enhanced tropical upw,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].why_it_matters_here,text,5,5,0,,,,This modulates the residence time of stratospher,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].status,text,5,5,0,,,,mechanism_established,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].magnitude_for_this_aerosol,always empty,4,0,4,null x4,,,,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].magnitude_status,text,4,4,0,,,,unquantified,VOID,VOID,VOID,VOID,VOID,VOID
-enso_state.json,coupling_mechanisms[].coupling_status,text,5,5,0,,,,NOT WIRED IN. The model uses a single fixed resi,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.purpose,text,1,1,0,,,,Inventory of chemical species injected into the ,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.reading_this_file,text,1,1,0,,,,Every quantitative field carries a `status`. Do ,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.status_values.sourced,text,1,1,0,,,,Value taken from a named external publication. S,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.status_values.repo_assumption,text,1,1,0,,,,Value chosen inside this repo. Traceable to a mo,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.status_values.unquantified,text,1,1,0,,,,"Known to be present, but this repo has no flux e",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.status_values.speculative,text,1,1,0,,,,"A guess, present only to make a mechanism expres",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.coupling_mechanism_values.em_conductivity,text,1,1,0,,,,Alters stratospheric/mesospheric electrical cond,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.coupling_mechanism_values.catalytic_ozone,text,1,1,0,,,,Participates in catalytic ozone loss.,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.coupling_mechanism_values.radiative,text,1,1,0,,,,Scatters or absorbs radiation; direct radiative ,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.coupling_mechanism_values.unknown,text,1,1,0,,,,No mechanism established either way.,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.last_updated,date,1,1,0,,,,2026-08-14,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,_schema.verification_warning,text,1,1,0,,,,The `reference` fields below were gathered via w,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.murphy2023.citation,text,1,1,0,,,,"Murphy, D. M., et al. (2023). Metals from spacec",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.murphy2023.doi,text,1,1,0,,,,10.1073/pnas.2313374120,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.murphy2023.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.murphy2023.key_findings_as_retrieved,list,1,1,0,,,,"[""Over 20 elements from reentry detected in stra",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.ferreira2024.citation,text,1,1,0,,,,"Ferreira, J. P., et al. (2024). Potential Ozone ",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.ferreira2024.doi,text,1,1,0,,,,10.1029/2024GL109280,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.ferreira2024.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.ferreira2024.key_findings_as_retrieved,list,1,1,0,,,,"[""A typical 250 kg satellite generates approxima",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.rocket_emissions_survey.citation,text,1,1,0,,,,Multiple: Maloney et al. (2022) JGR Atmospheres ,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.rocket_emissions_survey.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,references.rocket_emissions_survey.key_findings_as_retrieved,list,1,1,0,,,,"[""Solid rocket motors burn aluminium fuel with a",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].id,text,13,13,0,,,,al2o3_reentry,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].name,text,13,13,0,,,,Aluminium oxide (reentry),VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].formula,text,13,12,1,null x1,,,Al2O3,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].pathway,text,13,13,0,,,,reentry_ablation,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].origin_component,text,13,13,0,,,,"Satellite structural airframe, oxidised during m",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].detected_in_stratosphere,true/false,13,13,0,,,,true,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].annual_injection_mt,number,13,1,12,null x12,17.0,17.0,17.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-species_inventory.json,species[].annual_injection_year,number,1,1,0,,2022,2022,2022,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].annual_injection_status,text,13,13,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].annual_injection_reference,text,1,1,0,,,,ferreira2024,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].projected_injection_mt,number,1,1,0,,360.0,360.0,360.0,Mt,the field's own name,VOID,VOID,VOID,VOID
-species_inventory.json,species[].projected_injection_note,text,1,1,0,,,,"Mega-constellation scenario, per ferreira2024. N",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].yield_kg_per_satellite,number,1,1,0,,30.0,30.0,30.0,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].yield_basis_satellite_mass_kg,number,1,1,0,,250.0,250.0,250.0,kg,the field's own name,VOID,VOID,VOID,VOID
-species_inventory.json,species[].yield_status,text,1,1,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].yield_reference,text,1,1,0,,,,ferreira2024,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].residence_time_years,number,4,1,3,null x3,30,30,30,yr,the field's own name,VOID,VOID,VOID,VOID
-species_inventory.json,species[].residence_time_status,text,4,4,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].residence_time_reference,text,1,1,0,,,,ferreira2024,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].residence_time_note,text,1,1,0,,,,Time to settle from the top of the mesosphere in,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].coupling_mechanisms,list,13,13,0,,,,"[""em_conductivity"", ""catalytic_ozone"", ""radiativ",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].catalytic_ozone_note,text,1,1,0,,,,Indirect. Does not react with O3; activates chlo,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].em_coupling_weight,number,13,2,11,null x11,1.0,1.0,1.0,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].em_coupling_weight_status,text,13,13,0,,,,repo_assumption,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].em_coupling_weight_note,text,5,5,0,,,,"Reference species, weight fixed at 1.0 by defini",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].epistemic_status,text,13,13,0,,,,sourced,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].abundance_note,text,3,3,0,,,,Reentry mass exceeds the cosmic dust influx of l,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].reference,text,11,11,0,,,,murphy2023,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].toxicity_note,text,1,1,0,,,,The only species here with a well-established hu,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].tracer_value,text,2,2,0,,,,high,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].tracer_note,text,2,2,0,,,,Does not occur as a free element in nature; only,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].aggregate_note,text,1,1,0,,,,murphy2023 reports over 20 elements from reentry,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].same_species_as,text,1,1,0,,,,al2o3_reentry,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].pathway_note,text,1,1,0,,,,"Chemically identical to the reentry product, dep",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].criticality_note,text,1,1,0,,,,The most consequential omission in this repo. Al,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].sensitivity_as_retrieved,text,1,1,0,,,,10x increase in rocket chlorine over 2019 gives ,VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].radiative_note,text,1,1,0,,,,"Strongly absorbing, and deposited directly in th",VOID,VOID,VOID,VOID,VOID,VOID
-species_inventory.json,species[].note,text,3,3,0,,,,"Classical NOx catalytic ozone loss, independent ",VOID,VOID,VOID,VOID,VOID,VOID
+dataset,field,type,records_with_field,filled,left_empty,missing_marks,lowest,highest,example,units,units_from,name_suggests,how_obtained,how_from,meaning,meaning_from
+coupling_config.json,simulation_metadata.project_name,text,1,1,0,,,,Non-Equilibrium Atmospheric Forcing,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,simulation_metadata.lead_analyst_persona,text,1,1,0,,,,Logistics-Integrated INTJ,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,simulation_metadata.model_type,text,1,1,0,,,,Complexity-Based Phase Transition,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,simulation_metadata.last_updated,date,1,1,0,,,,2026-08-17,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,simulation_metadata.version,text,1,1,0,,,,"2.2 — chemical/geomagnetic/orbital domains, plus",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,simulation_metadata.supersedes,text,1,1,0,,,,legacy/coupling_config.2025-12-16.json,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.generated_by,text,1,1,0,,,,reproduce.py --write,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_source,text,1,1,0,,,,Accumulation-with-coupling.py,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.note,text,1,1,0,,,,projected_time_series and threshold_crossings ar,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_parameters.base_reentries_per_year,number,1,1,0,,730,730,730,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_parameters.al2o3_kg_per_satellite,number,1,1,0,,30,30,30,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_parameters.growth_rate,number,1,1,0,,0.15,0.15,0.15,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_parameters.solar_activity_index,number,1,1,0,,1.2,1.2,1.2,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_parameters.residence_time_years,number,1,1,0,,5,5,5,VOID,VOID,yr,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.model_parameters.start_year,number,1,1,0,,2025,2025,2025,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.incipient.year,number,1,1,0,,2040,2040,2040,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.incipient.burden_mt,number,1,1,0,,687.0,687.0,687.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.incipient.chi,number,1,1,0,,0.57,0.57,0.57,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.systemic_fragility.year,number,1,1,0,,2043,2043,2043,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.systemic_fragility.burden_mt,number,1,1,0,,1044.8,1044.8,1044.8,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.systemic_fragility.chi,number,1,1,0,,1.95,1.95,1.95,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.pre_cascade.year,number,1,1,0,,2054,2054,2054,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.pre_cascade.burden_mt,number,1,1,0,,4860.8,4860.8,4860.8,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.pre_cascade.chi,number,1,1,0,,3.04,3.04,3.04,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.cascade_failure.year,number,1,1,0,,2069,2069,2069,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.cascade_failure.burden_mt,number,1,1,0,,39552.2,39552.2,39552.2,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+coupling_config.json,provenance.threshold_crossings.cascade_failure.chi,number,1,1,0,,5.06,5.06,5.06,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.al2o3_residence_time_years,number,1,1,0,,5,5,5,VOID,VOID,yr,VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.al2o3_residence_time_range,text,1,1,0,,,,"3-10 years (Plane 2012, Megner et al. 2008)",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.al2o3_residence_time_note,text,1,1,0,,,,Corrected from 30yr; based on meteor smoke parti,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.al2o3_residence_time_conflict,text,1,1,0,,,,CONTESTED. Ferreira et al. 2024 — the source of ,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.critical_mass_threshold_mt,number,1,1,0,,1000.0,1000.0,1000.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.critical_mass_threshold_note,text,1,1,0,,,,Speculative — no observational constraint (U-2),VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,atmospheric_parameters.coupling_resonance_note,text,1,1,0,,,,"Removed. Proton gyrofrequency ~760 Hz, electron ",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds._note,text,1,1,0,,,,chi_max of each regime is the floor of the next.,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.nominal.chi_min,number,1,1,0,,0.0,0.0,0.0,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.nominal.chi_max,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.nominal.economic_impact,text,1,1,0,,,,Baseline,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.incipient.chi_min,number,1,1,0,,0.5,0.5,0.5,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.incipient.chi_max,number,1,1,0,,1.5,1.5,1.5,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.incipient.economic_impact,text,1,1,0,,,,Increased Insurance Premiums,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.systemic_fragility.chi_min,number,1,1,0,,1.5,1.5,1.5,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.systemic_fragility.chi_max,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.systemic_fragility.economic_impact,text,1,1,0,,,,JIT Logistics Stutter,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.pre_cascade.chi_min,number,1,1,0,,3.0,3.0,3.0,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.pre_cascade.chi_max,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.pre_cascade.economic_impact,text,1,1,0,,,,Sustained PNT degradation,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.cascade_failure.chi_min,number,1,1,0,,5.0,5.0,5.0,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.cascade_failure.chi_max,always empty,1,0,1,null x1,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,risk_thresholds.cascade_failure.economic_impact,text,1,1,0,,,,Grid/GPS Decoupling,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,projected_time_series[].year,number,5,5,0,,2025,2045,2025,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,projected_time_series[].burden_mt,number,5,5,0,,21.9,1381.7,21.9,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+coupling_config.json,projected_time_series[].chi,number,5,5,0,,0.001,2.105,0.001,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,projected_time_series[].regime,text,5,5,0,,,,Nominal,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,chemical_parameters.gamma_o3_on_al2o3,number,1,1,0,,1e-05,1e-05,1e-05,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,chemical_parameters.gamma_o3_range,text,1,1,0,,,,1e-6 to 1e-4 (Rossi 2003),VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,chemical_parameters.so2_enhancement_factor,number,1,1,0,,2.5,2.5,2.5,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,chemical_parameters.so2_enhancement_note,text,1,1,0,,,,Multiplicative increase in gamma when SO2 is ads,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,chemical_parameters.mechanism_note,text,1,1,0,,,,Ferreira et al. 2024 report that Al2O3 does not ,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,chemical_parameters.confidence,text,1,1,0,,,,"MEDIUM for catalysis rates, LOW for SAI synergy ",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,geomagnetic_parameters.dipole_decay_rate_per_century,number,1,1,0,,-0.05,-0.05,-0.05,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,geomagnetic_parameters.dipole_decay_note,text,1,1,0,,,,"~5%/century, accelerating (Finlay et al. IGRF-13",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,geomagnetic_parameters.saa_min_field_fraction,number,1,1,0,,0.55,0.55,0.55,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,geomagnetic_parameters.saa_growth_rate_per_decade,number,1,1,0,,0.07,0.07,0.07,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,geomagnetic_parameters.shielding_exponent,number,1,1,0,,1.7,1.7,1.7,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,geomagnetic_parameters.confidence,text,1,1,0,,,,"HIGH for field evolution, LOW for EPP-particle c",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.annual_meteoric_input_tons,number,1,1,0,,19710,19710,19710,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.natural_al2o3_fraction,number,1,1,0,,0.02,0.02,0.02,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.natural_al2o3_tons_per_year,number,1,1,0,,394,394,394,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.solar_cycle_length_years,number,1,1,0,,11,11,11,VOID,VOID,yr,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.solar_cycle_25_max_year,number,1,1,0,,2025,2025,2025,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.note,text,1,1,0,,,,Natural meteoric Al2O3 (~400 t/yr) >> current sa,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.context_note,text,1,1,0,,,,"Baseline offset, NOT a competing source. The sat",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,orbital_parameters.confidence,text,1,1,0,,,,"HIGH for meteoric input, LOW for close-pass scen",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,species_inventory.see,text,1,1,0,,,,species_inventory.json,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,species_inventory.note,text,1,1,0,,,,"Al2O3 is 1 of 13 known species, across 1 of 2 em",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.see,text,1,1,0,,,,enso_state.json,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.as_of,date,1,1,0,,,,2026-08-21,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.alert_status,text,1,1,0,,,,El Nino Advisory,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.nino34_weekly_c,number,1,1,0,,2.7,2.7,2.7,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.nino34_weekly_centered_on,date,1,1,0,,,,2026-08-12,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.oni_mjj_2026_c,number,1,1,0,,1.39,1.39,1.39,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.very_strong_ond_2026_pct,number,1,1,0,,81,81,81,VOID,VOID,percent,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.historic_event_ond_2026_pct,number,1,1,0,,69,69,69,VOID,VOID,percent,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.wired_into_model,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.note,text,1,1,0,,,,A very strong and possibly record El Nino is dev,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.attribution_note,text,1,1,0,,,,"The model puts chi at ~0.003 across 2026-27, a f",VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.staleness_warning,text,1,1,0,,,,ENSO figures are revised monthly and go stale fa,VOID,VOID,,VOID,VOID,VOID,VOID
+coupling_config.json,enso_parameters.confidence,text,1,1,0,,,,"MEDIUM for the reported state (search summaries,",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.purpose,text,1,1,0,,,,Current ENSO state and the mechanisms by which i,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.why_this_file_exists,text,1,1,0,,,,This repo had no ENSO content of any kind before,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.reading_this_file,text,1,1,0,,,,Every quantitative field carries a `status`. Not,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.status_values.sourced,text,1,1,0,,,,From a named external product. See `reference`.,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.status_values.mechanism_established,text,1,1,0,,,,The physical mechanism is standard in the litera,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.status_values.unquantified,text,1,1,0,,,,Known or suspected to matter; no number in this ,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.status_values.speculative,text,1,1,0,,,,"Plausible, unestablished. Never cite.",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.last_updated,date,1,1,0,,,,2026-08-21,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,_schema.verification_warning,text,1,1,0,,,,Gathered by web search on 2026-08-21. NOAA CPC (,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.citation,text,1,1,0,,,,"NOAA Climate Prediction Center, El Nino/Southern",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.url,text,1,1,0,,,,https://www.cpc.ncep.noaa.gov/products/analysis_,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.issued,text,1,1,0,,,,August 2026 (exact issue date not recoverable fr,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.cpc_enso_diagnostic_discussion_2026_08.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.iri_quick_look_2026_08.citation,text,1,1,0,,,,"IRI/Columbia, ENSO Forecast Quick Look, August 2",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.iri_quick_look_2026_08.url,text,1,1,0,,,,https://iri.columbia.edu/our-expertise/climate/f,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.iri_quick_look_2026_08.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.enso_complexity_forecast_2026.citation,text,1,1,0,,,,"""Climate network and complexity based ENSO forec",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.enso_complexity_forecast_2026.url,text,1,1,0,,,,https://arxiv.org/html/2602.14773v1,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.enso_complexity_forecast_2026.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,references.enso_complexity_forecast_2026.note,text,1,1,0,,,,POINTER ONLY — contents not read; arxiv.org was ,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.as_of,date,1,1,0,,,,2026-08-21,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.alert_status,text,1,1,0,,,,El Nino Advisory,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.alert_status_status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.phase,text,1,1,0,,,,"El Nino, strengthening",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_weekly_c.value,number,1,1,0,,2.7,2.7,2.7,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_weekly_c.centered_on,date,1,1,0,,,,2026-08-12,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_weekly_c.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_weekly_c.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_monthly_july_2026_c.value,number,1,1,0,,2.03,2.03,2.03,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_monthly_july_2026_c.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_monthly_july_2026_c.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.value,number,1,1,0,,1.51,1.51,1.51,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.season,text,1,1,0,,,,May-July 2026,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.nino34_seasonal_mean_mjj_2026_c.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.oni_mjj_2026_c.value,number,1,1,0,,1.39,1.39,1.39,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.oni_mjj_2026_c.season,text,1,1,0,,,,May-July 2026,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.oni_mjj_2026_c.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.oni_mjj_2026_c.reference,text,1,1,0,,,,iri_quick_look_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.indices.oni_mjj_2026_c.note,text,1,1,0,,,,ONI and the raw Nino-3.4 seasonal mean are diffe,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.value,number,1,1,0,,90,90,90,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.comparator,text,1,1,0,,,,greater than,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_fall_winter_2026_27_pct.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_ond_2026_pct.value,number,1,1,0,,81,81,81,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_ond_2026_pct.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.very_strong_ond_2026_pct.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.historic_event_ond_2026_pct.value,number,1,1,0,,69,69,69,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.historic_event_ond_2026_pct.definition,text,1,1,0,,,,"three-month RONI >= +2.5 C, which would exceed e",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.historic_event_ond_2026_pct.status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.outlook.historic_event_ond_2026_pct.reference,text,1,1,0,,,,cpc_enso_diagnostic_discussion_2026_08,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.conflicting_figure_not_reconciled.claim,text,1,1,0,,,,roughly 60% chance of reaching 'strong' (Nino-3.,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.conflicting_figure_not_reconciled.source,text,1,1,0,,,,an earlier search summary on 2026-08-21,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.conflicting_figure_not_reconciled.problem,text,1,1,0,,,,Inconsistent with the >90% very-strong and 81% O,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.conflicting_figure_not_reconciled.resolution,text,1,1,0,,,,NOT resolved. The internally consistent set (90 ,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.as_of,date,1,1,0,,,,2026-08-21,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.observation,text,1,1,0,,,,Exceptional subsurface heat anomaly in the centr,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.peak_anomaly_c,number,1,1,0,,11.1,11.1,11.1,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.peak_anomaly_status,text,1,1,0,,,,secondary_source_only,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.peak_anomaly_note,text,1,1,0,,,,The +11.1 C figure is reported by secondary news,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.firmer_corroboration,text,1,1,0,,,,Australian Bureau of Meteorology reports equator,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.phase_change_question,text,1,1,0,,,,"Open, and the sharpest question in this file. No",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.why_it_matters_here,text,1,1,0,,,,This repo has no mechanism that reads subsurface,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.audit_flags,list,1,1,0,,,,"[""depth exclusion — surface-only products miss t",VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,current_state.subsurface_structure.status,text,1,1,0,,,,unquantified,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].id,text,5,5,0,,,,brewer_dobson_transport,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].name,text,5,5,0,,,,Brewer-Dobson circulation / tropical upwelling m,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].description,text,5,5,0,,,,El Nino is associated with enhanced tropical upw,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].why_it_matters_here,text,5,5,0,,,,This modulates the residence time of stratospher,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].status,text,5,5,0,,,,mechanism_established,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].magnitude_for_this_aerosol,always empty,4,0,4,null x4,,,,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].magnitude_status,text,4,4,0,,,,unquantified,VOID,VOID,,VOID,VOID,VOID,VOID
+enso_state.json,coupling_mechanisms[].coupling_status,text,5,5,0,,,,NOT WIRED IN. The model uses a single fixed resi,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.purpose,text,1,1,0,,,,Inventory of chemical species injected into the ,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.reading_this_file,text,1,1,0,,,,Every quantitative field carries a `status`. Do ,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.status_values.sourced,text,1,1,0,,,,Value taken from a named external publication. S,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.status_values.repo_assumption,text,1,1,0,,,,Value chosen inside this repo. Traceable to a mo,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.status_values.unquantified,text,1,1,0,,,,"Known to be present, but this repo has no flux e",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.status_values.speculative,text,1,1,0,,,,"A guess, present only to make a mechanism expres",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.coupling_mechanism_values.em_conductivity,text,1,1,0,,,,Alters stratospheric/mesospheric electrical cond,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.coupling_mechanism_values.catalytic_ozone,text,1,1,0,,,,Participates in catalytic ozone loss.,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.coupling_mechanism_values.radiative,text,1,1,0,,,,Scatters or absorbs radiation; direct radiative ,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.coupling_mechanism_values.unknown,text,1,1,0,,,,No mechanism established either way.,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.last_updated,date,1,1,0,,,,2026-08-14,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,_schema.verification_warning,text,1,1,0,,,,The `reference` fields below were gathered via w,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.murphy2023.citation,text,1,1,0,,,,"Murphy, D. M., et al. (2023). Metals from spacec",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.murphy2023.doi,text,1,1,0,,,,10.1073/pnas.2313374120,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.murphy2023.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.murphy2023.key_findings_as_retrieved,list,1,1,0,,,,"[""Over 20 elements from reentry detected in stra",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.ferreira2024.citation,text,1,1,0,,,,"Ferreira, J. P., et al. (2024). Potential Ozone ",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.ferreira2024.doi,text,1,1,0,,,,10.1029/2024GL109280,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.ferreira2024.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.ferreira2024.key_findings_as_retrieved,list,1,1,0,,,,"[""A typical 250 kg satellite generates approxima",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.rocket_emissions_survey.citation,text,1,1,0,,,,Multiple: Maloney et al. (2022) JGR Atmospheres ,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.rocket_emissions_survey.verified_against_primary,true/false,1,1,0,,,,false,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,references.rocket_emissions_survey.key_findings_as_retrieved,list,1,1,0,,,,"[""Solid rocket motors burn aluminium fuel with a",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].id,text,13,13,0,,,,al2o3_reentry,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].name,text,13,13,0,,,,Aluminium oxide (reentry),VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].formula,text,13,12,1,null x1,,,Al2O3,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].pathway,text,13,13,0,,,,reentry_ablation,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].origin_component,text,13,13,0,,,,"Satellite structural airframe, oxidised during m",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].detected_in_stratosphere,true/false,13,13,0,,,,true,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].annual_injection_mt,number,13,1,12,null x12,17.0,17.0,17.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+species_inventory.json,species[].annual_injection_year,number,1,1,0,,2022,2022,2022,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].annual_injection_status,text,13,13,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].annual_injection_reference,text,1,1,0,,,,ferreira2024,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].projected_injection_mt,number,1,1,0,,360.0,360.0,360.0,VOID,VOID,Mt (million tonnes) or t (metric tonne),VOID,VOID,VOID,VOID
+species_inventory.json,species[].projected_injection_note,text,1,1,0,,,,"Mega-constellation scenario, per ferreira2024. N",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].yield_kg_per_satellite,number,1,1,0,,30.0,30.0,30.0,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].yield_basis_satellite_mass_kg,number,1,1,0,,250.0,250.0,250.0,VOID,VOID,kg,VOID,VOID,VOID,VOID
+species_inventory.json,species[].yield_status,text,1,1,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].yield_reference,text,1,1,0,,,,ferreira2024,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].residence_time_years,number,4,1,3,null x3,30,30,30,VOID,VOID,yr,VOID,VOID,VOID,VOID
+species_inventory.json,species[].residence_time_status,text,4,4,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].residence_time_reference,text,1,1,0,,,,ferreira2024,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].residence_time_note,text,1,1,0,,,,Time to settle from the top of the mesosphere in,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].coupling_mechanisms,list,13,13,0,,,,"[""em_conductivity"", ""catalytic_ozone"", ""radiativ",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].catalytic_ozone_note,text,1,1,0,,,,Indirect. Does not react with O3; activates chlo,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].em_coupling_weight,number,13,2,11,null x11,1.0,1.0,1.0,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].em_coupling_weight_status,text,13,13,0,,,,repo_assumption,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].em_coupling_weight_note,text,5,5,0,,,,"Reference species, weight fixed at 1.0 by defini",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].epistemic_status,text,13,13,0,,,,sourced,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].abundance_note,text,3,3,0,,,,Reentry mass exceeds the cosmic dust influx of l,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].reference,text,11,11,0,,,,murphy2023,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].toxicity_note,text,1,1,0,,,,The only species here with a well-established hu,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].tracer_value,text,2,2,0,,,,high,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].tracer_note,text,2,2,0,,,,Does not occur as a free element in nature; only,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].aggregate_note,text,1,1,0,,,,murphy2023 reports over 20 elements from reentry,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].same_species_as,text,1,1,0,,,,al2o3_reentry,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].pathway_note,text,1,1,0,,,,"Chemically identical to the reentry product, dep",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].criticality_note,text,1,1,0,,,,The most consequential omission in this repo. Al,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].sensitivity_as_retrieved,text,1,1,0,,,,10x increase in rocket chlorine over 2019 gives ,VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].radiative_note,text,1,1,0,,,,"Strongly absorbing, and deposited directly in th",VOID,VOID,,VOID,VOID,VOID,VOID
+species_inventory.json,species[].note,text,3,3,0,,,,"Classical NOx catalytic ozone loss, independent ",VOID,VOID,,VOID,VOID,VOID,VOID
