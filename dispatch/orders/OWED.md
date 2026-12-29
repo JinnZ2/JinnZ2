@@ -292,6 +292,8 @@ add      2026-12-29: WO-DATAINDEX1, Gemini look and GPT look, blind to each othe
          unmerged until both are in. Owner, voice, 2026-12-29: what needs a review gets a review order. GPT holds Kimi's seat
 add      2026-12-29: WO-ASKCARRIER1, Gemini to do: a second family reads the public page for truck drivers (Claude author)
 add      2026-12-29: WO-ASKCARRIER1 part A, GPT look: the same page against the federal notices it cites
+add      2026-12-29: three outside reviews of Perplexity drafts (GLM author, Claude looked first), one family each: WO-BENCHMATRIX1
+         GPT to do, WO-ELNINO-DEC1 Grok to do, WO-SATLIT1 DeepSeek to do. Owner, voice, 2026-12-29: each merges once its outside review passes
 ```
 
 ## Kimi to do
@@ -679,6 +681,11 @@ Grok to do | WO-STABTEST1 | ROAD SAFETY: which road shapes was stability control
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STABTEST1.md
            | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Grok_<YYYY-MM-DD>.md, or one code block in your
            | own chat. It is checked before it is filed
+Grok to do | WO-ELNINO-DEC1 | outside review of Antarctic-basin-dynamics PR 13 at 9525aced: which number in this note is not on the page it cites?
+           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
+           | needs web pages, no clone · blind: keep the pull request page closed until your answer is written; step 1 comes before the note
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ELNINO-DEC1.md
+           | -> dispatch/returns/WO-ELNINO-DEC1/Grok.md
 ```
 ## Grok look
 ```text
@@ -1571,6 +1578,11 @@ GPT look | WO-ASKCARRIER1 part A | a public page for truck drivers: check each r
          | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
          | -> dispatch/returns/WO-ASKCARRIER1/GPT.md
+GPT to do | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computational-Bridge PR 117 at e909ce68: would these runs show the platform, or something else?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
+          | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md
+          | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -2172,6 +2184,11 @@ DeepSeek to do | WO-PHICOUNT1 | what does the golden ratio detector return on nu
                | needs a clone, Python and numpy · blind only to other families' returns
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PHICOUNT1.md
                | -> dispatch/returns/WO-PHICOUNT1/DeepSeek.md
+DeepSeek to do | WO-SATLIT1 | outside review of Mandala-Computing PR 39 at 69246564: does this note say what the papers did?
+               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
+               | needs a DeepSeek model, GLM and Claude don't count here · blind: keep the pull request page closed; the engine code comes first
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SATLIT1.md
+               | -> dispatch/returns/WO-SATLIT1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
