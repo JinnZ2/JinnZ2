@@ -2,7 +2,7 @@
 
 Alibaba. Only answers from the maker's own app count.
 
-Read 2026-12-29 from the bus record. Not a score. A line says what was seen on its date; a later line replaces it.
+**FIRST PASS, NEARLY EMPTY: one line on file, because earlier answers labelled Qwen could not be tied to the model.** Built 2026-12-29 by keyword search over the filed returns, not by reading each one whole. A line missing here means not found yet, not absent. Not a score. A line says what was seen on its date; a later line replaces it.
 
 ## Strengths
 
