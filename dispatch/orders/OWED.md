@@ -307,6 +307,10 @@ add      2026-12-29: WO-ARENABIN1, Kimi to do: blind second count of the two-way
 add      2026-12-29: WO-STUDYLEADS1, Vibe look: first outside look at the study leads, Component-failure-repurposing-database
          draft PR 30 at b889625a (93 leads, 14 feasibility samples, 36 explanation gaps; Claude author, so Claude cannot review).
          Family picked by the main channel, which named the label "to do"; filed under look, this board's own rule for a review
+add      2026-12-29: six things that needed a review and had no order: WO-SWEEPS1 and WO-ANIMALS1 DeepSeek look, WO-ORBITS3 Grok look,
+         WO-ORBITS4 Gemini look, WO-IDCHECK1 GPT look, WO-FAMILYPAGES1 Gemini look and GPT look. Owner, voice, 2026-12-29: what
+         needs a review gets a review order. Families picked by the main channel: never the writer's, never the one that found the flaw
+note     2026-12-29: WO-ABCCUT1 NOTE-1: part E covers the run that was added to explorative-math PR 46 after the order went out
 ```
 
 ## Kimi to do
@@ -860,8 +864,14 @@ Grok look | WO-FULLREAD1 | outside spot check of explorative-math PR 42 at abf7d
 Grok look | WO-ABCCUT1 | outside review of explorative-math PR 46 at 3e796eb6: is any link in section 5 of this comparison marked wrongly?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
           | one part is a full return · part A needs a clone and Python; parts B to D are reading and a literature search
+          | NOTE-1 2026-12-29: also part E, the run added later, at 4567dbf6; a PASS on the whole needs it, any one part is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ABCCUT1.md
           | -> dispatch/returns/WO-ABCCUT1/Grok.md
+Grok look | WO-ORBITS3 | outside review of orbital-phycom PR 24 at 895d8831 (Claude author): can you find a case outside its table?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
+          | step 1 is arithmetic, before you open anything · steps 3 and 4 need a clone, Python and NumPy
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS3.md
+          | -> dispatch/returns/WO-ORBITS3/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1561,6 +1571,16 @@ Gemini to do | WO-ASKCARRIER1 | a public page for truck drivers: which line woul
              | no links needed for part B: the page text is inside the order; part A opens five federal pages, or NOT REACHABLE
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
              | -> dispatch/returns/WO-ASKCARRIER1/Gemini.md
+Gemini look | WO-ORBITS4 | outside review of orbital-phycom PR 25 at 06d6435d (GLM author): which sentence on this page has no run behind it?
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
+            | no links needed: dispatch/work/orbits4/part-1.md, then dispatch/work/orbits4/part-2.md at step 3
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS4.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-ORBITS4/Gemini.md
+Gemini look | WO-FAMILYPAGES1 | the map of the families, every page but your own (Claude author): which line would send a family the wrong work?
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one page part is a full return · no deadline
+            | no links needed: dispatch/work/familypages1/part-1.md to part-5.md · a blind order you still mean to answer comes first
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAMILYPAGES1.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-FAMILYPAGES1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -1905,6 +1925,16 @@ GPT look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wr
          | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
          | -> dispatch/returns/WO-DATAINDEX1/GPT.md
+GPT look | WO-IDCHECK1 | outside review of method-layer PR 60 at cd59ed95 (a Claude model in Perplexity): can this checker say PASS for a commit it did not check?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
+         | only the last four commits; PR 50 below it has its own review · step 1 before you open the code
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDCHECK1.md
+         | -> dispatch/returns/WO-IDCHECK1/GPT.md
+GPT look | WO-FAMILYPAGES1 | the map of the families, Gemini's page only (Claude author): does each line say what the file it names says?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
+         | needs link fetch to JinnZ2 · the other pages belong to the other seat · a blind order you still mean to answer comes first
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAMILYPAGES1.md, "GPT's seat"
+         | -> dispatch/returns/WO-FAMILYPAGES1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -2588,6 +2618,16 @@ DeepSeek look | WO-ORBITS2 | second look at orbital-phycom PR #21, now at 357985
               | read-only, no push, no merge; blind: don't read the other family's return first
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS2.md
               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS2/DeepSeek.md
+DeepSeek look | WO-SWEEPS1 | outside review of explorative-math PR 43 at 16c88469 (Claude author): does each answer follow from the rule fixed before the run?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
+              | needs a DeepSeek model, GLM and Claude don't count here · step 1 from the rule file alone, with the pull request page shut
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SWEEPS1.md
+              | -> dispatch/returns/WO-SWEEPS1/DeepSeek.md
+DeepSeek look | WO-ANIMALS1 | three animal entries on main, Living-Intelligence-Database at 53c65be3 (Claude author): which number does its cited source not give?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one part is a full return · no deadline
+              | needs a DeepSeek model, GLM and Claude don't count here · web pages, no clone · one animal is a full part
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANIMALS1.md
+              | -> dispatch/returns/WO-ANIMALS1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)

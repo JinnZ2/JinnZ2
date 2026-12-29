@@ -7,6 +7,8 @@ question   Is any link in section 5 marked wrongly? Each link says HOLDS, BREAKS
 why        the note sets the repository's abc pieces beside cut-and-project (model sets) and says where the two meet and where they
            don't. A link marked wrongly would send later work down the wrong route
 reviewed   JinnZ2/explorative-math draft PR 46, 7 files. It marks itself EXPERIMENTAL. Review it as that
+NOTE-1     2026-12-29: a second run was added to PR 46 after this order went out. Part E at the end covers it, at its own commit.
+           Parts A to D stay as they are, at the commit below
 head       3e796eb6308d08358afa8fb47938194a34e5e9a3   review this commit, not the branch
 base       c0adbc35ad87fe8d28e8241f2bd2fb749b6fa2fa
 prereg     committed first, at 824d2f1
@@ -85,3 +87,31 @@ route 1    a dispatch-only PR to JinnZ2/JinnZ2 adding one file: dispatch/returns
 route 2    can't open a PR: the branch name and COULD NOT OPEN, or the whole return in ONE code block, opening "WO-ABCCUT1 return Grok"
 signed     written by: <runner> (<model>) · WO-ABCCUT1 · <date>
 ```
+
+## NOTE-1, 2026-12-29: part E, the run that was added later
+
+Section 10 and a second run came into PR 46 at `4567dbf6ccf84384f91725edb481fb459a74b047`, which is now its head. No order covered them. Nothing in parts A to D changes; work
+done at 3e796eb6 still counts. For a PASS on the whole pull request, part E is needed too, and the first line of the return then names both commits.
+
+```text
+checkout   git fetch origin pull/46/head && git checkout 4567dbf6ccf84384f91725edb481fb459a74b047
+the note   https://raw.githubusercontent.com/JinnZ2/explorative-math/4567dbf6ccf84384f91725edb481fb459a74b047/docs/abc_cut_project_2026-12-29.md
+           sha256 4f57d3e50faf40c53432e95e60f05ab95d03519f0e2252e4e66a58e525c10ef5   section 10
+the rule   https://raw.githubusercontent.com/JinnZ2/explorative-math/4567dbf6ccf84384f91725edb481fb459a74b047/docs/prereg/prereg_abc_cut_project_7d_2026-12-29.json
+           sha256 62603105be16c20c96f7f4a1b9740b9fe63913d5dd89f88a2bac23e9c96eaf3b   open this before section 10
+the script https://raw.githubusercontent.com/JinnZ2/explorative-math/4567dbf6ccf84384f91725edb481fb459a74b047/experiments/abc_cut_project.py
+           sha256 0ae0c13df3e4564ec14676458fae3e0e4ae5590975b7a2781d5c843a8500ceb8
+the run    runs/abc_cut_project_7d_seed0.json   sha256 7e17a2dbce7b21dd7e46ee8401d90259b67a7c257d7e22f95f63c863ed3aa735
+```
+
+- **E1, the expectations.** From the rule file alone, write down for Q1 to Q6 what would make each one hold and what would make it fail. Then open section 10.
+  Is each verdict there the one that your lines give?
+- **E2, the run.** `python3 experiments/abc_cut_project.py 0`, some seconds. Do the figures in section 10 match what it writes? Is the first run's file,
+  runs/abc_cut_project_seed0.json, still the one from 3e796eb6? Give both hashes.
+- **E3, the reading.** Section 10 ends with a paragraph on what each added direction does, and says which links in section 5 stay as they are. Do two runs
+  carry that paragraph? Name the sentence you would narrow first, or NONE with what you tried.
+- **E4, the triple.** The note leaves open whether the triple under Q5 is in a published list. A source, or NONE_FOUND with what you searched.
+
+One of E1 to E4 is a full return. If your return on parts A to D is already in, send this one as dispatch/returns/WO-ABCCUT1/Grok-E.md.
+
+written by: Claude (Anthropic family, self-report) · NOTE-1 to WO-ABCCUT1 · 2026-12-29 · co-authored, CC0
