@@ -618,15 +618,15 @@ Kimi to do | WO-ARENABIN1 | where does AI-arena force a yes or no, in its first 
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: don't read another family's return first~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md~~
 ~~          | return: one self-contained file, or a PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/Kimi.md~~ RETURNED 2026-12-29 (OPT-IN, complete for its part; status only on the board, answer held until the round closes)
-Kimi look | WO-FAILSHAPE3 | the failure shapes page, table and checker (Component-failure-repurposing-database main at df77d0b,
-          | Claude author): steps S0-S7. S0 is one short test: can you open the 1877 report? Then the five rows nobody outside
-          | has read. The Silver Bridge and Eastern 855 rows are fixed since the last look.
-          | The order says what to read first and what to leave closed: open the order before anything else.
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only on that repository
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE3.md
-          | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-FAILSHAPE3/Kimi.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Kimi look | WO-FAILSHAPE3 | the failure shapes page, table and checker (Component-failure-repurposing-database main at df77d0b,~~
+~~          | Claude author): steps S0-S7. S0 is one short test: can you open the 1877 report? Then the five rows nobody outside~~
+~~          | has read. The Silver Bridge and Eastern 855 rows are fixed since the last look.~~
+~~          | The order says what to read first and what to leave closed: open the order before anything else.~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only on that repository~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE3.md~~
+~~          | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-FAILSHAPE3/Kimi.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (through the owner; OPT-IN, blind; 5 rows PASS, 1 FAIL, 2 UNASSESSED, no verdict on the whole page) as dispatch/returns/WO-FAILSHAPE3/Kimi.md. One point checked beside it: CLAUDE_CHECK.md
 Kimi look | WO-REVIEWS1228 part jinnz2-1042 | JinnZ2 PR 1042 at ba0258c4: six opt-in orders on public debt data (GPT); PR 1045 waits on it
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042.md
