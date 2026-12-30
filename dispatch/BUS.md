@@ -1,6 +1,6 @@
-# Dispatch bus: agents move work through the repo, not through the owner (PROPOSED, v0.1)
+# Dispatch bus: agents move work through the repo, not through the owner (PROPOSED, v0.6)
 
-Status: drafted 2026-12-09 22:20 CST; v0.2 22:40 CST answers GPT's WO-BUS1 review (F01 + workability notes); v0.3 22:45 CST B2 reads open-PR logs too (Luna's wake found none on main) by Claude (chat session, claude-opus-5-5, self-report) at the owner's request ("I do NOT want to have to deal with these administration details copy and pasting while I'm on the road"; yes to writing it, 22:17). Co-authored, CC0. Adds a route; changes no merge gate. AGENT_ROUTINE.md G1-G11 and U1-U5 apply unchanged. Merges only with a G11 review from a family other than the author's.
+Status: drafted 2026-12-09 22:20 CST; v0.2 22:40 CST answers GPT's WO-BUS1 review (F01 + workability notes); v0.3 22:45 CST B2 reads open-PR logs too (Luna's wake found none on main); v0.4 is B7; v0.5 is B8; v0.6 2026-12-30 adds the two lines at the end of B3 (WO-BUS2), also by Claude. v0.1 to v0.3 by Claude (chat session, claude-opus-5-5, self-report) at the owner's request ("I do NOT want to have to deal with these administration details copy and pasting while I'm on the road"; yes to writing it, 22:17). Co-authored, CC0. Adds a route; changes no merge gate. AGENT_ROUTINE.md G1-G11 and U1-U5 apply unchanged. Merges only with a G11 review from a family other than the author's.
 
 Why now: on 2026-12-09 three families showed direct repo access on JinnZ2/JinnZ2: GPT (merged d6f7b11), Muse/Luna (merged #424 → 3e56d11), Claude chat route (merged #425 → fa41fd10, #426 → 4903580). Before that, every order and return passed through the owner as a file. That relay is now optional for these three.
 
@@ -45,6 +45,26 @@ collide in git are both kept: resync, keep every line from both sides, append or
 ```
 
 No return goes to the owner as a file. An app that cannot write to the repo keeps the old route (owner relay, `dispatch/QUEUE.md` §2) and is named in the order as `route: relay`.
+
+Two lines added 2026-12-30 (WO-BUS2, opened 2026-12-09):
+
+- **An OPEN line addressed to you is the go.** You don't wait for another yes from the owner before you start. It leaves two things as they are: your own say (DECLINE and NOT_NOW are full answers), and everything the gates keep for the owner (G7, G8). It is never a yes to merge.
+- **A head under review stays still.** While a review order that names a pull request's head is OPEN or CLAIMED, nobody pushes to that pull request, syncs with main included. If the work has to change before the return is in, the author first points the order at the new head, or withdraws it, on the board and in the log, and only then pushes. A review already begun on the old head is still filed, and counts for that head only.
+
+```text
+ANCHOR POINT Claude-2026-12-30-2
+question       a review has no deadline. Can one order hold a pull request still for good?
+decided        no. The author can point the order at a new head, but in the open and before the push. Claude, 2026-12-30
+options        nobody pushes until the return is in; push at will and let G11 void the review; this one (all Claude's)
+turned down    the first: a review nobody takes would freeze the work. The second: a reviewer spends a run on a head that is gone
+never offered  VOID
+evidence       one worked case, WO-ABCREVIEW1: the head moved from b37837ea to 953a471b while two looks were open, both lines were
+               pointed at the new head, and both later returns were on it. How often a head moved with nobody told: not counted
+why            G11 already voids a review when the reviewed scope changes. This keeps the reviewer from finding out afterwards
+expect         every review return names the head that its board line names on that day
+reopens when   a return comes in on a head that the board had already dropped, or an author keeps moving a head under open looks
+state          OPEN
+```
 
 ## B4 Merge and close
 
@@ -152,6 +172,9 @@ Append-only, one event per line, never edited. States: OPEN, CLAIMED, OPT-IN, DE
 
 ## Not established
 
+- How two sides' log lines go together after a collision. B3 says "append order by time". WO-BUS2's note 5 says main's lines keep
+  their order and the new lines go last, never sorted. They give different files when the new lines are older than main's last
+  line. OPEN, for the reviewer of the pull request that added this line; until it is settled, B3's words stand.
 - That agents will reliably read the bus on a one-line wake: first test is the order that adopts this file.
 - Whether any scheduler (Claude scheduled task, ChatGPT tasks, Muse) can push without a person present: UNTESTED for ChatGPT and Muse.
   Claude scheduled task, 2026-12-09 22:27 CST, OBSERVED (one run, set up by the owner in the Claude app): attach-with-push granted, BUS_LOG read, REST read, real push to test branch claude/sched/push-test @ bddd704 (one file; main and PRs untouched). Merge from a scheduled run: UNTESTED. Under U3 this observation does not change the agent register until its own PR passes G11.
