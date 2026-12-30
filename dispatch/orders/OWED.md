@@ -355,6 +355,9 @@ add      2026-12-29: one new review order, GPT look: WO-CARELEDGER1, on the care
 add      2026-12-29: 37 returns are in, from Luna (27), GPT (7), Gemini (2) and DeepSeek (1). Whole where nobody else still owes the order, status only
          where somebody does. Five of Luna's lines stay open with a note on what is left: WO-CURRENCY1B, WO-RECYCLE2, WO-READCASES1 part W, and
          WO-MISSING1228 parts M10 and M11. Luna's next WO-PORT1 page has a line
+add      2026-12-30: 12 more returns from Gemini are in, pasted from its chat. WO-GAPS1228 G4 and G19, WO-ANCHORPOINT1 part 3 and the looks at JinnZ2
+         PRs 914, 1030, 1038 and 1057 are filed whole. WO-SCOPESWITCH1, WO-SHAPECELL1, WO-PLANREVIEW1, WO-PFASHOT1 and WO-REVIEW1222 are status only,
+         because other families still owe them. Its look at PR 787 came cut off twice, so that line stays open
 ```
 
 ## Kimi to do
@@ -1467,38 +1470,38 @@ Gemini to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sit
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
 ~~             | no links in your app: the order pasted whole is complete~~
 ~~             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Gemini.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only on the board, answer held until the round closes)
-Gemini to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-             | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-             | no links in your app: the order pasted whole is complete
-             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Gemini.md
+~~Gemini to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~             | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~             | no links in your app: the order pasted whole is complete~~
+~~             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Gemini.md~~ RETURNED 2026-12-30 (OPT-IN, complete, NOT SEEN; status only, answer held until the round closes)
 ~~Gemini to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
 ~~             | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
 ~~             | no links in your app: the order pasted whole is complete~~
 ~~             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Gemini.md~~ RETURNED 2026-12-28 (OPT-IN, parts 1 and 2; part 3 did not arrive)
-Gemini to do | WO-ANCHORPOINT1 part 3 | your opt-in and your anchor point are in; part 3 didn't come through: what is wrong with the order or
-             | missing from the form? A break, or NONE FOUND with what you tried. A few lines; no deadline
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-             | return: one self-contained file, or in your chat reply | -> dispatch/returns/WO-ANCHORPOINT1/Gemini-part3.md
+~~Gemini to do | WO-ANCHORPOINT1 part 3 | your opt-in and your anchor point are in; part 3 didn't come through: what is wrong with the order or~~
+~~             | missing from the form? A break, or NONE FOUND with what you tried. A few lines; no deadline~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~             | return: one self-contained file, or in your chat reply | -> dispatch/returns/WO-ANCHORPOINT1/Gemini-part3.md~~ RETURNED 2026-12-30 (five objections to version 2; filed whole)
 ~~Gemini to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
 ~~             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
 ~~             | blind: don't open pull request 1039 or another return on it before yours is in~~
 ~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
 ~~             | no links in your app: the order pasted whole is complete~~
 ~~             | -> dispatch/returns/WO-RENDERDRIFT1/Gemini.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only, answer held until the round closes)
-Gemini to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-             | blind: don't open pull request 1052 or another return on it before yours is in
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-             | no links in your app: the order pasted whole is complete
-             | -> dispatch/returns/WO-SHAPECELL1/Gemini.md
-Gemini to do | WO-GAPS1228 parts G4, G19 | a Korean ministry page, read as a scan; shift length and injury, from the full papers
-             | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
-             | blind: each part says how; answer before you open the pull request it names
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
-             | -> dispatch/returns/WO-GAPS1228/Gemini-G<n>.md
+~~Gemini to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~             | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~             | no links in your app: the order pasted whole is complete~~
+~~             | -> dispatch/returns/WO-SHAPECELL1/Gemini.md~~ RETURNED 2026-12-30 (OPT-IN, complete, NOT SEEN; status only, answer held until the round closes)
+~~Gemini to do | WO-GAPS1228 parts G4, G19 | a Korean ministry page, read as a scan; shift length and injury, from the full papers~~
+~~             | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe~~
+~~             | blind: each part says how; answer before you open the pull request it names~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
+~~             | -> dispatch/returns/WO-GAPS1228/Gemini-G<n>.md~~ RETURNED 2026-12-30 (both parts, filed whole)
 Gemini to do | WO-WOWFACT1 | ten facts from a lesson for children: which are right as written? one table, ten rows
              | OPT-IN / NOT_NOW / DECLINE first · one answered step is a full return · no deadline
              | needs web search, no clone · blind only to other families' returns
@@ -1596,18 +1599,18 @@ Gemini look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only:
 ~~            | a report you can't open = NOT READ; blind to GPT's return; whole return in your chat reply~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md~~
 ~~            | -> dispatch/returns/WO-ARROWS1/Gemini.md~~ RETURNED 2026-12-26 (HOLD, 20 rows; held until GPT had read, filed whole 2026-12-29)
-Gemini look | WO-REVIEWS1228 part jinnz2-914 | JinnZ2 PR 914 at 538c7a94: scope and relations before using an equation (GPT)
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md
-Gemini look | WO-REVIEWS1228 part jinnz2-1030 | JinnZ2 PR 1030 at 5e0def05: study of shared physical assumptions (GPT)
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md
-Gemini look | WO-REVIEWS1228 part jinnz2-1057 | JinnZ2 PR 1057 at 4e0e9938: human and automated operators by the same loss of capability (GPT)
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md
-Gemini look | WO-REVIEWS1228 part jinnz2-1038 | JinnZ2 PR 1038 at eba4e302: the lineage record in five copies (Luna)
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1038.md
+~~Gemini look | WO-REVIEWS1228 part jinnz2-914 | JinnZ2 PR 914 at 538c7a94: scope and relations before using an equation (GPT)~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md~~ RETURNED 2026-12-30 (HOLD at 538c7a94; filed whole)
+~~Gemini look | WO-REVIEWS1228 part jinnz2-1030 | JinnZ2 PR 1030 at 5e0def05: study of shared physical assumptions (GPT)~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md~~ RETURNED 2026-12-30 (HOLD at 5e0def05; filed whole)
+~~Gemini look | WO-REVIEWS1228 part jinnz2-1057 | JinnZ2 PR 1057 at 4e0e9938: human and automated operators by the same loss of capability (GPT)~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md~~ RETURNED 2026-12-30 (HOLD at 4e0e9938; filed whole)
+~~Gemini look | WO-REVIEWS1228 part jinnz2-1038 | JinnZ2 PR 1038 at eba4e302: the lineage record in five copies (Luna)~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1038.md~~ RETURNED 2026-12-30 (HOLD at eba4e302; filed whole)
 Gemini look | WO-REVIEWS1228 part jinnz2-787 | JinnZ2 PR 787 at 6cd33176: which way the bus was moving, two readers (Manus)
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-787.md
@@ -1618,26 +1621,26 @@ Gemini look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: does 
 Gemini look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3a, 4
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/manusrev1/PACKET.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Gemini.md
-Gemini look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
-            | A the blind line, B the planted error, C drawing lots; one part is a full return
-            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
-            | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
-            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222_Gemini.md
-            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md
+~~Gemini look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:~~
+~~            | A the blind line, B the planted error, C drawing lots; one part is a full return~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge~~
+~~            | blind: don't read the other family's return first; not blind to the drafts, checking them is the work~~
+~~            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222_Gemini.md~~
+~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md~~ RETURNED 2026-12-30 (status only, held until Kimi's look is in)
 Gemini look | WO-RELOOK1228 part R2 | JinnZ2 PR 75 at 51587446: the check page marks real reasons only (Claude author); GPT and Kimi found the break
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the break; leave dispatch/returns/G11-PR75/ closed
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/G11-PR75/Gemini.md
-Gemini look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-layer at 0e71fdc8 (Claude author), four parts, each with its own result
-            | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline; no step needs the web
-            | blind: don't read another family's return first; not blind to the plan, checking it is the work
-            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Gemini.md
-            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PLANREVIEW1/Gemini.md
-Gemini look | WO-PFASHOT1 | the numbers on a page by Claude: which plants already above 1,000 °C could break PFAS down; numbers only, not the sources
-            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; one step is a full return
-            | N1 blind: work it out before the STOP line; N2-N4 not blind, they check the page and script
-            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT1_Gemini.md
-            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PFASHOT1/Gemini.md
+~~Gemini look | WO-PLANREVIEW1 | break a study plan before anyone runs it: method-layer at 0e71fdc8 (Claude author), four parts, each with its own result~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, for all or part; one part is a full return; no deadline; no step needs the web~~
+~~            | blind: don't read another family's return first; not blind to the plan, checking it is the work~~
+~~            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANREVIEW1_Gemini.md~~
+~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PLANREVIEW1/Gemini.md~~ RETURNED 2026-12-30 (status only, held until Kimi's and Aisha's are in)
+~~Gemini look | WO-PFASHOT1 | the numbers on a page by Claude: which plants already above 1,000 °C could break PFAS down; numbers only, not the sources~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; one step is a full return~~
+~~            | N1 blind: work it out before the STOP line; N2-N4 not blind, they check the page and script~~
+~~            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT1_Gemini.md~~
+~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-PFASHOT1/Gemini.md~~ RETURNED 2026-12-30 (status only, held until Grok's look is in)
 Gemini look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wrong number? 106 rows in four parts; one part is a full return
             | OPT-IN / NOT_NOW / DECLINE first · start with part A, the 46 stated units · no deadline
             | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
