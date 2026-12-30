@@ -2008,6 +2008,7 @@ GPT look | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6: 
 ~~         | -> dispatch/returns/WO-ROSETTAFIX1/GPT.md~~ RETURNED 2026-12-29 (PR 1304, steps 1 and 3, some of 2, 4, 5 and 6, filed whole)
 GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: are the 39 dated corrections right, which source shows it, and which sign or constant would a units check miss?
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+         | rows 1 to 29 RETURNED 2026-12-29 (REVIEW_FAIL). Still open: rows 30 to 39, step A4 and part B, same head. Add them to the same file, or to GPT-2.md beside it
          | part A first, the old lines before the corrections, with PR 67 shut · any ten rows are a full return · part B: the 9 new equations and the limits
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL1.md
          | -> dispatch/returns/WO-EQFILL1/GPT.md
