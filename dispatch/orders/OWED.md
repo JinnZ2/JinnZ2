@@ -331,6 +331,8 @@ add      2026-12-29: WO-LIDFIELD1, DeepSeek look: outside review of the electric
          step 1 blind. It stands beside WO-ANIMALS1, same repository. Family picked by the main channel
 add      2026-12-29: WO-EQFILL1, GPT look: outside review of the equations filled in by Rosetta-Shape-Core PR 67 at d840b32e (a Claude model in
          Perplexity), step A1 blind. A pass goes to the owner. Family picked by the main channel
+add      2026-12-29: WO-CLAIMROWS1 to 4, DeepSeek look, Kimi look, Gemini look, Grok look: 179 claim rows from Perplexity (GLM self-report), checked
+         by Claude, for eleven repositories. Each order carries its own rows. No row is filed yet. Families picked by the main channel
 ```
 
 ## Kimi to do
@@ -593,6 +595,11 @@ Kimi look | WO-CODECTRIAL1 | outside review of JinnZ2 PR 1322 at 88ef09d9 (GLM a
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
           | needs a Kimi model, GLM and Claude don't count here · steps 1 to 4 need a clone and Python 3, step 5 is reading alone · one step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CODECTRIAL1.md | -> dispatch/returns/WO-CODECTRIAL1/Kimi.md
+Kimi look | WO-CLAIMROWS2 | 55 claim rows in 9 parts, before they go into thermodynamic-accountability-framework, method-layer, biological-access-energy-accounting (GLM author, checked by Claude): which of these rows says more than its source, or was never really tested?
+          | row by row: does the source say this, does the check really test it, what condition would break it
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
+          | needs a Kimi model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS2.md | -> dispatch/returns/WO-CLAIMROWS2/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -907,6 +914,11 @@ Grok look | WO-SHAPERERUN1 | outside rerun of section 8 in Rosetta-Shape-Core PR
           | needs Python 3.12 and 28 clones · step 1, your own run, before you open the note · one step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPERERUN1.md
           | -> dispatch/returns/WO-SHAPERERUN1/Grok.md
+Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarctic-basin-dynamics, internet-forest-registry, curly-octo-happiness (GLM author, checked by Claude): which of these rows is true only because of how it was checked?
+          | row by row: does the source say this, does the check really test it, what condition would break it
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
+          | needs a Grok model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS4.md | -> dispatch/returns/WO-CLAIMROWS4/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1621,6 +1633,12 @@ Gemini look | WO-ROSETTAFIX2 | which card or anchor would send a reader wrong? R
             | no links needed: dispatch/work/rosettafix2/part-1.md to part-5.md · step 1 from part-1 alone, before the rest · WO-SHAPEREAD1 comes first
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX2.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-ROSETTAFIX2/Gemini.md
+Gemini look | WO-CLAIMROWS3 | 23 claim rows in 6 parts, before they go into explorative-math, Simulators, Polyhedral-Intelligence (GLM author, checked by Claude): which of these rows breaks first, and under what condition?
+            | row by row: does the source say this, does the check really test it, what condition would break it
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
+            | needs a Gemini model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS3.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-CLAIMROWS3/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -2688,6 +2706,11 @@ DeepSeek look | WO-GRADEINT1 NOTE-1 | a person can report true or 1 and Python c
               | needs a DeepSeek model, Claude and GPT don't count here · raw links only, no clone · step 1 first, before the known break · one step is a full return
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GRADEINT1_NOTE1_DeepSeek.md
               | -> dispatch/returns/WO-GRADEINT1/DeepSeek-note1.md
+DeepSeek look | WO-CLAIMROWS1 | 86 claim rows in 16 parts, before they go into JinnZ2, Living-Intelligence-Database (GLM author, checked by Claude): which of these rows would you not let into a repository as written?
+              | row by row: does the source say this, does the check really test it, what condition would break it
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
+              | needs a DeepSeek model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS1.md | -> dispatch/returns/WO-CLAIMROWS1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
