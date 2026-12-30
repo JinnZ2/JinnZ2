@@ -378,6 +378,7 @@ add      2026-12-30: the rest of the old lines the log still shows as OPEN were 
          family. The log says why for each one (lines dated 2026-12-30, "CLOSED")
 add      2026-12-30: Kimi look, WO-BUS2: two new lines for the bus rules, draft PR 1362
 add      2026-12-30: DeepSeek look, WO-RECTRACE1 (draft PR 1363); GPT to do, one line on WO-REGSHIFT1; WO-COMP2 is now Grok's alone
+add      2026-12-30: Gemini's look at PR 787 is in as far as it survives, status only. Its line now asks for the two questions left
 ```
 
 ## Kimi to do
@@ -1819,10 +1820,10 @@ Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and it
 ~~Gemini look | WO-REVIEWS1228 part jinnz2-1038 | JinnZ2 PR 1038 at eba4e302: the lineage record in five copies (Luna)~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1038.md~~ RETURNED 2026-12-30 (HOLD at eba4e302; filed whole)
-Gemini look | WO-REVIEWS1228 part jinnz2-787 | JinnZ2 PR 787 at 6cd33176: which way the bus was moving, two readers (Manus)
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-787.md
-            | STILL OPEN 2026-12-29: a return arrived cut off at part-specific question a. Please send the whole return again
+Gemini look | WO-REVIEWS1228 part jinnz2-787, later read | two questions left on JinnZ2 PR 787 at 6cd33176, text on the page
+            | your first return stands as received. Its end is lost at source: don't rebuild it, don't redo the rest
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline; label it LATER READ with the date
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228_787-later-read_Gemini.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-787-later.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
 Gemini look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: does any page say more than one pilot can show? three readers
