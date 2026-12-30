@@ -886,7 +886,8 @@ Grok look | WO-ROSETTALINK1 | what do Rosetta-Shape-Core and each of eleven repo
           | -> dispatch/returns/WO-ROSETTALINK1/Grok.md
 Grok look | WO-BIOMAPLINK1 | outside review of Rosetta-Shape-Core PR 65 at 07ee8b81 and Universal-Redesign-Algorithm- PR 9 at a986b5cc: do the links reach the right repository, and is the copied map a true copy?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD per draft; a PASS goes to the owner, it does not merge · no deadline
-          | step 1 first, from the source and the bases, with both drafts shut · one step for one repository is a full return
+          | part B, new, a separate question: PR 66 at 616958d5 and PR 10 at 37b0f0e3: is the new licence label for biomachine_ecology right, and does the note keep the old one as record?
+          | step 1 first, from the source and the bases, with all four drafts shut · one step for one repository, or part B alone, is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BIOMAPLINK1.md
           | -> dispatch/returns/WO-BIOMAPLINK1/Grok.md
 Grok look | WO-SHAPERERUN1 | outside rerun of section 8 in Rosetta-Shape-Core PR 60 at 57d63081: does the graph with biomachine_ecology hold against the random controls, on your own run?
