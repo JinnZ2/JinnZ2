@@ -24,6 +24,9 @@ usage:  python3 structural_move.py    worked cases
 import json
 from typing import List, Optional
 
+import numeric as nu
+import shapes as sh
+
 VOID = "VOID"
 
 # Meadows, "Leverage Points: Places to Intervene in a System" (1999). Numbers as in her list; higher number =
@@ -46,36 +49,48 @@ COST = {"low": 0, "medium": 1, "high": 2}
 STRUCTURAL = {10, 9, 8, 7, 6}
 
 
+def _placed(c: dict) -> bool:
+    """A level on the ladder and a known cost. true is not level 1, and a list is no level (Vibe WO-REVIEW981 note 7)."""
+    return (nu.problem(c.get("level")) is None and c["level"] in MEADOWS
+            and isinstance(c.get("cost"), str) and c["cost"] in COST)
+
+
 def rank_moves(candidates: List[dict]) -> dict:
     """candidates in the order proposed: [{move, level: 1..12|None, cost: low|medium|high|None,
     removes_hazard_at_source: bool|None}]"""
-    void = [c["move"] for c in candidates if c.get("level") not in MEADOWS or c.get("cost") not in COST]
-    known = [c for c in candidates if c.get("level") in MEADOWS and c.get("cost") in COST]
+    readable_first = isinstance(sh.as_list(candidates)[0], dict) if sh.as_list(candidates) else False
+    candidates, problems = sh.records(candidates, "candidates", "move")
+    void = [c["move"] for c in candidates if not _placed(c)]
+    known = [c for c in candidates if _placed(c)]
     ranked = sorted(known, key=lambda c: (c["level"], COST[c["cost"]]))
     flags = []
-    first = candidates[0] if candidates else None
-    small = [c for c in known if c["level"] in STRUCTURAL and c["cost"] == "low"]
-    if first and first.get("level") in (12, 11) and small:
+    first = candidates[0] if readable_first else None
+    # from ranked, not from proposal order: "first" here means highest leverage (Vibe WO-REVIEW-FR5, PR 983)
+    small = [c for c in ranked if c["level"] in STRUCTURAL and c["cost"] == "low"]
+    if first and nu.number(first.get("level")) in (12, 11) and small:
         flags.append("PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: "
                      + small[0]["move"])
-    for c in known:
-        if c.get("removes_hazard_at_source"):
+    for c in candidates:  # read for every move, so a value that can't be read is said even when the move has no place
+        if sh.yes_no(c.get("removes_hazard_at_source"), f"'{c['move']}': removes_hazard_at_source", problems) and _placed(c):
             flags.append(f"SOURCE_REMOVAL: '{c['move']}' removes the hazard, so every near-miss under it goes too "
                          "(Heinrich-style pyramid; its ratios are contested, the direction is the point)")
-    return {"ranked": [{"move": c["move"], "level": c["level"], "place": MEADOWS[c["level"]],
+    return sh.noted({"ranked": [{"move": c["move"], "level": c["level"], "place": MEADOWS[c["level"]],
                         "cost": c["cost"]} for c in ranked],
             "small_structural_first": [c["move"] for c in small], "flags": flags, "void": void,
-            "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"}
+            "note": "level is a judgment call; a reviewer may move it. Leverage is not certainty of effect"}, problems)
 
 
 def time_constant(transfer_years: Optional[float], window_years: Optional[float]) -> dict:
     """Knowledge that moves person to person takes transfer_years; the holders leave in window_years."""
     if transfer_years is None or window_years is None:
         return {"verdict": VOID}
+    bad = nu.problems(("transfer_years", transfer_years, 0), ("window_years", window_years, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     if transfer_years >= window_years:
         v = "WINDOW_CLOSING: transfer takes as long as the window left; start date is the lever"
     else:
-        v = f"SLACK {round(window_years - transfer_years, 2)} years"
+        v = f"SLACK {nu.shown(window_years - transfer_years, 2)} years"
     return {"transfer_years": transfer_years, "window_years": window_years, "verdict": v}
 
 

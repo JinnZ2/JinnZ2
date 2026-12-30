@@ -415,6 +415,15 @@ RULA_WRIST = {"neutral": 1, "over_15_deg_flex_ext": 3, "deviation_add": 1, "twis
               "source": "McAtamney & Corlett 1993 (RULA), via Ergo-Plus RULA assessment guide"}
 
 
+def reference_at(at: str) -> dict:
+    """Her entry by its timestamp. By position it moves: REFERENCE grows, so [-1] became a later, unrelated line
+    (Vibe WO-REVIEW-FR5, PR 988)."""
+    hits = [r for r in REFERENCE if r["at"] == at]
+    if len(hits) != 1:
+        raise KeyError(f"{len(hits)} REFERENCE entries at {at}")
+    return hits[0]
+
+
 def from_above_check() -> dict:
     """DERIVED, against her contradicting read. To come straight down onto a pull-to-apply knob the forearm would have
     to stand near vertical over the knob; the dash switch row sits above the knobs (S5: roughly 80 mm higher, low
@@ -424,7 +433,7 @@ def from_above_check() -> dict:
     return {"status": ("REFUTED by the operator: her words (16:11 UTC) and her test photo IMG_4432, where the dash ledge "
                        "and switch row cover the knobs from directly above"),
             "overhead_obstruction": "dash ledge and switch row above the recessed knob panel (component dash_ledge)",
-            "operator_read": REFERENCE[-1]["text"],
+            "operator_read": reference_at("16:11:21 UTC")["text"], "operator_read_at": "16:11:21 UTC",
             "likely_missing_constraints": ["dash and switch row above the knobs blocks a vertical forearm",
                                            "hook-and-pull from above needs wrist flexion/extension past 15 deg plus "
                                            "deviation", "forearm angle from the seat", "sleeve or cuff volume"],

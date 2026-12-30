@@ -25,26 +25,41 @@ usage:
 """
 import json
 import sys
+from dataclasses import fields
 from datetime import date
 
 import coupling_checks as cc
 import motivation as mo
+import numeric as nu
 import promise_load as pl
 import scene_scan as ss
+import shapes as sh
 import structural_move as sm
 import trajectory as tr
 
 
+VOID = "VOID"
+
+
 def _motivation(process: dict, actor: dict, segmented: bool = False) -> dict:
-    p = mo.Process(process["name"], process["goes_toward"], [mo.Step(**s) for s in process.get("steps", [])])
-    a = mo.Actor(**actor)
-    return mo.trace(mo.apply_segmentation(p, a) if segmented else p, a)
+    """Reads the JSON record into motivation's Process and Actor. A slot that can't be read is VOID there, and said."""
+    (pr,), problems = sh.records(process if isinstance(process, dict) else [process], "process", "name", "goes_toward")
+    (ac,), bad = sh.records(actor if isinstance(actor, dict) else [actor], "actor", "who", "kind")
+    steps, bad_s = sh.records(pr.get("steps"), "steps", "id", "action") if pr.get("steps") is not None else ([], [])
+    problems += bad + bad_s
+
+    def slots(cls, rec, name, *labels):  # as given: motivation reads the values itself, so a direct call is read the same way
+        known = {f.name for f in fields(cls)}
+        problems.extend(f"{name}: unknown key {nu.show(k)}, not read" for k in rec if k not in known)
+        return {k: v for k, v in rec.items() if k in known and k not in labels}
+
+    done = [mo.Step(s["id"], s["action"], **slots(mo.Step, s, f"step '{s['id']}'", "id", "action")) for s in steps]
+    a = mo.Actor(ac["who"], ac["kind"], **slots(mo.Actor, ac, "actor", "who", "kind"))
+    return mo.trace_segmented(mo.Process(pr["name"], pr["goes_toward"], done, problems), a, segmented)
 
 
 def _label_revision(label, label_revised=None, contents_changed=None, interval_days=None, today=None):
-    d = lambda s: date.fromisoformat(s) if s else None
-    return cc.label_revision(label, d(label_revised), d(contents_changed), interval_days,
-                             d(today) or date.today())
+    return cc.label_revision(label, label_revised, contents_changed, interval_days, date.today() if today is None else today)
 
 
 TOOLS = {
@@ -61,14 +76,20 @@ TOOLS = {
 
 
 def run(record: dict, only=None) -> dict:
+    if not isinstance(record, dict):
+        return {"decision": VOID, "ran": [], "errors": {"record": f"VOID: the decision record is not a record: {nu.show(record)}"},
+                "not_run": sorted(TOOLS), "results": {}, "cross_links": []}
     results, errors = {}, {}
     for name, fn in TOOLS.items():
         if name not in record or (only and name not in only):
             continue
+        if not isinstance(record[name], dict):
+            errors[name] = f"VOID: bad input (arguments are not a record: {nu.show(record[name])})"
+            continue
         try:
             results[name] = fn(**record[name])
-        except TypeError as e:  # wrong or missing arguments: report, never guess
-            errors[name] = f"VOID: bad input ({e})"
+        except Exception as e:  # any error in one tool is that tool's VOID, never the end of the run (Kimi note 8, K3)
+            errors[name] = f"VOID: bad input ({type(e).__name__}: {e})"
     links = []
     t, m, p, mot = (results.get(k) for k in ("trajectory", "rank_moves", "promise_gap", "motivation"))
     if t and m and t["verdict"] == "TRAJECTORY_RISK" and any(f.startswith("PROGRAM_FIRST") for f in m["flags"]):
@@ -76,7 +97,7 @@ def run(record: dict, only=None) -> dict:
     if p and m and p["verdict"].startswith("UNBACKED") and not m["small_structural_first"]:
         links.append("GAP_WIDENING: promises out, no low-cost structural move on the list")
     if t and mot and any(f.startswith("GAUGE_AS_GOAL") for f in t["flags"]) and mot["state"] == "BROKEN":
-        links.append(f"PULL_MISSING: the gauge is pushed while the step it needs is broken at {mot['first_break']}")
+        links.append(f"PULL_MISSING: the gauge is pushed while the step it needs is broken at {mot['first_break'] or mot['first_break_text'] or 'a node not settled'}")
     return {"decision": record.get("decision", "VOID"), "ran": sorted(results), "errors": errors,
             "not_run": sorted(set(TOOLS) - set(results) - set(errors)), "results": results, "cross_links": links}
 

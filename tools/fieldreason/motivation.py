@@ -45,8 +45,10 @@ usage:
 import json
 import re
 import sys
-from dataclasses import dataclass, field, asdict
+from dataclasses import dataclass, field, replace
 from typing import List, Optional
+
+import shapes as sh
 
 VOID = "VOID"
 
@@ -72,7 +74,7 @@ HOLD_CONDITIONS = (
 class Step:
     id: str
     action: str
-    main_line: bool = True                 # False = a side step that looks unrelated
+    main_line: Optional[bool] = True       # False = a side step that looks unrelated; None = VOID; left out = main line
     feeds_back_to: Optional[str] = None    # step id it feeds back into (side steps)
     box: Optional[str] = None              # segment / department / job box the step sits in
     known_by_actor: Optional[bool] = None  # None = VOID
@@ -93,99 +95,199 @@ class Process:
     name: str
     goes_toward: str                       # what the process keeps moving
     steps: List[Step] = field(default_factory=list)
+    unread: List[str] = field(default_factory=list)  # what apply_segmentation could not read; trace reports it
+
+
+UNREADABLE = "(box not readable)"
+
+
+def _read(process: Process, actor: Actor) -> tuple:
+    """(process, actor, problems) with every slot either usable or unknown. Read here, where the answer is made, and not
+    only in combine: a direct call with knows_process="no" printed PRESENT (Grok WO-REVIEW981 note 9). The input is not
+    changed. A box that can't be read is not the same as no box, so it keeps a mark."""
+    problems = list(process.unread)
+
+    def clean(rec, name, flags, words):
+        slots = {k: sh.yes_no(getattr(rec, k), f"{name}: {k}", problems) for k in flags}
+        for k in words:
+            v = getattr(rec, k)
+            if v is not None and not isinstance(v, str):
+                problems.append(f"{name}: {k} is not text: {sh.nu.show(v)}")
+                v = UNREADABLE if k == "box" else None
+            slots[k] = v
+        return replace(rec, **slots)
+
+    a = clean(actor, "actor", ("knows_process",), ("box",))
+    steps = [clean(s, f"step '{s.id}'", ("main_line", "known_by_actor", "taken"), ("feeds_back_to", "box", "held_by"))
+             for s in process.steps]
+    return Process(process.name, process.goes_toward, steps), a, problems
+
+
+def _sees(step_box, actor_box) -> Optional[bool]:
+    """Does an actor in actor_box see a step in step_box? None when a box can't be read: it may be any box."""
+    if step_box is None or actor_box is None:
+        return True
+    if UNREADABLE in (step_box, actor_box) or not (isinstance(step_box, str) and isinstance(actor_box, str)):
+        return None
+    return step_box == actor_box
 
 
 def visible_steps(process: Process, actor: Actor) -> List[str]:
-    """Steps the actor can see. With no box, the whole map; with a box, only steps in that box."""
-    if actor.box is None:
-        return [s.id for s in process.steps]
-    return [s.id for s in process.steps if s.box in (None, actor.box)]
+    """Steps the actor is known to see. With no box, the whole map; with a box, only steps in that box."""
+    return [s.id for s in process.steps if _sees(s.box, actor.box)]
 
 
 def apply_segmentation(process: Process, actor: Actor) -> Process:
     """Mark steps outside the actor's box as not known (DERIVED rule: a box sees only itself).
-    Returns a new Process; a step already marked known stays known only if visible."""
-    vis = set(visible_steps(process, actor))
+    Returns a new Process; a step already marked known stays known only if visible. The box changes what the actor
+    knows, not what happened: a step already taken keeps taken=True and gets no hold (Gemini WO-REVIEW981 base return,
+    break 6), and a step nobody can say was taken stays VOID (Kimi note 8, K5 e). Only a step known not to be taken is held.
+    A box that can't be read may hide the step or not, so a yes becomes unknown there and a no stays a no."""
+    process, actor, problems = _read(process, actor)
     out = []
     for s in process.steps:
-        d = asdict(s)
-        if s.id not in vis:
-            d["known_by_actor"] = False
-            if d.get("taken") is None:
-                d["taken"] = False
-            if d.get("held_by") is None:
-                d["held_by"] = "step_not_visible"
-        out.append(Step(**d))
-    return Process(process.name, process.goes_toward, out)
+        sees = _sees(s.box, actor.box)
+        if sees is None and s.known_by_actor:
+            s = replace(s, known_by_actor=None)
+        elif sees is False:
+            s = replace(s, known_by_actor=False,
+                        held_by="step_not_visible" if s.held_by is None and s.taken is False else s.held_by)
+        out.append(s)
+    return Process(process.name, process.goes_toward, out, problems)
+
+
+def _all(vals) -> Optional[bool]:
+    """True when every one is True, False when any is False, None (unknown) otherwise."""
+    vals = list(vals)
+    return False if False in vals else (None if None in vals else True)
+
+
+def _show(v):
+    return VOID if v is None else v
 
 
 def trace(process: Process, actor: Actor) -> dict:
-    """Walk N1..N4 and return the first break, the side-link findings and every VOID slot."""
-    nodes, voids, side = [], [], []
-    ids = {s.id for s in process.steps}
+    """Walk N1..N4 and return the first break, the side-link findings and every VOID slot.
+    RULE (GPT WO-REVIEW981 note 9): an unknown slot is never read as the side that suits an answer. PRESENT and BROKEN
+    stand only when every way of filling the unknown slots gives that same answer; when they disagree the state is VOID.
+    Not known to be taken is not the same as not taken, and a side link counts only when its target is a step here.
+    ANCHOR POINT (Claude's choice, not settled by evidence; circle back): N2 asks about the NEXT step, so a main-line step
+    already taken does not ask whether the actor knew it, and PRESENT stands with that yes, no or unknown. The unknown is
+    said in void. The other choice: a step taken without knowing it is not motivation, by the owner's "knowing ... doing"."""
+    process, actor, problems = _read(process, actor)
+    voids, side = [], []
+    steps, ids = process.steps, [s.id for s in process.steps]
 
     n1 = actor.knows_process
-    nodes.append({"node": "N1", "value": VOID if n1 is None else n1})
     if n1 is None:
         voids.append("N1: does the actor hold the process? look: who explained it, can they name the end state")
+    if not steps:
+        voids.append("N2: no steps listed, so no next step is known or taken")
+    elif not any(s.main_line for s in steps):
+        voids.append("N2: no step is known to be on the main line, so there is no next step to know or take")
+    has_main = any(s.main_line is True for s in steps)
 
-    main = [s for s in process.steps if s.main_line]
-    nxt = next((s for s in main if s.taken is not True), None)
-    if nxt is None:
-        nodes.append({"node": "N2", "value": True, "step": None, "note": "main line complete or all taken"})
-    else:
-        k = nxt.known_by_actor
-        nodes.append({"node": "N2", "value": VOID if k is None else k, "step": nxt.id})
-        if k is None:
-            voids.append(f"N2 [{nxt.id}]: does the actor know this step? look: ask the actor, watch the floor")
-
-    for s in process.steps:
-        if s.main_line:
+    # seen: does the actor see how a side step feeds back? Unknown at best when the link names no other step here.
+    seen = {}
+    for n, s in enumerate(steps):
+        linked = s.feeds_back_to in ids and s.feeds_back_to != s.id
+        seen[n] = s.known_by_actor if linked or s.known_by_actor is False else None
+        if s.main_line is None:
+            voids.append(f"[{s.id}]: is it on the main line, or a side step?")
+        if s.main_line is True:
             continue
-        if s.feeds_back_to and s.feeds_back_to not in ids:
-            voids.append(f"N3 [{s.id}]: feeds_back_to '{s.feeds_back_to}' is not a step in this process")
-        seen = s.known_by_actor
-        side.append({"step": s.id, "action": s.action, "feeds_back_to": s.feeds_back_to or VOID,
-                     "seen": VOID if seen is None else seen,
-                     "crosses_box": bool(actor.box and s.box and s.box != actor.box)})
-        if seen is None:
+        if not linked:
+            voids.append(f"N3 [{s.id}]: feeds_back_to '{s.feeds_back_to}' is not a step in this process" if s.feeds_back_to and s.feeds_back_to != s.id
+                         else f"N3 [{s.id}]: which other step does it feed back into?")
+        if s.known_by_actor is None:
             voids.append(f"N3 [{s.id}]: does the actor see the side link? look: map the feedback path")
-    n3_vals = [x["seen"] for x in side]
-    n3 = True if not side else (False if False in n3_vals else (VOID if VOID in n3_vals else True))
-    nodes.append({"node": "N3", "value": n3, "side_steps": len(side)})
+        side.append({"step": s.id, "action": s.action, "feeds_back_to": s.feeds_back_to or VOID, "seen": _show(seen[n]),
+                     "crosses_box": VOID if UNREADABLE in (actor.box, s.box) else bool(actor.box and s.box and s.box != actor.box)})
+
+    def on(main, v):  # the step holds this node back only if it is on this line
+        return v if main is True else True if main is False or v is True else None
+
+    n4 = _all(on(s.main_line, s.taken) for s in steps) if has_main else None
+    n3 = _all(on(None if s.main_line is None else not s.main_line, seen[n]) for n, s in enumerate(steps))
+    # the next step is the first main-line step not taken; an unknown slot ahead of it leaves more than one candidate
+    nxt = []
+    for s in steps:
+        if s.main_line is not False and s.taken is not True:
+            nxt.append(s)
+            if s.main_line and s.taken is False:
+                break
+    if any(s.main_line and s.taken is False for s in steps):
+        n4 = False
+    known = {s.known_by_actor for s in nxt}
+    n2 = (None if not has_main else True if known <= {True} else False if known == {False} and n4 is False else None)
+    if known == {None} or (None in known and n2 is None):
+        voids += [f"N2 [{s.id}]: does the actor know this step? look: ask the actor, watch the floor"
+                  for s in nxt if s.known_by_actor is None]
+    voids += [f"N4 [{s.id}]: is the step being taken? look: the floor, not the report" for s in nxt if s.taken is None]
+    voids += [f"[{s.id}]: taken, but did the actor know it as a step? The state does not rest on it"
+              for s in steps if s.main_line and s.taken and s.known_by_actor is None]
 
     held = None
-    if nxt is None:
-        n4 = True
-    elif nxt.known_by_actor is True:
-        n4 = VOID if nxt.taken is None else nxt.taken
-        if nxt.taken is False:
-            held = nxt.held_by or VOID
-            if nxt.held_by is None:
-                voids.append(f"N4 [{nxt.id}]: what condition held the step? candidates: {', '.join(HOLD_CONDITIONS)}")
-        if nxt.taken is None:
-            voids.append(f"N4 [{nxt.id}]: is the step being taken? look: the floor, not the report")
-    else:
-        n4 = False if nxt.known_by_actor is False else VOID
-        held = "next step not known (N2)" if nxt.known_by_actor is False else VOID
-    nodes.append({"node": "N4", "value": n4, "held_by": held})
-    side_hold = [x for x in side if x["seen"] is False]
+    if n4 is False:
+        stop = nxt[-1]  # known not to be taken
+        held = "next step not known (N2)" if stop.known_by_actor is False else stop.held_by or VOID
+        if stop.known_by_actor is not False and stop.held_by is None:
+            voids.append(f"N4 [{stop.id}]: what condition held the step? candidates: {', '.join(HOLD_CONDITIONS)}")
+    elif n4 is None:
+        held = VOID
+
+    nodes = [{"node": "N1", "value": _show(n1)},
+             {"node": "N2", "value": _show(n2), "step": nxt[0].id if nxt else None},
+             {"node": "N3", "value": _show(n3), "side_steps": len(side)},
+             {"node": "N4", "value": _show(n4), "held_by": held}]
+    if not steps:
+        nodes[1]["note"] = "no steps listed"
+    elif not has_main:
+        nodes[1]["note"] = "no step known to be on the main line"
+    elif not nxt:
+        nodes[1]["note"] = "main line complete or all taken"
 
     first_break = next((n["node"] for n in nodes if n["value"] is False), None)
-    if first_break is None and not side_hold and n4 is True:
-        state = "PRESENT"
-    elif first_break is None and VOID in [n["value"] for n in nodes]:
-        state = "VOID"
-    else:
+    # a step that is neither taken nor seen breaks the chain on whichever line it sits
+    either = [s.id for n, s in enumerate(steps) if s.main_line is None and s.taken is False and seen[n] is False]
+    if first_break is not None or either:
         state = "BROKEN"
-    return {
+    else:
+        state = "PRESENT" if _all((n1, n2, n3, n4)) else VOID
+    text = NODE_TEXT.get(first_break) if first_break else None
+    if either and not first_break:
+        text = f"N3 or N4 at {', '.join(either)}: neither taken nor seen, so it breaks on either line"
+    return sh.noted({
         "process": process.name, "goes_toward": process.goes_toward,
         "actor": {"who": actor.who, "kind": actor.kind, "box": actor.box or "whole map"},
         "state": state, "first_break": first_break,
-        "first_break_text": NODE_TEXT.get(first_break) if first_break else None,
+        "first_break_text": text,
         "nodes": nodes, "side_links": side, "void": voids,
         "never": "no character, laziness or pep-talk reading: a break is located at a node with its condition",
-    }
+    }, list(dict.fromkeys(problems)))
+
+
+def trace_segmented(process: Process, actor: Actor, segmented: Optional[bool]) -> dict:
+    """trace, with the work split into boxes (True), not split (False), or unknown (None). Unknown: both are traced, and
+    what they don't agree on is VOID (GPT WO-REVIEW981 note 9: unknown used to be read as not split)."""
+    problems = []
+    segmented = sh.yes_no(segmented, "segmented", problems)
+    process = replace(process, unread=process.unread + problems)
+    if segmented is not None:
+        return trace(apply_segmentation(process, actor) if segmented else process, actor)
+    r, cut = trace(process, actor), trace(apply_segmentation(process, actor), actor)
+    if r == cut:
+        return r
+    for a, b in zip(r["nodes"], cut["nodes"]):
+        a.update({k: a[k] if a[k] == b.get(k) else VOID for k in a if k != "node"})
+    for a, b in zip(r["side_links"], cut["side_links"]):
+        a["seen"] = a["seen"] if a["seen"] == b["seen"] else VOID
+    r["void"] = ["is the work split into boxes here? The answer changes with it"] + r["void"] + [v for v in cut["void"] if v not in r["void"]]
+    if r["state"] != cut["state"]:
+        r["state"] = VOID
+    if r["state"] == VOID or r["first_break"] != cut["first_break"]:
+        r["first_break"] = r["first_break_text"] = None
+    return r
 
 
 # ---------------------------------------------------------------- reading audit

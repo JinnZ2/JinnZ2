@@ -489,6 +489,8 @@
      {
       "load": "pull force by hand to apply",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -496,6 +498,8 @@
      {
       "load": "clear swept space in front of the knob so a hand can grip and pull",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -503,10 +507,16 @@
      {
       "load": "accidental push or pull by an object",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "label text",
+     "shape"
     ]
    },
    {
@@ -543,6 +553,8 @@
      {
       "load": "pull force by hand",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -550,6 +562,8 @@
      {
       "load": "clear swept space in front of the knob",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -557,10 +571,17 @@
      {
       "load": "accidental push or pull by an object",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "label text",
+     "shape",
+     "position relative to parking brake knob"
     ]
    },
    {
@@ -590,6 +611,8 @@
      {
       "load": "drink weight and tip moment in turns and braking",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -597,10 +620,16 @@
      {
       "load": "clearance from container top to the knobs above",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "shape",
+     "position"
     ]
    },
    {
@@ -630,10 +659,16 @@
      {
       "load": "drink weight and tip moment",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "shape",
+     "can top height relative to left can top"
     ]
    },
    {
@@ -655,12 +690,22 @@
     "TO_BE_ASSESSED": [
      {
       "load": "contents weight",
-      "status": "observed, degree VOID",
+      "status": "candidate by words only: confirm by naming the load on the observation",
+      "observed_by": [],
+      "candidates": [
+       {
+        "observation": "contents",
+        "words": [
+         "contents"
+        ]
+       }
+      ],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
-    ]
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": []
    },
    {
     "id": "can_left",
@@ -709,10 +754,18 @@
      {
       "load": "tip moment",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "label volume",
+     "image-plane gap, can top to parking brake knob",
+     "image-plane gap, can top to trailer air supply knob",
+     "can tilt"
     ]
    },
    {
@@ -741,10 +794,15 @@
      {
       "load": "tip moment",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "label volume"
     ]
    },
    {
@@ -798,7 +856,16 @@
     "TO_BE_ASSESSED": [
      {
       "load": "hand width and knuckle depth of this operator (a property of the hand, not of the cup)",
-      "status": "observed, degree VOID",
+      "status": "candidate by words only: confirm by naming the load on the observation",
+      "observed_by": [],
+      "candidates": [
+       {
+        "observation": "operator hand width at the knuckles",
+        "words": [
+         "hand"
+        ]
+       }
+      ],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -806,17 +873,32 @@
      {
       "load": "height of whatever stands in the round cup",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      },
      {
       "load": "brake cycles per shift (engage and release)",
-      "status": "observed, degree VOID",
+      "status": "candidate by words only: confirm by naming the load on the observation",
+      "observed_by": [],
+      "candidates": [
+       {
+        "observation": "image-plane gap, round-cup can top to parking brake knob edge",
+        "words": [
+         "brake"
+        ]
+       }
+      ],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "failure signature when the gap is too tight",
+     "residue on the console tray around the holders"
     ]
    },
    {
@@ -839,6 +921,8 @@
      {
       "load": "cable strain",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -846,10 +930,15 @@
      {
       "load": "cable crossing the console",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "position"
     ]
    },
    {
@@ -872,6 +961,8 @@
      {
       "load": "blocks a straight-down approach to the knobs",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
@@ -879,10 +970,15 @@
      {
       "load": "sets the forearm angle the hand must come in at",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "relation to knobs"
     ]
    },
    {
@@ -905,10 +1001,15 @@
      {
       "load": "reach from the seat",
       "status": "not observed",
+      "observed_by": [],
+      "candidates": [],
       "rate": "VOID",
       "degree": "VOID",
       "measure": "repeat the same measurement at two dates to get a rate"
      }
+    ],
+    "OBSERVED_NOT_TIED_TO_A_LOAD": [
+     "labels left to right"
     ]
    }
   ],
@@ -1315,7 +1416,8 @@
  "from_above_check": {
   "status": "REFUTED by the operator: her words (16:11 UTC) and her test photo IMG_4432, where the dash ledge and switch row cover the knobs from directly above",
   "overhead_obstruction": "dash ledge and switch row above the recessed knob panel (component dash_ledge)",
-  "operator_read": "The knows are recens\u00e9s",
+  "operator_read": "Yeah, you know what? And what I'm going to do is I am going to put my hand into the position that is needed, um, you can try to come in from above, but I will take a top view photo that shows you cannot go directly straight down to engage. And that is not something that a wrist can do um, in any kind of safe way in this environment either.",
+  "operator_read_at": "16:11:21 UTC",
   "likely_missing_constraints": [
    "dash and switch row above the knobs blocks a vertical forearm",
    "hook-and-pull from above needs wrist flexion/extension past 15 deg plus deviation",

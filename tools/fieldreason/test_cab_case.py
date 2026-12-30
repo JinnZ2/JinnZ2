@@ -117,5 +117,20 @@ class OperatorRead(unittest.TestCase):
         self.assertEqual(r["problems"], [])  # incomplete on use axes, not a malformed record
 
 
+class VibeFR5Quotation(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 988: the 16:11 claim must carry the 16:11 words."""
+
+    def test_from_above_quotes_the_16_11_entry(self):
+        f = cc.from_above_check()
+        self.assertEqual(f["operator_read_at"], "16:11:21 UTC")
+        self.assertTrue(f["operator_read"].startswith("Yeah, you know what?"))
+        self.assertIn("cannot go directly straight down to engage", f["operator_read"])
+
+    def test_lookup_by_time_refuses_a_guess(self):
+        self.assertEqual(len({r["at"] for r in cc.REFERENCE}), len(cc.REFERENCE))
+        with self.assertRaises(KeyError):
+            cc.reference_at("16:11 UTC")
+
+
 if __name__ == "__main__":
     unittest.main()

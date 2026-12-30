@@ -116,7 +116,8 @@ class Checks(unittest.TestCase):
         self.assertTrue(cc.quiet_sensor(5, 0, False)["verdict"].startswith("SENSOR_OFFLINE"))
         self.assertTrue(cc.quiet_sensor(5, 0, None)["verdict"].startswith("AMBIGUOUS"))
         self.assertEqual(cc.quiet_sensor(None, 0, True)["verdict"], "VOID")
-        self.assertEqual(cc.quiet_sensor(1, 2, None)["verdict"], "NO_DROP")
+        self.assertEqual(cc.quiet_sensor(1, 2, None)["verdict"], "VOID")  # an off sensor would answer OFFLINE
+        self.assertEqual(cc.quiet_sensor(1, 2, True)["verdict"], "NO_DROP")
 
     def test_prevention_ledger(self):
         r = cc.prevention_ledger([{"action": "a", "prevents": "f", "counted_in_record": False},
@@ -206,6 +207,62 @@ class GPTReview981Breaks(unittest.TestCase):
         self.assertIsNotNone(f["rewrite"])
         g = [x for x in mo.reading_audit("Motivation isn't a pep talk.") if x["term"] == "pep talk"][0]
         self.assertTrue(g["negated"])
+
+
+class VibeFR5EmptyInputs(unittest.TestCase):
+    """Regression for Vibe WO-REVIEW-FR5, PR 981: nothing listed is VOID, never a positive finding or an exception."""
+
+    def test_no_facts_or_one_fact_is_not_linked(self):
+        for link in (True, False, None):
+            for facts in ([], [{"claim": "x", "cluster": "1"}]):
+                self.assertEqual(cc.split_clusters(facts, link)["verdict"], "VOID", (facts, link))
+        same = [{"claim": "x", "cluster": "1"}, {"claim": "y", "cluster": "1"}]
+        self.assertEqual(cc.split_clusters(same, True)["verdict"], "LINKED")
+
+    def test_no_channels_is_not_lossless(self):
+        self.assertEqual(cc.encoder_loss([], [])["verdict"], "VOID")
+        self.assertEqual(cc.encoder_loss(["sound"], None)["verdict"], "VOID")
+        self.assertTrue(cc.encoder_loss(["sound"], [])["verdict"].startswith("LOSSY"))
+        self.assertEqual(cc.encoder_loss(["sound"], ["sound"])["verdict"], "LOSSLESS_FOR_LISTED")
+
+    def test_root_cause_needs_a_link_that_exists(self):
+        chain = [{"link": "a", "fix_level": "blame"}, {"link": "b", "fix_level": "elimination"}]
+        self.assertEqual(cc.root_cause([], 0)["verdict"], "VOID")
+        for at in (2, -1, None, "0", True):  # -1 used to answer for the far end of the chain
+            r = cc.root_cause(chain, at)
+            self.assertEqual((r["verdict"], r["chain_backward"]), ("VOID", ["a", "b"]), at)
+            self.assertIn("names no link", r["why"])
+
+
+class GeminiBase981(unittest.TestCase):
+    """Gemini's WO-REVIEW981 return on PR 981 at b253cfcc: breaks 3 and 6 were still open at 7d3c0a9f."""
+
+    def test_dead_sensor_at_zero_is_offline_not_no_drop(self):
+        for before, now in ((0, 0), (0, 0.0), (5, 0), (5, 5), (1, 2), (5, 3)):
+            v = cc.quiet_sensor(before, now, False)["verdict"]
+            self.assertTrue(v.startswith("SENSOR_OFFLINE"), (before, now, v))
+
+    def test_silence_with_sensor_state_unknown_is_ambiguous(self):
+        self.assertTrue(cc.quiet_sensor(0, 0, None)["verdict"].startswith("AMBIGUOUS"))
+
+    def test_sensor_known_on_or_reports_arriving_still_compare(self):
+        self.assertEqual(cc.quiet_sensor(0, 0, True)["verdict"], "NO_DROP")
+        self.assertEqual(cc.quiet_sensor(5, 5, None)["verdict"], "VOID")  # was NO_DROP until 2026-12-30: rule of GPT note 9
+        self.assertTrue(cc.quiet_sensor(5, 3, None)["verdict"].startswith("AMBIGUOUS"))
+
+    def _segment(self, known, taken, held=None):
+        p = mo.Process("p", "g", [mo.Step("a", "do a", box="B", known_by_actor=known, taken=taken, held_by=held)])
+        s = mo.apply_segmentation(p, mo.Actor("x", "human", knows_process=True, box="A")).steps[0]
+        return s.known_by_actor, s.taken, s.held_by
+
+    def test_a_taken_step_in_another_box_is_not_held(self):
+        for known in (True, False, None):
+            self.assertEqual(self._segment(known, True), (False, True, None))
+
+    def test_a_step_not_taken_in_another_box_is_still_held_by_the_box(self):
+        self.assertEqual(self._segment(True, None), (False, None, None))  # nobody can say: Kimi note 8, K5 e
+        self.assertEqual(self._segment(True, False), (False, False, "step_not_visible"))
+        self.assertEqual(self._segment(True, False, "resource_missing"), (False, False, "resource_missing"))
 
 
 if __name__ == "__main__":

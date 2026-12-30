@@ -31,6 +31,9 @@ import hashlib
 import json
 from typing import Dict, List, Optional
 
+import numeric as nu
+import shapes as sh
+
 VOID = "VOID"
 MODALITY = "scene_structure"     # plain description of the input; PROPOSED label
 ENCODING_VERSION = "0.1"
@@ -99,28 +102,30 @@ LAYOUT = {
 
 
 def _observed(comp: dict, what_prefix: str) -> Optional[float]:
-    for o in comp.get("observed", []):
-        if str(o.get("what", "")).startswith(what_prefix) and isinstance(o.get("value"), (int, float)):
+    for o in sh.records(comp.get("observed"), "observed")[0]:
+        if str(o.get("what", "")).startswith(what_prefix) and nu.number(o.get("value")) is not None:
             return float(o["value"])
     return None
 
 
 def scene_values(scene: dict) -> List[dict]:
     """Pull the field values out of a scanner scene record. A value the record does not carry stays None (VOID)."""
+    scene = scene if isinstance(scene, dict) else {}
     rates = {}
-    for t in scene.get("trends", []):
-        if str(t.get("variable", "")).startswith("lean") and isinstance(t.get("rate"), (int, float)) \
+    for t in sh.records(scene.get("trends"), "trends")[0]:
+        if isinstance(t.get("component"), str) and str(t.get("variable", "")).startswith("lean") and nu.number(t.get("rate")) is not None \
                 and t.get("rate_per") == "years":
             rates[t["component"]] = float(t["rate"])
     out = []
-    for c in scene.get("components", []):
+    for c in sh.records(scene.get("components"), "components")[0]:
+        cid = c.get("id") if isinstance(c.get("id"), str) else None  # an id that is not text ties to no trend or link
         out.append({"id": c.get("id"), "kind": c.get("kind", VOID),
                     "lean": _observed(c, "lean from true vertical"),
-                    "lean_rate": rates.get(c.get("id")),
+                    "lean_rate": rates.get(cid),
                     "rel_depth": _observed(c, "median depth"),
                     "hinge_offset": _observed(c, "hinge offset"),
                     "sag_ratio": _observed(c, "panel sag"),
-                    "attached_to": list(c.get("attached_to", []))})
+                    "attached_to": sh.texts(c.get("attached_to"))[0]})
     return out
 
 
@@ -165,7 +170,7 @@ class SceneBridgeEncoder:
             raise ValueError("No geometry loaded. Call from_geometry(scene) before to_binary().")
         parts = scene_values(self.input_geometry)
         ids = [p["id"] for p in parts]
-        links = [(ids.index(p["id"]), ids.index(a)) for p in parts for a in p["attached_to"] if a in ids]
+        links = [(i, ids.index(a)) for i, p in enumerate(parts) for a in p["attached_to"] if a in ids]
         cap = 2 ** PART_BITS - 1
         if len(parts) > cap or len(links) > cap:
             raise ValueError(f"layout carries at most {cap} parts and {cap} links")

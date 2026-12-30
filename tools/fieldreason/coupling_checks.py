@@ -17,8 +17,11 @@ usage:
 """
 import json
 import sys
-from datetime import date
+from datetime import date, datetime
 from typing import List, Optional
+
+import numeric as nu
+import shapes as sh
 
 VOID = "VOID"
 
@@ -30,6 +33,9 @@ CONTROL_ORDER = ["elimination", "substitution", "engineering", "administrative",
 def goal_envelope(goal: str, couplings: List[dict]) -> dict:
     """Item 2. A goal holds only while every coupled entity stays inside its operating envelope.
     couplings: [{entity, variable, inside: True|False|None}]"""
+    couplings, problems = sh.records(couplings, "couplings", "entity")
+    for c in couplings:  # "no" used to pass as neither inside nor outside, and the goal held
+        c["inside"] = sh.yes_no(c.get("inside"), f"'{c['entity']}': inside", problems)
     out = [c for c in couplings if c.get("inside") is False]
     void = [c for c in couplings if c.get("inside") is None]
     if out:
@@ -42,15 +48,29 @@ def goal_envelope(goal: str, couplings: List[dict]) -> dict:
         verdict, restated = VOID, None
     else:
         verdict, restated = "GOAL_HOLDS", goal
-    return {"goal": goal, "verdict": verdict, "outside": out, "void": void, "restated_goal": restated,
-            "note": "no couplings listed = VOID: a goal with no coupling map is unchecked, not safe"}
+    return sh.noted({"goal": goal, "verdict": verdict, "outside": out, "void": void, "restated_goal": restated,
+                     "note": "no couplings listed = VOID: a goal with no coupling map is unchecked, not safe"}, problems)
 
 
 def root_cause(chain: List[dict], correction_at: int) -> dict:
     """Item 3. chain[0] is the symptom (last link); higher index = further upstream.
     each link: {link, fix: str|None, fix_level: one of CONTROL_ORDER|None}
-    correction_at: index of the link the applied correction targets."""
+    correction_at: index of the link the applied correction targets.
+    An empty chain, or an index that names no link in it, is VOID with its reason (Vibe WO-REVIEW-FR5, PR 981):
+    a negative index used to count from the far end and answer for the wrong link."""
+    chain, problems = sh.records(chain, "chain", "link")
+    bad = None
+    if not chain:
+        bad = "no chain listed"
+    elif isinstance(correction_at, bool) or not isinstance(correction_at, int) or not 0 <= correction_at < len(chain):
+        bad = f"correction_at names no link: {nu.show(correction_at)} (chain has links 0..{len(chain) - 1})"
+    if bad:
+        return sh.noted({"applied_to": VOID, "applied_level": VOID, "upstream_fix": VOID, "upstream_fix_level": VOID,
+                         "verdict": VOID, "why": bad, "chain_backward": [l["link"] for l in chain]}, problems)
+    for l in chain:
+        l["fix_level"] = sh.one_of(l.get("fix_level"), CONTROL_ORDER, f"'{l['link']}': fix_level", problems)
     applied = chain[correction_at]
+    open_links = [l["link"] for l in chain if l["fix_level"] is None]
     best = None
     for i, l in enumerate(chain):
         lvl = l.get("fix_level")
@@ -59,40 +79,63 @@ def root_cause(chain: List[dict], correction_at: int) -> dict:
     app_lvl = applied.get("fix_level")
     inverted = (best is not None and app_lvl in CONTROL_ORDER
                 and CONTROL_ORDER.index(app_lvl) > CONTROL_ORDER.index(best[1]))
-    return {"applied_to": applied["link"], "applied_level": app_lvl or VOID,
-            "upstream_fix": chain[best[0]]["link"] if best else VOID,
-            "upstream_fix_level": best[1] if best else VOID,
-            "verdict": "HIERARCHY_INVERTED: correction aimed at the last link" if inverted else
-                       ("OK" if best and app_lvl in CONTROL_ORDER else VOID),
-            "chain_backward": [l["link"] for l in chain]}
+    # A link whose fix level is unknown may hold a better fix, so OK stands only when none could: every level is known,
+    # or the correction is already an elimination (the rule of GPT WO-REVIEW981 note 9; null used to pass as OK)
+    ok = app_lvl in CONTROL_ORDER and not inverted and (not open_links or app_lvl == CONTROL_ORDER[0])
+    if not ok and not inverted:
+        problems = problems + [f"'{l}': fix level unknown, so a better fix may sit there" for l in open_links]
+    return sh.noted({"applied_to": applied["link"], "applied_level": app_lvl or VOID,
+                     "upstream_fix": chain[best[0]]["link"] if best else VOID,
+                     "upstream_fix_level": best[1] if best else VOID,
+                     "verdict": "HIERARCHY_INVERTED: correction aimed at the last link" if inverted else "OK" if ok else VOID,
+                     "chain_backward": [l["link"] for l in chain]}, problems)
 
 
 def prevention_ledger(work: List[dict]) -> dict:
     """Item 4a. work: [{action, prevents, cost_if_missed: str|None, counted_in_record: bool|None}]"""
+    work, problems = sh.records(work, "work", "action", "prevents")
+    for w in work:
+        w["counted_in_record"] = sh.yes_no(w.get("counted_in_record"), f"'{w['action']}': counted_in_record", problems)
     uncounted = [w for w in work if w.get("counted_in_record") is False]
     void = [w["action"] for w in work if w.get("counted_in_record") is None]
-    return {"prevention_actions": len(work), "uncounted": [w["action"] for w in uncounted],
-            "failures_prevented_uncounted": [w["prevents"] for w in uncounted], "void": void,
-            "note": "a prevented failure leaves no record; a clean record cannot show who prevented it"}
+    return sh.noted({"prevention_actions": len(work), "uncounted": [w["action"] for w in uncounted],
+                     "failures_prevented_uncounted": [w["prevents"] for w in uncounted], "void": void,
+                     "note": "a prevented failure leaves no record; a clean record cannot show who prevented it"}, problems)
 
 
 def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
                  sensor_still_reporting: Optional[bool]) -> dict:
     """Item 4b. Fewer reports is read as 'all fine' only if the sensor is known to be on."""
+    problems = []  # read first, so that a value that can't be read is named whatever else is missing (GPT note 9)
+    sensor_still_reporting = sh.yes_no(sensor_still_reporting, "sensor_still_reporting", problems)
     if reports_before is None or reports_now is None:
-        return {"verdict": VOID, "why": "report counts missing"}
-    if reports_now >= reports_before:
-        return {"verdict": "NO_DROP"}
-    if sensor_still_reporting is True:
-        return {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
+        return sh.noted({"verdict": VOID, "why": "report counts missing"}, problems)
+    bad = nu.problems(("reports_before", reports_before, 0), ("reports_now", reports_now, 0))
+    if bad:
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
+    # The sensor is asked about before the counts are compared: 0 then 0 from a dead sensor was NO_DROP
+    # (Gemini WO-REVIEW981 base return, break 3). A value that can't be read answers as an unknown sensor does, and is said.
+    ambiguous = {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
     if sensor_still_reporting is False:
-        return {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions"}
-    return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
+        out = {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions" if reports_now == 0 else
+               "SENSOR_OFFLINE: the reports counted came in before it stopped; nothing is known since"}
+    elif sensor_still_reporting is None and reports_now == 0:
+        out = ambiguous
+    elif reports_now >= reports_before:  # NO_DROP used to stand here with the sensor unknown, where an off sensor answers OFFLINE
+        out = {"verdict": "NO_DROP"} if sensor_still_reporting else {
+            "verdict": VOID, "why": "the counts did not drop, but whether the sensor is still on is unknown"}
+    elif sensor_still_reporting:
+        out = {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
+    else:
+        out = ambiguous
+    return sh.noted(out, problems)
 
 
 def decision_channel(inputs: List[dict], floor_check_after: Optional[bool]) -> dict:
     """Item 5. inputs: [{source, layer: 'raw'|'filtered'|None}]. The loop is raw -> desk -> back to floor."""
-    layers = [i.get("layer") for i in inputs]
+    inputs, problems = sh.records(inputs, "inputs")
+    layers = [sh.one_of(i.get("layer"), ("raw", "filtered"), f"inputs[{n}]: layer", problems) for n, i in enumerate(inputs)]
+    floor_check_after = sh.yes_no(floor_check_after, "floor_check_after", problems)
     if not inputs or None in layers:
         v = VOID
     elif "raw" not in layers:
@@ -103,33 +146,43 @@ def decision_channel(inputs: List[dict], floor_check_after: Optional[bool]) -> d
         v = "VOID: return-to-floor check unknown"
     else:
         v = "CLOSED_LOOP"
-    return {"verdict": v, "inputs": inputs}
+    return sh.noted({"verdict": v, "inputs": inputs}, problems)
 
 
 def redundancy_layer(layers: List[dict]) -> dict:
     """Item 6. layers: [{name, units: int}] in signal order (senders ... receivers).
     The layer with the fewest units sets throughput; redundancy added elsewhere does not move it."""
+    layers, problems = sh.records(layers, "layers", "name")
     if not layers or any(l.get("units") is None for l in layers):
-        return {"verdict": VOID}
+        return sh.noted({"verdict": VOID}, problems)
+    bad = nu.problems(*((f"units of '{l.get('name')}'", l["units"], 0) for l in layers))
+    if bad:
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
     neck = min(layers, key=lambda l: l["units"])
     most = max(layers, key=lambda l: l["units"])
     wrong = most["units"] > neck["units"]
-    return {"bottleneck_layer": neck["name"], "bottleneck_units": neck["units"],
-            "redundant_layer": most["name"], "redundant_units": most["units"],
-            "verdict": "REDUNDANCY_AT_WRONG_LAYER" if wrong else "BALANCED"}
+    return sh.noted({"bottleneck_layer": neck["name"], "bottleneck_units": neck["units"],
+                     "redundant_layer": most["name"], "redundant_units": most["units"],
+                     "verdict": "REDUNDANCY_AT_WRONG_LAYER" if wrong else "BALANCED"}, problems)
 
 
 def activation(knowers: Optional[int], acting_before: Optional[int], acting_after_start: Optional[int],
                start_counted: Optional[bool]) -> dict:
     """Item 7. Everyone knows the job; nobody moves until one starts; then they follow."""
+    problems = []
+    start_counted = sh.yes_no(start_counted, "start_counted", problems)
     if None in (knowers, acting_before, acting_after_start):
-        return {"verdict": VOID}
+        return sh.noted({"verdict": VOID}, problems)
+    bad = nu.problems(("knowers", knowers, 0), ("acting_before", acting_before, 0),
+                      ("acting_after_start", acting_after_start, 0))
+    if bad:
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
     stalled = knowers > 0 and acting_before == 0
     followed = acting_after_start > acting_before
     v = ("ACTIVATION_THRESHOLD: knowledge present, action held until a start"
          if stalled and followed else "NO_THRESHOLD_SIGNATURE")
-    return {"verdict": v, "start_step_counted": VOID if start_counted is None else start_counted,
-            "note": "the start is the leverage step; if it is not counted it is not paid and not planned for"}
+    return sh.noted({"verdict": v, "start_step_counted": VOID if start_counted is None else start_counted,
+                     "note": "the start is the leverage step; if it is not counted it is not paid and not planned for"}, problems)
 
 
 UNDERLOAD_FRACTION = 0.40  # PROPOSED: diesel light-load guidance commonly sits near 30-40% of rated; not checked
@@ -138,21 +191,17 @@ UNDERLOAD_FRACTION = 0.40  # PROPOSED: diesel light-load guidance commonly sits 
 def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on_underloaded: Optional[bool]) -> dict:
     """Item 8. Rated vs used. Underload is waste, and in engines it degrades the unit (wet-stacking); a baseline
     measured on the degraded unit locks the low load in."""
+    flags, problems = [], []
+    baseline_measured_on_underloaded = sh.yes_no(baseline_measured_on_underloaded, "baseline_measured_on_underloaded", problems)
     if rated is None or used is None:
-        return {"verdict": VOID}
+        return sh.noted({"verdict": VOID}, problems)
     # GPT WO-REVIEW981 break 1: a physical denominator must be a finite positive number and usage finite, >= 0
-    bad = []
-    for name, val in (("rated", rated), ("used", used)):
-        if isinstance(val, bool) or not isinstance(val, (int, float)) or val != val or val in (float("inf"), float("-inf")):
-            bad.append(f"{name} is not a finite number: {val!r}")
-    if not bad and rated <= 0:
-        bad.append(f"rated capacity must be > 0, got {rated}")
-    if not bad and used < 0:
-        bad.append(f"used must be >= 0, got {used}")
+    bad = nu.problems(("rated", rated, 0), ("used", used, 0))
+    if not bad and (rated == 0 or nu.problem(used / rated)):
+        bad.append(f"rated capacity must be > 0 and used / rated a usable number, got {nu.show(used)} / {nu.show(rated)}")
     if bad:
-        return {"verdict": VOID, "invalid": bad}
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
     frac = used / rated
-    flags = []
     if frac > 1:
         flags.append("OVERLOAD: used above rated; the unit is outside its envelope (see goal_envelope)")
     if frac < UNDERLOAD_FRACTION:
@@ -163,15 +212,41 @@ def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on
             flags.append("BASELINE_LOCK_IN: the next role is written around the worn-down reading")
         elif baseline_measured_on_underloaded is None:
             flags.append("VOID: was the baseline measured on the underloaded unit?")
-    return {"rated": rated, "used": used, "fraction": round(frac, 3),
-            "threshold": UNDERLOAD_FRACTION, "flags": flags or ["IN_RANGE"]}
+    return sh.noted({"rated": rated, "used": used, "fraction": nu.shown(frac),
+                     "threshold": UNDERLOAD_FRACTION, "flags": flags or ["IN_RANGE"]}, problems)
+
+
+def _day(v, name: str, problems: list) -> Optional[date]:
+    """A date, or ISO text of one ("2026-12-29"). Anything else is None, and is said in problems."""
+    if v is None:
+        return None
+    if isinstance(v, date):
+        return v.date() if isinstance(v, datetime) else v
+    try:
+        return date.fromisoformat(v)
+    except (TypeError, ValueError):
+        problems.append(f"{name} is not a date: {nu.show(v)}")
+        return None
 
 
 def label_revision(label: str, label_revised: Optional[date], contents_changed: Optional[date],
                    interval_days: Optional[int], today: date) -> dict:
     """Item 9. A label speaks for its contents only from its revision date until the contents change or its
-    interval runs out. No revision date = it says nothing about today."""
-    flags = []
+    interval runs out. No revision date = it says nothing about today.
+    A date after today has not happened: a label revised in 2030 used to read CURRENT (Gemini
+    WO-REVIEW981 base return, note 7; Kimi note 8, K5 c, without having seen it)."""
+    bad = []
+    label_revised = _day(label_revised, "label_revised", bad)
+    contents_changed = _day(contents_changed, "contents_changed", bad)
+    today = _day(today, "today", bad)
+    if today is None and not any(b.startswith("today") for b in bad):
+        bad.append("today: not given")
+    for name, d in (("label_revised", label_revised), ("contents_changed", contents_changed)):
+        if d and today and d > today:
+            bad.append(f"{name} is after today ({d} > {today})")
+    flags = [f"VOID: {b}" for b in bad]
+    if bad:  # one date that can't be used leaves nothing to compare
+        return {"label": label, "flags": flags}
     if label_revised is None:
         flags.append("NO_REVISION_DATE: the label cannot be matched to the contents")
     else:
@@ -179,19 +254,24 @@ def label_revision(label: str, label_revised: Optional[date], contents_changed: 
             flags.append("STALE: contents changed after the label was revised (same name, new process)")
         elif contents_changed is None:
             flags.append("VOID: date of the last process or curriculum change")
-        if interval_days is not None and (today - label_revised).days > interval_days:
-            flags.append("OUT_OF_INTERVAL: past its recheck interval")
-        elif interval_days is None:
+        bad = [] if interval_days is None else nu.problems(("interval_days", interval_days, 0))
+        if interval_days is None:
             flags.append("NO_INTERVAL: nothing triggers a recheck")
+        elif bad:  # NaN and 10**400 used to read as CURRENT, true as one day (Vibe WO-REVIEW981 note 7)
+            flags.append(f"VOID: {bad[0]}")
+        elif (today - label_revised).days > interval_days:
+            flags.append("OUT_OF_INTERVAL: past its recheck interval")
     return {"label": label, "flags": flags or ["CURRENT"]}
 
 
 def selection_basis(criteria: List[dict]) -> dict:
     """Item 10. criteria: [{name, kind: 'measured_capability'|'proxy_label'|'fit'|None}].
     Interchangeable-parts procurement pointed at people selects on proxy and fit."""
-    kinds = [c.get("kind") for c in criteria]
+    criteria, problems = sh.records(criteria, "criteria")
+    kinds = [sh.one_of(c.get("kind"), ("measured_capability", "proxy_label", "fit"), f"criteria[{n}]: kind", problems)
+             for n, c in enumerate(criteria)]
     if not criteria or None in kinds:
-        return {"verdict": VOID, "criteria": criteria}
+        return sh.noted({"verdict": VOID, "criteria": criteria}, problems)
     proxy = sum(1 for k in kinds if k in ("proxy_label", "fit"))
     frac = proxy / len(kinds)
     return {"proxy_fraction": round(frac, 3),
@@ -201,7 +281,19 @@ def selection_basis(criteria: List[dict]) -> dict:
 
 
 def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict:
-    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body."""
+    """Item 11. Tacit knowledge: what the body holds minus what the format can carry stays in the body.
+    No signal channels listed = VOID, not lossless (Vibe WO-REVIEW-FR5, PR 981). An empty format list is an answer
+    (this format carries none of them); None is unfilled."""
+    problems = [f"{n} takes text or a list of texts, got {nu.show(x)}"
+                for n, v in (("signal_channels", signal_channels), ("format_channels", format_channels)) for x in sh.texts(v)[1]]
+    if problems:  # an entry that can't be read may be a channel on either side
+        return {"carried": [], "dropped": [], "verdict": VOID, "problems": problems}
+    signal_channels = sh.texts(signal_channels)[0]
+    format_channels = None if format_channels is None else sh.texts(format_channels)[0]
+    if not signal_channels or format_channels is None:
+        return {"carried": [], "dropped": [], "verdict": VOID,
+                "why": "no signal channels listed" if not signal_channels else "format channels not stated",
+                "note": "nothing listed is nothing checked; it does not show the format is lossless"}
     carried = [c for c in signal_channels if c in format_channels]
     dropped = [c for c in signal_channels if c not in format_channels]
     return {"carried": carried, "dropped": dropped,
@@ -211,15 +303,25 @@ def encoder_loss(signal_channels: List[str], format_channels: List[str]) -> dict
 
 def split_clusters(facts: List[dict], link_written: Optional[bool]) -> dict:
     """Item 12. facts: [{claim, cluster}] that are physically coupled. If they live in different text clusters
-    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social)."""
-    clusters = {f["cluster"] for f in facts}
+    and nobody wrote the link, a text-trained reader holds them apart ('relational' = coupling, not social).
+    Fewer than two facts = VOID: there is nothing to link, so nothing is shown linked (Vibe WO-REVIEW-FR5, PR 981)."""
+    facts, problems = sh.records(facts, "facts")
+    link_written = sh.yes_no(link_written, "link_written", problems)
+    clusters = {f["cluster"] for f in facts if sh.is_text(f.get("cluster"))}
+    if len(facts) < 2:
+        return sh.noted({"clusters": sorted(clusters), "verdict": VOID,
+                         "why": f"{len(facts)} fact(s) listed; a coupling needs at least two"}, problems)
+    unplaced = [f"facts[{n}]" for n, f in enumerate(facts) if not sh.is_text(f.get("cluster"))]
+    if unplaced:
+        return sh.noted({"clusters": sorted(clusters), "verdict": VOID,
+                         "why": f"no cluster named for {', '.join(unplaced)}"}, problems)
     if link_written is None:
         v = VOID
     elif len(clusters) > 1 and not link_written:
         v = "SPLIT: coupled facts in separate clusters, link unwritten; write the coupling next to both"
     else:
         v = "LINKED"
-    return {"clusters": sorted(clusters), "verdict": v}
+    return sh.noted({"clusters": sorted(clusters), "verdict": v}, problems)
 
 
 # ---------------------------------------------------------------- shared record

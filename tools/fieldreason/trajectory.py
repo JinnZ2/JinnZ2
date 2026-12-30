@@ -43,8 +43,12 @@ import json
 import sys
 from typing import List, Optional
 
+import numeric as nu
+import shapes as sh
+
 VOID = "VOID"
 DIRECTIONS = ("toward_failure", "neutral", "toward_health")
+BRANCH_KEYS = ("path", "energy_base", "precedent", "probability", "probability_by", "depends_on")
 
 
 def anchor(energy_base: Optional[str], precedent: Optional[str]) -> dict:
@@ -59,7 +63,7 @@ def branch(path: str, energy_base: Optional[str] = None, precedent: Optional[str
            probability: Optional[float] = None, probability_by: Optional[str] = None,
            depends_on: Optional[List[str]] = None) -> dict:
     """One possible trajectory with its anchor, probability and the conditions it needs."""
-    if probability is not None and not 0 <= probability <= 1:
+    if probability is not None and (nu.problem(probability) or not 0 <= probability <= 1):
         raise ValueError("probability is a fraction 0..1")
     return {"path": path, "anchor": anchor(energy_base, precedent),
             "probability": VOID if probability is None else probability,
@@ -74,6 +78,18 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
     conditions: [{condition, makes_metric_emerge: True|False|None}]
     couplings: [{variable, entity, direction: one of DIRECTIONS|None, delay: 'immediate'|'delayed'|None}]"""
     flags, void = [], []
+    # An entry that can't be read stays in its list with nothing filled in, so it holds a verdict back
+    # (Kimi WO-REVIEW981 note 8, K3)
+    pushes, bad_p = sh.records(pushes, "pushes")
+    conditions, bad_c = sh.records(conditions, "conditions", "condition")
+    couplings, bad_k = sh.records(couplings, "couplings", "variable", "entity")
+    pushes_given = "pushes: not given" not in bad_p
+    void += bad_p + bad_c + bad_k
+    metric_is_gauge = sh.yes_no(metric_is_gauge, "metric_is_gauge", void)
+    for c in couplings:
+        c["delay"] = sh.one_of(c.get("delay"), ("immediate", "delayed"), f"coupling '{c['variable']}': delay", void)
+    for c in conditions:
+        c["makes_metric_emerge"] = sh.yes_no(c.get("makes_metric_emerge"), f"condition '{c['condition']}': makes_metric_emerge", void)
     emerge = [c for c in conditions if c.get("makes_metric_emerge") is True]
     if not conditions:
         flags.append("TARGET_ONLY: no conditions listed that make the metric come out on its own")
@@ -104,12 +120,18 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
     for p in push_unknown:
         void.append(f"push '{p.get('action')}': does it act on {metric} or on a condition?")
     if (emerge and not bad and not on_metric and couplings_known  # Gemini WO-REVIEW981 break 4
-            and not push_unknown and metric_is_gauge is not None):
+            and not push_unknown and pushes_given and metric_is_gauge is not None):
         verdict = "EMERGENT_PATH"
     elif bad or (on_metric and metric_is_gauge) or not conditions:
         verdict = "TRAJECTORY_RISK"
     else:
         verdict = VOID
+        # a VOID says why (Gemini WO-REVIEW981 notes 1 to 3; Kimi note 8, K5 b)
+        if on_metric and metric_is_gauge is False:
+            void.append(f"{len(on_metric)} push(es) act on {metric} itself, which is not a gauge: neither an emergent path nor "
+                        f"a gauge pushed as the goal; what does the push do to the conditions?")
+        if not emerge:
+            void.append(f"no listed condition is known to make {metric} come out on its own")
     if not emerge:
         restated = VOID
     elif metric_is_gauge is True:
@@ -122,7 +144,10 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
     anc = anchor(energy_base, precedent)
     if anc["status"] != "ANCHORED":
         void.append(f"anchor {anc['status']}: missing {', '.join(anc['missing'])}")
-    br = [branch(**b) for b in (branches or [])]
+    branches, bad_b = sh.records(branches, "branches", "path") if branches is not None else ([], [])
+    void += bad_b
+    br = [branch(**{k: v for k, v in b.items() if k in BRANCH_KEYS}) for b in branches]
+    void += [f"branch '{b['path']}': unknown key {nu.show(k)}, not read" for b in branches for k in b if k not in BRANCH_KEYS]
     return {"goal": goal, "metric": metric, "verdict": verdict, "flags": flags, "restated": restated,
             "anchor": anc, "branches": br,
             "unanchored_branches": [b["path"] for b in br if b["anchor"]["status"] == "UNANCHORED"],
@@ -133,6 +158,9 @@ def assess(goal: str, metric: str, metric_is_gauge: Optional[bool], pushes: List
 def seeable(event: str, signals_before: List[dict]) -> dict:
     """Gray rhino vs black swan. signals_before: [{signal, observable_before: True|False|None, source}].
     Black swan only if no listed signal was observable before; an unlisted signal set is VOID, not a swan."""
+    signals_before, problems = sh.records(signals_before, "signals_before", "signal")
+    for s in signals_before:
+        s["observable_before"] = sh.yes_no(s.get("observable_before"), f"signal '{s['signal']}': observable_before", problems)
     if not signals_before:
         return {"event": event, "verdict": VOID, "why": "no signals listed; absence of a list is not absence of signals"}
     seen = [s for s in signals_before if s.get("observable_before") is True]
@@ -143,7 +171,7 @@ def seeable(event: str, signals_before: List[dict]) -> dict:
         v = VOID
     else:
         v = "BLACK_SWAN_CANDIDATE: no listed signal was observable; list may be incomplete"
-    return {"event": event, "verdict": v, "observable": [s["signal"] for s in seen]}
+    return sh.noted({"event": event, "verdict": v, "observable": [s["signal"] for s in seen]}, problems)
 
 
 def pf_interval(p_to_f_days: Optional[float], inspection_interval_days: Optional[float]) -> dict:
@@ -151,6 +179,9 @@ def pf_interval(p_to_f_days: Optional[float], inspection_interval_days: Optional
     P-F interval misses the fault. A person on the machine every day (caring maintenance) is a short interval."""
     if p_to_f_days is None or inspection_interval_days is None:
         return {"verdict": VOID}
+    bad = nu.problems(("p_to_f_days", p_to_f_days, 0), ("inspection_interval_days", inspection_interval_days, 0))
+    if bad:
+        return {"verdict": VOID, "invalid": bad}
     ok = inspection_interval_days <= p_to_f_days / 2  # PROPOSED: common practice inspects at about half P-F
     return {"p_to_f_days": p_to_f_days, "inspection_interval_days": inspection_interval_days,
             "verdict": "CATCHES_AT_P" if ok else "FINDS_OUT_AT_F",
