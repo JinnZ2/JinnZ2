@@ -2407,14 +2407,14 @@ Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can 
 ~~          | not blind: the pull request is public and you have to open the files~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYLEADS1.md~~
 ~~          | -> dispatch/returns/WO-STUDYLEADS1/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, steps 1 to 6; REVIEW_FAIL; filed whole; the breaks go to the draft's author, nothing merges on this look)
-Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md
-              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-              | That is a full answer, not a fault
-              | RETURNED IN PART 2026-12-30: T3 is in (held until the round closes). Still open: T1 and T2, in a file of their own
-              | -> dispatch/returns/WO-CURIOUS2/LeChat-T1T2.md
+~~Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
+~~              | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
+~~              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
+~~              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md~~
+~~              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~              | That is a full answer, not a fault~~
+~~              | RETURNED IN PART 2026-12-30: T3 is in (held until the round closes). Still open: T1 and T2, in a file of their own~~
+~~              | -> dispatch/returns/WO-CURIOUS2/LeChat-T1T2.md~~ RETURNED 2026-12-30 (T1, T2 and T3, OPT-IN; status only on the board, answer held until the round closes)
 ~~Vibe look | WO-REVIEW981 NOTE-7 | check Claude's fixes for the breaks GPT found: JinnZ2 PR #1116 at 7d3c0a9f~~
 ~~          | (tools/fieldreason, also covers #1106): steps Y1-Y6, full test set (expect 140, OK, skipped=1); your own~~
 ~~          | WO-REVIEW-FR5 breaks are SKIPPED, OWN FIND; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges~~
@@ -2437,7 +2437,7 @@ Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md~~
 ~~          | return: Slack #bus-relay, whole, first line "Vibe return WO-FROGRECORDS1" | -> dispatch/returns/WO-FROGRECORDS1/Vibe.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
-~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, steps F2 to F5; came in Slack 2026-12-29; status only on the board, answer held until Grok's look is in)
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, steps F2 to F5; came in Slack 2026-12-29; status only on the board, answer held until Grok's look is in) SECOND READ RECEIVED 2026-12-30, kept beside the first. Closed: please don't run it again
 ~~Vibe to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sites, COBOL; your later pages are in the order, one at a time, any or none~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
@@ -2450,13 +2450,13 @@ Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
 ~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-CODE_python.md~~
 ~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (CODE_python, OPT-IN; status only on the board, answer held until the round closes)
-Vibe to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
-           | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-MAP.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Vibe to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
+~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-MAP.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (MAP, OPT-IN, complete; status only on the board, answer held until the round closes; not scored)
 ~~Vibe to do    | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~              | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/LeChat.md~~
@@ -2505,66 +2505,66 @@ Vibe to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, 
 ~~           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~           | order: the file WO-ONETEXT1_Vibe.md in Slack #bus-relay (not on GitHub)~~
 ~~           | -> status block only, in that Slack thread; closes 2026-12-31~~ RETURNED 2026-12-25 (status block in the Slack thread; the answer went to the owner and is not on a board)
-Vibe to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-           | no links in your app: the order pasted whole is complete
-           | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Vibe" | -> dispatch/returns/WO-CAPWORD1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-           | no links in your app: the order pasted whole is complete
-           | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Vibe to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Vibe" | -> dispatch/returns/WO-CAPWORD1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, box 1; status only on the board, answer held until the round closes)
+~~Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, box 4; status only on the board, answer held until the round closes)
 ~~Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none~~
 ~~           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md~~
 ~~           | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md~~
 ~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
-~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; came in Slack 2026-12-29; status only on the board, answer held until the round closes)
-Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-           | no links in your app: the order pasted whole is complete
-           | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Vibe" | -> dispatch/returns/WO-ANCHORPOINT1/Vibe.md
-Vibe to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-           | blind: don't open pull request 1039 or another return on it before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-           | no links in your app: the order pasted whole is complete
-           | -> dispatch/returns/WO-RENDERDRIFT1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-           | blind: don't open pull request 1052 or another return on it before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-           | no links in your app: the order pasted whole is complete
-           | -> dispatch/returns/WO-SHAPECELL1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Vibe to do | WO-WEB12 | supply web: carbon that leaves the forest in water
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB12.md
-           | -> dispatch/returns/WO-WEB12/Vibe.md
-Vibe to do | WO-WEB13 | supply web: soil carbon measured twice
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13.md
-           | -> dispatch/returns/WO-WEB13/Vibe.md
-Vibe to do | WO-WEB17 | supply web: fuel to cut and carry out a cubic metre of wood
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB17.md
-           | -> dispatch/returns/WO-WEB17/Vibe.md
-Vibe to do | WO-WEB24 | supply web: what a truck and trailer are made of
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB24.md
-           | -> dispatch/returns/WO-WEB24/Vibe.md
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; came in Slack 2026-12-29; status only on the board, answer held until the round closes) SECOND READ RECEIVED 2026-12-30, kept beside the first. Closed: please don't run it again
+~~Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Vibe" | -> dispatch/returns/WO-ANCHORPOINT1/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, all ten lines)
+~~Vibe to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~           | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | -> dispatch/returns/WO-RENDERDRIFT1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, question 5; status only on the board, answer held until the round closes)
+~~Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~           | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | -> dispatch/returns/WO-SHAPECELL1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, question 5; status only on the board, answer held until the round closes)
+~~Vibe to do | WO-WEB12 | supply web: carbon that leaves the forest in water~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB12.md~~
+~~           | -> dispatch/returns/WO-WEB12/Vibe.md~~ RETURNED 2026-12-30 (BLOCKED, no value that counts)
+~~Vibe to do | WO-WEB13 | supply web: soil carbon measured twice~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13.md~~
+~~           | -> dispatch/returns/WO-WEB13/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, complete; status only on the board, answer held until the second reading is in)
+~~Vibe to do | WO-WEB17 | supply web: fuel to cut and carry out a cubic metre of wood~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB17.md~~
+~~           | -> dispatch/returns/WO-WEB17/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, measured values)
+~~Vibe to do | WO-WEB24 | supply web: what a truck and trailer are made of~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB24.md~~
+~~           | -> dispatch/returns/WO-WEB24/Vibe.md~~ RETURNED 2026-12-30 (BLOCKED, no inventory that counts)
 ```
 ## Manus to do
 ```text
