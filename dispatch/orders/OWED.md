@@ -317,6 +317,8 @@ fix      2026-12-29: 18 reviews stood under "to do". By this board's own rule a 
 add      2026-12-29: fifteen returns from GPT are in. Whole: WO-IDCHECK1, WO-ROSETTAFIX1, WO-BLOODSHAPES1, WO-BENCHMATRIX1, WO-GRADEINT1,
          WO-REVIEW-EM31, WO-SHOPNICHE1, WO-OTSUPGRADE1. Status only: WO-REVIEW981 NOTE-9, WO-DATAINDEX1, WO-FAMILYPAGES1,
          WO-ASKCARRIER1, WO-CURIOUS2, WO-PORT1 MAP, WO-MISSING1228 part M1. GPT's next WO-PORT1 page, CODE_cobol, is added
+add      2026-12-29: WO-BIOMAPLINK1, Grok look: outside review of two link fixes, Rosetta-Shape-Core PR 65 and Universal-Redesign-Algorithm-
+         PR 9 (a Claude model in Perplexity), step 1 blind. A pass goes to the owner. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -878,6 +880,11 @@ Grok look | WO-ROSETTALINK1 | what do Rosetta-Shape-Core and each of eleven repo
           | step 1 first, from the base files, with every note and pull request shut · one repository is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTALINK1.md
           | -> dispatch/returns/WO-ROSETTALINK1/Grok.md
+Grok look | WO-BIOMAPLINK1 | outside review of Rosetta-Shape-Core PR 65 at 07ee8b81 and Universal-Redesign-Algorithm- PR 9 at a986b5cc: do the links reach the right repository, and is the copied map a true copy?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD per draft; a PASS goes to the owner, it does not merge · no deadline
+          | step 1 first, from the source and the bases, with both drafts shut · one step for one repository is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BIOMAPLINK1.md
+          | -> dispatch/returns/WO-BIOMAPLINK1/Grok.md
 ```
 ## Indus to do
 ```text
