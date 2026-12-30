@@ -31,20 +31,29 @@ Layers (fixed order; every one is printed, an empty one as a VOID slot):
 Rules the tool enforces (check):
   - a missing record never counts as disproof: GAP or VOID with relation "contradicts" is ABSENCE_AS_DISPROOF;
     the deviation status counts only DOCUMENTED / OBSERVED / DERIVED entries that say "contradicts"
-  - a statute entry is read for banned vs taxed vs registered vs not_prohibited (STATUTE_UNSPLIT otherwise) and from
-    the act's text (STATUTE_SUMMARY if source_kind is summary)
-  - every entry carries its provenance (NO_SOURCE, NO_CHANNEL, NO_OBSERVER, NO_BASIS, NO_FILLER, NO_SEARCH)
+  - a DERIVED entry with no DOCUMENTED entry under it restates an account: it never corroborates one (D3)
+  - records on one side and a record or another account on the other give MIXED; another account alone gives
+    ACCOUNTS_DIFFER. Neither is closed by precedence (D6)
+  - a statute entry is read for banned vs taxed vs registered vs authorizes vs not_prohibited (STATUTE_UNSPLIT
+    otherwise) and from the act's text (STATUTE_SUMMARY if source_kind is summary). A key that is banned and also in
+    another bucket is STATUTE_KEY_CONFLICT (D7, D11)
+  - every entry carries its provenance (NO_ID, NO_SOURCE, NO_CHANNEL, NO_OBSERVER, NO_BASIS, NO_FILLER, NO_SEARCH)
   - a DERIVED entry must rest on a record or an account: DERIVED_CYCLE if it rests on itself, DERIVED_FROM_ABSENCE
     if it rests on a GAP or VOID slot; either way it is not counted toward any status (WO-RECTRACE1 B4, B5)
   - every key a default claim asserts ended must be read in the statute (DEFAULT_CLAIM_KEY_UNREAD otherwise, with a
     near-match hint), so a typo cannot silently become NOT_IN_ACT and strengthen the verdict (WO-RECTRACE1 B7)
   - unfilled slots are VOID, never dropped (DROPPED_LAYER when a case holds no entry at all for a layer)
-  - no thresholds are set by the tool; distances are reported, not judged
+  - no thresholds are set by the tool; distances are reported, not judged. Coordinates off the globe or not numbers
+    are LOGISTICS_BAD_COORDS; VOID for both is an open slot, not a problem (D9, D10)
+  - a trace whose check fails says so above the status (D12)
+  D3 to D12 are the breaks GPT left open in WO-RECTRACE1 (dispatch/BUS_LOG.md, 2026-12-14)
 
 Default-claim correction (the 1912 pattern): a case may hold the record-side claim used to dismiss the account
 (e.g. "white phosphorus ended in 1912") with the items it asserts ended, as keys into the statute reading. Each key
-is classified BANNED | TAXED | REGISTERED | NOT_PROHIBITED | NOT_IN_ACT. If any asserted item is not BANNED, the
-verdict is CLAIM_EXCEEDS_STATUTE (DERIVED from the statute entry); all BANNED -> CLAIM_MATCHES_STATUTE.
+is classified BANNED | TAXED | REGISTERED | AUTHORIZED | NOT_PROHIBITED | NOT_IN_ACT, or CONFLICT when it is banned
+and also in another bucket. If any asserted item is clearly not BANNED, the verdict is CLAIM_EXCEEDS_STATUTE (DERIVED
+from the statute entry); all BANNED -> CLAIM_MATCHES_STATUTE; a CONFLICT that decides it, or no statute entry read from
+the act's own text -> NOT_EVALUABLE (D7, D8).
 
 Optional blocks (added 2026-12-14 with the second worked case, the Midwest diesel trace):
   measurand    pin the quantity the deviation is about before reading any number: quantity (what is counted),
@@ -90,7 +99,9 @@ SCHEMA = "jinnz2/record_trace/1"
 TAGS = ("OBSERVED", "DOCUMENTED", "DERIVED", "GAP", "VOID")
 CHANNELS = ("worker", "operator", "field")
 RELATIONS = ("supports", "consistent", "contradicts", "context")
-BUCKETS = ("banned", "taxed", "registered", "not_prohibited")
+BUCKETS = ("banned", "taxed", "registered", "authorizes", "not_prohibited")
+ACT_SAYS = {b: b.upper() for b in BUCKETS}
+ACT_SAYS["authorizes"] = "AUTHORIZED"
 
 LAYERS = (
     ("statute", "governing statute text (the act's own words, not a summary)",
@@ -130,8 +141,9 @@ def _norm(s):
 
 
 def _blank(v):
-    return v is None or (isinstance(v, (str, list, dict)) and not v) or (isinstance(v, str) and
-                                                                         v.strip().upper() in ("VOID", "UNKNOWN"))
+    if isinstance(v, str):
+        return v.strip().upper() in ("", "VOID", "UNKNOWN")
+    return v is None or (isinstance(v, (list, dict)) and not v)
 
 
 def entries(case):
@@ -181,6 +193,44 @@ def derivation_faults(case):
     return found
 
 
+def account_only(case):
+    """Ids of DERIVED entries with no DOCUMENTED entry anywhere under them. They restate a field account, so they
+    count the way an account does: never as a record (WO-RECTRACE1 D3)."""
+    by_id = {e.get("id"): e for _, e in entries(case)}
+
+    def has_record(eid, path):
+        e = by_id.get(eid) or {}
+        if e.get("tag") != "DERIVED" or eid in path:
+            return e.get("tag") == "DOCUMENTED"
+        return any(has_record(f, path | {eid}) for f in e.get("from") or [])
+
+    return {eid for eid, e in by_id.items() if e.get("tag") == "DERIVED" and not has_record(eid, frozenset())}
+
+
+# ---------------------------------------------------------------- statute reading
+
+def act_says(st):
+    """{normalized key: (label, first item)} from a statute entry's reading. A key that is banned and also in another
+    bucket is CONFLICT: the tool holds no scope or date to tell the two apart (D7). Other double readings, such as
+    taxed and registered, are both true at once and are printed together."""
+    held = {}
+    for b in BUCKETS:
+        for it in ((st or {}).get("reading") or {}).get(b) or []:
+            held.setdefault(_norm(it.get("key")), []).append((b, it))
+    out = {}
+    for k, rows in held.items():
+        bs = list(dict.fromkeys(b for b, _ in rows))
+        label = "CONFLICT" if "banned" in bs and len(bs) > 1 else "+".join(ACT_SAYS[b] for b in bs)
+        out[k] = (label, rows[0][1])
+    return out
+
+
+def statute_read(st):
+    """True when the entry is the act itself, read: a DOCUMENTED statute entry, primary text, with a reading (D8)."""
+    return bool(st) and st.get("layer") == "statute" and st.get("tag") == "DOCUMENTED" and \
+        st.get("source_kind") == "primary_text" and bool(act_says(st))
+
+
 # ---------------------------------------------------------------- check
 
 def check(case):
@@ -198,9 +248,12 @@ def check(case):
             probs.append(f"SCOPE missing {k} (write VOID if unknown, never drop it)")
     ids = {e.get("id") for _, e in entries(case)}
     seen, layers_held = set(), set()
-    for node, e in entries(case):
-        eid = e.get("id", "?")
-        if eid in seen:
+    for n, (node, e) in enumerate(entries(case), 1):
+        eid = e.get("id")
+        if _blank(eid):
+            eid = f"(entry {n}, node {node})"
+            probs.append(f"NO_ID {eid}: nothing can rest on an entry that has no id")
+        elif eid in seen:
             probs.append(f"DUPLICATE_ID {eid}")
         seen.add(eid)
         tag, layer = e.get("tag"), e.get("layer")
@@ -244,7 +297,11 @@ def check(case):
                 probs.append(f"STATUTE_SUMMARY {eid}: read the act's own text (source_kind primary_text)")
             reading = e.get("reading") or {}
             if not any(reading.get(b) for b in BUCKETS):
-                probs.append(f"STATUTE_UNSPLIT {eid}: say what it banned, taxed, registered, left alone")
+                probs.append(f"STATUTE_UNSPLIT {eid}: say what it banned, taxed, registered, authorizes, left alone")
+            for k, (label, _it) in act_says(e).items():
+                if label == "CONFLICT":
+                    probs.append(f"STATUTE_KEY_CONFLICT {eid} {k}: banned and also in another bucket; split the key by "
+                                 "scope or date")
     for lid in LAYER_IDS:
         if lid not in layers_held:
             probs.append(f"DROPPED_LAYER {lid}: hold at least a VOID slot")
@@ -253,6 +310,9 @@ def check(case):
         st = {e.get("id"): e for _, e in entries(case)}.get(dc.get("statute_entry"))
         if not st:
             probs.append("DEFAULT_CLAIM statute_entry not found")
+        elif not statute_read(st):
+            probs.append(f"DEFAULT_CLAIM_NO_STATUTE {dc.get('statute_entry')}: the claim needs a DOCUMENTED statute "
+                         "entry read from the act's own text; no verdict until then")
         if not dc.get("asserts_ended"):
             probs.append("DEFAULT_CLAIM asserts_ended empty")
         read_keys = {_norm(it.get("key")): it.get("key") for b in BUCKETS
@@ -274,9 +334,15 @@ def check(case):
     probs += _check_extras(case, ids, {e.get("id"): e for _, e in entries(case)})
     lg = case.get("logistics_check")
     if lg:
-        if not _coords(lg.get("site")):
-            probs.append("LOGISTICS site has no lat/lon (write VOID only if unknown)")
+        state = _coord_state(lg.get("site"))
+        if state == "MISSING":
+            probs.append("LOGISTICS site has no lat/lon (write VOID for both if unknown)")
+        elif state == "BAD":
+            probs.append("LOGISTICS_BAD_COORDS site: lat -90 to 90 and lon -180 to 180, or VOID for both")
         for p in lg.get("producers", []):
+            if _coord_state(p) == "BAD":
+                probs.append(f"LOGISTICS_BAD_COORDS producer {p.get('name', '?')}: lat -90 to 90 and lon -180 to 180, "
+                             "or VOID for both")
             if _blank(p.get("source")):
                 probs.append(f"LOGISTICS producer {p.get('name', '?')} has no source")
     return probs
@@ -424,27 +490,27 @@ def correct_default(case):
     if not dc:
         return None
     st = {e.get("id"): e for _, e in entries(case)}.get(dc.get("statute_entry"), {})
-    reading = st.get("reading", {})
+    said = act_says(st)
     per = []
     for key in dc.get("asserts_ended", []):
-        bucket, item = "NOT_IN_ACT", None
-        for b in BUCKETS:
-            for it in reading.get(b, []):
-                if _norm(it.get("key")) == _norm(key):
-                    bucket, item = b.upper(), it
-                    break
-            if item:
-                break
-        per.append({"key": key, "act_says": bucket, "what": (item or {}).get("what", "the act does not speak to it"),
-                    "from": (item or {}).get("from", "VOID")})
-    exceeds = [p for p in per if p["act_says"] != "BANNED"]
+        label, item = said.get(_norm(key), ("NOT_IN_ACT", {}))
+        per.append({"key": key, "act_says": label, "what": item.get("what", "the act does not speak to it"),
+                    "from": item.get("from", "VOID")})
+    if not statute_read(st):
+        verdict = "NOT_EVALUABLE"
+    elif any(p["act_says"] not in ("BANNED", "CONFLICT") for p in per):
+        verdict = "CLAIM_EXCEEDS_STATUTE"
+    elif any(p["act_says"] == "CONFLICT" for p in per):
+        verdict = "NOT_EVALUABLE"
+    else:
+        verdict = "CLAIM_MATCHES_STATUTE"
     against = [e.get("id") for _, e in entries(case)
                if e.get("against_default") and e.get("tag") in ("DOCUMENTED", "OBSERVED")]
     return {
         "claim": dc.get("text"),
         "statute_entry": dc.get("statute_entry"),
         "statute_source": st.get("source", "VOID"),
-        "verdict": "CLAIM_EXCEEDS_STATUTE" if exceeds else "CLAIM_MATCHES_STATUTE",
+        "verdict": verdict,
         "tag": "DERIVED",
         "per_item": per,
         "records_against_claim": against,
@@ -454,17 +520,31 @@ def correct_default(case):
 
 # ---------------------------------------------------------------- status
 
-def status_of(ents, faulted=()):
+def status_of(ents, faulted=(), accounts=()):
     """Account status from the entries that carry evidence. GAP / VOID never count either way, and neither does a
-    DERIVED entry listed in faulted (see derivation_faults: cycle, absence or missing basis)."""
-    ev = [e for e in ents if e.get("tag") in ("DOCUMENTED", "OBSERVED", "DERIVED") and e.get("id") not in faulted]
-    rec = [e.get("relation") for e in ev if e.get("tag") != "OBSERVED"]   # an account does not corroborate itself
+    DERIVED entry listed in faulted (see derivation_faults: cycle, absence or missing basis).
+    A record is a DOCUMENTED entry, or a DERIVED one with a record under it. OBSERVED entries, and the DERIVED ones
+    listed in accounts (see account_only), are accounts: they can differ from this one, never corroborate it."""
+    ev = [e for e in ents if e.get("tag") in ("DOCUMENTED", "OBSERVED") or
+          (e.get("tag") == "DERIVED" and e.get("id") not in faulted)]
+    rec = [e for e in ev if e.get("tag") == "DOCUMENTED" or
+           (e.get("tag") == "DERIVED" and e.get("id") not in accounts)]
     open_n = sum(1 for e in ents if e.get("tag") in ("GAP", "VOID"))
-    if any(e.get("relation") == "contradicts" for e in ev):
+
+    def ids(es, relation):
+        return [str(e.get("id")) for e in es if e.get("relation") == relation]
+
+    sup, con = ids(rec, "supports"), ids(ev, "contradicts")
+    if sup and con:
+        st = (f"MIXED (open: supports {', '.join(sup)}; contradicts {', '.join(con)}; match scope, time and quantity "
+              "before reading either as the answer)")
+    elif ids(rec, "contradicts"):
         st = "CONTRADICTED_BY_RECORD (read both; the record does not override the instrument by rank alone)"
-    elif "supports" in rec:
+    elif con:
+        st = f"ACCOUNTS_DIFFER (open: {', '.join(con)} is another account, not a record)"
+    elif sup:
         st = "CORROBORATED"
-    elif "consistent" in rec:
+    elif ids(rec, "consistent"):
         st = "CONSISTENT"
     else:
         st = "NOT_CONTRADICTED"
@@ -473,11 +553,19 @@ def status_of(ents, faulted=()):
 
 # ---------------------------------------------------------------- logistics
 
+def _coord_state(p):
+    """KNOWN (both on the globe) | VOID (both written as unknown) | MISSING (neither given) | BAD (anything else)."""
+    lat, lon = (p or {}).get("lat"), (p or {}).get("lon")
+    if lat is None and lon is None:
+        return "MISSING"
+    if _blank(lat) and _blank(lon):
+        return "VOID"
+    a, b = _num(lat), _num(lon)
+    return "KNOWN" if a is not None and b is not None and abs(a) <= 90 and abs(b) <= 180 else "BAD"
+
+
 def _coords(p):
-    try:
-        return float(p["lat"]), float(p["lon"])
-    except (TypeError, KeyError, ValueError):
-        return None
+    return (float(p["lat"]), float(p["lon"])) if _coord_state(p) == "KNOWN" else None
 
 
 def great_circle_km(a, b):
@@ -506,6 +594,7 @@ def logistics(case):
     return {
         "input": lg.get("input", "VOID"),
         "site": (lg.get("site") or {}).get("name", "VOID"),
+        "site_coords": list(site) if site else "VOID",
         "coords_note": lg.get("coords_note", "VOID"),
         "producers": rows,
         "nearest": nearest,
@@ -534,23 +623,24 @@ def trace(case):
                     s["fill_by"] = fill
         layers.append({"layer": lid, "title": title, "slots": slots,
                        "counts": {t: sum(1 for s in slots if s.get("tag") == t) for t in TAGS}})
-    faulted = derivation_faults(case)
+    faulted, accounts = derivation_faults(case), account_only(case)
+    problems = check(case)
     nodes = []
     for node in case.get("nodes", []):
         es = node.get("entries", [])
-        st, open_n = status_of(es, faulted)
+        st, open_n = status_of(es, faulted, accounts)
         nodes.append({"node": node.get("node"), "title": node.get("title", ""),
                       "tags": [e.get("tag") for e in es], "status": st, "open_slots": open_n})
-    st, open_n = status_of(ents, faulted)
+    st, open_n = status_of(ents, faulted, accounts)
     return {"schema": SCHEMA, "id": case.get("id"), "deviation": case.get("deviation"), "scope": case.get("scope"),
-            "account_status": st, "open_slots": open_n,
+            "check_ok": not problems, "account_status": st, "open_slots": open_n,
             "absence_rule": "GAP and VOID are open questions, never disproof and never support",
             "measurand": case.get("measurand"), "corrections": case.get("corrections", []),
             "stock_flow": stock_flow(case),
             "field_sensors": sorted(case.get("field_sensors", []),
                                     key=lambda fs: (_num(fs.get("closeness")) is None, _num(fs.get("closeness")) or 0)),
             "default_claim": correct_default(case), "logistics": logistics(case),
-            "layers": layers, "nodes": nodes, "problems": check(case)}
+            "layers": layers, "nodes": nodes, "problems": problems}
 
 
 def _src(s):
@@ -564,6 +654,9 @@ def render(t):
     w = out.append
     d, sc = t["deviation"] or {}, t["scope"] or {}
     w(f"RECORD-DEVIATION TRACE  {t['id']}   ({t['schema']})")
+    if t["problems"]:
+        w(f"CHECK FAILED  {len(t['problems'])} problem(s), listed at the end: the status and verdicts below are not "
+          "settled until they are fixed")
     w(f"observed   {d.get('observed')}")
     w(f"channel    {d.get('channel')} · observer {d.get('observer', 'VOID')} · conditions {d.get('conditions', 'VOID')}")
     w(f"scope      facility {sc.get('facility')} | industry {sc.get('industry')} | place {sc.get('place')} | "
@@ -587,6 +680,8 @@ def render(t):
     if lg:
         w("")
         w(f"LOGISTICS  input {lg['input']} -> site {lg['site']}  ({lg['coords_note']})")
+        if lg["site_coords"] == "VOID":
+            w("  site coordinates VOID: an open slot, so no distance is computed")
         for r in lg["producers"]:
             w(f"  {str(r['name']):<34} {str(r['place']):<22} {str(r['great_circle_km']):>6} km "
               f"{str(r['great_circle_mi']):>6} mi   {r['years']}")
@@ -648,7 +743,7 @@ def render(t):
         w(f"- {L['layer']}  ({L['title']})  {c}")
         for s in L["slots"]:
             tag = s.get("tag")
-            line = f"    {s.get('id', '?'):<8} {tag:<10} {s.get('text')}"
+            line = f"    {str(s.get('id', '?')):<8} {tag:<10} {s.get('text')}"
             w(line)
             if tag == "DOCUMENTED":
                 w(f"{'':19}source: {_src(s.get('source'))}")

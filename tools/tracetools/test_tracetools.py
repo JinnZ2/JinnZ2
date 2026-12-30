@@ -1,5 +1,6 @@
 """Tests for record_trace (TN29). stdlib unittest; run from this folder: python3 -m unittest test_tracetools
 written by: Claude (claude-opus-5-5) · TN29 tests · 2026-12-14 · co-authored, CC0"""
+import argparse
 import copy
 import json
 import os
@@ -376,6 +377,209 @@ class Sensors(unittest.TestCase):
         fs["reading"] = "L1.6"
         fs["sees"] = ["x"]
         self.assertNotIn("SENSOR_NO_READING", {p.split()[0] for p in rt.check(case)})
+
+
+class OpenItemsD3toD12(unittest.TestCase):
+    """The ten breaks left open by GPT's WO-RECTRACE1 return (D3 to D12 in dispatch/BUS_LOG.md, 2026-12-14).
+    Each starts from the clean scaffold: one field account and a VOID slot per layer."""
+    def setUp(self):
+        a = argparse.Namespace(id="CASE-t", observed="synthetic field report", channel="field", observer="test role",
+                               conditions="VOID", facility="VOID", industry="VOID", place="VOID", time="VOID")
+        self.case = rt.new_case(a)
+        self.assertEqual(rt.check(self.case), [])
+
+    def add(self, eid, tag, relation, **kw):
+        e = {"id": eid, "layer": "regulatory", "tag": tag, "text": "t", "relation": relation, **kw}
+        if tag == "DOCUMENTED":
+            e.setdefault("source", "synthetic record")
+        if tag == "OBSERVED":
+            e.setdefault("channel", "field")
+            e.setdefault("observer", "second role")
+        self.case["nodes"][0]["entries"].append(e)
+        return e
+
+    def statute(self, reading, **kw):
+        st = [e for _, e in rt.entries(self.case) if e["id"] == "statute.1"][0]
+        st.update({"tag": "DOCUMENTED", "text": "act", "source": "act text", "source_kind": "primary_text",
+                   "reading": {b: [{"key": k, "what": "w", "from": "s1"} for k in ks] for b, ks in reading.items()}, **kw})
+
+    def claim(self, entry="statute.1", keys=("x",)):
+        self.case["default_claim"] = {"text": "x ended", "statute_entry": entry, "asserts_ended": list(keys)}
+
+    def kinds(self):
+        return {p.split()[0] for p in rt.check(self.case)}
+
+    def status(self):
+        return rt.trace(self.case)["account_status"]
+
+    def verdict(self):
+        return rt.correct_default(self.case)["verdict"]
+
+    # D3
+    def test_d3_account_does_not_corroborate_itself_through_derived(self):
+        for rel in ("supports", "consistent"):
+            self.setUp()
+            self.add("d", "DERIVED", rel, **{"from": ["obs.1"]})
+            self.assertEqual(rt.check(self.case), [])
+            self.assertEqual(self.status(), "NOT_CONTRADICTED", rel)
+
+    def test_d3_holds_through_a_chain_and_a_second_account(self):
+        self.add("o2", "OBSERVED", "context")
+        self.add("d1", "DERIVED", "context", **{"from": ["obs.1", "o2"]})
+        self.add("d2", "DERIVED", "supports", **{"from": ["d1"]})
+        self.assertEqual(self.status(), "NOT_CONTRADICTED")
+
+    def test_d3_derived_with_a_record_under_it_still_counts(self):
+        self.add("r", "DOCUMENTED", "context")
+        self.add("d", "DERIVED", "supports", **{"from": ["obs.1", "r"]})
+        self.assertEqual(self.status(), "CORROBORATED")
+
+    # D4
+    def test_d4_whitespace_is_blank(self):
+        self.add("r", "DOCUMENTED", "supports", source=" \t ")
+        self.assertIn("NO_SOURCE", self.kinds())
+        self.add("o2", "OBSERVED", "context", observer="  ")
+        self.assertIn("NO_OBSERVER", self.kinds())
+
+    # D5
+    def test_d5_entry_without_id(self):
+        for bad in ("del", None, "", "  "):
+            self.setUp()
+            e = self.case["nodes"][0]["entries"][0]
+            if bad == "del":
+                del e["id"]
+            else:
+                e["id"] = bad
+            self.assertIn("NO_ID", self.kinds(), repr(bad))
+            rt.render(rt.trace(self.case))
+
+    def test_d5_two_entries_without_id_are_not_called_duplicates(self):
+        for e in self.case["nodes"][1]["entries"][:2]:
+            del e["id"]
+        self.assertEqual(len([p for p in rt.check(self.case) if p.startswith("NO_ID")]), 2)
+        self.assertNotIn("DUPLICATE_ID", self.kinds())
+
+    # D6
+    def test_d6_a_contrary_account_is_not_a_record(self):
+        self.add("o2", "OBSERVED", "contradicts")
+        self.assertTrue(self.status().startswith("ACCOUNTS_DIFFER"), self.status())
+        self.add("d", "DERIVED", "contradicts", **{"from": ["o2"]})
+        self.assertTrue(self.status().startswith("ACCOUNTS_DIFFER"), self.status())
+
+    def test_d6_records_on_both_sides_are_mixed(self):
+        self.add("r1", "DOCUMENTED", "supports")
+        self.add("r2", "DOCUMENTED", "contradicts")
+        s = self.status()
+        self.assertTrue(s.startswith("MIXED"), s)
+        self.assertIn("r1", s)
+        self.assertIn("r2", s)
+
+    def test_d6_a_supporting_record_and_a_contrary_account_are_mixed(self):
+        self.add("r1", "DOCUMENTED", "supports")
+        self.add("o2", "OBSERVED", "contradicts")
+        self.assertTrue(self.status().startswith("MIXED"), self.status())
+
+    def test_d6_a_lone_contrary_record_is_still_shown(self):
+        self.add("r2", "DOCUMENTED", "contradicts")
+        self.assertTrue(self.status().startswith("CONTRADICTED_BY_RECORD"))
+
+    # D7
+    def test_d7_key_banned_and_allowed_gives_no_verdict_either_order(self):
+        for other in ("not_prohibited", "taxed", "registered"):
+            self.setUp()
+            self.statute({"banned": ["x"], other: ["X "]})
+            self.claim()
+            self.assertIn("STATUTE_KEY_CONFLICT", self.kinds(), other)
+            self.assertEqual(self.verdict(), "NOT_EVALUABLE", other)
+            self.assertEqual(rt.correct_default(self.case)["per_item"][0]["act_says"], "CONFLICT")
+
+    def test_d7_conflict_does_not_hide_a_clear_exceeding_item(self):
+        self.statute({"banned": ["x"], "not_prohibited": ["x", "y"]})
+        self.claim(keys=("x", "y"))
+        self.assertEqual(self.verdict(), "CLAIM_EXCEEDS_STATUTE")
+
+    def test_d7_taxed_and_registered_is_not_a_conflict(self):
+        self.statute({"taxed": ["x"], "registered": ["x"]})
+        self.claim()
+        self.assertEqual(rt.check(self.case), [])
+        self.assertEqual(rt.correct_default(self.case)["per_item"][0]["act_says"], "TAXED+REGISTERED")
+        self.assertEqual(self.verdict(), "CLAIM_EXCEEDS_STATUTE")
+
+    # D8
+    def test_d8_no_verdict_without_a_statute_that_was_read(self):
+        self.claim(entry="regulatory.1")                       # another layer, VOID
+        self.assertEqual(self.verdict(), "NOT_EVALUABLE")
+        self.assertIn("DEFAULT_CLAIM_NO_STATUTE", self.kinds())
+        self.claim(entry="statute.1")                          # the statute slot, still VOID
+        self.assertEqual(self.verdict(), "NOT_EVALUABLE")
+        self.claim(entry="nowhere")
+        self.assertEqual(self.verdict(), "NOT_EVALUABLE")
+        self.statute({"banned": ["x"]}, source_kind="summary")  # a summary is not the act
+        self.claim()
+        self.assertEqual(self.verdict(), "NOT_EVALUABLE")
+        self.statute({"banned": ["x"]})
+        self.assertEqual(self.verdict(), "CLAIM_MATCHES_STATUTE")
+
+    # D9
+    def test_d9_impossible_coordinates_flagged_and_never_crash(self):
+        good = {"name": "p", "lat": 0, "lon": 0, "source": "s"}
+        for lat, lon in ((float("nan"), 0), (0, float("inf")), (100, 200), (-90.1, 0), (0, 180.5), ("abc", 0)):
+            for where in ("site", "producer"):
+                bad = {"name": "b", "lat": lat, "lon": lon, "source": "s"}
+                self.case["logistics_check"] = {"site": bad if where == "site" else good,
+                                                "producers": [good if where == "site" else bad]}
+                self.assertIn("LOGISTICS_BAD_COORDS", self.kinds(), (lat, lon, where))
+                t = rt.trace(self.case)
+                self.assertEqual(t["logistics"]["producers"][0]["great_circle_km"], "VOID")
+                rt.render(t)
+
+    def test_d9_edges_of_the_globe_are_fine(self):
+        self.case["logistics_check"] = {"site": {"name": "s", "lat": 90, "lon": 180},
+                                        "producers": [{"name": "p", "lat": -90, "lon": -180, "source": "s"}]}
+        self.assertEqual(rt.check(self.case), [])
+        self.assertEqual(rt.logistics(self.case)["producers"][0]["great_circle_km"], 20015)
+
+    # D10
+    def test_d10_unknown_location_is_a_slot_not_a_problem(self):
+        for v in ("VOID", "UNKNOWN", "unknown"):
+            self.case["logistics_check"] = {"site": {"name": "s", "lat": v, "lon": v},
+                                            "producers": [{"name": "p", "lat": 0, "lon": 0, "source": "s"}]}
+            self.assertEqual(rt.check(self.case), [], v)
+            t = rt.trace(self.case)
+            self.assertEqual(t["logistics"]["site_coords"], "VOID")
+            self.assertIn("site coordinates VOID", rt.render(t))
+
+    def test_d10_half_known_or_missing_is_still_a_problem(self):
+        self.case["logistics_check"] = {"site": {"name": "s", "lat": "VOID", "lon": 3}, "producers": []}
+        self.assertIn("LOGISTICS_BAD_COORDS", self.kinds())
+        self.case["logistics_check"] = {"site": {"name": "s"}, "producers": []}
+        self.assertIn("LOGISTICS", self.kinds())
+
+    # D11
+    def test_d11_an_authorization_is_a_reading_of_its_own(self):
+        self.statute({"authorizes": ["protective-action"]})
+        self.assertEqual(rt.check(self.case), [])
+        self.claim(keys=("protective-action",))
+        dc = rt.correct_default(self.case)
+        self.assertEqual(dc["per_item"][0]["act_says"], "AUTHORIZED")
+        self.assertEqual(dc["verdict"], "CLAIM_EXCEEDS_STATUTE")
+
+    # D12
+    def test_d12_problems_are_announced_before_the_status(self):
+        self.add("r", "DOCUMENTED", "supports", source="")
+        t = rt.trace(self.case)
+        self.assertFalse(t["check_ok"])
+        lines = rt.render(t).splitlines()
+        warn = [i for i, l in enumerate(lines) if l.startswith("CHECK FAILED")]
+        self.assertTrue(warn)
+        self.assertLess(warn[0], [i for i, l in enumerate(lines) if l.startswith("status")][0])
+        self.assertTrue(any("NO_SOURCE" in l for l in lines))
+
+    def test_d12_a_clean_case_prints_as_before(self):
+        for path in (FIXTURE, DIESEL):
+            with open(path, encoding="utf-8") as f, \
+                 open(path.replace("_case.json", "_trace.txt"), encoding="utf-8") as g:
+                self.assertEqual(rt.render(rt.trace(json.load(f))).rstrip("\n"), g.read().rstrip("\n"))
 
 
 class Cli(unittest.TestCase):
