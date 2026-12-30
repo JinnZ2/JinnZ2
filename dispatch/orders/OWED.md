@@ -392,6 +392,7 @@ add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It s
 add      2026-12-30: WO-KEEPREC1, DeepSeek look: a write-up and its code, projects/experiments/keeping-records. Already on main, marked NOT REVIEWED
 add      2026-12-30: WO-FORGETTING1 is closed: the three answers are up whole. A side-by-side by Claude comes later
 add      2026-12-30: WO-IRREV1, Kimi look, Gemini look, Grok look and DeepSeek look: one page and its script, explorative-math at d6ab812e, a part each
+add      2026-12-30: WO-CARELEDGER2, Luna look: version 2 of the care page in thermodynamic-accountability-framework. Already on main. Steps 1 and 2 are blind
 add      2026-12-30: WO-RELOOK1230, three second looks at drafts GPT has mended: 914 DeepSeek look, 1030 Grok look, 1057 Kimi look. No merge
 add      2026-12-30: WO-WEB13 NOTE-1, GPT to do: ten numbers off one table, a second reading. WO-STUDYLEADS2, Luna look: draft PR 30 in the component repo
 add      2026-12-30: WO-CAPWORD1 has one more line, "opened". The questions are the same. Both hashes are on the open lines
@@ -1674,6 +1675,13 @@ Luna look | WO-CNCREPAIR2 NOTE-3 | outside review of Prosthetic-arm-CNC draft PR
           | physical and clinical HOLD stays; not for fabrication, machine use or clinical use
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CNCREPAIR2_NOTE3_Luna.md
           | -> dispatch/returns/WO-CNCREPAIR2/Luna-note3.md
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+          | That is a full answer, not a fault
+Luna look | WO-CARELEDGER2 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at 6bf2a967 (Claude author): do your own tables and your own loop give what the page says?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline
+          | Claude and GPT don't count here · steps 1 and 2 are blind: open the order first, and keep the page and WO-CARELEDGER1 closed until both are written · one step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CARELEDGER2_Luna.md
+          | -> dispatch/returns/WO-CARELEDGER2/Luna.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
 Luna look | WO-STUDYLEADS2 | Component-failure-repurposing-database draft PR 30 at e6e3f5f7 (Claude author): do the rows say what their source files say?
