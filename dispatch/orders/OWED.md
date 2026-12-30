@@ -403,6 +403,7 @@ add      2026-12-30: Gemini look WO-STUDYWATCH4 (weekly study watch 2026-12-30, 
          the owner chooses a page-reading family
 add      2026-12-30: GPT look WO-STUDYWATCH4 GPT: page check of the 32 hits in the Dec 30 study watch (GPT picked for page access)
 add      2026-12-30: WO-FAILSHAPE5, Luna look: Component-failure-repurposing-database draft PR 33 at 7a3a2cca. Family picked by the main channel. No merge
+add      2026-12-30: WO-DIRECTION1, DeepSeek look: study-aperture draft PR 67 at 6655361a. Family picked by the main channel. No merge
 ```
 
 ## Kimi to do
@@ -3353,6 +3354,11 @@ DeepSeek look | WO-RELOOK1230 part 914 | JinnZ2 draft PR 914 at 3c0e6140 (GPT au
               | not blind, but do step 1 before you open GPT's return or Gemini's look
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
               | -> dispatch/returns/WO-RELOOK1230/DeepSeek-914.md
+DeepSeek look | WO-DIRECTION1 | study-aperture draft PR 67 at 6655361a (GPT author): can a detector tell which way a process ran, and could the four proposed tests ever say no?
+              | three papers opened at the source, one small example to run, four tests read for how they could fail
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each step; it does not merge · one step is a full return · no deadline
+              | GPT and Claude don't count here · the log can stay shut
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIRECTION1_DeepSeek.md | -> dispatch/returns/WO-DIRECTION1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
