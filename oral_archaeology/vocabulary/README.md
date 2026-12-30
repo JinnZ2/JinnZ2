@@ -50,7 +50,7 @@ in the markdown report's "Vocabulary used:" line.
 ## Forking for your community
 
 1. Copy `default_en.json` to a new file with your community's id —
-   e.g. `default_kavik.json`, `breathing_cre.json`,
+   e.g. `default_owner.json`, `breathing_cre.json`,
    `story_oklahoma_band.json`.
 2. Edit the `id`, `community`, `description`, and the
    `processes` / `modulations` maps for your land's slow verbs.

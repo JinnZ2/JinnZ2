@@ -3,7 +3,7 @@ political_financial_vectors_v5.py
 
 The PROTECTION-LAYER decomposition.
 
-Hypothesis (Kavik):
+Hypothesis (the owner):
   Holding the FRAUD CONSTANT, vary the defendant's protection layers.
   Each layer reduces some combination of:
     - prosecution probability        P(charges_filed | fraud_detected)

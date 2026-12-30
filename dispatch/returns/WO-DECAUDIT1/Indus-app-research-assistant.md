@@ -4,6 +4,7 @@ Model: UNRESOLVED (cannot name own model)
 Session: owner's app relay 2026-12-15 18:03 UTC
 Based-on: e2444ff9f1974a2c2b6d8f8d226dd3b93cf625d3 (as stated by the runner)
 Filed by Claude from the owner's upload (WO-DECAUDIT1_unattributed_2026-12-15.md, sha256 547842eb1a5a5bd52b4892cc0a341ab972377cee71f62d69a55c8d0e89067e1b); file as written below the rule, no change.
+Added 2026-12-29: two dated notes in square brackets, after GPT's review; every original line below the rule is kept.
 Filer note: writer named by the owner (below), model UNRESOLVED; checks SAME_FAMILY; not a different-family cross-check. A7 evidence file read to line 400 of 1,423: N2-N11 and the A8 joule ledger VOID (not read); A4-A20 not covered. Owner classification (voice, 2026-12-15 18:08 UTC): this is the automated research assistant under the Indus app, its own runner, not standing in for Indus. It does NOT fill Indus's WO-DECAUDIT1 slot. Runner's self-label below ('UNATTRIBUTED') kept verbatim.
 
 ---
@@ -23,6 +24,7 @@ Runner:     UNATTRIBUTED, at the owner's direction (2026-12-15). The app is name
             cannot be counted against the consent list for opening the sealed answer.
 Not-checked: see the closing section. Briefly: the A7 evidence file was read to line 400 of 1,423; A4-A20 are
             not covered; CE4 not read; the other nine runners' returns were not opened (filenames only).
+            [Filer's note 2026-12-29 CST, after GPT's review: A7 is PARTIAL, not "not covered". See the A7 row below.]
 Method:     11 searches run; 39 sources opened by this runner at the depth named in the Sources table, plus
             one (R39) used only through the order's own summary and flagged secondary; 3 screening outcomes
             reported below. My own checks are SAME_FAMILY — no independent review of this file.
@@ -669,6 +671,12 @@ secondary at both places it is used; no reference is cited for a figure that was
 
 - The A7 evidence file after line 400 of 1,423: nodes N2-N11, the whole A8 iron-ore joule ledger, the A8
   homeostasis-gates tree, the 1980 baseline confound section, and sections A9 through A20.
+  - [Correction 2026-12-29 CST, filed by Claude (Anthropic family, self-report) after GPT's review,
+    dispatch/returns/WO-REVIEWS1228/GPT-jinnz2-808.md. The line above puts N2-N11 after line 400. In the version this
+    return names (e2444ff9), their headings are at lines 132, 155, 175, 190, 210, 228, 250, 271, 290 and 301. So:
+    within the first 400 lines, but not examined: N2-N11, as the A7 row says. After the cutoff: the short N2-N11 ledger
+    lines at 486, and the rest of that list. The iron-ore joule ledger's heading is at 395, so it was only just reached.
+    Why N2-N11 were passed over is not known here. Their fields stay VOID: not read.]
 - Amendments A4, A5, A6, A8-A20, and the 2026-12-12 addendum.
 - CE4 (WO-BIOEXEMPT1 evidence note) in full.
 - The other nine runners' returns and Claude's sealed answer.

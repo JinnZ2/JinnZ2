@@ -1,0 +1,17 @@
+{
+ "NOTE": "Working on WO-READCASES1 or WO-READTEST1? Nothing here to open during the round.",
+ "seal": "WO-READCASES1, Claude's plan: what it expects, how it means to read the results, near work found",
+ "sealed_at": "2026-12-29 02:45 UTC, before any set or consent answer was in",
+ "sealed_by": "Claude (Anthropic family, self-report)",
+ "holds": "no case, no answer key, no scoring line",
+ "manifest": {
+  "files": [
+   {"path": "PLAN_sealed.md", "sha256": "8518887c8917b77afb9fec188daca1fc88e4802cbd0b140ea94f0bdfac995f32", "bytes": 3634},
+   {"path": "size.py", "sha256": "ca1b45bcf1fa1b4008e50623d331743316144679a1072ee5abda74d8ae797165", "bytes": 1119}
+  ],
+  "digest": "5015a43b9f6b2936915bfb9f0a8a7d50357cbe8d854f4d2a2486e596d2c4777e",
+  "rule": "digest = sha256 of '<sha256>  <path>\\n' per file, sorted by path (tools/sealed_build/seal.py)"
+ },
+ "plaintext_held_in": "the owner's project folder; not in any repo",
+ "open_rule": "opened when the round closes; anyone can recompute the hash"
+}

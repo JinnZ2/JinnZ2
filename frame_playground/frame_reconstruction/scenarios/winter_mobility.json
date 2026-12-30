@@ -1004,7 +1004,7 @@
                 {
                   "id": "C-a",
                   "tag": "OBSERVED",
-                  "source": "owner (Kavik), voice, 2026-12-13",
+                  "source": "owner, voice, 2026-12-13",
                   "rule": "drink back at least what you pass",
                   "owner_words": "If you go to urinate, you're supposed to drink. At least as much as you urinate... That's just kind of a running rule.",
                   "taught": "from childhood (owner: \"your mom will tell you\")",
@@ -1013,7 +1013,7 @@
                 {
                   "id": "C-b",
                   "tag": "OBSERVED",
-                  "source": "owner (Kavik), voice, 2026-12-13",
+                  "source": "owner, voice, 2026-12-13",
                   "rule": "arms or legs getting cold -> go inside and add clothing, wrappings or fur; get the core warm",
                   "owner_words": "If you start feeling your arms or your legs getting cold, that is an immediate time you are supposed to go inside and put more clothing or wrappings or fur... you have to get yourself warm.",
                   "effect": "systemic trigger: set where a large skin area is vasoconstricting; keeping the core warm keeps the kidneys from over-dumping (owner)",
@@ -1235,13 +1235,13 @@
       "bears_on_verdict": "moving the village to the dead wood leaves it with no drinkable water; water made from snow or pool ice is paid from the same fuel the move was meant to secure; the water bill alone is 1.3-1.95 kg seasoned wood/day at the floor, 195-292 kg over the winter",
       "purpose_owner_words": {
         "tag": "OBSERVED",
-        "source": "owner (Kavik), voice, 2026-12-13",
+        "source": "owner, voice, 2026-12-13",
         "text": "if AIs can view the physics of what is really involved, then they could see how much engineering thought and pre-preparation, taking care of your environment so you did not have to move, why those things were engineered that way."
       },
       "floor_caveat": "every wood figure assumes all the fire's heat reaches the pot; real draw = floor / pot_heat_transfer_efficiency (VOID)",
       "local_alarm_frostbite": {
         "tag": "OBSERVED",
-        "source": "owner (Kavik), voice, 2026-12-13",
+        "source": "owner, voice, 2026-12-13",
         "trigger": "cold hands, fingers, feet or toes",
         "cost_signal": "frostbite",
         "sensor": "pain: frostbite damage hurts every time afterwards, so people avoid repeating it (owner: \"pain as a sensor\")",
@@ -1273,7 +1273,7 @@
           "tag": "UNCHECKED",
           "claim": "most cold-climate cultures carry similar unspoken rules (drink back what you pass; cold limbs -> go in and layer)",
           "owner_words": "I'm pretty sure that almost every culture that does that has something similar to that... it has just gone on, and every culture has something similar. just unsaid.",
-          "source": "owner (Kavik), voice, 2026-12-13 (hypothesis)",
+          "source": "owner, voice, 2026-12-13 (hypothesis)",
           "to_verify": "ethnographic and cold-weather field-manual sources for Inuit, Sami, Siberian, Athabascan and northern Anishinaabe practice: VOID, none opened",
           "corpus_gap": "worked example of the 'everyone knows, so it is unwritten' gap: practice kept alive by being taught, not written"
         }

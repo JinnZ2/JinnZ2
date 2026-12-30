@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" font-family="DejaVu Sans, Verdana, Arial, sans-serif" role="img" aria-label="Summer setup. Extra clay goes on inside the box, outside the foil, against sun and damp. The foil, wax in wool, cardboard and pad are dashed because it has not been told whether any come out for summer.">
+<rect width="400" height="560" fill="#fbf8f1"/>
+<text x="200" y="26" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Summer: extra clay</text>
+<text x="200" y="43" text-anchor="middle" font-size="11" fill="#555">dark edge = the box · dashed or ? = blank</text>
+<circle cx="75" cy="84" r="23" fill="#f6b93b" stroke="#b9770e" stroke-width="2"/>
+<text x="75" y="88" text-anchor="middle" font-size="12" font-weight="bold" fill="#5c3b06">SUN</text>
+<circle cx="325" cy="84" r="23" fill="#cfe3f7" stroke="#2b6cb0" stroke-width="2"/>
+<text x="325" y="88" text-anchor="middle" font-size="11" font-weight="bold" fill="#1a3f6b">DAMP</text>
+<path d="M87 105 L108 136" stroke="#b9770e" stroke-width="5"/><path d="M313 105 L292 136" stroke="#2b6cb0" stroke-width="5"/>
+<text x="200" y="82" text-anchor="middle" font-size="12" font-weight="bold" fill="#222">the clay's two jobs:</text>
+<text x="200" y="98" text-anchor="middle" font-size="12" fill="#222">keep it cool, keep it dry</text>
+<rect x="12" y="140" width="376" height="330" rx="10" fill="#d9a184" stroke="#3a3a3a" stroke-width="4"/>
+<text x="200" y="162" text-anchor="middle" font-size="14" font-weight="bold" fill="#4a2010">CLAY, EXTRA FOR SUMMER</text>
+<text x="200" y="178" text-anchor="middle" font-size="11" fill="#4a2010">raw + crushed terracotta · how much ?</text>
+<rect x="55" y="190" width="290" height="230" rx="8" fill="#e6e6ea" stroke="#8b8f96" stroke-width="4" stroke-dasharray="6 5"/>
+<text x="200" y="208" text-anchor="middle" font-size="11" fill="#444">tin foil with fork holes</text>
+<rect x="72" y="216" width="222" height="190" rx="8" fill="#f6c667" stroke="#a9741a" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="183" y="234" text-anchor="middle" font-size="12" font-weight="bold" fill="#5c3b06">wax in wool</text>
+<rect x="92" y="242" width="182" height="152" rx="6" fill="#cfa77a" stroke="#6f4a22" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="183" y="260" text-anchor="middle" font-size="12" font-weight="bold" fill="#3e2710">cardboard + oil</text>
+<rect x="112" y="280" width="142" height="98" rx="5" fill="#2f5d50" stroke="#17332b" stroke-width="2"/>
+<text x="183" y="322" text-anchor="middle" font-size="14" font-weight="bold" fill="#fff">BATTERIES</text>
+<text x="183" y="340" text-anchor="middle" font-size="11" fill="#fff">BMS on each</text>
+<rect x="143" y="271" width="80" height="18" rx="3" fill="#222" stroke="#fff"/>
+<text x="183" y="284" text-anchor="middle" font-size="10" font-weight="bold" fill="#fff">heat sensors</text>
+<rect x="306" y="220" width="24" height="184" rx="4" fill="#fde2dd" stroke="#c0392b" stroke-width="2" stroke-dasharray="6 5"/>
+<text transform="translate(322 312) rotate(-90)" text-anchor="middle" font-size="11" fill="#7d2318">heating pad</text>
+<text x="200" y="446" text-anchor="middle" font-size="12" font-weight="bold" fill="#4a2010">dashed layers: do any come out ?</text>
+<rect x="25" y="484" width="350" height="60" rx="8" fill="#fff1d6" stroke="#b45309" stroke-width="2"/>
+<text x="200" y="507" text-anchor="middle" font-size="13" font-weight="bold" fill="#7a3a05">DRY CLAY COOLS ONLY A LITTLE</text>
+<text x="200" y="527" text-anchor="middle" font-size="12" fill="#7a3a05">in full sun, add shade and moving air</text>
+</svg>
