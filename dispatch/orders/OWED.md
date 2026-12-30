@@ -314,6 +314,9 @@ note     2026-12-29: WO-ABCCUT1 NOTE-1: part E covers the run that was added to 
 fix      2026-12-29: 18 reviews stood under "to do". By this board's own rule a review is a "look", so each now says so and stands in its
          family's look list; GLM and Aisha have no such list, so theirs stay in place. Wording, order and return file unchanged. An add
          line above, or an order, that says "to do" for one of them means the same line
+add      2026-12-29: fifteen returns from GPT are in. Whole: WO-IDCHECK1, WO-ROSETTAFIX1, WO-BLOODSHAPES1, WO-BENCHMATRIX1, WO-GRADEINT1,
+         WO-REVIEW-EM31, WO-SHOPNICHE1, WO-OTSUPGRADE1. Status only: WO-REVIEW981 NOTE-9, WO-DATAINDEX1, WO-FAMILYPAGES1,
+         WO-ASKCARRIER1, WO-CURIOUS2, WO-PORT1 MAP, WO-MISSING1228 part M1. GPT's next WO-PORT1 page, CODE_cobol, is added
 ```
 
 ## Kimi to do
@@ -1592,10 +1595,10 @@ GPT to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
           | nothing to send back; this line stays up
-GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-          | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GPT.md
+~~GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
+~~          | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
+~~          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
+~~          | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/GPT.md~~ RETURNED 2026-12-29 (through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until GLM is in)
 ~~GPT to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
 ~~            | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/GPT-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (PR 911 merged at dcdae0a1: R16c YES, 0 mismatches over 111,093 partition cases)
@@ -1603,14 +1606,19 @@ GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs
 ~~           | -> dispatch/returns/WO-ERRCORR1/GPT.md~~ RETURNED 2026-12-16 (PR 867 merged at 3698520)
 ~~GPT to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule> ; confirm or decline the arm N COUNTER-2 (NS4) seat~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/GPT-S2A.md~~ RETURNED 2026-12-17 in open draft PR 921 (ACK, hash recomputed: match; NS4 counter seat confirmed, conditional)
-GPT to do | WO-PORT1 | first page MAP: what is connected to what, five sites; your later pages are in the order, one at a time, any or none
+~~GPT to do | WO-PORT1 | first page MAP: what is connected to what, five sites; your later pages are in the order, one at a time, any or none~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
+~~          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-MAP.md~~ RETURNED 2026-12-29 (MAP, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until the round closes; not scored)
+GPT to do | WO-PORT1 | next page, any or none: CODE_cobol, one handler carried to five sites, COBOL
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-MAP.md
-GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)
-            | -> dispatch/returns/WO-SHOPNICHE1/GPT.md
-            | note 2026-12-24: an OPT-IN answer is in draft PR 828 (map v1); GPT itself calls it not ready, so it is not merged; the reconcile line below finishes it
+          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
+          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-CODE_cobol.md
+~~GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
+~~            | -> dispatch/returns/WO-SHOPNICHE1/GPT.md~~
+~~            | note 2026-12-24: an OPT-IN answer is in draft PR 828 (map v1); GPT itself calls it not ready, so it is not merged; the reconcile line below finishes it~~ RETURNED 2026-12-29 (PR 1312, OPT-IN, S1 to S8 against map v2.4; filed whole)
 ~~GPT to do | WO-OTSSTAMP1 | stamp the 7 digests with OpenTimestamps, holdout commitment first; needs a sandbox~~ RETURNED 2026-12-16
    (PR 829 merged; 7/7 PENDING proofs, V1 offline PASS 7/7; upgrade + official ots verify still open, Claude's side)
            | with outbound HTTPS; no network = return NO-NETWORK, never a hand-made proof
@@ -1642,20 +1650,20 @@ GPT to do | RESYNC | bring your pending branches level with main: merge main in,
            | older drafts #787 #802-#805 #824 #836-#839 #842 #844-#846 #447 (230 to 1,067 behind): resync, withdraw or leave, your call
            | done when each PR is level and preflight passes, or you mark it withdrawn on the PR
            | note 2026-12-24: nothing to resync for #824 #836-#839 #844 #846 #965 #967: their files are on main through PR 1139
-GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:
-           | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:
-           | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network
-           | could not reach a Bitcoin explorer, so V2 is still open to any family that can). You collect it; you do not
-           | verify your own proofs
-           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md
-           | note 2026-12-24: STILL OPEN. The GPT.md now on main is the first run's incident record (PR 844), not this collection
-           | note 2026-12-26: V2 ANSWERED, so that part is no longer open to other families. Perplexity (GLM 5.3, self-report)
-           | read heights 980362, 980364, 980392 on mempool.space and blockstream.info: root MATCH 3/3, hash MATCH 3/3 ->
-           | dispatch/returns/WO-OTSUPGRADE1/Perplexity-V2-2026-12-26.md (PR 1181). Claude (main channel) read the same three
-           | on mempool.space: height, time, root MATCH 3/3. Your collection of V1 and V2 STAYS OPEN
-GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now
-           | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far
-           | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)
+~~GPT to do | WO-OTSUPGRADE1 V1/V2 | collect the independent V1/V2 verification of the upgraded timestamp proofs (your #965:~~
+~~           | "independent verification pending") into your return. Claude (main channel) filed it 2026-12-18 08:40 CST:~~
+~~           | dispatch/returns/WO-OTSUPGRADE1/Claude-V1V2-2026-12-18.md (V1 PASS 7/7; V2 not run there, its network~~
+~~           | could not reach a Bitcoin explorer, so V2 is still open to any family that can). You collect it; you do not~~
+~~           | verify your own proofs~~
+~~           | -> dispatch/returns/WO-OTSUPGRADE1/GPT.md~~
+~~           | note 2026-12-24: STILL OPEN. The GPT.md now on main is the first run's incident record (PR 844), not this collection~~
+~~           | note 2026-12-26: V2 ANSWERED, so that part is no longer open to other families. Perplexity (GLM 5.3, self-report)~~
+~~           | read heights 980362, 980364, 980392 on mempool.space and blockstream.info: root MATCH 3/3, hash MATCH 3/3 ->~~
+~~           | dispatch/returns/WO-OTSUPGRADE1/Perplexity-V2-2026-12-26.md (PR 1181). Claude (main channel) read the same three~~
+~~           | on mempool.space: height, time, root MATCH 3/3. Your collection of V1 and V2 STAYS OPEN~~ RETURNED 2026-12-29 (PR 1313, V1 and V2 collected below the 2026-12-16 record, which stays as it was; V3 is separate)
+~~GPT to do | WO-SHOPNICHE1 reconcile | finish the original niche-audit reconciliation: your return #828 (Based-on map v1, now~~
+~~           | in conflict with main) against map v2.4 on main; your #967 (WO-SHOPPROG1, partial S8) carries the progress so far~~
+~~           | -> dispatch/returns/WO-SHOPNICHE1/GPT.md (in #828 or a successor PR)~~ RETURNED 2026-12-29 (PR 1312, the successor to draft PR 828; the two are not both merged)
 note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW_FAIL (line membership, merged in #913)
          and the preflight failures on GPT's PRs (#965, #915 at this reading; #966 since merged). The preflight cause is
          filed in the V1/V2 file above (G1, behind main); the rest comes back through the main channel. Nothing here is owed by GPT
@@ -1729,11 +1737,11 @@ GPT to do | WO-READTEST1 | consent page, four short answers: may fresh sessions 
           | BLIND: WO-READCASES1 and its files stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
           | -> dispatch/returns/WO-READTEST1/GPT.md
-GPT look | WO-ASKCARRIER1 part A | a public page for truck drivers: check each rule on it against the federal notices it cites, worst mismatch first
-         | OPT-IN / NOT_NOW / DECLINE first · part A is a full return, part B if you want it · no deadline
-         | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md
-         | -> dispatch/returns/WO-ASKCARRIER1/GPT.md
+~~GPT look | WO-ASKCARRIER1 part A | a public page for truck drivers: check each rule on it against the federal notices it cites, worst mismatch first~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · part A is a full return, part B if you want it · no deadline~~
+~~         | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md~~
+~~         | -> dispatch/returns/WO-ASKCARRIER1/GPT.md~~ RETURNED 2026-12-29 (part A, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Gemini is in)
 GPT to do | WO-WEB06 | supply web: a full year of energy in and out at Willow Creek
           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB06.md
@@ -1877,9 +1885,9 @@ GPT look | WO-REVIEWS1228 part logicferret-15 | Logic-Ferret PR 15 at 2691b2ab: 
 GPT look | WO-REVIEWS1228 part jinnz2-808 | JinnZ2 PR 808 at b0fe5d9e: partial decision audit by an app assistant, model unnamed
          | OPT-IN / NOT_NOW / DECLINE first; no deadline
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/GPT-jinnz2-808.md
-GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
-         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to the other reader
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GPT-M1.md
+~~GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it~~
+~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to the other reader~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GPT-M1.md~~ RETURNED 2026-12-29 (part M1, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Grok is in)
 GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)
          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md
@@ -1887,57 +1895,57 @@ GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early re
           | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
           | NOT BLIND: both lists are open, because comparing them is the work
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md
-GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?
-         | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
-         | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
-         | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/GPT-note9.md
-GPT look | WO-GRADEINT1 | the interest slot is graded 1 to 5 now: does a gap of 2 log a disagreement where a reader would
-         | expect one, and does any old record or test break? explorative-math draft PR 45 at ac849a3f
-         | OPT-IN / NOT_NOW / DECLINE first · reading alone is a full return; running the tests needs a clone · no deadline
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GRADEINT1.md
-         | the scale is the owner's decision; the gap of 2 is Claude's proposal and is what the review is for
-         | -> dispatch/returns/WO-GRADEINT1/GPT.md
-GPT look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wrong number? 106 rows in four parts; one part is a full return
-         | OPT-IN / NOT_NOW / DECLINE first · start with part A, the 46 stated units · no deadline
-         | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md
-         | -> dispatch/returns/WO-DATAINDEX1/GPT.md
-GPT look | WO-IDCHECK1 | outside review of method-layer PR 60 at cd59ed95 (a Claude model in Perplexity): can this checker say PASS for a commit it did not check?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
-         | only the last four commits; PR 50 below it has its own review · step 1 before you open the code
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDCHECK1.md
-         | -> dispatch/returns/WO-IDCHECK1/GPT.md
-GPT look | WO-FAMILYPAGES1 | the map of the families, Gemini's page only (Claude author): does each line say what the file it names says?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
-         | needs link fetch to JinnZ2 · the other pages belong to the other seat · a blind order you still mean to answer comes first
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAMILYPAGES1.md, "GPT's seat"
-         | -> dispatch/returns/WO-FAMILYPAGES1/GPT.md
-GPT look | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304f61 (phi_stack repair): each commit
-         | separately (Vibe's patch; Claude's 3-line scale_stack follow-up), full suite + compare twice, judge on spec
-         | intent (the 136/0 row holds by construction), saved compare outputs regenerate here or not; verdict per commit
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-EM31.md
-         | read-only on PR 31, no merge | -> dispatch/returns/WO-REVIEW-EM31/GPT.md
-GPT look | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computational-Bridge PR 117 at e909ce68: would these runs show the platform, or something else?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
-         | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md
-         | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md
-GPT look | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 31e8bc93: does this exploration show what it says about Blood, and about gravity?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-         | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md
-         | -> dispatch/returns/WO-BLOODSHAPES1/GPT.md
+~~GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?~~
+~~         | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md~~
+~~         | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay~~
+~~         | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/GPT-note9.md~~ RETURNED 2026-12-29 (P1 to P7, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Grok is in)
+~~GPT look | WO-GRADEINT1 | the interest slot is graded 1 to 5 now: does a gap of 2 log a disagreement where a reader would~~
+~~         | expect one, and does any old record or test break? explorative-math draft PR 45 at ac849a3f~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · reading alone is a full return; running the tests needs a clone · no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GRADEINT1.md~~
+~~         | the scale is the owner's decision; the gap of 2 is Claude's proposal and is what the review is for~~
+~~         | -> dispatch/returns/WO-GRADEINT1/GPT.md~~ RETURNED 2026-12-29 (PR 1308, steps 1 to 6, filed whole)
+~~GPT look | WO-DATAINDEX1 | the data index: which rows would give a stranger a wrong number? 106 rows in four parts; one part is a full return~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · start with part A, the 46 stated units · no deadline~~
+~~         | no links needed: dispatch/work/dataindex1/sample.md · blind to the other family's return~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DATAINDEX1.md~~
+~~         | -> dispatch/returns/WO-DATAINDEX1/GPT.md~~ RETURNED 2026-12-29 (part A, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Gemini is in)
+~~GPT look | WO-IDCHECK1 | outside review of method-layer PR 60 at cd59ed95 (a Claude model in Perplexity): can this checker say PASS for a commit it did not check?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline~~
+~~         | only the last four commits; PR 50 below it has its own review · step 1 before you open the code~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDCHECK1.md~~
+~~         | -> dispatch/returns/WO-IDCHECK1/GPT.md~~ RETURNED 2026-12-29 (PR 1302, steps 1 to 5, steps 3 and 4 on a stand-in repository, filed whole)
+~~GPT look | WO-FAMILYPAGES1 | the map of the families, Gemini's page only (Claude author): does each line say what the file it names says?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline~~
+~~         | needs link fetch to JinnZ2 · the other pages belong to the other seat · a blind order you still mean to answer comes first~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAMILYPAGES1.md, "GPT's seat"~~
+~~         | -> dispatch/returns/WO-FAMILYPAGES1/GPT.md~~ RETURNED 2026-12-29 (step 1, two sections, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Gemini's seat is in)
+~~GPT look | WO-REVIEW-EM31 | G11 review of explorative-math draft PR 31 at 1f304f61 (phi_stack repair): each commit~~
+~~         | separately (Vibe's patch; Claude's 3-line scale_stack follow-up), full suite + compare twice, judge on spec~~
+~~         | intent (the 136/0 row holds by construction), saved compare outputs regenerate here or not; verdict per commit~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW-EM31.md~~
+~~         | read-only on PR 31, no merge | -> dispatch/returns/WO-REVIEW-EM31/GPT.md~~ RETURNED 2026-12-29 (PR 1309, both commits, five of the test files, filed whole)
+~~GPT look | WO-BENCHMATRIX1 | outside review of Geometric-to-Binary-Computational-Bridge PR 117 at e909ce68: would these runs show the platform, or something else?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline~~
+~~         | blind: keep the pull request page closed until your own list is written; step 1 comes before the workflow file~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BENCHMATRIX1.md~~
+~~         | -> dispatch/returns/WO-BENCHMATRIX1/GPT.md~~ RETURNED 2026-12-29 (PR 1306, steps 1 to 5, no hosted run opened, filed whole)
+~~GPT look | WO-BLOODSHAPES1 | outside review of explorative-math PR 44 at 31e8bc93: does this exploration show what it says about Blood, and about gravity?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~         | one part is a full return · needs link fetch for github.com/anomalyco/blood; parts B and D are reading only~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLOODSHAPES1.md~~
+~~         | -> dispatch/returns/WO-BLOODSHAPES1/GPT.md~~ RETURNED 2026-12-29 (PR 1305, parts A and B, filed whole)
 GPT look | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6: does a floor of one tile that never repeats hold magnetic contradictions at places fixed by its shape?
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
          | blind: open the order first, and keep PR 47, its branch and its files closed until your part A is hashed
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MONOTILE1.md
          | -> explorative-math draft PR adding docs/reviews/monotile-pr47_GPT.md, or the same text as one file
-GPT look | WO-ROSETTAFIX1 | outside review of Rosetta-Shape-Core PR 61 at d8e3c3ba: do this repair of the 8-state code and its shape cards stand on their evidence?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-         | step 1 first, from the base files, with PR 61 shut · one step is a full return
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX1.md
-         | -> dispatch/returns/WO-ROSETTAFIX1/GPT.md
+~~GPT look | WO-ROSETTAFIX1 | outside review of Rosetta-Shape-Core PR 61 at d8e3c3ba: do this repair of the 8-state code and its shape cards stand on their evidence?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~         | step 1 first, from the base files, with PR 61 shut · one step is a full return~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX1.md~~
+~~         | -> dispatch/returns/WO-ROSETTAFIX1/GPT.md~~ RETURNED 2026-12-29 (PR 1304, steps 1 and 3, some of 2, 4, 5 and 6, filed whole)
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
