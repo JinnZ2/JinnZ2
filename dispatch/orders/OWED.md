@@ -384,6 +384,7 @@ add      2026-12-30: Luna's look at Prosthetic-arm-CNC draft PR 8, WO-CNCREPAIR2
 add      2026-12-30: WO-SCITE3, GPT to do from 2027-01-08 UTC, the day the scite calls come back. Written 2026-12-08, it never had a line here
 add      2026-12-30: WO-POWERBONDS1, GPT look: two drafts on the bridge repository that cover the same ground, PRs 119 and 120. No merge
 add      2026-12-30: WO-FAILEQ1, DeepSeek look: 19 failure equations against their own sources, Rosetta-Shape-Core draft PR 68. No merge
+add      2026-12-30: WO-ARROWS2, Kimi look: does each report say what our drawing says? 28 rows, Component-failure-repurposing-database draft PR 26. No merge
 ```
 
 ## Kimi to do
@@ -697,6 +698,14 @@ Kimi look | WO-BUS2 | two new lines for the bus rules, draft PR 1362 at ad405bfe
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; Claude doesn't count here
           | not blind; it needs the log, so any blind order you still mean to answer comes first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUS2_Kimi.md | -> dispatch/returns/WO-BUS2/Kimi.md
+Kimi look | WO-ARROWS2 | does each report say what our drawing says? 28 rows, 83 arrows, drawn by a hash rule
+          | (Component-failure-repurposing-database draft PR 26 at a917877b, Claude author)
+          | The order says what to do first and what to leave closed: open the order before anything else, and stay in your own section of this board
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; any part is a full answer; read-only there, no merge · WO-FAILSHAPE3 is separate
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS2.md
+          | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-ARROWS2/Kimi.md
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+          | That is a full answer, not a fault
 ```
 ## Grok to do
 ```text
