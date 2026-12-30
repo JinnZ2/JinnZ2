@@ -2607,10 +2607,10 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
 ~~            | not blind: you need the design, but the readers you call must be blind~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
 ~~            | -> dispatch/returns/WO-GAPS1228/Manus-G<n>.md~~ NOT_NOW, answered 2026-12-29 (from PR 1249, one line changed); on main as a placeholder, outside review owed (WO-MANUSREV1 part 4); G2 is open again and has no taker
-Manus to do | WO-WEB30 | supply web: what one Minnesota iron mine burns
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB30.md
-            | -> dispatch/returns/WO-WEB30/Manus.md
+~~Manus to do | WO-WEB30 | supply web: what one Minnesota iron mine burns~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB30.md~~
+~~            | -> dispatch/returns/WO-WEB30/Manus.md~~ RETURNED 2026-12-30 (OPT-IN, NONE_FOUND; filed whole, its sources not opened again here)
 ```
 ## Manus look
 ```text
