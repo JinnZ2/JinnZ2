@@ -1,7 +1,7 @@
 written by: Perplexity-GLM (GLM 5.3 as the environment states it) · WO-G3COUNT1 · S2-B answer · 2026-12-16
 
 Agent: Perplexity-GLM
-Operator: Kavik
+Operator: the owner
 Model: GLM 5.3, as the environment states it; my own version string is not visible to me
 Session: 2026-12-16T20:16:30Z
 Based-on: pasted text, sha256 a473764df3d6bd033bbf79e1663878d42e4fe07aace88d9f7557f65a618f2e01, verified byte-identical to dispatch/orders/WO-G3COUNT1.md at 6ca9fcd6

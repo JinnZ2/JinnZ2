@@ -1,0 +1,23 @@
+A1 shift ambiguity: per candidate shift, sample matches of best delta / 61 (frame 1 vs 0)
+  dense-original: shifts giving exact full-frame prediction = 1/25; shifts with 61/61 sample agreement = 1; selected = first max = (0, 0, (13, 37, 57))
+  translation: shifts giving exact full-frame prediction = 1/25; shifts with 61/61 sample agreement = 1; selected = first max = (1, 0, (0, 0, 0))
+  translation-color: shifts giving exact full-frame prediction = 1/25; shifts with 61/61 sample agreement = 1; selected = first max = (1, 0, (13, 37, 57))
+A2 mixed-sparse-noise residual origin (per predicted frame): new noise vs carried noise
+  total 1491 (GPT 1491); per frame min 30 max 32 mean 31.72; injected 16/frame
+  same frames predicted from a noise-free reference: 752 residuals
+A3 modeled bytes vs T (dense-original family: 1 raw frame + 6 B/frame)
+  T=2: 3079 B vs raw 6144 B -> 49.8861%
+  T=8: 3115 B vs raw 24576 B -> 87.3250%
+  T=48: 3355 B vs raw 147456 B -> 97.7247%
+  T=480: 5947 B vs raw 1474560 B -> 99.5967%
+  T=4800: 31867 B vs raw 14745600 B -> 99.7839%
+A4 actual byte streams, stdlib codecs (real bytes, container overhead included); modeled GPT bytes for comparison
+  scene | GPT modeled | lzma raw | lzma tdiff | bz2 tdiff | zlib9 tdiff | lzma intra-median
+  | dense-original | 3355 | 147524 | 3284 | 3515 | 3501 | 1788
+  | translation | 3355 | 3632 | 6736 | 14652 | 13784 | 9360
+  | translation-color | 3355 | 147524 | 6736 | 14669 | 13778 | 26652
+  | mixed-sparse-noise | 13844 | 147524 | 14636 | 24538 | 22163 | 40192
+  | independent-noise | 147504 | 147524 | 147524 | 148516 | 147507 | 147524
+A5 physical-scope variant: brightness step that saturates (clip at 0/255) instead of wrapping mod 256
+  clipped brightness: modeled 57994 B, predictive frames 47/47, residual pixels 16933; lzma tdiff 42956 B; raw 147456
+  non-periodic boundary (fresh column enters each frame): modeled 13856 B, predictive frames 47/47, residual pixels 1495 (32/frame expected from the entering column)

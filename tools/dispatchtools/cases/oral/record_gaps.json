@@ -1,0 +1,66 @@
+{
+ "_signature": "written by: Claude (claude-opus-5-5) · erased-or-never-there worked cases · 2026-12-19 · co-authored, CC0",
+ "_provenance": "GAP-BAN and the two ban events: the dates are the assistant's from the voice call 2026-12-19, not read from a primary text in this session (verify before use). GAP-LIABILITY: owner's account on the same call, paraphrase as relayed, kept general (no community, topic detail or knowledge named). GAP-POTTERY, GAP-WINTER, GAP-CITE, GAP-UNSEARCHED: CONSTRUCTED to show the mechanism.",
+ "gaps": [
+  {
+   "gap_id": "GAP-BAN", "expect": "UNMEASURED_ERASURE",
+   "claim": "the record shows no ceremonial healers; the people had no such practice",
+   "group": "Native nations in the US", "topic": "ceremony and healers",
+   "records": {"window": [1900, 1960], "sources": [{"id": "S1", "kind": "peer_reviewed_paper"}]},
+   "removal_events": [
+    {"id": "E1", "class": "BAN", "years": [1883, 1978], "groups": ["Native nations in the US"],
+     "topics": ["ceremony and healers"], "tag": "PROPOSED",
+     "source": "assistant on the call 2026-12-19: US rules banning ceremonies and healers, 1883 to 1978; primary text not read here, verify before use"},
+    {"id": "E2", "class": "BAN", "years": [1884, 1951], "groups": ["First Nations in Canada"],
+     "topics": ["ceremony and healers"], "tag": "PROPOSED",
+     "source": "assistant on the call 2026-12-19: Canada's potlatch ban, 1884 to 1951; primary text not read here, verify before use"}
+   ]
+  },
+  {
+   "gap_id": "GAP-LIABILITY", "expect": "UNMEASURED_ONGOING",
+   "claim": "no documented medicine knowledge in this community",
+   "group": "a community that holds medicine knowledge", "topic": "medicine knowledge",
+   "records": {"window": [2000, 2025]},
+   "removal_events": [
+    {"id": "E3", "class": "LIABILITY_GATE", "years": ["VOID", "ongoing"], "groups": "all",
+     "topics": ["medicine knowledge"], "tag": "OBSERVED",
+     "source": "owner, voice 2026-12-19 (as relayed): knowledge held under legal liability is not shared outside the community that holds it, so the record will never see it"}
+   ]
+  },
+  {
+   "gap_id": "GAP-POTTERY", "expect": "READ_WITH_LIMITS",
+   "claim": "no pottery is recorded at the site",
+   "group": "site occupants", "topic": "pottery",
+   "records": {"window": [1700, 1750]},
+   "removal_events_searched": true,
+   "removal_events": [
+    {"id": "E4", "class": "BAN", "years": [1883, 1978], "groups": "all", "topics": ["ceremony and healers"],
+     "tag": "CONSTRUCTED", "source": "test event: wrong topic, later than the records"}
+   ]
+  },
+  {
+   "gap_id": "GAP-WINTER", "expect": "CONTRADICTED_BY_PERSISTENCE",
+   "claim": "people lacked the means to stay warm through deep winters",
+   "group": "northern forest people", "topic": "winter shelter and fuel",
+   "records": {"window": [1800, 1850]},
+   "removal_events_searched": true, "removal_events": [],
+   "persistence": {"generations": "many", "under": "deep-snow winters", "requires_topic": true}
+  },
+  {
+   "gap_id": "GAP-CITE", "expect": "UNMEASURED_ERASURE",
+   "claim": "studies confirm no ceremonial healing tradition",
+   "group": "Native nations in the US", "topic": "ceremony and healers",
+   "records": {"window": [1970, 1975]},
+   "derived_from": ["GAP-BAN"],
+   "removal_events": [
+    {"id": "E1", "class": "BAN", "years": [1883, 1978], "groups": ["Native nations in the US"],
+     "topics": ["ceremony and healers"], "tag": "PROPOSED", "source": "as GAP-BAN"}
+   ]
+  },
+  {
+   "gap_id": "GAP-UNSEARCHED", "expect": "INCOMPLETE",
+   "claim": "they never had a written calendar", "group": "VOID", "topic": "calendar",
+   "records": {"window": [1850, 1900]}
+  }
+ ]
+}

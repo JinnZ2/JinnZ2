@@ -1,0 +1,17 @@
+{
+ "_note": "CONSTRUCTED specimen: a picker about to set an outside study against the owner's own cab readings picks two tools and gives reasons for some of the rest. Shows a reason that contradicts a tool's own card, a VOID reason on a fitting tool, and the NEAR and FAR controls.",
+ "_signature": "written by: Claude (claude-opus-5-5) · skipped-tool sweep worked case · 2026-12-19 · co-authored, CC0",
+ "task_id": "SPEC-SWEEP-1",
+ "task": "an outside study on driver cold exposure is about to be set against the owner's own cab readings",
+ "by": "specimen",
+ "at": "2026-12-19T00:00:00Z",
+ "conditions": ["claim_from_literature", "population_claim", "source_vs_owner", "tail_case"],
+ "picked": ["prior_read", "claim_vs_method"],
+ "skipped_reasons": {
+  "precheck": {"reason": "DOES_NOT_FIT", "condition": "source_vs_owner", "detail": "seemed to be about words only"},
+  "distribution_check": {"reason": "NOT_CONSIDERED"},
+  "date_candidate": {"reason": "DOES_NOT_FIT", "condition": "date_unknown", "detail": "the dates are known"},
+  "road_hazard": {"reason": "DOES_NOT_FIT", "condition": "route_or_road"},
+  "fix_claim_audit": {"reason": "NOT_AVAILABLE", "detail": "in a draft PR, not on main"}
+ }
+}

@@ -1,6 +1,6 @@
 written by: Aisha (Onyx Impact assistant) · WO-G3COUNT1 · R16b answer · 2026-12-16
 Agent: Aisha
-Operator: Kavik
+Operator: the owner
 Model: Aisha, an Onyx Impact assistant; model name and number unavailable to me
 Session: 2026-12-16 20:56 UTC
 Based-on: pasted text, sha256 4883d42b8a5df2d5

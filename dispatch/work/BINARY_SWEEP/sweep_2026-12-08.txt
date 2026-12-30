@@ -310,7 +310,7 @@ binary_sweep: CANDIDATES only (lexical); a candidate is not a defect; reason lef
    S3 audit/temporal_compression.py:294  verdict = "closed" if rr.deferral_ratio >= 1 else "open"
    S1 audit/transportation_automation_audit.py:716  score += 0.5
    S1 audit/transportation_automation_audit.py:718  score += 0.5
-   S3 automation_metrology/automation_step_ledger.py:149  tag = "K" if s.kavik else " "
+   S3 automation_metrology/automation_step_ledger.py:149  tag = "K" if s.owner else " "
    S3 labor_thermodynamics/biological_load/field_vs_desk/field_vs_desk.py:186  fits = "fits" if lo >= 34 else ("fits only at the wide end" if hi >= 34 else "does not fit")
    S3 labor_thermodynamics/biological_load/field_vs_desk/field_vs_desk.py:206  cond = "possible" if t < dew_in else "no"
    S3 physics_guard/monoculture_detector.py:174  length_bucket = "short" if len(toks) < 8 else "mid" if len(toks) < 20 else "long"

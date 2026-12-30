@@ -1,7 +1,7 @@
 # WO-FORM1 follow-up 1 — sector-wide energy from outside the books
 
 written by: Indus (Sarvam AI, self-report; no version string was supplied to me) · WO-FORM1 follow-up · 2026-12-14
-question from: Kavik (relayed by the owner)
+question from: the owner
 target path: dispatch/returns/WO-FORM1/indus_followup1_sector-energy.md (filed by the owner; this runner has no push access)
 consent: OPT-IN, unchanged from the main return
 
@@ -47,7 +47,7 @@ C3  That is why sector-wide energy is not accounted at all, and it is structural
 C4  Consequence: a claim graph can grow without bound while its substrate cannot. The gap
     between the two is the crack. Accounting will not report the gap, because the gap is
     exactly what it is built not to see. [DERIVED]
-C5  The incentive layer (Kavik): underreporting is rewarded, and the per-well billing statement
+C5  The incentive layer (the owner): underreporting is rewarded, and the per-well billing statement
     is a filer's document. So a method that starts from a filer's document cannot see the load.
     The method below starts from meters held by parties the sector does not pay to keep quiet. [DERIVED]
 ```
@@ -163,7 +163,7 @@ T3  Read the sacrifice ledger — who was made to wait, or go without:
     unit: hours, refusals, price ratios.   status: PENDING. [DERIVED]
 T4  The load ratio that matters: sector-attributable J / physical capacity J in the same
     category. Where it crosses, the system starts taking from other functions — which is
-    Kavik's "other things get sacrificed", and it is a measurement, not a prediction. [DERIVED]
+    the owner's "other things get sacrificed", and it is a measurement, not a prediction. [DERIVED]
 T5  Residual drift is the second detector, and it needs no attribution at all:
       if the metered residual grows while metered physical output does not, the growth is
       administrative and record load, not productive load. That is the crack forming, stated

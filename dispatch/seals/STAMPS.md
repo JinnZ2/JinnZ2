@@ -1,7 +1,7 @@
 <!-- SPDX-License-Identifier: CC0-1.0 -->
 # Outside time anchors for the seal records
 
-Co-authored (Kavik + Claude). Tool: `tools/sealed_build/ots.py` (OpenTimestamps format, stdlib).
+Co-authored (the owner + Claude). Tool: `tools/sealed_build/ots.py` (OpenTimestamps format, stdlib).
 Order: owner's yes 2026-12-16 03:02:59Z to "D2 seal strength" (comparison of demanding AI setups, 2026-12-16).
 
 What a stamp proves: the file's sha256 existed no later than the Bitcoin block that the proof reaches.
@@ -33,6 +33,17 @@ Who checked what (WO-OTSUPGRADE1, 2026-12-16):
     V2         RUNNER'S CLAIM ONLY: GPT reports blockstream.info MATCH 14/14. Not checked by another family:
                this cloud session cannot reach a block source.
     authenticated  BITCOIN 980364 / 980392, checked by the runner (GPT) only. Independent block check OPEN.
+
+Dated note, 2026-12-26 (the V2 and authenticated lines above are left as written on 2026-12-16):
+
+    V2         CHECKED BY ANOTHER FAMILY: Perplexity (GLM 5.3, self-report) read the block headers at 980362, 980364
+               and 980392 on mempool.space and blockstream.info. Merkle root MATCH 3/3 against Claude-V1V2-2026-12-18.md, hash
+               MATCH 3/3 against GPT's (dispatch/returns/WO-OTSUPGRADE1/Perplexity-V2-2026-12-26.md, PR 1181).
+               Second look, Claude (main channel), mempool.space through a page reader: height, time, root MATCH 3/3.
+    block time 980362 2026-12-16T03:57:24Z ; 980364 2026-12-16T04:08:36Z ; 980392 2026-12-16T09:46:05Z
+    authenticated  BITCOIN, read on public explorers. No full node and no official `ots verify` run yet.
+    scope      no date before 2026-12-16 is anchored. V3 (putting the 2026-12-18 proofs, which add height 980362,
+               in place of the .ots files here) is not done; the table above describes the files here.
 
 Block heights and merkle roots above are display order (block explorers show the same order).
 
