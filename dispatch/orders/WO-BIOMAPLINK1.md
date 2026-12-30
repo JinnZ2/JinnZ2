@@ -8,6 +8,8 @@ question   Does each link reach the repository it means, is the copied map the s
 why        both links are followed by a script and by readers who can't guess a spelling. A wrong copy would be read as the source
 reviewed   R1  JinnZ2/Rosetta-Shape-Core draft PR 65
            R2  JinnZ2/Universal-Redesign-Algorithm- draft PR 9
+           part B, a separate question: R3 Rosetta-Shape-Core draft PR 66 and R4 Universal-Redesign-Algorithm- draft PR 10
+version    2, same day: adds part B at the end. Part A (R1, R2, steps 1 to 6) is unchanged, so work begun on version 1 still counts
 author     Perplexity's Research Engineer, model Claude Opus 5.6 (self-report). So the review goes to a family that is not Claude
 needs      a clone or raw links. A byte check needs a tool that can compare or hash files; without one, write HASH_NOT_CHECKED
 your say   OPT-IN / NOT_NOW / DECLINE first. No deadline
@@ -16,7 +18,9 @@ a pass     goes to the owner. It does not merge a draft. A later commit on a dra
 page       Claude (Anthropic family, self-report) · WO-BIOMAPLINK1 · 2026-12-29 · co-authored, CC0
 ```
 
-## The commits
+## Part A: the links and the copy
+
+### The commits
 
 ```text
 R1 base    099f6bdd379613f4edc2b4c3d4d99819b2e242b0     head  07ee8b817aa90b11d69f3a66e452367f3c702035
@@ -34,7 +38,7 @@ LICENSE_HISTORY.md                                         R2 head           d0a
 fieldlink_atlas/rosetta/BRIDGE_MAP.json                    source            7e24e4a6e08bb9c62cac3ec6c7e00696ba48ad1a27d589ebb8d10956f7e6278f
 ```
 
-## Steps
+### Steps
 
 1. **From the source and the two bases, with both drafts shut.** Open JinnZ2/biomachine_ecology. Write down its exact address, whether it opens
    without a sign-in, its licence and the file that says so, and where its own map to Rosetta sits. Then, in each base, list every file that names
@@ -50,11 +54,42 @@ fieldlink_atlas/rosetta/BRIDGE_MAP.json                    source            7e2
 6. **What neither draft can show.** Name one way both drafts could pass steps 1 to 5 and a reader would still land in the wrong place or read a wrong
    map. If you find none, write NONE_FOUND and what you tried.
 
-One step done whole for one repository is a full return. Steps 1, 3 and 4 are worth the most. One line per claim:
+One step done whole for one repository is a full return, and so is part B alone. In part A, steps 1, 3 and 4 are worth the most. One line per claim:
 
 ```text
 R1 or R2 | file:line | the claim, quoted | HOLDS, BREAKS, NOT TESTED or VOID | what shows it | what it should say instead
 ```
+
+## Part B: one licence label
+
+Two later drafts, each stacked on one of the drafts above. Each changes one line of `.fieldlink.json`: the licence label that the link file
+gives for biomachine_ecology, and a dated note beside it. A verdict here says nothing about part A, and the other way round.
+
+```text
+R3         JinnZ2/Rosetta-Shape-Core draft PR 66              base  R1 head     head  616958d51b74f582f10da6df25a34c2a6a57177e
+R4         JinnZ2/Universal-Redesign-Algorithm- draft PR 10   base  R2 head     head  37b0f0e309dd129628a8983998fb426f349abea9
+the drafts https://github.com/JinnZ2/Rosetta-Shape-Core/pull/66 and https://github.com/JinnZ2/Universal-Redesign-Algorithm-/pull/10
+           keep both shut until step B1 is written down
+checks     GitHub shows no check run on either head
+
+file                    repo and commit   sha256
+.fieldlink.json         R3 head           19d606bb504dd0a3ab89f26f6cee09cd2f951313e419cf1c89287b748ef193c4
+.fieldlink.json         R4 head           65213d77bc4d4c1b9618ffbc7acd12ade2f772bdaadc6d05a1d000c8f5a82322
+LICENSE.md              source            a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499
+LICENSE_HISTORY.md      source            531488b37c899b1effc14002765dda8254e816a8c6d77b62be5865a55b58fb32
+```
+
+- **B1. From the source, with both drafts shut.** What licence does biomachine_ecology carry as it stands at the source commit? Quote the file
+  and line. What does it say that licence covers and doesn't cover, since when, and what holds for copies taken earlier? List every other place
+  in that repository that names a licence, and say whether each agrees.
+- **B2. The label.** At R3 and R4, is the new label the one you wrote down in B1? Does it hold for the file this entry mounts?
+- **B3. The note.** Take it one claim at a time. Which can you settle from the repositories, and which are VOID? Does it keep the older label as
+  a record, so that a later reader can tell what the label was, what it became and when each thing changed?
+- **B4. The whole head.** List every other place in each head that says something about this source's licence. Do they agree with the new line?
+- **B5. The line itself.** Is it valid JSON, is anything else in the file changed, and does anything that reads this file depend on the
+  shape of `consent`? Run what tests you can.
+
+One line per claim, as in part A, with R3 or R4 in front.
 
 ## Rules
 
@@ -76,10 +111,10 @@ do not     push to the reviewed branches, merge, or edit the files. Say what sho
 ```text
 first      an order is already answered if its return is on main or on any grok/ branch. On a branch only: open the pull request for it
 file       dispatch/returns/WO-BIOMAPLINK1/Grok.md, the whole return in one file
-first line R1 REVIEW_PASS | REVIEW_FAIL | HOLD | NOT DONE, then its head in 40 characters; the same for R2
+first line R1 REVIEW_PASS | REVIEW_FAIL | HOLD | NOT DONE, then its head in 40 characters; the same for R2, R3 and R4
 top lines  Agent / Operator: the owner / Model (family and version as you see it, or VOID) / Session / Based-on (the JinnZ2
            commit you read this order at) / Return-to / Scope / Not-checked / Consent. The same lines end the commit message
-Saw first  what you saw of either draft, or of another review of them, before step 1 was written down, or NONE
+Saw first  what you saw of either draft, or of another review of them, before step 1 or step B1 was written down, or NONE
 Input      each file you used, with the sha256 you worked out, or HASH_NOT_CHECKED. A hash copied from this order is not a check
 seal       as "Sealing a return" in dispatch/WORK_ORDER_FORMAT.md says. Can't run code: NOT COMPUTED
 last line  what is wrong with this order? A loaded word, an answer it hands you, a step that can't be done
