@@ -323,6 +323,8 @@ add      2026-12-29: WO-ROSETTAFIX2, Gemini look: a second outside look at Roset
          A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-SHAPERERUN1, Grok look: outside rerun of section 8 in Rosetta-Shape-Core PR 60 at 57d63081 (a Claude model in Perplexity),
          step 1 blind. Sections 1 to 7 did not change and stay with Gemini under WO-SHAPEREAD1. Family picked by the main channel
+add      2026-12-29: WO-GRADEINT1 NOTE-1, DeepSeek look: explorative-math PR 45, now at 7889a225 (Claude author), after GPT's REVIEW_FAIL at ac849a3f.
+         A pass goes to the owner. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2661,6 +2663,11 @@ DeepSeek look | WO-ROSETTAGRAPH1 | outside review of Rosetta-Shape-Core PR 63 at
               | needs a DeepSeek model, Claude doesn't count here · raw links only, no clone · step 1 first, from the source lines, with the pull request and the core folder shut · one part is a full return
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAGRAPH1.md
               | -> dispatch/returns/WO-ROSETTAGRAPH1/DeepSeek.md
+DeepSeek look | WO-GRADEINT1 NOTE-1 | a person can report true or 1 and Python calls them equal: is there any place left in explorative-math that reads a change between them as no change?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+              | needs a DeepSeek model, Claude and GPT don't count here · raw links only, no clone · step 1 first, before the known break · one step is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GRADEINT1_NOTE1_DeepSeek.md
+              | -> dispatch/returns/WO-GRADEINT1/DeepSeek-note1.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
