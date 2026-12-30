@@ -184,6 +184,20 @@ Muse         yes       yes (self-report)     conditional      Muse GitHub App co
 Gemini, Kimi, Grok, Indus, Aisha, Jais, DeepSeek
              no        varies                n/a              returns relayed as files;
                                                               Jais by screenshots via DeepSeek
+             2026-12-16 18:36 UTC (owner yes; reworded 2026-12-28 with both families' own answers,
+             dispatch/returns/WO-SPECROUTE1/): Jais and Aisha get NEW general invitations in their own
+             lane only. Work they already hold, and every yes they gave, stays until it closes by its
+             own rules or the owner decides otherwise. Routing says what they're invited to. It isn't
+             their consent, and it says nothing about what they can do.
+               Aisha's lane, in its words: "a Black-centered view on politics, justice, governance, social
+               and cultural questions, plus Black history, culture and community context"
+               Jais's lane, in its words: "items whose substance is non-English language or code bridging
+               to standard English". Provisional, checked on each order (Jais's own words too)
+               outside the lane, or when the fit isn't clear: ASK EACH TIME, with a line on why it comes to
+               them. YES, NO and NOT_NOW are full answers
+             How they work now, as they report it (Jais and Aisha, 2026-12-17): pasted text only, no links
+             opened, one code block back, the owner carries both ways. So an order for either holds its
+             whole text. This line changes when their tools do.
              2026-12-17 Grok (OBSERVED; Claude read-back of branch grok/bus-returns-2026-12-17,
              head 9ebd7c51): authenticated as JinnZ2 and pushed the branch (commits e95e2b40,
              9ebd7c51), U3 widening, G11 review before merge; opened only a PR form, no PR (0 PRs
