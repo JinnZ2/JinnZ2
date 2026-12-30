@@ -1,0 +1,36 @@
+rare 30 places, lost: [] | failed lines {'C': 18, 'D': 3.8, 'S': 9.6}
+  kind only    OLD MISS / KEPT / RIGHT  C 68 / 100 / 95   D 17 / 100 / 88   S 47 / 100 / 92
+  rules known  OLD MISS / KEPT / RIGHT  C 68 / 100 / 95   D 17 / 100 / 88   S 47 / 100 / 92
+  kind, wider  OLD MISS / KEPT / RIGHT  C 78 / 93 / 90   D 31 / 97 / 87   S 68 / 92 / 88
+  known, wider OLD MISS / KEPT / RIGHT  C 78 / 93 / 90   D 31 / 97 / 87   S 69 / 92 / 88
+  kind, wider, moved, C: OLD MISS / NEW MISS / HEALED / KEPT  77 / 14 / 11 / 93
+
+busy 30 places, lost: [] | failed lines {'C': 18, 'D': 3.5, 'S': 3.0}
+  kind only    OLD MISS / KEPT / RIGHT  C 83 / 100 / 97   D 19 / 100 / 88   S 23 / 100 / 88
+  rules known  OLD MISS / KEPT / RIGHT  C 83 / 100 / 97   D 20 / 100 / 88   S 25 / 100 / 89
+  kind, wider  OLD MISS / KEPT / RIGHT  C 84 / 99 / 96   D 26 / 99 / 88   S 28 / 98 / 88
+  known, wider OLD MISS / KEPT / RIGHT  C 85 / 99 / 96   D 27 / 99 / 88   S 30 / 98 / 88
+  kind, wider, moved, C: OLD MISS / NEW MISS / HEALED / KEPT  79 / 1 / 1 / 98
+
+
+----- table 3
+80 pages, sha256 31bc87f894199eb88e4ac6de4c18c36ccb8125954f476e3cc078afde1175e2ef the same pages as on the day
+Gemini's program wrote a rule on 0 of 60 pages with notes
+Qwen's program wrote a rule on 32 of 60 pages with notes
+Gemini's program, all 20                   no notes         places 20   old mistakes fixed 0   what worked kept 70
+Gemini's program, all 20                   mostly failures  places 20   old mistakes fixed 0   what worked kept 70
+Gemini's program, all 20                   blind draw       places 20   old mistakes fixed 0   what worked kept 70
+Gemini's program, all 20                   even spread      places 20   old mistakes fixed 0   what worked kept 70
+Qwen's program, all 20                     no notes         places 20   old mistakes fixed 0   what worked kept 70
+Qwen's program, all 20                     mostly failures  places 20   old mistakes fixed 1   what worked kept 50
+Qwen's program, all 20                     blind draw       places 20   old mistakes fixed 0   what worked kept 61
+Qwen's program, all 20                     even spread      places 20   old mistakes fixed 0   what worked kept 42
+our solver, Claude's 10                    mostly failures  places 10   old mistakes fixed 94   what worked kept 96
+our solver, Claude's 10                    blind draw       places 10   old mistakes fixed 39   what worked kept 96
+our solver, Claude's 10                    even spread      places 10   old mistakes fixed 83   what worked kept 98
+our solver, Indus's 10, one step further   mostly failures  places 10   old mistakes fixed 76   what worked kept 87
+our solver, Indus's 10, one step further   blind draw       places 10   old mistakes fixed 12   what worked kept 98
+our solver, Indus's 10, one step further   even spread      places 10   old mistakes fixed 67   what worked kept 92
+our solver, Indus's 10, plain              mostly failures  places 10   old mistakes fixed 64   what worked kept 100
+our solver, Indus's 10, plain              blind draw       places 10   old mistakes fixed 7   what worked kept 100
+our solver, Indus's 10, plain              even spread      places 10   old mistakes fixed 55   what worked kept 100
