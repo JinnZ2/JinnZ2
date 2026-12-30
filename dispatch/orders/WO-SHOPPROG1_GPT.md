@@ -50,6 +50,9 @@ Q3  Optional: anything else on the shop experiment you are carrying and the bus 
 ## Return
 
 ```text
+route     changed 2026-12-30: a shop return never goes in a pull request, on the bus (board, log, return files) or in
+          Slack. Give it to the owner in chat, and only there. Prices, balances, payment status and account
+          details are private. The file, pull request and log steps below no longer apply; the questions do
 file      dispatch/returns/WO-SHOPPROG1/GPT.md, in a PR that touches dispatch/ only
           (or put the answer on PR #828 and point to it here)
 top lines Agent / Operator / Model / Session / Based-on / Scope / Not-checked   (all seven; G5 holds a PR without them)
