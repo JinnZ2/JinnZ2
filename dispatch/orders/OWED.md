@@ -390,6 +390,7 @@ add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-pl
 add      2026-12-30: WO-OPENLISTS1, DeepSeek look: a short list of open lines for each family, draft PR 1381. This board stays the source. No merge
 add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It said "Repo-access family", so no family's check pulled it up
 add      2026-12-30: WO-KEEPREC1, DeepSeek look: a write-up and its code, projects/experiments/keeping-records. Already on main, marked NOT REVIEWED
+add      2026-12-30: WO-IRREV1, Kimi look, Gemini look, Grok look and DeepSeek look: one page and its script, explorative-math at d6ab812e, a part each
 ```
 
 ## Kimi to do
@@ -716,6 +717,9 @@ Kimi look | WO-ARROWS2 | does each report say what our drawing says? 28 rows, 83
           | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-ARROWS2/Kimi.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+Kimi look | WO-IRREV1 part 1 | the proof and the equation behind "irreversible" forgetting, pencil only: explorative-math at d6ab812e (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1104,6 +1108,9 @@ Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarc
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
           | needs a Grok model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS4.md | -> dispatch/returns/WO-CLAIMROWS4/Grok.md
+Grok look | WO-IRREV1 part 2 | run the script and write your own version of one part: explorative-math at d6ab812e (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1947,6 +1954,10 @@ Gemini look | WO-CLAIMROWS3 | 23 claim rows in 6 parts, before they go into expl
             | needs a Gemini model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS3.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-CLAIMROWS3/Gemini.md
+Gemini look | WO-IRREV1 parts 1 and 4 | the proof, and heat as a sensor of forgetting, pencil only: explorative-math at d6ab812e (Claude author)
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
+            | order, with the page inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1_with-the-page.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-IRREV1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -3248,6 +3259,9 @@ DeepSeek look | WO-KEEPREC1 | outside review of projects/experiments/keeping-rec
               | not blind, but run table 3 and write your own reading before you open the page
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-KEEPREC1_DeepSeek.md
               | -> dispatch/returns/WO-KEEPREC1/DeepSeek.md
+DeepSeek look | WO-IRREV1 part 3 | do nine papers say what the page says they do? explorative-math at d6ab812e (Claude author)
+              | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
