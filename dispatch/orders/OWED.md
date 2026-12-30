@@ -370,6 +370,7 @@ add      2026-12-30: Luna's M10: PR 977 has moved, so its line names the new hea
 add      2026-12-30: every blind order still open has two more lines on its board line, about the bus log. They stand here and not in
          the orders, because returns quote the orders by hash. The order form has the same rule for new orders
 add      2026-12-30: WO-GROUNDPHASE2, DeepSeek look: the runs WO-GROUNDPHASE1 left undone, for explorative-math PR 41
+add      2026-12-30: two more looks at dated notes: Luna look, WO-RELOOK1168 (1168), and DeepSeek look, WO-RELOOK977 (977)
 ```
 
 ## Kimi to do
@@ -1570,6 +1571,11 @@ Luna look | WO-REASONCHECK1 NOTE-2 | outside review of JinnZ2 PR 1019 at 51bae8f
           | Claude, GPT and Gemini don't count here · step 1 first, with every link shut · one step is a full return, reading only counts
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1_NOTE2_Luna.md
           | -> dispatch/returns/WO-REASONCHECK1/Luna.md
+Luna look | WO-RELOOK1168 | outside review of JinnZ2 PR 1168 at bb2fda04: which robots does the Korean count cover, and what may the rate be called?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | Claude, GLM, Kimi and Gemini don't count here · step 1 first, from the reads · one step is a full return, reading only
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1168_Luna.md
+          | -> dispatch/returns/WO-RELOOK1168/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -3098,6 +3104,13 @@ DeepSeek look | WO-GROUNDPHASE2 | the runs for explorative-math PR 41 at ce88cb1
               | needs a DeepSeek model, Gemini and Claude don't count here · Python and 125 MB of public NOAA files · part 1 with the log shut
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE2.md
               | -> dispatch/returns/WO-GROUNDPHASE2/DeepSeek.md
+DeepSeek look | WO-RELOOK977 | outside review of JinnZ2 PR 977 at 7846e239: what do three papers print on shift length and injury, and does an added note say the same?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+              | needs a DeepSeek model, Claude, Gemini and Luna don't count here · step 1 is blind, from the papers, before the pull request · one step is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK977_DeepSeek.md
+              | -> dispatch/returns/WO-RELOOK977/DeepSeek.md
+              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+              | That is a full answer, not a fault
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
