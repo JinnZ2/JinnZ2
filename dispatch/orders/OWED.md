@@ -3174,6 +3174,12 @@ DeepSeek look | WO-RECTRACE1 | outside review of draft PR 1363 at a88b6a7e: ten 
               | OPT-IN / NOT_NOW / DECLINE first; no deadline; GPT found the breaks and Claude wrote the fixes, so neither counts here
               | not blind; standard-library Python, two of the four steps need reading only
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RECTRACE1_DeepSeek.md | -> dispatch/returns/WO-RECTRACE1/DeepSeek.md
+DeepSeek look | WO-CASCADE1 | outside review of projects/experiments/cascade-tests: 13 rules tried on how failures speed up
+              | question: when one gauge is seen to move before another, what can that tell you, and does the page claim more than that?
+              | OPT-IN / NOT_NOW / DECLINE first; no deadline; Claude wrote it and Perplexity's second look ran on Claude, so neither counts here
+              | question 1 is blind, before you open the page; one question is a full return; standard-library Python
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CASCADE1_DeepSeek.md | -> dispatch/returns/WO-CASCADE1/DeepSeek.md
+              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so. That is a full answer, not a fault
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
