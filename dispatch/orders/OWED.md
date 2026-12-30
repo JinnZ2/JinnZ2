@@ -323,6 +323,8 @@ add      2026-12-29: WO-ROSETTAFIX2, Gemini look: a second outside look at Roset
          A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-SHAPERERUN1, Grok look: outside rerun of section 8 in Rosetta-Shape-Core PR 60 at 57d63081 (a Claude model in Perplexity),
          step 1 blind. Sections 1 to 7 did not change and stay with Gemini under WO-SHAPEREAD1. Family picked by the main channel
+add      2026-12-29: WO-FAILSHAPE4, Grok look: one new row in Component-failure-repurposing-database PR 32 at 54fb4fe1 (Perplexity draft, Claude
+         corrections), step 1 blind. A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-GRADEINT1 NOTE-1, DeepSeek look: explorative-math PR 45, now at 7889a225 (Claude author), after GPT's REVIEW_FAIL at ac849a3f.
          A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-CODECTRIAL1, Kimi look: outside review of JinnZ2 PR 1322 (Perplexity, GLM self-report), step 1 with the run log shut.
@@ -914,6 +916,11 @@ Grok look | WO-SHAPERERUN1 | outside rerun of section 8 in Rosetta-Shape-Core PR
           | needs Python 3.12 and 28 clones · step 1, your own run, before you open the note · one step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPERERUN1.md
           | -> dispatch/returns/WO-SHAPERERUN1/Grok.md
+Grok look | WO-FAILSHAPE4 | outside look at Component-failure-repurposing-database PR 32 at 54fb4fe1: what tied three power lines together on 14 August 2003, and does the new row say so?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for the one row; a PASS goes to the owner, it does not merge · no deadline
+          | step 1 first, from the report alone, with the row and the pull request shut · step 1 alone is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE4.md
+          | -> dispatch/returns/WO-FAILSHAPE4/Grok.md on a pushed branch grok/wo-failshape4-<date>: no PR needed
 Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarctic-basin-dynamics, internet-forest-registry, curly-octo-happiness (GLM author, checked by Claude): which of these rows is true only because of how it was checked?
           | row by row: does the source say this, does the check really test it, what condition would break it
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
