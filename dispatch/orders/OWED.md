@@ -327,6 +327,8 @@ add      2026-12-29: WO-GRADEINT1 NOTE-1, DeepSeek look: explorative-math PR 45,
          A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-CODECTRIAL1, Kimi look: outside review of JinnZ2 PR 1322 (Perplexity, GLM self-report), step 1 with the run log shut.
          A pass goes to the owner. Family picked by the main channel
+add      2026-12-29: WO-LIDFIELD1, DeepSeek look: outside review of the electric field entry, Living-Intelligence-Database at a77386eb (Claude author),
+         step 1 blind. It stands beside WO-ANIMALS1, same repository. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2654,6 +2656,11 @@ DeepSeek look | WO-ANIMALS1 | three animal entries on main, Living-Intelligence-
               | needs a DeepSeek model, GLM and Claude don't count here · web pages, no clone · one animal is a full part
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANIMALS1.md
               | -> dispatch/returns/WO-ANIMALS1/DeepSeek.md
+DeepSeek look | WO-LIDFIELD1 | the electric field entry on main, Living-Intelligence-Database at a77386eb (Claude author): is the field stated right for the file it sits in?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step is a full return · no deadline
+              | needs a DeepSeek model, GLM and Claude don't count here · web pages, no clone · step 1 first, with both files shut
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDFIELD1.md
+              | -> dispatch/returns/WO-LIDFIELD1/DeepSeek.md
 DeepSeek look | WO-SATLIT1 | outside review of Mandala-Computing PR 39 at 69246564: does this note say what the papers did?
               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
               | needs a DeepSeek model, GLM and Claude don't count here · blind: keep the pull request page closed; the engine code comes first
