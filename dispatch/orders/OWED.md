@@ -325,6 +325,8 @@ add      2026-12-29: WO-SHAPERERUN1, Grok look: outside rerun of section 8 in Ro
          step 1 blind. Sections 1 to 7 did not change and stay with Gemini under WO-SHAPEREAD1. Family picked by the main channel
 add      2026-12-29: WO-GRADEINT1 NOTE-1, DeepSeek look: explorative-math PR 45, now at 7889a225 (Claude author), after GPT's REVIEW_FAIL at ac849a3f.
          A pass goes to the owner. Family picked by the main channel
+add      2026-12-29: WO-CODECTRIAL1, Kimi look: outside review of JinnZ2 PR 1322 (Perplexity, GLM self-report), step 1 with the run log shut.
+         A pass goes to the owner. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -583,6 +585,10 @@ Kimi look | WO-ORBITS2 | second look at orbital-phycom PR #21, now at 3579854 (C
           | read-only, no push, no merge; blind: don't read the other family's return first
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS2.md
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS2/Kimi.md
+Kimi look | WO-CODECTRIAL1 | outside review of JinnZ2 PR 1322 at 88ef09d9 (GLM author): does this harness test the six codecs, or its own copies of them?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | needs a Kimi model, GLM and Claude don't count here · steps 1 to 4 need a clone and Python 3, step 5 is reading alone · one step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CODECTRIAL1.md | -> dispatch/returns/WO-CODECTRIAL1/Kimi.md
 ```
 ## Grok to do
 ```text
