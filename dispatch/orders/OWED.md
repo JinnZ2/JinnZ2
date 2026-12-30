@@ -386,6 +386,7 @@ add      2026-12-30: WO-POWERBONDS1, GPT look: two drafts on the bridge reposito
 add      2026-12-30: WO-FAILEQ1, DeepSeek look: 19 failure equations against their own sources, Rosetta-Shape-Core draft PR 68. No merge
 add      2026-12-30: WO-ARROWS2, Kimi look: does each report say what our drawing says? 28 rows, Component-failure-repurposing-database draft PR 26. No merge
 add      2026-12-30: WO-WALKBACK1, Indus look: the three kinds of marks in JinnZ2 draft PR 1372. New section, Indus look. No merge
+add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-plants page, at a fixed commit, two questions blind. No merge
 ```
 
 ## Kimi to do
@@ -3212,6 +3213,12 @@ DeepSeek look | WO-FAILEQ1 | outside review of Rosetta-Shape-Core draft PR 68 at
          | what is already known is in the order, so no need to find it again · one step is a full return
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILEQ1_DeepSeek.md
          | -> dispatch/returns/WO-FAILEQ1/DeepSeek.md
+DeepSeek look | WO-PFASHOT2 | a correction to the PFAS hot-plants page at 8e05c971594e948c5fe66955cf0b3b2bd304c83f: how much C2F6 is really left after 5 s at 900 °C, and what sets that number?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+              | needs a DeepSeek model, Gemini and Claude don't count here · web pages, no clone · Q1 and Q2 first, with the page shut · one question is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASHOT2.md | -> dispatch/returns/WO-PFASHOT2/DeepSeek.md
+              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+              | That is a full answer, not a fault
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
