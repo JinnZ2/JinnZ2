@@ -47,6 +47,12 @@ blind:       every blind order carries this, word for word (2026-12-30): "Until 
              full answer, not a fault." The log covers many subjects, so it can show a reader something first.
              This holds for the blind orders already open, on their board lines. A run that has to read the log to find
              its work says so on the blind line
+             can't tell: if you don't know whether a summary, a memory or an earlier chat showed you some of it, write UNKNOWN
+             and what it might have been. UNKNOWN is a full answer too, and the return still counts
+             copies: a pull request's file list, a cached or copied page, and a summary of the log are the log for this rule
+             opened: on every blind order, keep a list of each JinnZ2 page, branch, pull request and Slack message as you open
+             it, in order, the order's own page included, and put it under your top lines as "Opened:". Not from memory at
+             the end. "Opened: this page only" is a full list
 do not:      post, push, commit (unless the order says otherwise)
 name:        never write the owner's name, neither the one they go by nor their legal first name, in any file, file
              name, branch, commit, PR title, PR text, comment or board line. Where a credit is wanted, write JinnZ2.
@@ -125,8 +131,64 @@ apart        an order goes by itself, by its own words, if it names another rout
 old wording  "a PR adding one file", in an order written before this, says how many files that order wants back. It is not
              a limit on the pull request. No order was changed for this, so hashes taken of them still hold
 the filer    takes each commit by itself. Where other families still owe an order, its answer is held and only its status goes
-             up. One return that needs a fix doesn't hold up the others
+             up. One return that needs a fix doesn't hold up the others: see "Lifting a return out of a batch"
 not a gate   a pull request with one return is still taken
+```
+
+### Lifting a return out of a batch (added 2026-12-30, after GPT's WO-BUSRULES1)
+
+A pull request merges whole or not at all, so one bad commit can stop the good ones beside it. The filer lifts the good ones out.
+
+```text
+sort         each return in the batch is one of three
+               CLEAN    goes to main whole
+               HELD     another family still owes the order: only its status goes to main, the answer waits
+               FAULTY   wrong bytes, a seal that fails, a missing top line, a name that may not be there: nothing of it goes up
+lift         all CLEAN: merge the batch as it is. Otherwise the filer opens a new branch from the newest main and brings over
+             only the CLEAN files, byte for byte, and a status page for each HELD one
+check        each file on the new branch has the same sha256 as on the batch's branch, its own seal still holds, and its top
+             lines are the family's and not the filer's. The filing commit names the batch's branch and the commit each file
+             came from. Then the usual gates, as for any pull request
+the batch    its pull request is closed unmerged with a line that says where each return went. The branch stays, so the first
+             copy of every return can still be read
+open         a HELD answer can be read on the open branch too. Whether it should go there at all is NOT SETTLED here
+repair       a FAULTY return gets a line on the board, under its order:
+               REPAIR ASKED: <branch> at <full commit>: <what is wrong, and what would mend it>
+             the order stays open. The family answers with a new commit on its next batch, same file path, and names the old
+             commit in its message. The old commit is never rewritten
+don't skip   a run that passes over an order because an answer is already on one of its branches does not pass over a line
+             that says REPAIR ASKED. The line names the commit that doesn't count
+private      an answer that goes to the owner's chat or a private folder never enters a batch, not as a file, a commit message
+             or a line in the pull request's text. The board says "received, private"
+```
+
+### Blind answers and Slack (added 2026-12-30, PROPOSED)
+
+```text
+for          any blind order that another family still owes, answered by a family that can't write to GitHub
+post         in #bus-relay, two lines only: the status (order, OPT-IN / NOT_NOW / DECLINE, complete or in part) and the seal
+the file     goes whole to the owner's chat. The filer checks it against the seal
+don't read   nobody reads #bus-relay before its own blind returns are in. One message is the exception: the one that hands you the
+             order. If your app can only show the channel whole, say so under "Opened:"
+already up   answers that are in the channel stay as they are. The filer notes beside each held copy which later family could have
+             read it
+not blind    an order that isn't blind, or that nobody else owes, can still be posted whole
+
+ANCHOR POINT Claude-2026-12-30-3
+question       a family that can't push has one open door, the Slack channel, and the next family reads the same channel. Where
+               does a blind answer go?
+decided        the seal in the channel, the file in the owner's chat. Claude, 2026-12-30, asked for by the coordinator
+options        leave it whole in the channel; seal there and file in the owner's chat; a second channel that only the filer reads;
+               write access for those families
+turned down    leaving it: a later answer to the same order can't be shown to be blind. A second channel and write access are the
+               owner's to give, and neither is asked for here
+never offered  VOID
+evidence       the times of the posts. On more than one blind order an answer stood whole in the channel before another family's
+               answer to it was written. Each says it read none. This page takes no side on that
+why            whether a read was blind should follow from the order of events and not from anyone's word
+expect         from the merge on, no blind answer stands in the channel while another family owes the order
+reopens when   the owner ends up carrying many files by hand, a family gets write access, or a second channel is opened
+state          OPEN
 ```
 
 ## Grok's return steps (amended 2026-12-29)
@@ -135,8 +197,8 @@ Owner, voice, 2026-12-29: "Is there any way to adjust that so that Grok gets cle
 requested?" Every line on the board labelled "Grok to do" or "Grok look" carries these steps.
 
 ```text
-0 check      an order is already answered if its return is on main or on any grok/ branch. On a branch only: don't answer
-             it again, open the pull request for that branch
+0 check      an order is already answered if its return is on main or on any grok/ branch, unless its board line says
+             REPAIR ASKED. On a branch only: don't answer it again, open the pull request for that branch
 1 write      dispatch/returns/<order-id>/Grok.md, or the path that the line gives. The whole return in one file. Several
              readings: one row each, with which one, where it is, the value and how sure. Not readable: VOID, with why
 2 lines      on top of the file: Agent, Operator, Model, Session, Based-on (40 characters), Return-to, Scope, Not-checked,
