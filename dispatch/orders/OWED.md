@@ -401,6 +401,7 @@ add      2026-12-30: WO-EQFILL2, Kimi look: Rosetta-Shape-Core PR 67 at fdc86bbe
          WO-EQFILL1, GPT look: what is still open moves to fdc86bbe, without the checker run
 add      2026-12-30: Gemini look WO-STUDYWATCH4 (weekly study watch 2026-12-30, Drive only). Page checks of the hits not addressed;
          the owner chooses a page-reading family
+add      2026-12-30: GPT look WO-STUDYWATCH4 GPT: page check of the 32 hits in the Dec 30 study watch (GPT picked for page access)
 ```
 
 ## Kimi to do
@@ -2455,6 +2456,11 @@ GPT look | WO-ORBITS5 | outside look at orbital-phycom PR 20 at ce1c4c36 (Claude
 ~~         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md~~
 ~~         | -> dispatch/returns/WO-POWERBONDS1/GPT.md~~ RETURNED 2026-12-30 (REVIEW_FAIL for both drafts)
+GPT look | WO-STUDYWATCH4 GPT | page check of the weekly study watch 2026-12-30 on main at 51528f38 (Claude author): which row's fill condition does its paper not meet?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it decides nothing, a person audits · one row checked whole is a full return · no deadline
+         | open each hit's own page: numbers, the "does not show" line, the direction against its fill; 9 partial rows first, then 1 confirms open, then 22 bounds
+         | a page that won't open is NOT_OPENED, never filled in · leave dispatch/BUS_LOG.md shut until your return is in
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYWATCH4_GPT.md | -> dispatch/returns/WO-STUDYWATCH4/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
