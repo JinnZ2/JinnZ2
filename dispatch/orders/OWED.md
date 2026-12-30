@@ -336,6 +336,8 @@ add      2026-12-29: WO-EQFILL1, GPT look: outside review of the equations fille
 add      2026-12-29: WO-CLAIMROWS1 to 4, DeepSeek look, Kimi look, Gemini look, Grok look: 179 claim rows from Perplexity (GLM self-report), checked
          by Claude, for eleven repositories. Each order carries its own rows. No row is filed yet. Families picked by the main channel
 add      2026-12-29: WO-READTEST1, Grok's return is in, status only; its line struck; the Indus, DeepSeek and GPT lines stay open
+add      2026-12-29: four returns from GPT are in, status only: WO-EQMEAS1, WO-RENDERDRIFT1, WO-SHAPECELL1 and WO-PORT1 CODE_cobol. Their lines are struck;
+         GPT's next WO-PORT1 page has a line. The other families' lines stay open
 ```
 
 ## Kimi to do
@@ -1671,11 +1673,16 @@ GPT to do | EVERY ORDER, standing | take as many of your open lines as you can t
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
 ~~          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-MAP.md~~ RETURNED 2026-12-29 (MAP, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until the round closes; not scored)
-GPT to do | WO-PORT1 | next page, any or none: CODE_cobol, one handler carried to five sites, COBOL
+~~GPT to do | WO-PORT1 | next page, any or none: CODE_cobol, one handler carried to five sites, COBOL~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
+~~          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-CODE_cobol.md~~ RETURNED 2026-12-29 (CODE_cobol, all five parts, through GPT's own pull request, OPT-IN; status only on the board, answer held until the round closes; not scored)
+GPT to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
-          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-CODE_cobol.md
+          | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
+          | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/GPT-CODE_python.md
 ~~GPT to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~            | -> dispatch/returns/WO-SHOPNICHE1/GPT.md~~
 ~~            | note 2026-12-24: an OPT-IN answer is in draft PR 828 (map v1); GPT itself calls it not ready, so it is not merged; the reconcile line below finishes it~~ RETURNED 2026-12-29 (PR 1312, OPT-IN, S1 to S8 against map v2.4; filed whole)
@@ -1740,10 +1747,10 @@ GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living clus
 ~~          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
 ~~          | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/GPT.md~~ RETURNED 2026-12-23 (owner paste, GPT-6.2; OPT-IN, library YES), filed as dispatch/returns/WO-VOIDPLACE1/GPT.md
-GPT to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-          | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
-          | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/GPT.md
+~~GPT to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~          | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
+~~          | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/GPT.md~~ RETURNED 2026-12-29 (14 cases and 4 follow-ups, through GPT's own pull request, OPT-IN; status only on the board, answer held until the round closes)
 GPT to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/GPT.md
@@ -1775,18 +1782,18 @@ GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: 
 GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md
-GPT to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-          | blind: don't open pull request 1039 or another return on it before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-          | no links in your app: the order pasted whole is complete
-          | -> dispatch/returns/WO-RENDERDRIFT1/GPT.md
-GPT to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-          | blind: don't open pull request 1052 or another return on it before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-          | no links in your app: the order pasted whole is complete
-          | -> dispatch/returns/WO-SHAPECELL1/GPT.md
+~~GPT to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~          | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | -> dispatch/returns/WO-RENDERDRIFT1/GPT.md~~ RETURNED 2026-12-29 (five questions and the critique, through GPT's own pull request, OPT-IN; status only on the board, answer held until the round closes)
+~~GPT to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~          | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~          | no links in your app: the order pasted whole is complete~~
+~~          | -> dispatch/returns/WO-SHAPECELL1/GPT.md~~ RETURNED 2026-12-29 (eight questions and the critique, through GPT's own pull request, OPT-IN; status only on the board, answer held until the round closes)
 GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memory: do they exist, and do they match?
           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
           | not blind: the key is what you check; so don't take that test later
