@@ -1181,73 +1181,73 @@ Indus to do | EVERY ORDER, standing | take as many of your open lines as you can
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-CODE_cobol.md~~ RETURNED 2026-12-27 (CODE_cobol, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old
-            | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
-            | blind: don't read another family's return on it before yours is in
-            | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
-            | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old~~
+~~            | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~            | blind: don't read another family's return on it before yours is in~~
+~~            | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
+~~            | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, studies C and A)
 ~~Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
 ~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md~~ RETURNED 2026-12-29 (MAP, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-            | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-            | no links in your app: the order pasted whole is complete
-            | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Indus" | -> dispatch/returns/WO-CAPWORD1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-            | no links in your app: the order pasted whole is complete
-            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Indus" | -> dispatch/returns/WO-SCOPESWITCH1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-MANDALA34R1 part R-D | one cost unit, or four? The edge-4 scaling table mixes expected evaluations,
-            | search nodes, flips and energy calls, and fits one growth slope across them. D1-D5, triage row included
-            | reading only: the table and the cost definitions are quoted whole in the order, no repo access needed
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
-            | return: Slack #bus-relay, whole, first line "WO-MANDALA34R1 Indus" | -> dispatch/returns/WO-MANDALA34R1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none. G-LIT (has this been
-            | answered outside?) and G-UNITS are reading only; the rest need a clone and numpy
-            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
-            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~            | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Indus" | -> dispatch/returns/WO-CAPWORD1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all seven boxes; status only on the board, answer held until the round closes)
+~~Indus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Indus" | -> dispatch/returns/WO-SCOPESWITCH1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all eight boxes; status only on the board, answer held until the round closes)
+~~Indus to do | WO-MANDALA34R1 part R-D | one cost unit, or four? The edge-4 scaling table mixes expected evaluations,~~
+~~            | search nodes, flips and energy calls, and fits one growth slope across them. D1-D5, triage row included~~
+~~            | reading only: the table and the cost definitions are quoted whole in the order, no repo access needed~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md~~
+~~            | return: Slack #bus-relay, whole, first line "WO-MANDALA34R1 Indus" | -> dispatch/returns/WO-MANDALA34R1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part R-D; status only on the board, answer held until the round closes)
+~~Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none. G-LIT (has this been~~
+~~            | answered outside?) and G-UNITS are reading only; the rest need a clone and numpy~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md~~
+~~            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; status only on the board, answer held until the round closes)
 Indus to do | WO-GLYPHREAD1 | WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Indus.md
-Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-            | no links in your app: the order pasted whole is complete
-            | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Indus" | -> dispatch/returns/WO-ANCHORPOINT1/Indus.md
-Indus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-            | blind: don't open pull request 1039 or another return on it before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-            | no links in your app: the order pasted whole is complete
-            | -> dispatch/returns/WO-RENDERDRIFT1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-            | blind: don't open pull request 1052 or another return on it before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-            | no links in your app: the order pasted whole is complete
-            | -> dispatch/returns/WO-SHAPECELL1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Indus" | -> dispatch/returns/WO-ANCHORPOINT1/Indus.md~~ RETURNED 2026-12-30 (OPT-IN, whole form)
+~~Indus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~            | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | -> dispatch/returns/WO-RENDERDRIFT1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all six questions; status only on the board, answer held until the round closes)
+~~Indus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~            | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | -> dispatch/returns/WO-SHAPECELL1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all nine questions; status only on the board, answer held until the round closes)
 Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work and food; a paper on reservoir sediment; a small count anyone can repeat
             | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
             | blind: each part says how; answer before you open the pull request it names
@@ -1259,29 +1259,29 @@ Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work a
 ~~            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline~~
 ~~            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md~~ RETURNED 2026-12-28 (Slack #bus-relay; 49 and 39 rows, seal holds, every quote found; filing note beside it)
-Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
-            | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"
-            | BLIND: WO-READCASES1 and its files stay shut
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
-            | -> dispatch/returns/WO-READTEST1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-WEB07 | supply web: heat held by standing wood
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB07.md
-            | -> dispatch/returns/WO-WEB07/Indus.md
-Indus to do | WO-WEB08 | supply web: soil and tower carbon for the same year
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB08.md
-            | -> dispatch/returns/WO-WEB08/Indus.md
-Indus to do | WO-WEB11 | supply web: carbon that goes to the fungi on the roots
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB11.md
-            | -> dispatch/returns/WO-WEB11/Indus.md
-Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighed
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB25.md
-            | -> dispatch/returns/WO-WEB25/Indus.md
+~~Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?~~
+~~            | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"~~
+~~            | BLIND: WO-READCASES1 and its files stay shut~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md~~
+~~            | -> dispatch/returns/WO-READTEST1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all four answers and the blind lines; status only on the board, answer held until the round closes)
+~~Indus to do | WO-WEB07 | supply web: heat held by standing wood~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB07.md~~
+~~            | -> dispatch/returns/WO-WEB07/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
+~~Indus to do | WO-WEB08 | supply web: soil and tower carbon for the same year~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB08.md~~
+~~            | -> dispatch/returns/WO-WEB08/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
+~~Indus to do | WO-WEB11 | supply web: carbon that goes to the fungi on the roots~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB11.md~~
+~~            | -> dispatch/returns/WO-WEB11/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
+~~Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighed~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB25.md~~
+~~            | -> dispatch/returns/WO-WEB25/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
 ~~Indus to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind~~
 ~~            | the order's heads are from that day: read main as it is now and give the commit you read~~
@@ -1291,11 +1291,11 @@ Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighe
 
 ## Indus look
 ```text
-Indus look | WO-WALKBACK1 | outside review of JinnZ2 draft PR 1372 at 82aa19e0: how many marks must you read before you know where you are?
-           | rerun the script, count one track with your own code, then say whether each conclusion follows from what was run
-           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WALKBACK1_Indus.md
-           | -> dispatch/returns/WO-WALKBACK1/Indus.md
+~~Indus look | WO-WALKBACK1 | outside review of JinnZ2 draft PR 1372 at 82aa19e0: how many marks must you read before you know where you are?~~
+~~           | rerun the script, count one track with your own code, then say whether each conclusion follows from what was run~~
+~~           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WALKBACK1_Indus.md~~
+~~           | -> dispatch/returns/WO-WALKBACK1/Indus.md~~ RETURNED 2026-12-30 (OPT-IN, HOLD)
 ```
 
 ## GLM to do (Perplexity, GLM)
