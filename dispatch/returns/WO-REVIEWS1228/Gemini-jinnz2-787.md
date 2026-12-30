@@ -10,8 +10,7 @@ family       Gemini, exact version not exposed to its session: VOID
 blind        no other return on this part opened (self-report)
 route        the pasted text is kept privately, word for word, beside a shorter copy that came earlier the same day
 held         the answer isn't here because the second reader still has this part to do. It goes up when that read is in
-a later read two questions are asked again, as a read of its own: dispatch/orders/WO-REVIEWS1228_787-later-read_Gemini.md. If it comes,
-             it gets its own file and the two are never merged
+a later read in 2026-12-30, in its own file: Gemini-jinnz2-787-later.md. The two are never merged
 ```
 
 If your return is still to come, there is nothing here you need.
