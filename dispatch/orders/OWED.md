@@ -2729,6 +2729,21 @@ open | REKEY-SUCCESSORS | from REKEY-RETIRED (closed): 25 retired ids -> 8 with 
      |                  | HVD_007 have no successor found. -> PR on JinnZ2/method-layer; owner decides
 ```
 
+## Open: a test file that cannot load (Rosetta-Shape-Core, seen 2026-12-29)
+```text
+why      tests/test_diagnostic.py skips itself when numpy is missing. The repository's own check doesn't install numpy, so the check is green and
+         the file is never run. With numpy it stops at the import, and a plain pytest run stops with it. Reported by Perplexity's
+         Research Engineer in Rosetta-Shape-Core PR 65; run again by Claude on main at 099f6bdd
+open | ROSETTA-DIAGNOSTIC-TEST | three names the test imports are not in src/rosetta_shape_core/diagnostic.py: DiagnosticReport, analyse_spectrum and
+     |                         | estimate_sync. The module has analyze_system (returns RegimeReport), spectral_analysis and synchronisation_estimate.
+     |                         | No commit in the history ever held a class DiagnosticReport, so this file has never passed
+     |                         | with the names put right in a scratch copy: 6 of 7 pass. test_diagnostic_report_creation fails: order_param comes out
+     |                         | None for a 2 by 2 matrix. Whether the test or the module is wrong there: VOID, nobody has looked
+     |                         | the other tests are fine with numpy: 852 passed, 1 skipped
+     |                         | to close: put the names right, settle order_param, and let the check install numpy so that the file runs
+     |                         | -> PR on JinnZ2/Rosetta-Shape-Core; any family with push; the owner decides the merge
+```
+
 ## Not labeled here
 ```text
 roll-call orders already addressed to every family (WO-TAIL1, WO-RECTRACE1, WO-FUELSPEC1, WO-AUDIOFIELD1,
