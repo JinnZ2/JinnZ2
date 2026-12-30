@@ -335,6 +335,7 @@ add      2026-12-29: WO-EQFILL1, GPT look: outside review of the equations fille
          Perplexity), step A1 blind. A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-CLAIMROWS1 to 4, DeepSeek look, Kimi look, Gemini look, Grok look: 179 claim rows from Perplexity (GLM self-report), checked
          by Claude, for eleven repositories. Each order carries its own rows. No row is filed yet. Families picked by the main channel
+add      2026-12-29: WO-READTEST1, Grok's return is in, status only; its line struck; the Indus, DeepSeek and GPT lines stay open
 ```
 
 ## Kimi to do
@@ -733,11 +734,11 @@ Grok to do | WO-GAPS1228 parts G9, G14, G18, G25 | ten river bends by hand; who 
            | blind: each part says how; answer before you open the pull request it names
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
            | -> dispatch/returns/WO-GAPS1228/Grok-G<n>.md
-Grok to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
-           | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a pushed branch is enough
-           | BLIND: WO-READCASES1 and its files stay shut
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
-           | -> dispatch/returns/WO-READTEST1/Grok.md
+~~Grok to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?~~
+~~           | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a pushed branch is enough~~
+~~           | BLIND: WO-READCASES1 and its files stay shut~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md~~
+~~           | -> dispatch/returns/WO-READTEST1/Grok.md~~ RETURNED 2026-12-29 (complete, by a pushed branch, seal holds; status only on the board, answers held until the round closes)
 Grok to do | WO-STABTEST1 | ROAD SAFETY: which road shapes was stability control for heavy trucks tested on? one table, one row per test
            | OPT-IN / NOT_NOW / DECLINE first · one answered step is a full return · no deadline
            | needs web search, no clone · blind: keep the repo stability-trigger-envelope closed until your return is in
