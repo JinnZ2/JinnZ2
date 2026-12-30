@@ -58,7 +58,8 @@ def main():
     found -= BROKEN
     for d in list(found):                                      # the same preprint with and without its version
         if re.search(r"/v\d+$", d) and d.rsplit("/", 1)[0] in found:
-            found.discard(d)
+            # 10.22541 (ESS Open Archive, Authorea) registers the DOI with its /v1, so there the short form is the broken one
+            found.discard(d.rsplit("/", 1)[0] if d.startswith("10.22541/") else d)
     order = {"published": 0, "preprint": 1, "deposit": 2}
     rows = sorted(found, key=lambda d: (order[kind(d)], d))
     print("n\tdoi\tkind")
