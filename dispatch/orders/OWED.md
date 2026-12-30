@@ -397,6 +397,8 @@ add      2026-12-30: WO-RELOOK1230, three second looks at drafts GPT has mended:
 add      2026-12-30: WO-WEB13 NOTE-1, GPT to do: ten numbers off one table, a second reading. WO-STUDYLEADS2, Luna look: draft PR 30 in the component repo
 add      2026-12-30: WO-CAPWORD1 has one more line, "opened". The questions are the same. Both hashes are on the open lines
 add      2026-12-30: WO-BUSRULES2, Kimi look: four parts of the bus rules, draft PR 1392. Two of them mend what WO-BUSRULES1 found. No merge
+add      2026-12-30: WO-EQFILL2, Kimi look: Rosetta-Shape-Core PR 67 at fdc86bbe. WO-ORBITS5, GPT look: orbital-phycom PR 20 at ce1c4c36. No merge.
+         WO-EQFILL1, GPT look: what is still open moves to fdc86bbe, without the checker run
 add      2026-12-30: Gemini look WO-STUDYWATCH4 (weekly study watch 2026-12-30, Drive only). Page checks of the hits not addressed;
          the owner chooses a page-reading family
 ```
@@ -739,6 +741,11 @@ Kimi look | WO-BUSRULES2 | four parts of the bus rules, draft PR 1392 at 63a2bc2
           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL for each part; it does not merge · one step is a full return · no deadline
           | not blind, but do steps 1 and 2 before you open the earlier look; the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES2_Kimi.md | -> dispatch/returns/WO-BUSRULES2/Kimi.md
+Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (Claude and DeepSeek authors): where is each of 18 equations false as written, and which false line does the checker let by?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, HOLD or REVIEW_FAIL for each question; it does not merge · one question is a full return · no deadline
+          | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL2_Kimi.md | -> dispatch/returns/WO-EQFILL2/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -2424,6 +2431,13 @@ GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: 
          | That is a full answer, not a fault
          | RETURNED IN PART 2026-12-30: rows 30 to 39 are in, REVIEW_FAIL (GPT-2.md). With GPT.md all 39 rows are read
          | still open: the rest of A4, the new-equation part and the checker run, in a file of their own -> dispatch/returns/WO-EQFILL1/GPT-3.md
+         | MOVED 2026-12-30 to fdc86bbeddbeb019175389215894699d66105d3f: read what is still open there. Left: the entries A4 has NOT TESTED, and the 9 new equations with their
+         | limits. The checker run is dropped. None of the entries still open changed between the two commits. First line of GPT-3.md: the new commit
+GPT look | WO-ORBITS5 | outside look at orbital-phycom PR 20 at ce1c4c36 (Claude, GLM and DeepSeek authors): does each force push the right way, and is a receiver on the wrong air turned away?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, HOLD or REVIEW_FAIL for each question; it does not merge · one question is a full return · no deadline
+         | question 1 first, by the script in the order; keep dispatch/returns/WO-ORBITS1/ shut until all four are written · needs numpy and scipy
+         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS5_GPT.md | -> dispatch/returns/WO-ORBITS5/GPT.md
 ~~GPT look | WO-CARELEDGER1 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at bf7e2e6b (Claude author): can joules price care, or does the way it counts decide that?~~
 ~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline~~
 ~~         | needs web access and Python 3.9 · step 1 is blind: open the order first, and keep the page closed until your own prices are written down~~
