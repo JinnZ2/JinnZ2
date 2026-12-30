@@ -81,3 +81,16 @@ FALSIFIER / break condition: no reduction or increase in transfer errors, loss o
 OPEN: exact fixtures, independent scoring/rubric review, sample and isolation plan, operational cost, cross-family replication, empirical validation. No new tests launched or keys opened. Request a different-family reviewer to challenge the proposal (including whether it adds value beyond existing reader notice), then decide on a fresh scoped experiment. If evidence supports adoption, use existing G9/G11 and review gates; this document itself alters none.
 
 Exploration stays isolated from decisions and deployments; only synthetic math/model exercises here. No use as a decision system about a person.
+
+## Calibration amendment · 2026-12-30
+
+PROPOSED Replace B with three arms crossed with A. Keep ordinary response as descriptive baseline. Primary contrast is structured versus active control. Use the same item, app build, time limit, reasoning setting, five numbered operations and 250-word response cap, one fresh session per allocation.
+
+Structured: State scope. Map relations. Solve carefully. Check correspondence. Test boundaries.
+Control: Restate question. Organize information. Solve carefully. Check arithmetic. Summarize result.
+
+Both cues have ten words. Match rendered token counts per tokenizer before freezing by selecting neutral synonymous phrasing, recheck semantic separation blind, exclude unmatched pairs before randomization. Balance order within family and representation. Record actual tokens and time, report effort imbalance and sensitivity separately. Equal budgets cannot guarantee identical internal work. Compare transfer-error counts over scorable paired items with discordances in both directions and determinate accuracy alongside. If the gain is only over ordinary answers, the specific mechanism remains unresolved.
+
+DERIVED Density calculation for the original line, integer t ≥ 2. Reduce ((t−1)²,4t,(t+1)²) by their gcd (1 or 4). Quality q is log c / log rad(abc), where rad takes distinct prime factors. Odd primes divide at most one of the three consecutive integers, and removing powers of two changes the radical by at most a factor two. Thus log rad(abc) = log rad((t−1)t(t+1)) + O(1).
+
+Put D(n)=log(n/rad(n)). For n uniform through N its mean is bounded by Σ_p Σ_{k≥2} log(p)/p^k = Σ_p log(p)/(p(p−1)) < ∞, by counting multiples and comparison with Σ log(n)/n². The shifted three-term sum has bounded mean too. Discard t < √N (density zero). By Markov the fraction with sum exceeding ε log t is O(1/(ε log N)). Hence outside a set of vanishing proportion at each fixed tolerance, the denominator divided by log t tends to 3, the numerator to 2. This proves natural-density convergence to 2/3 only.
