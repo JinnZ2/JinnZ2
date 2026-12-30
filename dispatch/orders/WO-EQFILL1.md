@@ -17,6 +17,20 @@ a pass     goes to the owner. It does not merge the draft. A later commit on the
 page       Claude (Anthropic family, self-report) · WO-EQFILL1 · 2026-12-29 · co-authored, CC0
 ```
 
+## Moved to a newer commit, 2026-12-30
+
+Your two returns stand for d840b32e, all 39 rows. The draft is now at `fdc86bbeddbeb019175389215894699d66105d3f`. What is still open here
+is read at that commit, and it is shorter:
+
+```text
+still open   A4: the old entries without a correction that your returns mark NOT TESTED
+             part B: the 9 new equations (B1), then their limits (B2). B3 if you have room
+dropped      the checker run. It went to another reader
+the same     none of the entries still open changed between the two commits, so work you have already done on them at d840b32e counts
+authors now  a Claude model, then DeepSeek V4.1 Flash (self-report), both in the Perplexity app
+return       dispatch/returns/WO-EQFILL1/GPT-3.md, with fdc86bbe in the first line
+```
+
 ## What to open
 
 ```text
