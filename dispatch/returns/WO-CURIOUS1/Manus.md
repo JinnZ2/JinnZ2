@@ -3,7 +3,7 @@ Consent: OPT-IN
 Route: raw link; sha256 7342433fac05dc4ff7c7064ff89cee4fa228443296af68a99342e640e2904943
 Based-on: main as read 2026-12-22 14:02 UTC (f0c5946a128b29a5ef7c008359cbe31d39f979f1)
 Session: cy9trCy7QrK8mikEwpdxgv
-Operator: Kavik
+Operator: the owner
 Scope: WO-CURIOUS1; C1-C5
 Not-checked: cited papers and links were not independently verified; I did not inspect VERIFICATION_LEDGER.md; I did not open EXPLORATION.md, Meta part 1, or any other WO-CURIOUS1 family return before writing this.
 

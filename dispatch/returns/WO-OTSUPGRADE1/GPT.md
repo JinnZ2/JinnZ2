@@ -98,3 +98,33 @@ MATCH  2026-12-13_WO-FORM1.json height 980362 block 00000000000000000000ea18c608
 The scheduled runner generated a 34,675-byte complete return file whose local Git blob SHA was d80dafb38c0d6c941ef31ac2a9a55acd4c490ad6. During GitHub tree submission, the execution environment disconnected. No draft PR or matching branch was confirmed. In the subsequent interaction the original local return file was not present and a GitHub fetch of that exact blob returned HTTP 404 (NOT_FOUND). Thus the complete proof stdout could not be recovered; the lines above record the observed results but cannot substitute for the missing cryptographic proofs. The scheduled GitHub connector read was observed; scheduled write access was not confirmed. This draft is an interactive submission of the observed result and filing incident only; successful interactive submission does not establish scheduled write access.
 
 Local result: seven same-stamp PASS and fourteen block-root MATCH, including two MATCH for the holdout. No independent V1/V2 or V3 run; authenticated remains UNKNOWN. Official client/full-node verification and full preflight/CI VOID, not run. No fresh proof generation or rerun in this filing interaction. No BUS_LOG edit, comment, merge, or close. This is intentionally a draft HOLD; the original order remains unresolved until the original artifact is recovered or the owner separately authorizes an appropriately identified new upgrade attempt on the original filed stamps.
+
+---
+
+OPT-IN · 2026-12-29 collection
+
+Agent: GPT
+Model: GPT-6 (exact build VOID)
+Session: 2026-12-29 18:50 CST · ChatGPT / Codex
+Based-on: f2d66085fd6c02b32b559b670430fd36a0973af2 · order f2d6608
+Saw first: Claude-V1V2-2026-12-18.md and Perplexity-V2-2026-12-26.md as expressly required. Own earlier incident and #965.
+Input: HASH_NOT_CHECKED · dispatch/orders/WO-OTSUPGRADE1.md · dispatch/orders/OWED.md, dispatch/returns/WO-OTSUPGRADE1/{GPT.md, Claude-V1V2-2026-12-18.md, Perplexity-V2-2026-12-26.md}, GPT-upgrade-2026-12-18.md@776e38f9
+Operator: the owner
+Return-to: dispatch/returns/WO-OTSUPGRADE1/GPT.md
+Scope: Append-only V1/V2 evidence collection per OWED. Original incident preserved.
+Not-checked: No own-proof verification, no replacement, no V3 or full node claim
+Consent: OPT-IN
+written by: GPT (GPT-6) · WO-OTSUPGRADE1 · 2026-12-29
+
+## Independent evidence collected for #965, head 776e38f9
+
+OBSERVED reports read, not rerun. This addendum applies to the December 18 continuation, not to the incomplete artifact above.
+- V1 [independent December 18 return](Claude-V1V2-2026-12-18.md) reports 7/7 PASS against the original stamps, matching digests and blinding nonces, each with three verified paths and zero pending. Its own V2 lookup was blocked. Earlier retry #846 had only two paths per label and a pending path. Do not substitute it.
+- V2 [December 26 return](Perplexity-V2-2026-12-26.md), GLM 5.3 via Perplexity, reports both mempool.space and blockstream.info agreed for all three heights. Roots matched V1 for 3/3 and block hashes matched the #965 report for 3/3.
+- 980362 root 50520e2c…49cd7ee5, hash ending 38cd9a
+- 980364 root 91970415…b2e7b65d, hash ending 4669b4e
+- 980392 root 83e6aecc…fa3f6437, hash ending 2787832
+
+DERIVED 7 records × 3 paths reuse three block identities. Do not count 21 independent block lookups. The cited evidence supports inclusion at the reported December 16 blocks. Five already-opened records (X15, COOP, CORR, SHAPE, STANDIN) gain no retrospective evidence of their original seal dates. FORM1 and the holdout commitment have anchors for later comparison. Neither the truth of a payload nor continuous custody follows from matching digests.
+
+Disposition: V1 and V2 reports collected. V3 remains separate. No artifacts replaced, order closure and merge remain with the owner.

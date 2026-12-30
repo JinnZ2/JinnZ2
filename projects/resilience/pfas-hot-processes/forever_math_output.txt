@@ -1,0 +1,81 @@
+1. WHICH WAY IS DOWN  dG, kJ per mol of reaction as written
+                                                        25C     400C     900C    1100C    1450C
+CF4 + 2 H2O -> CO2 + 4 HF   (water as partner)         -147     -251     -391     -447     -544
+CF4 + 2 CaO -> CO2 + 2 CaF2 (lime as partner)          -646     -655     -673     -683     -706
+CF4 + O2    -> CO2 + 2 F2   (air alone)                 494      436      359      328      276
+2 HF + CaO  -> CaF2 + H2O   (the catch)                -249     -202     -141     -118      -81
+  (CaF2 melts at 1418 C; the 1450 C lime figures treat it as solid: rough)
+
+2. HOW LONG  half-life of the first break
+                             25C        400C        600C        850C       1000C       1100C       1250C       1450C
+PFOS (first break)   3.56e+22 yr      2.64 d      7.28 s     3.11 ms  1.3e+02 us       22 us      2.5 us     0.25 us
+C2F6                 3.87e+45 yr 5.87e+05 yr        12 d      3.83 s     22.3 ms     1.34 ms       40 us     0.95 us
+CF4                  1.79e+71 yr  2.4e+17 yr 3.71e+07 yr     1.65 yr      13.7 h  1.11e+03 s      9.46 s     60.1 ms
+  25 C column = rate law run far outside its measured range: a size, not a prediction.
+
+   temperature for 99.99% gone (of that molecule fed), held evenly
+                         0.5 s       1 s       2 s       5 s      10 s
+PFOS (first break)       755 C     732 C     709 C     681 C     661 C
+C2F6                     983 C     961 C     940 C     913 C     893 C
+CF4                     1471 C    1440 C    1410 C    1372 C    1344 C
+   check against points not used in the fit (99% in 2 s): C2F6 919 C vs 930 published; CF4 1381 C vs 1380
+
+   percent of the molecule fed that is left, by gas path
+   sludge burner 850 C 2 s           PFOS     <1e-9  C2F6      69.6  CF4       100
+   precalciner 900 C 5 s             PFOS     <1e-9  C2F6     0.295  CF4       100
+   waste-burner rule 1100 C 2 s      PFOS     <1e-9  C2F6     <1e-9  CF4      99.9
+   slag furnace 1300 C 2 s           PFOS     <1e-9  C2F6     <1e-9  CF4      55.7
+   cement gas floor 1200 C 8 s       PFOS     <1e-9  C2F6     <1e-9  CF4      87.5
+   cement flame core 1800 C 1 s      PFOS     <1e-9  C2F6     <1e-9  CF4     <1e-9
+   Heat alone, evenly held. Cold lanes make real furnaces need more; flame H and OH help some.
+
+3. THE CATCH  HF left over lime at equilibrium, 10% steam, 1 bar (pure solids: shows the slope, not a plant value)
+     400 C        0.00472 ppm HF
+     600 C           1.61 ppm HF
+     900 C            230 ppm HF
+    1100 C       1.81e+03 ppm HF
+    1300 C       7.93e+03 ppm HF
+    1400 C       1.43e+04 ppm HF
+
+4. GLADSTONE KILN 2, 2017: could that trial have seen the fluorine?
+   fluorine in with foam               3.0 kg/h   (0.3% F of about 1 t/h foam)
+   adds to clinker if all caught      15.0 mg/kg, on a background of 730 to 1400
+   stack reading if NONE is caught     6.6 mg/m3 HF, permit limit 50
+   stack reading of 0.05 mg/m3 F  =   0.80 % of foam fluorine
+   the report's 0.045 against 0.031 mg/m3, if foam was on = 0.26 % of foam fluorine out as HF (its text says foam was off)
+   1% of foam fluorine leaving as CF4 =   72 ug/m3; methods report CF4 down to about 3 to 6
+   so the gas side can see about      0.07 % of foam fluorine as CF4; the clinker side cannot see any
+   potlining ash days, clinker F out / ash F in (raw-meal F not counted, so this runs high):
+   87% 87% 80% 95% 94% 105% 66% 65% 74% 119%   sum 86%
+   ash F fed 4.2 to 9.4 t/day; foam F at 1 t/h 0.07 t/day
+   water heat: 5.7 GJ/t to 1450 C, 6.7 to 1800 C, 3.1 still lost at a 350 C exit; kiln burns about 700 GJ/h
+
+5. FLUORINE BOUGHT vs FLUORINE IN THE WASTE
+   F in CaF2 48.7% by mass, in AlF3 67.9%, in PTFE 76.0%, in PFOS acid 64.6%
+   one 5000 t/day kiln, +0.1% F in clinker           5.0 t F/day =   1650 t F/yr
+   aluminium cells, 20 kg AlF3 per t metal          13.6 kg F/t
+   US metallurgical fluorspar imports 2025e, 20 kt    9.7 kt F/yr at most (if pure CaF2)
+   world fluorspar mined 2025, 10 Mt                 4.9 Mt F/yr at most
+   US military foam waiting, 2 M gal = 7570 t        23 t F at 0.3% F, 151 t at 2% (0.2 to 2% = brands listed in the 2017 report)
+      = 4.5 to 30 days of ONE kiln's mineralizer, but 315 days of feeding at 1 t/h: water sets the pace
+   EU fluoropolymer waste 2020, 23.5 kt/yr        13.9 to 17.9 kt F/yr (all PVDF .. all PTFE) = 8 to 11 such kilns
+   foam needed to carry one kiln's 0.1% F           69 t/h, nearly all water = 397 GJ/h: cannot be done with foam
+
+CHECKS
+  pass  H298 CF4
+  pass  H298 CaF2
+  pass  H298 CaO
+  pass  H298 HF
+  pass  H298 CO2
+  pass  H298 O2
+  pass  H298 F2
+  pass  join CF4 at 1000 K
+  pass  join HF at 1000 K
+  pass  join CO2 at 1200 K
+  pass  join H2O at 1700 K
+  pass  join O2 at 700 K
+  pass  air alone is uphill, water and lime downhill at every T listed
+  pass  held-out C2F6 point within 25 C
+  pass  held-out CF4 point within 25 C
+  pass  catch weakens as it gets hotter
+  pass  water heat near 5 to 7 GJ/t

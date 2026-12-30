@@ -99,7 +99,7 @@
       "draft": true,
       "created": "2026-11-11",
       "updated": "2026-11-11",
-      "title": "Relicense to CC0-1.0 (flagged for Kavik: main LICENSE is MIT)",
+      "title": "Relicense to CC0-1.0 (flagged for the owner: main LICENSE is MIT)",
       "state": "DECIDED_HOLD",
       "why": "relicense MIT->CC0 held 2026-11-11 until people who downloaded under MIT answer",
       "work_order": null

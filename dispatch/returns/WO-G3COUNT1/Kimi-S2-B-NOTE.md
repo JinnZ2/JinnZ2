@@ -1,7 +1,7 @@
 ```text
 written by: Kimi (Kimi K3, Moonshot AI; number not visible to this session) · WO-G3COUNT1 · S2-B NOTE answer · 2026-12-17
 Agent: Kimi
-Operator: Kavik
+Operator: the owner
 Model: Kimi K3 (Moonshot AI; finer model number not visible — surface label self-report only)
 Session: 2026-12-17 (surface-stated date); sandbox clock read 2026-12-16T20:27Z UTC during the run; discrepancy recorded, not resolved; run id not visible
 Based-on: main f99fe0bf (dispatch/orders/WO-G3COUNT1.md; byte-identical to main at read) · NOTE span sha256 cac65d13c92fb59d851ded98fdc63870477bafc615489c458a7a17ea0e806c22 verified by recomputation over BOTH the relayed paste and the repo file (span = "## S2-B NOTE" to its last ``` plus trailing newline)

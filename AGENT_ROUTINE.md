@@ -129,7 +129,7 @@ Thin inference is marked (`*thin` or `volume: thin`). Disagreement with an earli
 
 - Assume another agent may be working in the same repository now. Resync is not optional.
 - Read open PRs touching your paths before submitting; name them in yours.
-- One concern per PR. Index and content updates go in separate commits.
+- One concern per PR. Index and content updates go in separate commits. One run's returns to the bus count as one concern: they share a PR, one commit to each return.
 - Never rebase, amend or force-push a branch you did not create.
 - A run that may be cut off (tokens, context limit, reception, a scheduled run that piles into one conversation)
   keeps a TN23 checkpoint: `tools/dispatchtools/order_packet.py init` on the order at the start, `mark` after each
