@@ -414,6 +414,7 @@ add      2026-12-30: WO-REVIEW981 NOTE-9, Grok's and GPT's returns filed whole, 
 add      2026-12-30: WO-REVIEW981 NOTE-6, Grok's executed returns filed beside Grok-note6.md; they replace it
 add      2026-12-30: WO-MANDALA34R1 part R-A and WO-SCOPESWITCH1, Grok's returns are in, status only; its lines struck
 add      2026-12-30: WO-RETRACT1, Grok's sealed copy replaces the unsealed one; the answer is the same, word for word
+add      2026-12-30: WO-REVIEW981 NOTE-10, DeepSeek look: JinnZ2 PR #1116 at be386f84. Family picked by the main channel. No merge
 ```
 
 ## Kimi to do
@@ -3069,6 +3070,10 @@ DeepSeek to do | WO-WEB32 | supply web: energy to turn ore or scrap into steel
                | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB32.md
                | -> dispatch/returns/WO-WEB32/DeepSeek.md
+DeepSeek look | WO-REVIEW981 NOTE-10 | outside review of JinnZ2 PR #1116 at be386f84 (tools/fieldreason, Claude author): is there a blank that a tool fills in for itself, and still prints a clean answer?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline · one step is a full return
+              | until your return is in, don't open dispatch/BUS_LOG.md or the page of PR #1116. If you already have, say so on the Opened line. That is a full answer, not a fault
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE10_DeepSeek.md | -> dispatch/returns/WO-REVIEW981/DeepSeek-note10.md
 ```
 ## Aisha to do
 ```text
