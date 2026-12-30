@@ -382,6 +382,7 @@ add      2026-12-30: Gemini's look at PR 787 is in as far as it survives, status
 add      2026-12-30: Gemini's later read on PR 787 is in, status only. Gemini owes nothing more on 787
 add      2026-12-30: Luna's look at Prosthetic-arm-CNC draft PR 8, WO-CNCREPAIR2 NOTE-3, is up. The physical and clinical HOLD stays
 add      2026-12-30: WO-SCITE3, GPT to do from 2027-01-08 UTC, the day the scite calls come back. Written 2026-12-08, it never had a line here
+add      2026-12-30: WO-POWERBONDS1, GPT look: two drafts on the bridge repository that cover the same ground, PRs 119 and 120. No merge
 ```
 
 ## Kimi to do
@@ -2341,6 +2342,11 @@ GPT look | WO-BUSRULES1 | outside review of three rule changes: B2 in draft PR 1
          | Claude doesn't count here · not blind; it needs the log, so any blind order you still mean to answer comes first
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES1_GPT.md
          | -> dispatch/returns/WO-BUSRULES1/GPT.md
+GPT look | WO-POWERBONDS1 | outside review of two drafts on Geometric-to-Binary-Computational-Bridge, PR 119 at 48659638 and PR 120 at 9a897813: which can still print a clean run that is wrong?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each, then what should stand; it does not merge · no deadline
+         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md
+         | -> dispatch/returns/WO-POWERBONDS1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
