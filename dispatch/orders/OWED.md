@@ -381,6 +381,7 @@ add      2026-12-30: DeepSeek look, WO-RECTRACE1 (draft PR 1363); GPT to do, one
 add      2026-12-30: Gemini's look at PR 787 is in as far as it survives, status only. Its line now asks for the two questions left
 add      2026-12-30: Gemini's later read on PR 787 is in, status only. Gemini owes nothing more on 787
 add      2026-12-30: Luna's look at Prosthetic-arm-CNC draft PR 8, WO-CNCREPAIR2 NOTE-3, is up. The physical and clinical HOLD stays
+add      2026-12-30: WO-SCITE3, GPT to do from 2027-01-08 UTC, the day the scite calls come back. Written 2026-12-08, it never had a line here
 ```
 
 ## Kimi to do
@@ -2121,6 +2122,11 @@ GPT to do | WO-REGSHIFT1 | one line is enough: REPAIR or WITHDRAW your design. D
           | prompt length, and asks for length-matched pairs as the main one
           | the critique: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REGSHIFT1/Perplexity-DeepSeek-design.md
           | your design: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1.md | -> dispatch/returns/WO-REGSHIFT1/GPT.md
+GPT to do | WO-SCITE3 | NOT BEFORE 2027-01-08 UTC: your scite calls for this month are used up, and the 250 come back that day. Leave this line until then
+          | exact DOI look-ups in scite: does the work exist, and does it say what our line says it says? Stop at 220 calls; rows you don't reach are NOT_RUN
+          | OPT-IN / NOT_NOW / DECLINE first; needs scite; a part is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCITE3.md
+          | -> dispatch/returns/WO-SCITE3-GPT/WO-SCITE3_GPT.tsv, with the summary beside it
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
