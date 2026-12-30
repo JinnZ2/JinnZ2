@@ -160,14 +160,17 @@ plants an error it ought to catch, runs it, and sees it fail.
 which      each check whose pass the return relies on: a test suite, a checker, a script that compares numbers.
            Not a reading, a quote or a judgment: there is no check to break
 plant      one error at a time, on a scratch copy. One that would matter to the claim: a wrong sign, a dropped
-           row, a limit moved past its edge. A change that alters nothing the check could see proves nothing
+           row, a limit moved past its edge. A change that alters nothing the check could see proves nothing, and
+           one that breaks everything proves little: pick the kind of error this claim would really go wrong by
 run        the same command as the real run, with old bytecode cleared (python -B, no __pycache__; H-1 below)
 look       it must fail for the reason planted, not because the file broke
 after      throw the copy away. Nothing planted is committed, pushed, or shown to a reader as real
 never      on main, a live machine, or a sealed or blind packet
 who        better someone who didn't write the check. The author's own planting counts, and says so
 already    planted before, on the same file with the same hash? Name that record. No new run
-cost       one extra run for each check relied on. Nothing for a return with no check in it
+can't      no scratch copy, or a check that is locked: NOT RUN, and say which
+cost       one extra run for each check relied on, and the thought it takes to pick an error that matters, which is
+           the larger part. Nothing for a return with no check in it
 ```
 
 The return carries one `planted:` line for each such check, under its step lines:
