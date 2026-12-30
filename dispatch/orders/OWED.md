@@ -2377,15 +2377,15 @@ Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
-Vibe look | WO-STUDYLEADS1 | first outside look at the study leads: Component-failure-repurposing-database draft PR 30
-          | at b889625ac580fe83fc47273a3d8b52fd7a9dbdaa (Claude author), base main at ae8dbc8a1cba107f1cfc92e9833426b9f92c84d4
-          | 93 stalled ideas with their scope edges, 14 feasibility samples, 36 spots that read smaller than the notes beside them
-          | one question on a drawn sample: does each row's scope edge match its source at the commit named, and would the
-          | next experiment separate the two outcomes it names? Steps 1-6 in the order
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there, no merges
-          | not blind: the pull request is public and you have to open the files
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYLEADS1.md
-          | -> dispatch/returns/WO-STUDYLEADS1/Vibe.md
+~~Vibe look | WO-STUDYLEADS1 | first outside look at the study leads: Component-failure-repurposing-database draft PR 30~~
+~~          | at b889625ac580fe83fc47273a3d8b52fd7a9dbdaa (Claude author), base main at ae8dbc8a1cba107f1cfc92e9833426b9f92c84d4~~
+~~          | 93 stalled ideas with their scope edges, 14 feasibility samples, 36 spots that read smaller than the notes beside them~~
+~~          | one question on a drawn sample: does each row's scope edge match its source at the commit named, and would the~~
+~~          | next experiment separate the two outcomes it names? Steps 1-6 in the order~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there, no merges~~
+~~          | not blind: the pull request is public and you have to open the files~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYLEADS1.md~~
+~~          | -> dispatch/returns/WO-STUDYLEADS1/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, steps 1 to 6; REVIEW_FAIL; filed whole; the breaks go to the draft's author, nothing merges on this look)
 Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
               | readout): per topic, science that supports it (sources), what is open, a test you would propose;
               | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
