@@ -402,6 +402,7 @@ add      2026-12-30: WO-EQFILL2, Kimi look: Rosetta-Shape-Core PR 67 at fdc86bbe
 add      2026-12-30: Gemini look WO-STUDYWATCH4 (weekly study watch 2026-12-30, Drive only). Page checks of the hits not addressed;
          the owner chooses a page-reading family
 add      2026-12-30: GPT look WO-STUDYWATCH4 GPT: page check of the 32 hits in the Dec 30 study watch (GPT picked for page access)
+add      2026-12-30: WO-FAILSHAPE5, Luna look: Component-failure-repurposing-database draft PR 33 at 7a3a2cca. Family picked by the main channel. No merge
 ```
 
 ## Kimi to do
@@ -1705,6 +1706,11 @@ Luna look | WO-STUDYLEADS2 | Component-failure-repurposing-database draft PR 30 
           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
           | not blind to the pull request, but don't open an earlier review of it before yours is in
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYLEADS2.md | -> dispatch/returns/WO-STUDYLEADS2/Luna.md
+Luna look | WO-FAILSHAPE5 | can eight steps find a failure they were never shown? Component-failure-repurposing-database draft PR 33 at 7a3a2cca (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part · no deadline · T1 alone is a full return · read only there, no merge
+          | the order says what to leave closed until your answer is written: open it before anything else
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so, with how much of it you read. That is a full answer, not a fault
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE5.md | -> dispatch/returns/WO-FAILSHAPE5/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
