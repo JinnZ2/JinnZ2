@@ -1,0 +1,19 @@
+# The short lists in dispatch/orders/open/ must match the board, dispatch/orders/OWED.md.
+# To mend a red check: python3 tools/owed_lists.py --write, then commit the lists with the board change.
+name: owed-lists
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+permissions:
+  contents: read
+jobs:
+  lists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: test the tool
+        run: python3 tools/test_owed_lists.py
+      - name: compare the lists with the board
+        run: python3 tools/owed_lists.py --check
