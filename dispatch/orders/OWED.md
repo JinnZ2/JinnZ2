@@ -1306,6 +1306,8 @@ GLM to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/sor
 ~~           | status 2026-12-23: draft 1 (session 2135f26c) SET ASIDE, kept private, unused (it followed K2's patterns).~~
 ~~           | NEW REQUEST: a fresh GLM session that never saw K2 writes a new K1; owner paste: dispatch/orders/WO-ERRCORR1_K1_paste_GLM.md~~
 ~~           | -> one code block to the OWNER, NOT the bus (owner 2026-12-23 06:19 UTC "yes on glm")~~ RETURNED 2026-12-23 (draft 2, session ff005e39, Perplexity Computer, memory on, disclosed; 7 items replaced on Claude's check; 30 items, sealed; manifest K1_seal_manifest.json)
+GLM to do | five old orders of yours | closed in the log on 2026-12-30 as met or replaced: WO-NEWSTUDY3, WO-NEWSTUDY4, WO-CLAIMGAP1,
+          | WO-COMP1, WO-GAPMAP1. Nothing to do if that's right. To reopen one, post a new OPEN line for it
 GLM to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are
           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md
