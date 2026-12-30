@@ -388,6 +388,7 @@ add      2026-12-30: WO-ARROWS2, Kimi look: does each report say what our drawin
 add      2026-12-30: WO-WALKBACK1, Indus look: the three kinds of marks in JinnZ2 draft PR 1372. New section, Indus look. No merge
 add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-plants page, at a fixed commit, two questions blind. No merge
 add      2026-12-30: WO-OPENLISTS1, DeepSeek look: a short list of open lines for each family, draft PR 1381. This board stays the source. No merge
+add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It said "Repo-access family", so no family's check pulled it up
 ```
 
 ## Kimi to do
@@ -460,6 +461,11 @@ Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can 
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Kimi-CODE_cobol.md~~ RETURNED 2026-12-29 (CODE_cobol, through the owner, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
+Kimi to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;
+           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone
+           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one row is a full return; no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1C.md
+           | -> dispatch/returns/WO-CURRENCY1C/Kimi.md
 Kimi to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
@@ -1676,9 +1682,9 @@ Gemini to do | EVERY ORDER, standing | never write the owner's name, neither the
 ~~             | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Gemini.md~~ RETURNED twice: Perplexity scheduled seat 2026-12-22 (Gemini.md, PR 1050, merged 2026-12-23 by evidence; runner table in WO-CURIOUS1/README.md); web/chat seat 2026-12-23 (Gemini-chat.md, owner paste; read the order labels only, no pull contents)
 ~~Gemini to do | WO-CURRENCY1C | currency update, collapse/earth cluster: rows R1 R8 R9 R14 R15 R19 R30 of~~
 ~~           | dispatch/work/currency/SWEEP_2026-12-21.md; R1 first; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1C/Gemini.md~~ R2 RETURNED 2026-12-23, owner relay, PARTIAL: literature check + proposed S-move blocks for all 7 rows; every R1 repo quote and M-move BLOCKED (no repo access), filed by Claude as dispatch/returns/WO-CURRENCY1C/Gemini.md
-Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;
-           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone
-           | -> dispatch/returns/WO-CURRENCY1C/<Family>.md
+~~Repo-access family to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;~~
+~~           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone~~
+~~           | -> dispatch/returns/WO-CURRENCY1C/<Family>.md~~ RELABELED 2026-12-30: it named no single family. It is Kimi's line now, under "Kimi to do"
 ~~Gemini to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
 ~~             | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
 ~~             | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
