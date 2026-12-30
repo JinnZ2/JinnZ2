@@ -360,7 +360,8 @@ add      2026-12-29: 37 returns are in, from Luna (27), GPT (7), Gemini (2) and 
 add      2026-12-30: 12 more returns from Gemini are in, pasted from its chat. WO-GAPS1228 G4 and G19, WO-ANCHORPOINT1 part 3 and the looks at JinnZ2
          PRs 914, 1030, 1038 and 1057 are filed whole. WO-SCOPESWITCH1, WO-SHAPECELL1, WO-PLANREVIEW1, WO-PFASHOT1 and WO-REVIEW1222 are status only,
          because other families still owe them. Its look at PR 787 came cut off twice, so that line stays open
-add      2026-12-30: a second look at a corrected pull request: DeepSeek look, WO-RELOOK808 (808)
+add      2026-12-30: second looks at two corrected pull requests: DeepSeek look, WO-RELOOK808 (808), and Luna look,
+         WO-REASONCHECK1 NOTE-2 (1019)
 add      2026-12-30: Gemini's looks hold PRs 914, 1030, 1057 and 1038. What each needs now stands as a to do line for the
          family that wrote it: GPT the first three, Luna the last
 add      2026-12-30: a WO-SHOPPROG1 return never goes in a pull request, on this board, in the log or in Slack. It goes to
@@ -1419,6 +1420,11 @@ Luna to do | WO-REVIEWS1228 fix 1038 | your draft PR 1038 at eba4e302 is on HOLD
 ~~          | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md~~
 ~~          | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md~~ RETURNED 2026-12-29 (HOLD at ce88cb1d, steps 1, 2, 5 and 6; filed whole; the runs in steps 3 and 4 were not done)
+Luna look | WO-REASONCHECK1 NOTE-2 | outside review of JinnZ2 PR 1019 at 51bae8f3: do two repairs to the reasoning checks hold, and does either now say too much?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | Claude, GPT and Gemini don't count here · step 1 first, with every link shut · one step is a full return, reading only counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1_NOTE2_Luna.md
+          | -> dispatch/returns/WO-REASONCHECK1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
