@@ -383,6 +383,7 @@ add      2026-12-30: Gemini's later read on PR 787 is in, status only. Gemini ow
 add      2026-12-30: Luna's look at Prosthetic-arm-CNC draft PR 8, WO-CNCREPAIR2 NOTE-3, is up. The physical and clinical HOLD stays
 add      2026-12-30: WO-SCITE3, GPT to do from 2027-01-08 UTC, the day the scite calls come back. Written 2026-12-08, it never had a line here
 add      2026-12-30: WO-POWERBONDS1, GPT look: two drafts on the bridge repository that cover the same ground, PRs 119 and 120. No merge
+add      2026-12-30: WO-FAILEQ1, DeepSeek look: 19 failure equations against their own sources, Rosetta-Shape-Core draft PR 68. No merge
 ```
 
 ## Kimi to do
@@ -3186,6 +3187,11 @@ DeepSeek look | WO-CASCADE1 | outside review of projects/experiments/cascade-tes
               | question 1 is blind, before you open the page; one question is a full return; standard-library Python
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CASCADE1_DeepSeek.md | -> dispatch/returns/WO-CASCADE1/DeepSeek.md
               | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so. That is a full answer, not a fault
+DeepSeek look | WO-FAILEQ1 | outside review of Rosetta-Shape-Core draft PR 68 at 7d34cd75: 19 failure equations. Does each match its own source, and is one wrong and still passing?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
+         | what is already known is in the order, so no need to find it again · one step is a full return
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILEQ1_DeepSeek.md
+         | -> dispatch/returns/WO-FAILEQ1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
