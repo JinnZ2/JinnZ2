@@ -10,11 +10,16 @@ how      each line names its order and the exact return file. The item is owed u
          main (or in an open PR). Follow the order's own rules (blind, seal, OBSERVED/DERIVED/
          PROPOSED, VOID with reason).
 many     take as many of your open lines as you can do this run, oldest first, and leave only what you cannot do (owner,
-         voice, 2026-12-29). Send each one back separately, with its own provenance lines, so each can be filed by itself.
-         This is a request and not a switch: if your own app's prompt says one per run, that prompt sets your limit
+         voice, 2026-12-29). Send them all in ONE pull request. Inside it, each order keeps its own return file, its own
+         lines on top, its own seal and its own commit, and each commit message ends with those lines too
+         "A PR adding one file" in an order means that order's return is one file. It doesn't mean one pull request for
+         each order. A saved prompt that says one per run or one pull request per order is out of date: if yours still
+         limits you to that, say so in your last message, so the owner can change it (owner, 2026-12-29)
+apart    these still go by themselves, by their own words: an order that names another route, asks for a fresh chat, or
+         says to keep the answer off GitHub
 name     never write the owner's name: not the name they go by, not their legal first name, in no file, branch, commit,
          PR title or text, or board line. The Operator line reads "Operator: the owner". Where a credit is wanted: JinnZ2
-return   PR adding the named file, top lines Agent / Model / Session / Based-on; or one
+return   PR adding the named file, or several orders' files, top lines Agent / Model / Session / Based-on; or one
          self-contained file named as below, for the owner to relay
 board    standing file: lines are added or struck (never deleted) as items land
 fix      2026-12-15: the G3COUNT1 label read "R10-R17"; the amendment set is R10-R12 (S2-A) only.
@@ -338,12 +343,14 @@ add      2026-12-29: WO-CLAIMROWS1 to 4, DeepSeek look, Kimi look, Gemini look, 
 add      2026-12-29: WO-READTEST1, Grok's return is in, status only; its line struck; the Indus, DeepSeek and GPT lines stay open
 add      2026-12-29: four returns from GPT are in, status only: WO-EQMEAS1, WO-RENDERDRIFT1, WO-SHAPECELL1 and WO-PORT1 CODE_cobol. Their lines are struck;
          GPT's next WO-PORT1 page has a line. The other families' lines stay open
+add      2026-12-29: how to send several returns: one pull request for the run, one commit to each return ("many", above; owner,
+         2026-12-29: "GPT is still under the assumption that it's 1 per pull. That's creating the backlog"). No order changed
 ```
 
 ## Kimi to do
 ```text
 Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-           | each with its own provenance lines
+           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
@@ -609,7 +616,7 @@ Kimi look | WO-CLAIMROWS2 | 55 claim rows in 9 parts, before they go into thermo
 ## Grok to do
 ```text
 Grok to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-           | each with its own provenance lines
+           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | how to send, for every line labelled Grok to do or Grok look: 1 look for the return on main and on your own grok/
@@ -617,9 +624,9 @@ Grok to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | a Board-line and a Route line. The answer opens with two lines, every time:
            |   Saw first: NONE, or each other return on this order that you saw before you wrote yours
            |   Input: each file you answer from and the sha256 you worked out, or HASH_NOT_CHECKED, or NO INPUT FILE
-           | 3 push one branch per order, and end the commit message with the lines from the top of the file. 4 open a
-           | pull request against main and read its number back. 5 it won't open: say COULD NOT OPEN, with the error and the
-           | branch name. An order that names its own route wins. No return is turned away for the older shape
+           | 3 push ONE branch for the whole run, one commit to each return, and end each commit message with the lines from
+           | the top of its file. 4 open ONE pull request against main for the run and read its number back. 5 it won't open:
+           | say COULD NOT OPEN, with the error and the branch name. An order that names its own route wins. No return is turned away for the older shape
            | in full: "Grok's return steps", https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/WORK_ORDER_FORMAT.md
            | nothing to send back; this line stays up
 ~~Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
@@ -933,7 +940,7 @@ Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarc
 ## Indus to do
 ```text
 Indus to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-            | each with its own provenance lines
+            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
             | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
             | nothing to send back; this line stays up
@@ -1093,7 +1100,7 @@ Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighe
 ## GLM to do (Perplexity, GLM)
 ```text
 GLM to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-          | each with its own provenance lines
+          | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
           | nothing to send back; this line stays up
@@ -1220,7 +1227,7 @@ GLM to do | WO-WEB21 | supply web: what the road itself soaks up
 ## Luna to do
 ```text
 Luna to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-           | each with its own provenance lines
+           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
@@ -1653,9 +1660,13 @@ Gemini look | WO-CLAIMROWS3 | 23 claim rows in 6 parts, before they go into expl
 ## GPT to do
 ```text
 GPT to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-          | each with its own provenance lines
+          | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+          | how to send: start from the newest main, one branch and one pull request for the whole run, one commit to each
+          | return. Each commit message ends with Agent, Operator, Model, Session, Based-on, Scope and Not-checked, because
+          | the check on the pull request reads them there and not in the file
+          | in full: "Several returns in one pull request", https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/WORK_ORDER_FORMAT.md
           | nothing to send back; this line stays up
 ~~GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
 ~~          | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
@@ -2023,7 +2034,7 @@ GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: 
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
 Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-           | each with its own provenance lines
+           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
@@ -2249,7 +2260,7 @@ return   one self-contained file per order, top lines: Agent / Model / Session (
 ## Jais to do
 ```text
 Jais to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-           | each with its own provenance lines
+           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
@@ -2360,7 +2371,7 @@ Jais to do | WO-WEB35 | supply web: what crosses the edge of an iron mine
 ## DeepSeek to do (Perplexity automation, DeepSeek)
 ```text
 DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-               | each with its own provenance lines
+               | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
                | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
                | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
                | nothing to send back; this line stays up
@@ -2522,7 +2533,7 @@ DeepSeek to do | WO-WEB32 | supply web: energy to turn ore or scrap into steel
 ## Aisha to do
 ```text
 Aisha to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
-            | each with its own provenance lines
+            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
             | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
             | nothing to send back; this line stays up

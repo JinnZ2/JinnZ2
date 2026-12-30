@@ -101,6 +101,29 @@ check it     one line, run on the saved return; the last fence line in the file 
 python3 -c "import re,sys,hashlib;b=open(sys.argv[1],'rb').read();a=b.index(b'Agent:');f=[m.end() for m in re.finditer(rb'(?m)^\x60{3}[^\n]*\n',b)];print(hashlib.sha256(re.sub(rb'(?m)^Seal[^\n]*\n',b'',b[a:f[-1]])).hexdigest())" FILE
 ```
 
+## Several returns in one pull request (amended 2026-12-29)
+
+Owner, 2026-12-29: "GPT is still under the assumption that it's 1 per pull. That's creating the backlog". This holds for
+every family.
+
+```text
+take         as many open lines as the run can do, oldest first. Leave only what can't be done
+file         one return file for each order, at the path that its board line gives, with its own lines on top and its own seal
+commit       one commit for each return, holding that file and nothing else. Its message ends with Agent, Operator, Model,
+             Session, Based-on, Scope and Not-checked. The check on a pull request reads them there, not in the file
+branch       one for the run, from the newest main: <family>/returns/<date>, small letters. A second run on the same day adds
+             -2 to the name
+pull request one for the run. Title: <Family> returns <date>. Its text lists each order and its file, one line each
+cut off      push after each commit, so a run that stops early still leaves whole returns behind
+apart        an order goes by itself, by its own words, if it names another route, asks for a fresh chat, or says to keep
+             the answer off GitHub
+old wording  "a PR adding one file", in an order written before this, says how many files that order wants back. It is not
+             a limit on the pull request. No order was changed for this, so hashes taken of them still hold
+the filer    takes each commit by itself. Where other families still owe an order, its answer is held and only its status goes
+             up. One return that needs a fix doesn't hold up the others
+not a gate   a pull request with one return is still taken
+```
+
 ## Grok's return steps (amended 2026-12-29)
 
 Owner, voice, 2026-12-29: "Is there any way to adjust that so that Grok gets clear directions as to what is needed and
@@ -120,10 +143,11 @@ requested?" Every line on the board labelled "Grok to do" or "Grok look" carries
 4 last       under the seal, and not covered by it:
              Board-line: <the label and the order id, as on the board>
              Route: branch <name>; pull request ASKED FOR, no answer yet   (step 7 changes this line if it won't open)
-5 push       one branch per order, from the newest main: grok/wo/<order-id>-<date>, small letters. No other file changes
-             the commit message ends with its own Agent, Operator, Model, Session, Based-on, Scope and Not-checked lines.
+5 push       one branch for the run, from the newest main: grok/returns/<date>, small letters, one commit to each return. No
+             other file changes. Each commit message ends with its own Agent, Operator, Model, Session, Based-on, Scope and
+             Not-checked lines.
              The check on a pull request reads them there, not in the file
-6 open       a pull request against main from that branch. It is open once its number can be read back
+6 open       one pull request for the run, against main, from that branch. It is open once its number can be read back
 7 can't      try twice, then write COULD NOT OPEN and the error on the Route line, push that to the same branch, and name the
              branch in the last message of the run. That is a full return
 label        a line written for the board starts with the family's label. Without it no family picks the line up
