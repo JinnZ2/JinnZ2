@@ -61,12 +61,17 @@ def _motivation(process: dict, actor: dict, segmented: bool = False) -> dict:
     done = []
     for s in steps:
         f = fill(mo.Step, s, f"step '{s['id']}'", ("main_line", "known_by_actor", "taken"), ("feeds_back_to", "box", "held_by"))
-        f["main_line"] = f["main_line"] is not False
+        if "main_line" not in s:  # left out is the main line; null or unreadable is unknown (GPT WO-REVIEW981 note 9)
+            f["main_line"] = True
         done.append(mo.Step(s["id"], s["action"], **f))
     a = mo.Actor(ac["who"], ac["kind"], **fill(mo.Actor, ac, "actor", ("knows_process",), ("box",)))
     p = mo.Process(pr["name"], pr["goes_toward"], done)
     segmented = sh.yes_no(segmented, "segmented", problems)
-    return sh.noted(mo.trace(mo.apply_segmentation(p, a) if segmented else p, a), problems)
+    for name, given, x in [("actor", ac, a)] + [(f"step '{s['id']}'", s, x) for s, x in zip(steps, done)]:
+        if given.get("box") is not None and not isinstance(given["box"], str):  # a box that can't be read may be any box
+            x.box = f"({name}: box not readable)"
+            segmented = None if segmented else segmented
+    return sh.noted(mo.trace_segmented(p, a, segmented), problems)
 
 
 def _label_revision(label, label_revised=None, contents_changed=None, interval_days=None, today=None):
@@ -108,7 +113,7 @@ def run(record: dict, only=None) -> dict:
     if p and m and p["verdict"].startswith("UNBACKED") and not m["small_structural_first"]:
         links.append("GAP_WIDENING: promises out, no low-cost structural move on the list")
     if t and mot and any(f.startswith("GAUGE_AS_GOAL") for f in t["flags"]) and mot["state"] == "BROKEN":
-        links.append(f"PULL_MISSING: the gauge is pushed while the step it needs is broken at {mot['first_break']}")
+        links.append(f"PULL_MISSING: the gauge is pushed while the step it needs is broken at {mot['first_break'] or mot['first_break_text'] or 'a node not settled'}")
     return {"decision": record.get("decision", "VOID"), "ran": sorted(results), "errors": errors,
             "not_run": sorted(set(TOOLS) - set(results) - set(errors)), "results": results, "cross_links": links}
 

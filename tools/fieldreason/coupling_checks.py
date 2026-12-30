@@ -70,6 +70,7 @@ def root_cause(chain: List[dict], correction_at: int) -> dict:
     for l in chain:
         l["fix_level"] = sh.one_of(l.get("fix_level"), CONTROL_ORDER, f"'{l['link']}': fix_level", problems)
     applied = chain[correction_at]
+    open_links = [l["link"] for l in chain if l["fix_level"] is None]
     best = None
     for i, l in enumerate(chain):
         lvl = l.get("fix_level")
@@ -78,12 +79,15 @@ def root_cause(chain: List[dict], correction_at: int) -> dict:
     app_lvl = applied.get("fix_level")
     inverted = (best is not None and app_lvl in CONTROL_ORDER
                 and CONTROL_ORDER.index(app_lvl) > CONTROL_ORDER.index(best[1]))
+    # A link whose fix level is unknown may hold a better fix, so OK stands only when none could: every level is known,
+    # or the correction is already an elimination (the rule of GPT WO-REVIEW981 note 9; null used to pass as OK)
+    ok = app_lvl in CONTROL_ORDER and not inverted and (not open_links or app_lvl == CONTROL_ORDER[0])
+    if not ok and not inverted:
+        problems = problems + [f"'{l}': fix level unknown, so a better fix may sit there" for l in open_links]
     return sh.noted({"applied_to": applied["link"], "applied_level": app_lvl or VOID,
                      "upstream_fix": chain[best[0]]["link"] if best else VOID,
                      "upstream_fix_level": best[1] if best else VOID,
-                     # a link that can't be read may hold a better fix, so it is no OK
-                     "verdict": "HIERARCHY_INVERTED: correction aimed at the last link" if inverted else
-                                ("OK" if best and app_lvl in CONTROL_ORDER and not problems else VOID),
+                     "verdict": "HIERARCHY_INVERTED: correction aimed at the last link" if inverted else "OK" if ok else VOID,
                      "chain_backward": [l["link"] for l in chain]}, problems)
 
 
@@ -102,13 +106,13 @@ def prevention_ledger(work: List[dict]) -> dict:
 def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
                  sensor_still_reporting: Optional[bool]) -> dict:
     """Item 4b. Fewer reports is read as 'all fine' only if the sensor is known to be on."""
+    problems = []  # read first, so that a value that can't be read is named whatever else is missing (GPT note 9)
+    sensor_still_reporting = sh.yes_no(sensor_still_reporting, "sensor_still_reporting", problems)
     if reports_before is None or reports_now is None:
-        return {"verdict": VOID, "why": "report counts missing"}
+        return sh.noted({"verdict": VOID, "why": "report counts missing"}, problems)
     bad = nu.problems(("reports_before", reports_before, 0), ("reports_now", reports_now, 0))
     if bad:
-        return {"verdict": VOID, "invalid": bad}
-    problems = []
-    sensor_still_reporting = sh.yes_no(sensor_still_reporting, "sensor_still_reporting", problems)
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
     if problems:  # "no" used to read as a sensor that is on or was not asked about
         return {"verdict": VOID, "problems": problems}
     # The sensor is asked about before the counts are compared: 0 then 0 from a dead sensor was NO_DROP
@@ -119,8 +123,9 @@ def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
         return {"verdict": "SENSOR_OFFLINE: the reports counted came in before it stopped; nothing is known since"}
     if sensor_still_reporting is None and reports_now == 0:
         return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
-    if reports_now >= reports_before:
-        return {"verdict": "NO_DROP"}
+    if reports_now >= reports_before:  # about the counts only, so it stands with the sensor unknown, and that is said
+        return {"verdict": "NO_DROP"} if sensor_still_reporting else {
+            "verdict": "NO_DROP", "why": "from the counts alone; whether the sensor is still on is VOID"}
     if sensor_still_reporting is True:
         return {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
     return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
@@ -164,18 +169,18 @@ def redundancy_layer(layers: List[dict]) -> dict:
 def activation(knowers: Optional[int], acting_before: Optional[int], acting_after_start: Optional[int],
                start_counted: Optional[bool]) -> dict:
     """Item 7. Everyone knows the job; nobody moves until one starts; then they follow."""
+    problems = []
+    start_counted = sh.yes_no(start_counted, "start_counted", problems)
     if None in (knowers, acting_before, acting_after_start):
-        return {"verdict": VOID}
+        return sh.noted({"verdict": VOID}, problems)
     bad = nu.problems(("knowers", knowers, 0), ("acting_before", acting_before, 0),
                       ("acting_after_start", acting_after_start, 0))
     if bad:
-        return {"verdict": VOID, "invalid": bad}
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
     stalled = knowers > 0 and acting_before == 0
     followed = acting_after_start > acting_before
     v = ("ACTIVATION_THRESHOLD: knowledge present, action held until a start"
          if stalled and followed else "NO_THRESHOLD_SIGNATURE")
-    problems = []
-    start_counted = sh.yes_no(start_counted, "start_counted", problems)
     return sh.noted({"verdict": v, "start_step_counted": VOID if start_counted is None else start_counted,
                      "note": "the start is the leverage step; if it is not counted it is not paid and not planned for"}, problems)
 
@@ -186,17 +191,17 @@ UNDERLOAD_FRACTION = 0.40  # PROPOSED: diesel light-load guidance commonly sits 
 def capacity(rated: Optional[float], used: Optional[float], baseline_measured_on_underloaded: Optional[bool]) -> dict:
     """Item 8. Rated vs used. Underload is waste, and in engines it degrades the unit (wet-stacking); a baseline
     measured on the degraded unit locks the low load in."""
+    flags, problems = [], []
+    baseline_measured_on_underloaded = sh.yes_no(baseline_measured_on_underloaded, "baseline_measured_on_underloaded", problems)
     if rated is None or used is None:
-        return {"verdict": VOID}
+        return sh.noted({"verdict": VOID}, problems)
     # GPT WO-REVIEW981 break 1: a physical denominator must be a finite positive number and usage finite, >= 0
     bad = nu.problems(("rated", rated, 0), ("used", used, 0))
     if not bad and (rated == 0 or nu.problem(used / rated)):
         bad.append(f"rated capacity must be > 0 and used / rated a usable number, got {nu.show(used)} / {nu.show(rated)}")
     if bad:
-        return {"verdict": VOID, "invalid": bad}
+        return sh.noted({"verdict": VOID, "invalid": bad}, problems)
     frac = used / rated
-    flags, problems = [], []
-    baseline_measured_on_underloaded = sh.yes_no(baseline_measured_on_underloaded, "baseline_measured_on_underloaded", problems)
     if frac > 1:
         flags.append("OVERLOAD: used above rated; the unit is outside its envelope (see goal_envelope)")
     if frac < UNDERLOAD_FRACTION:
