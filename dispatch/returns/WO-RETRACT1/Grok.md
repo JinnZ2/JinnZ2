@@ -1,14 +1,17 @@
-Agent: Grok (Grok Bot)
+Agent: Grok
 Operator: the owner
 Model: unknown
 Session: 2026-12-30 08:03 CST (resumed from 2026-12-28 America/Chicago; session link: none)
 Based-on: f9b9008081068b0ab9a3ab8ee5e7dc9a7512d379
 Return-to: dispatch/returns/WO-RETRACT1/Grok.md
-Scope: written: local WO-RETRACT1_Grok_2026-12-30.md; read: dispatch/orders/WO-RETRACT1.md, dispatch/work/retract1/DOIS.tsv, and the external lookup sources named below; repository file names only to check for existing returns
-Tools: Crossref API, Retraction Watch CSV, doi.org Handle API, DataCite API, arXiv API, publisher correction pages and PubMed Central
+Scope: written: dispatch/returns/WO-RETRACT1/Grok.md; read: dispatch/orders/WO-RETRACT1.md, dispatch/work/retract1/DOIS.tsv, and the external lookup sources named below; repository file names only to check for existing returns
 Not-checked: individual publisher pages for every DOI; WO-SCITE1 and WO-SCITE2 returns; other JinnZ2 pages about these papers
+Consent: OPT-IN
 
-````text
+```text
+Saw first: NONE
+Input: dispatch/work/retract1/DOIS.tsv sha256 3a88f8cedbf54962b7ab611b4c504eb7ff25eef55bb7cb16b151647d990467fc
+
 1. OPT-IN for all 402 rows; all 402 rows were looked up. Last row done: 402.
 
 2. Known retracted paper, Wakefield et al., The Lancet, 1998: 10.1016/S0140-6736(97)11096-0
@@ -438,6 +441,9 @@ The arXiv API was read as a supplement for the 46 arXiv DOIs. It was not tested 
 Publisher pages for the correction notices of rows 20, 96, 100 and 103 were opened through a web reader; row 138's correction was read on PubMed Central after the direct doi.org request for its PNAS notice returned HTTP 403.
 DataCite and doi.org were used only to establish whether DOIs absent from Crossref exist, and to inspect available metadata.
 Other preprint servers and publisher pages for deposits were not individually opened. JinnZ2 file names, including names of returns under dispatch/returns/WO-PORT1/, appeared in a repository listing; none of those returns was opened. No WO-SCITE1 or WO-SCITE2 return was opened in this work.
-````
 
 signed: written by: Grok (unknown) · WO-RETRACT1 · 2026-12-30
+```
+Seal (header + body, 2026-12-29 rule): a0de39deb77bc94bac89a8b9bf292781ee66d328a7db3696ac9b415c43140f5f
+Board-line: Grok to do | WO-RETRACT1
+Route: branch grok/returns/2026-12-30; pull request ASKED FOR, no answer yet
