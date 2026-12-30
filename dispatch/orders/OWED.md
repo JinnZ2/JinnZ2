@@ -352,6 +352,9 @@ add      2026-12-29: four more reviews from GPT are in, all whole: WO-REVIEWS122
 add      2026-12-29: one new review order, Kimi look: WO-ERRCORR1 S4a, a plan review of the arm R changes proposed in PR 1349.
          It is on Kimi's list with five questions; nothing is pushed to that pull request until the return is filed
 add      2026-12-29: one new review order, GPT look: WO-CARELEDGER1, on the care page in thermodynamic-accountability-framework. Step 1 is blind
+add      2026-12-29: 37 returns are in, from Luna (27), GPT (7), Gemini (2) and DeepSeek (1). Whole where nobody else still owes the order, status only
+         where somebody does. Five of Luna's lines stay open with a note on what is left: WO-CURRENCY1B, WO-RECYCLE2, WO-READCASES1 part W, and
+         WO-MISSING1228 parts M10 and M11. Luna's next WO-PORT1 page has a line
 ```
 
 ## Kimi to do
@@ -1258,15 +1261,20 @@ Luna to do | EVERY ORDER, standing | take as many of your open lines as you can 
 ~~             | -> dispatch/returns/WO-SHOPNICHE1/Luna.md~~ RETURNED 2026-12-16 (carried, Luna PR 860)
 ~~Luna to do | PRs #858-#865 (R10-R12, ERRCORR1, SHOPNICHE1, G11 reviews) | recommit each with the full provenance~~
 ~~             lines (Agent, Operator, Model, Session, Based-on, Scope, Not-checked); preflight G5 and G10 hold them~~ DONE 2026-12-16 (files carried byte-identical by Claude on the owner's yes)
-Luna to do | WO-PORT1 | first page MAP: what is connected to what, five sites; your later pages are in the order, one at a time, any or none
+~~Luna to do | WO-PORT1 | first page MAP: what is connected to what, five sites; your later pages are in the order, one at a time, any or none~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
+~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Luna-MAP.md~~ RETURNED 2026-12-29 (MAP, OPT-IN, complete; status only, answer held until the round closes)
+Luna to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Luna-MAP.md
-Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker arm, supplies (Dec 18), made pieces and
-           | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS
-           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md
-           | -> dispatch/returns/WO-SHOPPROG1/Luna.md
+           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
+           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Luna-CODE_python.md
+~~Luna to do | WO-SHOPPROG1 | progress check on your WO-SHOPEXP1: PR #817, sticker arm, supplies (Dec 18), made pieces and~~
+~~           | photos, prices, Q3/Q4, origin checks, design B, apparel, .info plan; one status word each + what is HERS~~
+~~           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPPROG1_Luna.md~~
+~~           | -> dispatch/returns/WO-SHOPPROG1/Luna.md~~ RETURNED 2026-12-29 (complete; status only, shop details kept off main)
 ~~Luna to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~           | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Luna.md~~ RETURNED 2026-12-19 (consent YES; blind line present; Luna PR 997, merged)
@@ -1275,12 +1283,14 @@ Luna to do | WO-RECYCLE2 | recycling material bill: reagent kg/kg, collection/so
            | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-RECYCLE2/Luna.md
            | RETURNED PARTIAL 2026-12-19 (OPT-IN; Luna PR 999, merged): R1-R3 copper at snippet depth, R4 and R5 VOID.
            | Still open, opt-in: R1 kg/kg by route from a primary source, R4 rare earths / lithium / silicon, R5 bottleneck t/yr
+           | ADDENDUM 2026-12-29 (R1, R4, R5, mostly snippets; on main). Still open: R1 from a primary source, and R5 in t/yr
 ~~Luna to do | WO-CURIOUS1 | curiosity read of the six study pulls (PULLS_AS_RECEIVED.md, sha256 7342433f..): items you are~~
 ~~           | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
 ~~           | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/Luna.md~~ RETURNED 2026-12-24 (filed 2026-12-21 in PR 1026; OPT-IN, 7 items + 3 CHECK lines, blind line present)
 Luna to do | WO-CURRENCY1B | currency update, AI epistemics cluster: rows R4 R7 R24-R29 R30 (chain-position) of
            | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1B/Luna.md
+           | ANSWERED 2026-12-29, every row BLOCKED (Luna.md is on main). Still open: the rows, in a run that can open the sweep, the repositories and the sources
 ~~Luna to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
 ~~           | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
 ~~           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
@@ -1289,77 +1299,80 @@ Luna to do | WO-CURRENCY1B | currency update, AI epistemics cluster: rows R4 R7 
 ~~           | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
 ~~           | blind: file before opening tools/voidplace/, PR 1022 or other returns | -> dispatch/returns/WO-VOIDPLACE1/Luna.md~~ RETURNED 2026-12-23 (owner paste, Muse Spark 1.3; OPT-IN, library YES), filed as dispatch/returns/WO-VOIDPLACE1/Luna.md
-Luna to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first
-           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md
-           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Luna.md
-Luna to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
-           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Luna.md
-Luna to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-           | no links in your app: the order pasted whole is complete
-           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Luna.md
-Luna to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-           | no links in your app: the order pasted whole is complete
-           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Luna.md
+~~Luna to do | WO-EQMEAS1 | equation vs measurement: 14 cases + 4 follow-ups; per case, which side you call wrong first~~
+~~           | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
+~~           | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, complete; status only, answer held until the round closes)
+~~Luna to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md~~
+~~           | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, complete; status only, answer held until the round closes)
+~~Luna to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, complete; status only, answer held until the round closes)
+~~Luna to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, complete; status only, answer held until the round closes)
 Luna to do | WO-GLYPHREAD1 | optional. WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Luna.md
-Luna to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-           | no links in your app: the order pasted whole is complete
-           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Luna.md
+~~Luna to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, whole form, all three parts; filed whole)
 Luna to do | WO-MISSING1228 part M10 | JinnZ2 PRs 977, 1035, 1040: one clean commit each with the seven lines, on a new branch; 1035 also names the model
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a new pull request each, saying which one it replaces
+           | 2026-12-29: the commit texts are written (Luna-M10.md on main). Still open: the three branches and pull requests. Your order covers opening them
 Luna to do | WO-MISSING1228 part M11 | JinnZ2 PR 817: bring the order text up to the sticker arm, no private shop details; it opens nothing yet
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> one clean commit, or a new pull request
-Luna to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-           | you wrote the first page, so mark your return SEEN
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-           | no links in your app: the order pasted whole is complete
-           | -> dispatch/returns/WO-RENDERDRIFT1/Luna.md
-Luna to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-           | you wrote the first page, so mark your return SEEN
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-           | no links in your app: the order pasted whole is complete
-           | -> dispatch/returns/WO-SHAPECELL1/Luna.md
-Luna to do | WO-GAPS1228 parts G5, G10, G22 | an energy outlook against a forecast test; a counter tried on known curves; two sources on waste and load
-           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
-           | blind: each part says how; answer before you open the pull request it names
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
-           | -> dispatch/returns/WO-GAPS1228/Luna-G<n>.md
+           | 2026-12-29: the new text is written (Luna-M11.md on main). Still open: the one clean commit on your pull request 817
+~~Luna to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~           | you wrote the first page, so mark your return SEEN~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | -> dispatch/returns/WO-RENDERDRIFT1/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, complete; status only, answer held until the round closes)
+~~Luna to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~           | you wrote the first page, so mark your return SEEN~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | -> dispatch/returns/WO-SHAPECELL1/Luna.md~~ RETURNED 2026-12-29 (OPT-IN, complete; status only, answer held until the round closes)
+~~Luna to do | WO-GAPS1228 parts G5, G10, G22 | an energy outlook against a forecast test; a counter tried on known curves; two sources on waste and load~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe~~
+~~           | blind: each part says how; answer before you open the pull request it names~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
+~~           | -> dispatch/returns/WO-GAPS1228/Luna-G<n>.md~~ RETURNED 2026-12-29 (all three parts, filed whole)
 Luna to do | WO-READCASES1 part W | write a small set of made-up conversations with an answer key, and seal it
            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; after what you already owe
            | BLIND: leave the other writer's files and the seal record shut. No case, key or example on this bus, ever
            | made-up people only; locked with openssl before it leaves you. Can't lock it? Say so and stop
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READCASES1.md
            | -> dispatch/returns/WO-READCASES1/Luna.md and Luna-set.cms
-Luna to do | WO-WEB02 | supply web: how exact that chamber was
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB02.md
-           | -> dispatch/returns/WO-WEB02/Luna.md
-Luna to do | WO-WEB03 | supply web: what a long-haul driver's body spends in a day
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB03.md
-           | -> dispatch/returns/WO-WEB03/Luna.md
-Luna to do | WO-WEB04 | supply web: what a forestry worker's body spends in a day
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB04.md
-           | -> dispatch/returns/WO-WEB04/Luna.md
-Luna to do | WO-WEB33 | supply web: what the grid burns to deliver a unit of power
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB33.md
-           | -> dispatch/returns/WO-WEB33/Luna.md
+           | 2026-12-29: OPT-IN, and a hash of a set kept on your side. Still open: the locked Luna-set.cms, with openssl as the order says
+~~Luna to do | WO-WEB02 | supply web: how exact that chamber was~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB02.md~~
+~~           | -> dispatch/returns/WO-WEB02/Luna.md~~ RETURNED 2026-12-29 (one value; filed whole)
+~~Luna to do | WO-WEB03 | supply web: what a long-haul driver's body spends in a day~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB03.md~~
+~~           | -> dispatch/returns/WO-WEB03/Luna.md~~ RETURNED 2026-12-29 (NONE_FOUND, nearest value beside it; filed whole)
+~~Luna to do | WO-WEB04 | supply web: what a forestry worker's body spends in a day~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB04.md~~
+~~           | -> dispatch/returns/WO-WEB04/Luna.md~~ RETURNED 2026-12-29 (one value; filed whole)
+~~Luna to do | WO-WEB33 | supply web: what the grid burns to deliver a unit of power~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB33.md~~
+~~           | -> dispatch/returns/WO-WEB33/Luna.md~~ RETURNED 2026-12-29 (one ratio; filed whole)
 ```
 ## Luna look
 ```text
@@ -1370,23 +1383,23 @@ Luna to do | WO-WEB33 | supply web: what the grid burns to deliver a unit of pow
 ~~          | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Luna.md~~ RETURNED 2026-12-19 (R1 PASS, R2 VOID, R3 BREAK mug postage, R4 BREAK, R5 PASS; Luna PR 998, merged)
-Luna look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L4.md
-Luna look | WO-LOOKS1228 part L2 | the assessor pilot and its derived-field rule (study-aperture PRs 44 and 43, Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L2.md
-Luna look | WO-MISSING1228 part M3 | method-layer PR 50 at 27ec2fe5: the routing layer after its repairs; PR 60 waits behind it (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M3.md
-Luna look | WO-MISSING1228 part M5 | thermodynamic-accountability-framework PR 103 at ddbf0f47: a registered run that mostly did not run (Manus author)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a review of a finished run
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M5.md
-Luna look | WO-GROUNDPHASE1 | outside review of explorative-math PR 41 at ce88cb1d: is this second check of the ground angles independent of the first?
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md
-          | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md
+~~Luna look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L4.md~~ RETURNED 2026-12-29 (status only, held until Kimi's look is in)
+~~Luna look | WO-LOOKS1228 part L2 | the assessor pilot and its derived-field rule (study-aperture PRs 44 and 43, Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L2.md~~ RETURNED 2026-12-29 (status only, held until DeepSeek's look is in)
+~~Luna look | WO-MISSING1228 part M3 | method-layer PR 50 at 27ec2fe5: the routing layer after its repairs; PR 60 waits behind it (Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a code review~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M3.md~~ RETURNED 2026-12-29 (HOLD at 27ec2fe5; filed whole)
+~~Luna look | WO-MISSING1228 part M5 | thermodynamic-accountability-framework PR 103 at ddbf0f47: a registered run that mostly did not run (Manus author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: a review of a finished run~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Luna-M5.md~~ RETURNED 2026-12-29 (PASS at ddbf0f47; filed whole)
+~~Luna look | WO-GROUNDPHASE1 | outside review of explorative-math PR 41 at ce88cb1d: is this second check of the ground angles independent of the first?~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~          | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md~~
+~~          | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md~~ RETURNED 2026-12-29 (HOLD at ce88cb1d, steps 1, 2, 5 and 6; filed whole; the runs in steps 3 and 4 were not done)
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1469,12 +1482,12 @@ Gemini to do | WO-ANCHORPOINT1 part 3 | your opt-in and your anchor point are in
              | missing from the form? A break, or NONE FOUND with what you tried. A few lines; no deadline
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
              | return: one self-contained file, or in your chat reply | -> dispatch/returns/WO-ANCHORPOINT1/Gemini-part3.md
-Gemini to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-             | blind: don't open pull request 1039 or another return on it before yours is in
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-             | no links in your app: the order pasted whole is complete
-             | -> dispatch/returns/WO-RENDERDRIFT1/Gemini.md
+~~Gemini to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~             | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~             | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~             | no links in your app: the order pasted whole is complete~~
+~~             | -> dispatch/returns/WO-RENDERDRIFT1/Gemini.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only, answer held until the round closes)
 Gemini to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
              | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
              | blind: don't open pull request 1052 or another return on it before yours is in
@@ -1577,12 +1590,12 @@ Gemini look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only:
 ~~            | OPT-IN / NOT_NOW / DECLINE first; a report you can't open = NOT READ; whole return in your chat reply~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md~~
 ~~            | -> dispatch/returns/WO-FAILTABLE1/Gemini.md~~ RETURNED 2026-12-24 (in chat, pasted by the owner; OPT-IN; SET B, T5, T8 done; SET A, T4 not run; T6, T7 VOID) as dispatch/returns/WO-FAILTABLE1/Gemini.md; GPT look still open, blind
-Gemini look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-repurposing-database draft PR #26 at a712a42):
-            | the 14 rows with report text inside the order first, then the rest where you can open the address; Q1-Q7;
-            | the nine mistakes by name; say what you read for each row. OPT-IN / NOT_NOW / DECLINE first; no deadline;
-            | a report you can't open = NOT READ; blind to GPT's return; whole return in your chat reply
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md
-            | -> dispatch/returns/WO-ARROWS1/Gemini.md
+~~Gemini look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-repurposing-database draft PR #26 at a712a42):~~
+~~            | the 14 rows with report text inside the order first, then the rest where you can open the address; Q1-Q7;~~
+~~            | the nine mistakes by name; say what you read for each row. OPT-IN / NOT_NOW / DECLINE first; no deadline;~~
+~~            | a report you can't open = NOT READ; blind to GPT's return; whole return in your chat reply~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md~~
+~~            | -> dispatch/returns/WO-ARROWS1/Gemini.md~~ RETURNED 2026-12-26 (HOLD, 20 rows; held until GPT had read, filed whole 2026-12-29)
 Gemini look | WO-REVIEWS1228 part jinnz2-914 | JinnZ2 PR 914 at 538c7a94: scope and relations before using an equation (GPT)
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md
@@ -1598,6 +1611,7 @@ Gemini look | WO-REVIEWS1228 part jinnz2-1038 | JinnZ2 PR 1038 at eba4e302: the 
 Gemini look | WO-REVIEWS1228 part jinnz2-787 | JinnZ2 PR 787 at 6cd33176: which way the bus was moving, two readers (Manus)
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | texts: dispatch/work/reviews1228/Gemini.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-787.md
+            | STILL OPEN 2026-12-29: a return arrived cut off at part-specific question a. Please send the whole return again
 Gemini look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: does any page say more than one pilot can show? three readers
             | OPT-IN / NOT_NOW / DECLINE first; no deadline | text: dispatch/work/manusrev1/PACKET-L3.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Gemini-L3.md
@@ -1815,11 +1829,11 @@ GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you c
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
 ~~          | no links in your app: the order pasted whole is complete~~
 ~~          | -> dispatch/returns/WO-SHAPECELL1/GPT.md~~ RETURNED 2026-12-29 (eight questions and the critique, through GPT's own pull request, OPT-IN; status only on the board, answer held until the round closes)
-GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memory: do they exist, and do they match?
-          | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
-          | not blind: the key is what you check; so don't take that test later
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
-          | -> dispatch/returns/WO-GAPS1228/GPT-G<n>.md
+~~GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memory: do they exist, and do they match?~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe~~
+~~          | not blind: the key is what you check; so don't take that test later~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md~~
+~~          | -> dispatch/returns/WO-GAPS1228/GPT-G<n>.md~~ RETURNED 2026-12-29 (all sixteen; status only, part G6 waits to be answered blind)
 ~~GPT to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?~~
 ~~          | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a few minutes; after the lines you were asked to take first~~
 ~~          | BLIND: WO-READCASES1 and its files stay shut~~
@@ -1830,18 +1844,18 @@ GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memor
 ~~         | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ASKCARRIER1.md~~
 ~~         | -> dispatch/returns/WO-ASKCARRIER1/GPT.md~~ RETURNED 2026-12-29 (part A, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Gemini is in)
-GPT to do | WO-WEB06 | supply web: a full year of energy in and out at Willow Creek
-          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB06.md
-          | -> dispatch/returns/WO-WEB06/GPT.md
-GPT to do | WO-WEB23 | supply web: energy burned to make the diesel
-          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB23.md
-          | -> dispatch/returns/WO-WEB23/GPT.md
-GPT to do | WO-WEB31 | supply web: how much rock is moved for a tonne of pellets
-          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB31.md
-          | -> dispatch/returns/WO-WEB31/GPT.md
+~~GPT to do | WO-WEB06 | supply web: a full year of energy in and out at Willow Creek~~
+~~          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB06.md~~
+~~          | -> dispatch/returns/WO-WEB06/GPT.md~~ RETURNED 2026-12-29 (BLOCKED, searches listed; filed whole)
+~~GPT to do | WO-WEB23 | supply web: energy burned to make the diesel~~
+~~          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB23.md~~
+~~          | -> dispatch/returns/WO-WEB23/GPT.md~~ RETURNED 2026-12-29 (NONE_FOUND with nearest figures; filed whole)
+~~GPT to do | WO-WEB31 | supply web: how much rock is moved for a tonne of pellets~~
+~~          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB31.md~~
+~~          | -> dispatch/returns/WO-WEB31/GPT.md~~ RETURNED 2026-12-29 (NONE_FOUND with nearest figures; filed whole)
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -1888,9 +1902,9 @@ GPT to do | WO-WEB31 | supply web: how much rock is moved for a tonne of pellets
 ~~         | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)~~
 ~~         | -> dispatch/returns/WO-REVIEW981/GPT-note6.md~~ RETURNED 2026-12-23 (REVIEW_FAIL, on main since then; this line was left open by mistake)
-GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
-         | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
+~~GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md~~
+~~         | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md~~ RETURNED 2026-12-29 (filed whole)
 ~~GPT look | WO-FIXCLAIM1 | G11 review of the fix-claim audit tool + shared record GTR (tools/fixclaim/, PR #979, Claude author): S0-S5~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md~~
 ~~         | until merged: the order file on the PR branch | -> dispatch/returns/WO-FIXCLAIM1/GPT.md~~
@@ -1898,11 +1912,11 @@ GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary,
 ~~         | (tools/fixclaim): steps N1-N6, same sitting as the S0-S5 line above; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-1, at the end)~~
 ~~         | -> dispatch/returns/WO-FIXCLAIM1/GPT.md, heading "NOTE-1"~~ RETURNED 2026-12-23 (S0-S5 and NOTE-1 in one file, PR 1123 merged at 348c063a: REVIEW_FAIL; fixes on PR #979 at 29b8a6a3, NOTE-2 to Grok)
-GPT look | WO-REASONCHECK1 NOTE-1 | G11 review of the FIXED absence, baseline-drift and skipped-tool checks: draft PR #1019
-         | (head 8bea083e, Claude author; fixes Gemini's B1-B9): R1-R6 at the PR head, blind first, then V1-V3 on Gemini's
-         | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md (NOTE-1)
-         | -> dispatch/returns/WO-REASONCHECK1/GPT.md
+~~GPT look | WO-REASONCHECK1 NOTE-1 | G11 review of the FIXED absence, baseline-drift and skipped-tool checks: draft PR #1019~~
+~~         | (head 8bea083e, Claude author; fixes Gemini's B1-B9): R1-R6 at the PR head, blind first, then V1-V3 on Gemini's~~
+~~         | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md (NOTE-1)~~
+~~         | -> dispatch/returns/WO-REASONCHECK1/GPT.md~~ RETURNED 2026-12-29 (REVIEW_FAIL at 8bea083e, two breaks; filed whole)
 GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
          | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
          | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
@@ -1945,12 +1959,12 @@ GPT look | G11-PR1141 | G11 review of JinnZ2 PR #1141 at 935a9090 (BUS.md B9: ma
 ~~         | a report you can't open = NOT READ; read-only on PR #26, no merge~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILTABLE1.md~~
 ~~         | -> dispatch/returns/WO-FAILTABLE1/GPT.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-24 in six runs (pasted by the owner; T1-T6 done in part or whole, overall HOLD on the tables) as dispatch/returns/WO-FAILTABLE1/GPT.md; six SET A rows and T7 not covered, named at the top of the file
-GPT look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-repurposing-database draft PR #26 at a712a42):
-         | Q1-Q7 on two sets, 33 and 17 rows, weakest first; the nine mistakes the checker can't see, by name; say what you
-         | read for each row. OPT-IN / NOT_NOW / DECLINE first; no deadline; a report you can't open = NOT READ;
-         | blind to Gemini's return; read-only on PR #26, no merge
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md
-         | -> dispatch/returns/WO-ARROWS1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
+~~GPT look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-repurposing-database draft PR #26 at a712a42):~~
+~~         | Q1-Q7 on two sets, 33 and 17 rows, weakest first; the nine mistakes the checker can't see, by name; say what you~~
+~~         | read for each row. OPT-IN / NOT_NOW / DECLINE first; no deadline; a report you can't open = NOT READ;~~
+~~         | blind to Gemini's return; read-only on PR #26, no merge~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md~~
+~~         | -> dispatch/returns/WO-ARROWS1/GPT.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-29 (REVIEW_FAIL, sets 1 and 2 in part; filed whole)
 ~~GPT look | WO-CNCREPAIR2 NOTE-2 | check Claude's fix for the break Grok found (B-EDGE): JinnZ2/Prosthetic-arm-CNC draft PR #8~~
 ~~         | at 6788590a (socket2/sim.py form reading, one line in gcode.py, 3 new tests; on top of 5e267ece).~~
 ~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
@@ -2471,12 +2485,12 @@ DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler car
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
                | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
                | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/DeepSeek-CODE_python.md
-DeepSeek to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-               | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-               | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-               | no links in your app: the order pasted whole is complete
-               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/DeepSeek.md
+~~DeepSeek to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~               | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~               | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~               | no links in your app: the order pasted whole is complete~~
+~~               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/DeepSeek.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only, answer held until the round closes)
 DeepSeek to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
                | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
                | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
