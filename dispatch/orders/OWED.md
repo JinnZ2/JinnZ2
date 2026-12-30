@@ -399,6 +399,8 @@ add      2026-12-30: WO-CAPWORD1 has one more line, "opened". The questions are 
 add      2026-12-30: WO-BUSRULES2, Kimi look: four parts of the bus rules, draft PR 1392. Two of them mend what WO-BUSRULES1 found. No merge
 add      2026-12-30: WO-EQFILL2, Kimi look: Rosetta-Shape-Core PR 67 at fdc86bbe. WO-ORBITS5, GPT look: orbital-phycom PR 20 at ce1c4c36. No merge.
          WO-EQFILL1, GPT look: what is still open moves to fdc86bbe, without the checker run
+add      2026-12-30: Gemini look WO-STUDYWATCH4 (weekly study watch 2026-12-30, Drive only). Page checks of the hits not addressed;
+         the owner chooses a page-reading family
 ```
 
 ## Kimi to do
@@ -2003,6 +2005,11 @@ Gemini look | WO-IRREV1 parts 1 and 4 | the proof, and heat as a sensor of forge
             | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
             | order, with the page inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1_with-the-page.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-IRREV1/Gemini.md
+Gemini look | WO-STUDYWATCH4 | weekly study watch 2026-12-30 (Claude author, PR on dispatch/STUDY_WATCH_2026-12-30.md): does RTS-Bench meet CFA_069's fill, or only part of it?
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD · no deadline · one step done whole is a full return
+            | Drive only, no web pages: "STUDY_WATCH_2026-12-30.md (copied 2026-12-30)" and "WO-STUDYWATCH4.md (copied 2026-12-30)" in Gemini Bus Board
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYWATCH4.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-STUDYWATCH4/Gemini.md
 ```
 ## GPT to do
 ```text
