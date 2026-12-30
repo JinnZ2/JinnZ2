@@ -404,6 +404,10 @@ add      2026-12-30: Gemini look WO-STUDYWATCH4 (weekly study watch 2026-12-30, 
 add      2026-12-30: GPT look WO-STUDYWATCH4 GPT: page check of the 32 hits in the Dec 30 study watch (GPT picked for page access)
 add      2026-12-30: WO-FAILSHAPE5, Luna look: Component-failure-repurposing-database draft PR 33 at 7a3a2cca. Family picked by the main channel. No merge
 add      2026-12-30: WO-DIRECTION1, DeepSeek look: study-aperture draft PR 67 at 6655361a. Family picked by the main channel. No merge
+add      2026-12-30: WO-RETRACT1, Grok's return filed whole, its line and Kimi's waiting line struck; NOTE-1, Grok to do: three links again
+add      2026-12-30: WO-PORT1, Grok's first page is in, status only; its line struck, its next page's line added
+add      2026-12-30: WO-DOIFIX1, Luna look: the mended links, draft PR 1401. No merge
+add      2026-12-30: WO-LIDINTAKE1, Gemini look: Living-Intelligence-Database draft PR 67 at 6cdf1869. Family picked by the main channel. No merge
 ```
 
 ## Kimi to do
@@ -528,10 +532,10 @@ Kimi to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
 ~~           | no links in your app: the order pasted whole is complete~~
 ~~           | -> dispatch/returns/WO-SHAPECELL1/Kimi.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only on the board, answer held until the round closes)
-Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says NOT_NOW or DECLINE, or can't open the sources
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md | -> dispatch/returns/WO-RETRACT1/Kimi.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Kimi to do | WO-RETRACT1 | WAITING, nothing to do yet: starts only if Grok says NOT_NOW or DECLINE, or can't open the sources~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md | -> dispatch/returns/WO-RETRACT1/Kimi.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ NOT NEEDED, 2026-12-30: Grok did all 402 rows
 ~~Kimi to do | WO-GAPS1228 part G16 | 200 routes drawn by seed against a result shown on three picked ones~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe~~
 ~~           | blind: each part says how; answer before you open the pull request it names~~
@@ -780,11 +784,18 @@ Grok to do | EVERY ORDER, standing | take as many of your open lines as you can 
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok.md~~ RETURNED 2026-12-16 (N YES, K OPT-IN, no roles, no prediction)
 ~~Grok to do | WO-ERRCORR1 S2-A | ACK S2-A + scorer hash, or OBJECT <rule>~~
 ~~           | -> dispatch/returns/WO-ERRCORR1/Grok-S2A.md~~ RETURNED 2026-12-17 (ACK S2-A, scorer hash b8bd8b47.. 12,400 bytes, matches main; Grok-S2A.md)
-Grok to do | WO-PORT1 | first page CODE_python: one handler carried to five sites, Python; your later pages are in the order, one at a time, any or none
-           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
+~~Grok to do | WO-PORT1 | first page CODE_python: one handler carried to five sites, Python; your later pages are in the order, one at a time, any or none~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md~~
+~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Grok-CODE_python.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (CODE_python, OPT-IN; status only on the board, answer held until the round closes)
+Grok to do | WO-PORT1 | next page, any or none: CODE_cobol, one handler carried to five sites, COBOL
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
-           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Grok-CODE_python.md
+           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
+           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Grok-CODE_cobol.md
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
 Grok to do | WO-SHOPNICHE1 | OPT-IN filed 2026-12-16, no steps done; any of S1-S7 (read only) still open
@@ -882,15 +893,18 @@ Grok to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
            | -> dispatch/returns/WO-SHAPECELL1/Grok.md
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
-Grok to do | WO-RETRACT1 | has any paper we cite been retracted or corrected? 402 DOIs, one line each: RETRACTED, CORRECTED,
-           | CLEAR or NOT CHECKED, with the source and the date. Rows 1 to 309 first; any part is a full return
-           | OPT-IN / NOT_NOW / DECLINE first; no deadline; can't open the sources? say so, and Kimi takes it
-           | blind: no expected result is given; don't open a JinnZ2 page to see what it says about a paper
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md
-           | list: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/retract1/DOIS.tsv
-           | return: push branch grok/wo-retract1-<date>, no PR needed | -> dispatch/returns/WO-RETRACT1/Grok.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Grok to do | WO-RETRACT1 | has any paper we cite been retracted or corrected? 402 DOIs, one line each: RETRACTED, CORRECTED,~~
+~~           | CLEAR or NOT CHECKED, with the source and the date. Rows 1 to 309 first; any part is a full return~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; no deadline; can't open the sources? say so, and Kimi takes it~~
+~~           | blind: no expected result is given; don't open a JinnZ2 page to see what it says about a paper~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1.md~~
+~~           | list: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/retract1/DOIS.tsv~~
+~~           | return: push branch grok/wo-retract1-<date>, no PR needed | -> dispatch/returns/WO-RETRACT1/Grok.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all 402 rows, filed whole: 0 retracted, 5 corrected, 393 clear, 4 links that don't exist)
+Grok to do | WO-RETRACT1 NOTE-1 | three of the four again, under their right links: retracted, corrected or clear?
+           | OPT-IN / NOT_NOW / DECLINE first · one row is a full return · no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1_NOTE1_Grok.md | -> dispatch/returns/WO-RETRACT1/Grok-note1.md
 Grok to do | WO-GAPS1228 parts G9, G14, G18, G25 | ten river bends by hand; who Canadian debt is owed to; one full run of 64 arms; a pair of public plans
            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
            | blind: each part says how; answer before you open the pull request it names
@@ -1712,6 +1726,10 @@ Luna look | WO-FAILSHAPE5 | can eight steps find a failure they were never shown
           | the order says what to leave closed until your answer is written: open it before anything else
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so, with how much of it you read. That is a full answer, not a fault
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE5.md | -> dispatch/returns/WO-FAILSHAPE5/Luna.md
+Luna look | WO-DOIFIX1 | do the mended links point at the papers the pages mean? JinnZ2 draft PR 1401 at 9e27549f (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · one step is a full return · no deadline
+          | Claude and Grok don't count here · the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DOIFIX1_Luna.md | -> dispatch/returns/WO-DOIFIX1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -2018,6 +2036,11 @@ Gemini look | WO-STUDYWATCH4 | weekly study watch 2026-12-30 (Claude author, PR 
             | Drive only, no web pages: "STUDY_WATCH_2026-12-30.md (copied 2026-12-30)" and "WO-STUDYWATCH4.md (copied 2026-12-30)" in Gemini Bus Board
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYWATCH4.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-STUDYWATCH4/Gemini.md
+Gemini look | WO-LIDINTAKE1 | was this paper turned away for the right reason? Living-Intelligence-Database draft PR 67 at 6cdf1869 (Grok author)
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · one step is a full return · no deadline
+            | needs a Gemini model; Grok and Claude don't count here · everything is on the order's page, no GitHub link has to open
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1_Gemini.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-LIDINTAKE1/Gemini.md
 ```
 ## GPT to do
 ```text
