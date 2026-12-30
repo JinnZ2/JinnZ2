@@ -321,6 +321,8 @@ add      2026-12-29: WO-BIOMAPLINK1, Grok look: outside review of two link fixes
          PR 9 (a Claude model in Perplexity), step 1 blind. A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-ROSETTAFIX2, Gemini look: a second outside look at Rosetta-Shape-Core PR 61, now at 04aa300b (Claude author), step 1 blind.
          A pass goes to the owner. Family picked by the main channel
+add      2026-12-29: WO-SHAPERERUN1, Grok look: outside rerun of section 8 in Rosetta-Shape-Core PR 60 at 57d63081 (a Claude model in Perplexity),
+         step 1 blind. Sections 1 to 7 did not change and stay with Gemini under WO-SHAPEREAD1. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -887,6 +889,11 @@ Grok look | WO-BIOMAPLINK1 | outside review of Rosetta-Shape-Core PR 65 at 07ee8
           | step 1 first, from the source and the bases, with both drafts shut · one step for one repository is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BIOMAPLINK1.md
           | -> dispatch/returns/WO-BIOMAPLINK1/Grok.md
+Grok look | WO-SHAPERERUN1 | outside rerun of section 8 in Rosetta-Shape-Core PR 60 at 57d63081: does the graph with biomachine_ecology hold against the random controls, on your own run?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | needs Python 3.12 and 28 clones · step 1, your own run, before you open the note · one step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPERERUN1.md
+          | -> dispatch/returns/WO-SHAPERERUN1/Grok.md
 ```
 ## Indus to do
 ```text
