@@ -2507,13 +2507,13 @@ Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; w
            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
-Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none
-           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy
-           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
-           | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none~~
+~~           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md~~
+~~           | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; came in Slack 2026-12-29; status only on the board, answer held until the round closes)
 Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
