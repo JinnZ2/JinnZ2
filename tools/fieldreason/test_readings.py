@@ -83,10 +83,6 @@ def word(r):
     return (r.get("verdict") or r.get("state")).split(":")[0].split(" ")[0]
 
 
-# NO_DROP is about the two counts alone, and says so when the sensor is unknown
-COUNTS_ONLY = {("quiet_sensor", "NO_DROP")}
-
-
 class PossibleReadings(unittest.TestCase):
     def test_no_answer_stands_while_the_readings_disagree(self):
         for name, make in RECORDS.items():
@@ -103,9 +99,6 @@ class PossibleReadings(unittest.TestCase):
                     put(rec, at, odd)
                 r = cb.TOOLS[name](**rec)
                 if word(r) in ("VOID", "AMBIGUOUS_SILENCE"):
-                    continue
-                if (name, word(r)) in COUNTS_ONLY:
-                    self.assertIn("VOID", r["why"])
                     continue
                 for vals in itertools.product(*[dom for _at, dom in blank]):
                     c = copy.deepcopy(whole)

@@ -116,7 +116,8 @@ class Checks(unittest.TestCase):
         self.assertTrue(cc.quiet_sensor(5, 0, False)["verdict"].startswith("SENSOR_OFFLINE"))
         self.assertTrue(cc.quiet_sensor(5, 0, None)["verdict"].startswith("AMBIGUOUS"))
         self.assertEqual(cc.quiet_sensor(None, 0, True)["verdict"], "VOID")
-        self.assertEqual(cc.quiet_sensor(1, 2, None)["verdict"], "NO_DROP")
+        self.assertEqual(cc.quiet_sensor(1, 2, None)["verdict"], "VOID")  # an off sensor would answer OFFLINE
+        self.assertEqual(cc.quiet_sensor(1, 2, True)["verdict"], "NO_DROP")
 
     def test_prevention_ledger(self):
         r = cc.prevention_ledger([{"action": "a", "prevents": "f", "counted_in_record": False},
@@ -246,7 +247,7 @@ class GeminiBase981(unittest.TestCase):
 
     def test_sensor_known_on_or_reports_arriving_still_compare(self):
         self.assertEqual(cc.quiet_sensor(0, 0, True)["verdict"], "NO_DROP")
-        self.assertEqual(cc.quiet_sensor(5, 5, None)["verdict"], "NO_DROP")
+        self.assertEqual(cc.quiet_sensor(5, 5, None)["verdict"], "VOID")  # was NO_DROP until 2026-12-30: rule of GPT note 9
         self.assertTrue(cc.quiet_sensor(5, 3, None)["verdict"].startswith("AMBIGUOUS"))
 
     def _segment(self, known, taken, held=None):

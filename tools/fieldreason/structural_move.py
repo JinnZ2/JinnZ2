@@ -70,8 +70,8 @@ def rank_moves(candidates: List[dict]) -> dict:
     if first and nu.number(first.get("level")) in (12, 11) and small:
         flags.append("PROGRAM_FIRST: the first proposal pushes on numbers while a low-cost structural move exists: "
                      + small[0]["move"])
-    for c in known:
-        if sh.yes_no(c.get("removes_hazard_at_source"), f"'{c['move']}': removes_hazard_at_source", problems):
+    for c in candidates:  # read for every move, so a value that can't be read is said even when the move has no place
+        if sh.yes_no(c.get("removes_hazard_at_source"), f"'{c['move']}': removes_hazard_at_source", problems) and _placed(c):
             flags.append(f"SOURCE_REMOVAL: '{c['move']}' removes the hazard, so every near-miss under it goes too "
                          "(Heinrich-style pyramid; its ratios are contested, the direction is the point)")
     return sh.noted({"ranked": [{"move": c["move"], "level": c["level"], "place": MEADOWS[c["level"]],

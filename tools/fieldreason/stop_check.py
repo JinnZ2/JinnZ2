@@ -51,7 +51,8 @@ BARRIER_CLASSES = {
                              "counties", "not allowed", "license*", "licence*", "statute*", "state law*",
                              "federal law*", "against the law", "the law says", "the law requires", "required by law",
                              "prohibited by law", "law enforcement", "unlawful*", "illegal*"],
-    "procedure_admin": ["procedur*", "paperwork", "administrative", "admin", "policy", "policies", "protocol*",
+    "procedure_admin": ["procedur*", "paperwork", "administrative", "admin", "policy", "policies", "against protocol",
+                        "not protocol", "breach of protocol", "protocol says", "protocol requires", "approval protocol*",
                         "red tape", "bureaucra*", "approval process*", "permit process*", "permitting process*",
                         "application process*", "review process*", "hiring process*", "due process"],
     "data_ownership": ["privacy", "proprietary", "confidential*", "data sharing", "information sharing",
@@ -77,6 +78,9 @@ TWO_MEANINGS = [
     (["process", "processes", "processing"], "procedure_admin",
      "which process: a physical one (heat, chemistry, machining) or an administrative one (say procedure, approval "
      "process, paperwork)?"),
+    (["protocol", "protocols"], "procedure_admin",
+     "which protocol: a network, lab or measurement one (how a signal or a test runs) or an administrative one (say "
+     "procedure, policy, against protocol)?"),
     (["data", "information", "records", "share", "shares", "shared", "sharing", "classified"], "data_ownership",
      "what is held or shared: a load, a part or a measurement, or who may see the data (say data sharing, privacy, "
      "whose data)?"),

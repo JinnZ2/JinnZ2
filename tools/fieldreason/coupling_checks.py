@@ -113,22 +113,22 @@ def quiet_sensor(reports_before: Optional[float], reports_now: Optional[float],
     bad = nu.problems(("reports_before", reports_before, 0), ("reports_now", reports_now, 0))
     if bad:
         return sh.noted({"verdict": VOID, "invalid": bad}, problems)
-    if problems:  # "no" used to read as a sensor that is on or was not asked about
-        return {"verdict": VOID, "problems": problems}
     # The sensor is asked about before the counts are compared: 0 then 0 from a dead sensor was NO_DROP
-    # (Gemini WO-REVIEW981 base return, break 3)
+    # (Gemini WO-REVIEW981 base return, break 3). A value that can't be read answers as an unknown sensor does, and is said.
+    ambiguous = {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
     if sensor_still_reporting is False:
-        if reports_now == 0:
-            return {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions"}
-        return {"verdict": "SENSOR_OFFLINE: the reports counted came in before it stopped; nothing is known since"}
-    if sensor_still_reporting is None and reports_now == 0:
-        return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
-    if reports_now >= reports_before:  # about the counts only, so it stands with the sensor unknown, and that is said
-        return {"verdict": "NO_DROP"} if sensor_still_reporting else {
-            "verdict": "NO_DROP", "why": "from the counts alone; whether the sensor is still on is VOID"}
-    if sensor_still_reporting is True:
-        return {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
-    return {"verdict": "AMBIGUOUS_SILENCE: sensor state VOID; do not read as 'all fine'"}
+        out = {"verdict": "SENSOR_OFFLINE: silence carries no information about conditions" if reports_now == 0 else
+               "SENSOR_OFFLINE: the reports counted came in before it stopped; nothing is known since"}
+    elif sensor_still_reporting is None and reports_now == 0:
+        out = ambiguous
+    elif reports_now >= reports_before:  # NO_DROP used to stand here with the sensor unknown, where an off sensor answers OFFLINE
+        out = {"verdict": "NO_DROP"} if sensor_still_reporting else {
+            "verdict": VOID, "why": "the counts did not drop, but whether the sensor is still on is unknown"}
+    elif sensor_still_reporting:
+        out = {"verdict": "DROP_WITH_SENSOR_ON: may be real improvement; check at the floor"}
+    else:
+        out = ambiguous
+    return sh.noted(out, problems)
 
 
 def decision_channel(inputs: List[dict], floor_check_after: Optional[bool]) -> dict:

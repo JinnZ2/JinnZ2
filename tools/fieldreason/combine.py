@@ -48,30 +48,14 @@ def _motivation(process: dict, actor: dict, segmented: bool = False) -> dict:
     steps, bad_s = sh.records(pr.get("steps"), "steps", "id", "action") if pr.get("steps") is not None else ([], [])
     problems += bad + bad_s
 
-    def fill(cls, rec, name, flags, words):
-        slots = {k: sh.yes_no(rec.get(k), f"{name}: {k}", problems) for k in flags}
-        for k in words:
-            if rec.get(k) is not None and not isinstance(rec[k], str):
-                problems.append(f"{name}: {k} is not text: {nu.show(rec[k])}")
-            slots[k] = rec[k] if isinstance(rec.get(k), str) else None
+    def slots(cls, rec, name, *labels):  # as given: motivation reads the values itself, so a direct call is read the same way
         known = {f.name for f in fields(cls)}
         problems.extend(f"{name}: unknown key {nu.show(k)}, not read" for k in rec if k not in known)
-        return slots
+        return {k: v for k, v in rec.items() if k in known and k not in labels}
 
-    done = []
-    for s in steps:
-        f = fill(mo.Step, s, f"step '{s['id']}'", ("main_line", "known_by_actor", "taken"), ("feeds_back_to", "box", "held_by"))
-        if "main_line" not in s:  # left out is the main line; null or unreadable is unknown (GPT WO-REVIEW981 note 9)
-            f["main_line"] = True
-        done.append(mo.Step(s["id"], s["action"], **f))
-    a = mo.Actor(ac["who"], ac["kind"], **fill(mo.Actor, ac, "actor", ("knows_process",), ("box",)))
-    p = mo.Process(pr["name"], pr["goes_toward"], done)
-    segmented = sh.yes_no(segmented, "segmented", problems)
-    for name, given, x in [("actor", ac, a)] + [(f"step '{s['id']}'", s, x) for s, x in zip(steps, done)]:
-        if given.get("box") is not None and not isinstance(given["box"], str):  # a box that can't be read may be any box
-            x.box = f"({name}: box not readable)"
-            segmented = None if segmented else segmented
-    return sh.noted(mo.trace_segmented(p, a, segmented), problems)
+    done = [mo.Step(s["id"], s["action"], **slots(mo.Step, s, f"step '{s['id']}'", "id", "action")) for s in steps]
+    a = mo.Actor(ac["who"], ac["kind"], **slots(mo.Actor, ac, "actor", "who", "kind"))
+    return mo.trace_segmented(mo.Process(pr["name"], pr["goes_toward"], done, problems), a, segmented)
 
 
 def _label_revision(label, label_revised=None, contents_changed=None, interval_days=None, today=None):
