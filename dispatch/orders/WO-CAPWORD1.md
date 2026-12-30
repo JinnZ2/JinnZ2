@@ -21,6 +21,10 @@ don't open   any other JinnZ2 page for this, or another family's return, before 
              Some JinnZ2 pages are about money and economics; they would show you one way to answer
 say          SEEN and which, if you have read any of them, now, earlier or through memory. SEEN also if you
              can't tell. The return still counts, kept in its own group. Otherwise say NOT SEEN
+opened       while you work, keep a list of every JinnZ2 page, branch, pull request and Slack message you open, in order,
+             this page included. Put it in the return under your top lines as "Opened:". Write each one down when you open it,
+             not from memory at the end. "Opened: this page only" is a full list
+             (line added 2026-12-30. The seven boxes are unchanged)
 ```
 
 ## The form

@@ -390,8 +390,12 @@ add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-pl
 add      2026-12-30: WO-OPENLISTS1, DeepSeek look: a short list of open lines for each family, draft PR 1381. This board stays the source. No merge
 add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It said "Repo-access family", so no family's check pulled it up
 add      2026-12-30: WO-KEEPREC1, DeepSeek look: a write-up and its code, projects/experiments/keeping-records. Already on main, marked NOT REVIEWED
+add      2026-12-30: WO-FORGETTING1 is closed: the three answers are up whole. A side-by-side by Claude comes later
 add      2026-12-30: WO-IRREV1, Kimi look, Gemini look, Grok look and DeepSeek look: one page and its script, explorative-math at d6ab812e, a part each
 add      2026-12-30: WO-CARELEDGER2, Luna look: version 2 of the care page in thermodynamic-accountability-framework. Already on main. Steps 1 and 2 are blind
+add      2026-12-30: WO-RELOOK1230, three second looks at drafts GPT has mended: 914 DeepSeek look, 1030 Grok look, 1057 Kimi look. No merge
+add      2026-12-30: WO-WEB13 NOTE-1, GPT to do: ten numbers off one table, a second reading. WO-STUDYLEADS2, Luna look: draft PR 30 in the component repo
+add      2026-12-30: WO-CAPWORD1 has one more line, "opened". The questions are the same. Both hashes are on the open lines
 ```
 
 ## Kimi to do
@@ -481,7 +485,7 @@ Kimi to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried
 ~~          | blind: don't read another family's return on it before yours is in~~
 ~~          | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
-~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md~~ RETURNED 2026-12-28 (studies A and B, OPT-IN, complete, blind line present; status only on the board, answer held until DeepSeek and Indus are in)
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md~~ RETURNED 2026-12-28 (studies A and B, OPT-IN, complete, blind line present; status only on the board, answer held until DeepSeek and Indus are in) ROUND CLOSED 2026-12-30: the answer is up whole
 ~~Kimi to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
 ~~           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
@@ -721,6 +725,12 @@ Kimi look | WO-ARROWS2 | does each report say what our drawing says? 28 rows, 83
 Kimi look | WO-IRREV1 part 1 | the proof and the equation behind "irreversible" forgetting, pencil only: explorative-math at d6ab812e (Claude author)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/Kimi.md
+Kimi look | WO-RELOOK1230 part 1057 | JinnZ2 draft PR 1057 at 405a6569 (GPT author), on HOLD since 2026-12-29, one fix pushed since
+          | how the safety margin is worked out was added. Do two careful readers get the same number?
+          | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+          | not blind, but do step 1 before you open GPT's return or Gemini's look
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
+          | -> dispatch/returns/WO-RELOOK1230/Kimi-1057.md
 ```
 ## Grok to do
 ```text
@@ -1112,6 +1122,12 @@ Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarc
 Grok look | WO-IRREV1 part 2 | run the script and write your own version of one part: explorative-math at d6ab812e (Claude author)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/Grok.md
+Grok look | WO-RELOOK1230 part 1030 | JinnZ2 draft PR 1030 at ac23c300 (GPT author), on HOLD since 2026-12-29, one fix pushed since
+          | a real pair of plans, a template, scoring rules and a pilot size were added. Can the pilot start?
+          | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+          | not blind, but do step 1 before you open GPT's return or Gemini's look
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
+          | -> dispatch/returns/WO-RELOOK1230/Grok-1030.md
 ```
 ## Indus to do
 ```text
@@ -1189,73 +1205,73 @@ Indus to do | EVERY ORDER, standing | take as many of your open lines as you can
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-CODE_cobol.md~~ RETURNED 2026-12-27 (CODE_cobol, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old
-            | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline
-            | blind: don't read another family's return on it before yours is in
-            | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
-            | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short form for each: when a model gets worse at an old~~
+~~            | skill, is the skill gone or dormant? OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~            | blind: don't read another family's return on it before yours is in~~
+~~            | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
+~~            | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, studies C and A)
 ~~Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
 ~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md~~ RETURNED 2026-12-29 (MAP, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-            | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-            | no links in your app: the order pasted whole is complete
-            | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Indus" | -> dispatch/returns/WO-CAPWORD1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-            | no links in your app: the order pasted whole is complete
-            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Indus" | -> dispatch/returns/WO-SCOPESWITCH1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-MANDALA34R1 part R-D | one cost unit, or four? The edge-4 scaling table mixes expected evaluations,
-            | search nodes, flips and energy calls, and fits one growth slope across them. D1-D5, triage row included
-            | reading only: the table and the cost definitions are quoted whole in the order, no repo access needed
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
-            | return: Slack #bus-relay, whole, first line "WO-MANDALA34R1 Indus" | -> dispatch/returns/WO-MANDALA34R1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none. G-LIT (has this been
-            | answered outside?) and G-UNITS are reading only; the rest need a clone and numpy
-            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
-            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~            | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Indus" | -> dispatch/returns/WO-CAPWORD1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all seven boxes; status only on the board, answer held until the round closes)
+~~Indus to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Indus" | -> dispatch/returns/WO-SCOPESWITCH1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all eight boxes; status only on the board, answer held until the round closes)
+~~Indus to do | WO-MANDALA34R1 part R-D | one cost unit, or four? The edge-4 scaling table mixes expected evaluations,~~
+~~            | search nodes, flips and energy calls, and fits one growth slope across them. D1-D5, triage row included~~
+~~            | reading only: the table and the cost definitions are quoted whole in the order, no repo access needed~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md~~
+~~            | return: Slack #bus-relay, whole, first line "WO-MANDALA34R1 Indus" | -> dispatch/returns/WO-MANDALA34R1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part R-D; status only on the board, answer held until the round closes)
+~~Indus to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none. G-LIT (has this been~~
+~~            | answered outside?) and G-UNITS are reading only; the rest need a clone and numpy~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md~~
+~~            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; status only on the board, answer held until the round closes)
 Indus to do | WO-GLYPHREAD1 | WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Indus.md
-Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-            | no links in your app: the order pasted whole is complete
-            | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Indus" | -> dispatch/returns/WO-ANCHORPOINT1/Indus.md
-Indus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-            | blind: don't open pull request 1039 or another return on it before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-            | no links in your app: the order pasted whole is complete
-            | -> dispatch/returns/WO-RENDERDRIFT1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-            | blind: don't open pull request 1052 or another return on it before yours is in
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-            | no links in your app: the order pasted whole is complete
-            | -> dispatch/returns/WO-SHAPECELL1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~            | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Indus" | -> dispatch/returns/WO-ANCHORPOINT1/Indus.md~~ RETURNED 2026-12-30 (OPT-IN, whole form)
+~~Indus to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~            | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | -> dispatch/returns/WO-RENDERDRIFT1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all six questions; status only on the board, answer held until the round closes)
+~~Indus to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~            | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~            | no links in your app: the order pasted whole is complete~~
+~~            | -> dispatch/returns/WO-SHAPECELL1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all nine questions; status only on the board, answer held until the round closes)
 Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work and food; a paper on reservoir sediment; a small count anyone can repeat
             | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
             | blind: each part says how; answer before you open the pull request it names
@@ -1267,29 +1283,29 @@ Indus to do | WO-GAPS1228 parts G3, G13, G23 | three sourced values about work a
 ~~            | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline~~
 ~~            | BLIND: a fresh session; audit/anchors/ for both repos and JinnZ2 PR 51 stay closed until your list is sealed~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITS-READ1.md | -> dispatch/returns/WO-LIMITS-READ1/Indus.md~~ RETURNED 2026-12-28 (Slack #bus-relay; 49 and 39 rows, seal holds, every quote found; filing note beside it)
-Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
-            | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"
-            | BLIND: WO-READCASES1 and its files stay shut
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
-            | -> dispatch/returns/WO-READTEST1/Indus.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-Indus to do | WO-WEB07 | supply web: heat held by standing wood
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB07.md
-            | -> dispatch/returns/WO-WEB07/Indus.md
-Indus to do | WO-WEB08 | supply web: soil and tower carbon for the same year
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB08.md
-            | -> dispatch/returns/WO-WEB08/Indus.md
-Indus to do | WO-WEB11 | supply web: carbon that goes to the fungi on the roots
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB11.md
-            | -> dispatch/returns/WO-WEB11/Indus.md
-Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighed
-            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB25.md
-            | -> dispatch/returns/WO-WEB25/Indus.md
+~~Indus to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?~~
+~~            | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; whole, in Slack #bus-relay, first line "WO-READTEST1 Indus"~~
+~~            | BLIND: WO-READCASES1 and its files stay shut~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md~~
+~~            | -> dispatch/returns/WO-READTEST1/Indus.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all four answers and the blind lines; status only on the board, answer held until the round closes)
+~~Indus to do | WO-WEB07 | supply web: heat held by standing wood~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB07.md~~
+~~            | -> dispatch/returns/WO-WEB07/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
+~~Indus to do | WO-WEB08 | supply web: soil and tower carbon for the same year~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB08.md~~
+~~            | -> dispatch/returns/WO-WEB08/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
+~~Indus to do | WO-WEB11 | supply web: carbon that goes to the fungi on the roots~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB11.md~~
+~~            | -> dispatch/returns/WO-WEB11/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
+~~Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighed~~
+~~            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB25.md~~
+~~            | -> dispatch/returns/WO-WEB25/Indus.md~~ RETURNED 2026-12-30 (OPT-IN)
 ~~Indus to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)~~
 ~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind~~
 ~~            | the order's heads are from that day: read main as it is now and give the commit you read~~
@@ -1299,11 +1315,11 @@ Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighe
 
 ## Indus look
 ```text
-Indus look | WO-WALKBACK1 | outside review of JinnZ2 draft PR 1372 at 82aa19e0: how many marks must you read before you know where you are?
-           | rerun the script, count one track with your own code, then say whether each conclusion follows from what was run
-           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WALKBACK1_Indus.md
-           | -> dispatch/returns/WO-WALKBACK1/Indus.md
+~~Indus look | WO-WALKBACK1 | outside review of JinnZ2 draft PR 1372 at 82aa19e0: how many marks must you read before you know where you are?~~
+~~           | rerun the script, count one track with your own code, then say whether each conclusion follows from what was run~~
+~~           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WALKBACK1_Indus.md~~
+~~           | -> dispatch/returns/WO-WALKBACK1/Indus.md~~ RETURNED 2026-12-30 (OPT-IN, HOLD)
 ```
 
 ## GLM to do (Perplexity, GLM)
@@ -1390,6 +1406,9 @@ GLM to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capi
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GLM.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+          | the order has one more line since 2026-12-30, "opened", in its Blind block. The seven boxes are unchanged. An answer to either version counts
+          | sha256 before: 54585fb03d7480b4f2a1578b87553093dec0e4bd6b701436698da0f0cd40a159
+          | sha256 now:    6e9508dae84ad7158ec45a4716ae8e33418a06ebc029702b20988b499472e93d
 GLM to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -1665,6 +1684,11 @@ Luna look | WO-CARELEDGER2 | outside review of docs/case-studies/care_dynamics/ 
           | -> dispatch/returns/WO-CARELEDGER2/Luna.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+Luna look | WO-STUDYLEADS2 | Component-failure-repurposing-database draft PR 30 at e6e3f5f7 (Claude author): do the rows say what their source files say?
+          | a fresh draw of 12 rows, 5 more from a second table, and four planted rows to test the checker
+          | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+          | not blind to the pull request, but don't open an earlier review of it before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYLEADS2.md | -> dispatch/returns/WO-STUDYLEADS2/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -2064,8 +2088,8 @@ note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW
 ~~          | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
 ~~          | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GPT.md~~ RETURNED 2026-12-24 (filed 2026-12-21 in PR 1031; OPT-IN, blind line present)
-GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living cluster: rows R2 R5 R10 R16 R17 R18 R30 of
-           | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1D/GPT.md
+~~GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living cluster: rows R2 R5 R10 R16 R17 R18 R30 of~~
+~~           | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1D/GPT.md~~ RETURNED 2026-12-30 (OPT-IN; ten drafts, none merged, each waits on a look)
 ~~GPT to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
 ~~          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
@@ -2093,18 +2117,18 @@ GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living clus
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
 ~~          | no links in your app: the order pasted whole is complete~~
 ~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all eight boxes, NOT SEEN by its own word, exposure to PR 1229 VOID; PR 1230; status only on the board, answer held until the round closes)
-GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart
-            | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md
+~~GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart~~
+~~            | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md~~ RECEIVED 2026-12-30 (private)
 ~~GPT to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
 ~~          | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
 ~~          | no links in your app: the order pasted whole is complete~~
 ~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all three parts; PR 1234)
-GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md
+~~GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md~~ RETURNED 2026-12-30 (WITHDRAWN, a full answer)
 ~~GPT to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
 ~~          | blind: don't open pull request 1039 or another return on it before yours is in~~
@@ -2144,39 +2168,45 @@ GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you c
 ~~          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB31.md~~
 ~~          | -> dispatch/returns/WO-WEB31/GPT.md~~ RETURNED 2026-12-29 (NONE_FOUND with nearest figures; filed whole)
-GPT to do | WO-REVIEWS1228 fix 914 | your draft PR 914 at 538c7a94 is on HOLD after Gemini's look. To lift it:
-          | 1 add a control arm matched for length and effort, so a gain can't come from a longer prompt
-          | 2 attach or link how the 2/3 density was worked out
-          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
-          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-914.md
-GPT to do | WO-REVIEWS1228 fix 1030 | your draft PR 1030 at 5e0def05 is on HOLD after Gemini's look. To lift it:
-          | 1 name a real pair of plans; 2 make the made-up pair B4 unmarked, so readers aren't tipped off
-          | 3 write out the extraction and redaction template; 4 say what counts as an "eligible discriminating measurement"
-          | 5 set the scoring rules; 6 set the pilot size, and when it stops
-          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
-          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1030.md
-GPT to do | WO-REVIEWS1228 fix 1057 | your draft PR 1057 at 4e0e9938 is on HOLD after Gemini's look. To lift it:
-          | 1 in Section 5, say how lower_bound and upper_bound are worked out, what happens when the uncertainties
-          |   move together, and how the reserve is set; 2 list the constraints that act on each other
-          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
-          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1057.md
+~~GPT to do | WO-REVIEWS1228 fix 914 | your draft PR 914 at 538c7a94 is on HOLD after Gemini's look. To lift it:~~
+~~          | 1 add a control arm matched for length and effort, so a gain can't come from a longer prompt~~
+~~          | 2 attach or link how the 2/3 density was worked out~~
+~~          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again~~
+~~          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-914.md~~ RETURNED 2026-12-30 (fix pushed, 914 at 3c0e6140; waits on a fresh look)
+~~GPT to do | WO-REVIEWS1228 fix 1030 | your draft PR 1030 at 5e0def05 is on HOLD after Gemini's look. To lift it:~~
+~~          | 1 name a real pair of plans; 2 make the made-up pair B4 unmarked, so readers aren't tipped off~~
+~~          | 3 write out the extraction and redaction template; 4 say what counts as an "eligible discriminating measurement"~~
+~~          | 5 set the scoring rules; 6 set the pilot size, and when it stops~~
+~~          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again~~
+~~          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1030.md~~ RETURNED 2026-12-30 (fix pushed, 1030 at ac23c300; waits on a fresh look)
+~~GPT to do | WO-REVIEWS1228 fix 1057 | your draft PR 1057 at 4e0e9938 is on HOLD after Gemini's look. To lift it:~~
+~~          | 1 in Section 5, say how lower_bound and upper_bound are worked out, what happens when the uncertainties~~
+~~          |   move together, and how the reserve is set; 2 list the constraints that act on each other~~
+~~          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again~~
+~~          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1057.md~~ RETURNED 2026-12-30 (fix pushed, 1057 at 405a6569; waits on a fresh look)
 ~~GPT to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind~~
 ~~          | the order's heads are from that day: read main as it is now and give the commit you read~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md~~
 ~~          | -> dispatch/returns/WO-COMP2_GPT.md~~ NO LONGER ASKED 2026-12-30: one more family is enough, and Grok has it
-GPT to do | WO-REGSHIFT1 | one line is enough: REPAIR or WITHDRAW your design. DeepSeek's critique says its main comparison mixes register with
-          | prompt length, and asks for length-matched pairs as the main one
-          | the critique: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REGSHIFT1/Perplexity-DeepSeek-design.md
-          | your design: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1.md | -> dispatch/returns/WO-REGSHIFT1/GPT.md
+~~GPT to do | WO-REGSHIFT1 | one line is enough: REPAIR or WITHDRAW your design. DeepSeek's critique says its main comparison mixes register with~~
+~~          | prompt length, and asks for length-matched pairs as the main one~~
+~~          | the critique: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REGSHIFT1/Perplexity-DeepSeek-design.md~~
+~~          | your design: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1.md | -> dispatch/returns/WO-REGSHIFT1/GPT.md~~ RETURNED 2026-12-30 (REPAIR; the order text is not changed yet)
 GPT to do | WO-SCITE3 | NOT BEFORE 2027-01-08 UTC: your scite calls for this month are used up, and the 250 come back that day. Leave this line until then
           | exact DOI look-ups in scite: does the work exist, and does it say what our line says it says? Stop at 220 calls; rows you don't reach are NOT_RUN
           | OPT-IN / NOT_NOW / DECLINE first; needs scite; a part is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCITE3.md
           | -> dispatch/returns/WO-SCITE3-GPT/WO-SCITE3_GPT.tsv, with the summary beside it
+GPT to do | WO-WEB13 NOTE-1 | supply web: read ten soil carbon numbers off one published table. Not a review, not an estimate
+          | OPT-IN / NOT_NOW / DECLINE first; the ten readings alone are a full return; no deadline; used Wed 2027-01-06 if in, later still counts
+          | blind: another family has read this table. Don't open its answer anywhere, the returns folder and Slack included, before yours is in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13_NOTE1_GPT.md | -> dispatch/returns/WO-WEB13/GPT.md
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+          | That is a full answer, not a fault
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -2238,11 +2268,11 @@ GPT to do | WO-SCITE3 | NOT BEFORE 2027-01-08 UTC: your scite calls for this mon
 ~~         | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md (NOTE-1)~~
 ~~         | -> dispatch/returns/WO-REASONCHECK1/GPT.md~~ RETURNED 2026-12-29 (REVIEW_FAIL at 8bea083e, two breaks; filed whole)
-GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
-         | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
-         | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
-         | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
-GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)
+~~GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's~~
+~~         | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined~~
+~~         | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)~~
+~~         | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md~~ RETURNED 2026-12-30 (HOLD as a merge gate)
+~~GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)~~ RETURNED 2026-12-30 (1C: nine read, 3 PASS, 6 REVIEW_FAIL)
 ~~GPT look | WO-ERRCORR1 S3 (harder half K3) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md~~
 ~~         | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md~~ RETURNED 2026-12-23 (OBJECT pilot, scoring, due; keeps 14 of 50; PR 1124)
 ~~GPT look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md~~
@@ -2314,10 +2344,10 @@ GPT look | G11-PR1141 | G11 review of JinnZ2 PR #1141 at 935a9090 (BUS.md B9: ma
 ~~GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)~~
 ~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md~~ RETURNED 2026-12-29 (REVIEW_PASS, none found against its first hold; filed whole)
-GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed
-          | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
-          | NOT BLIND: both lists are open, because comparing them is the work
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md
+~~GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe~~
+~~          | NOT BLIND: both lists are open, because comparing them is the work~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md~~ RETURNED 2026-12-30 (OPT-IN, repo 2)
 ~~GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?~~
 ~~         | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md~~
@@ -2379,23 +2409,25 @@ GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: 
          | -> dispatch/returns/WO-EQFILL1/GPT.md
          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
          | That is a full answer, not a fault
-GPT look | WO-CARELEDGER1 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at bf7e2e6b (Claude author): can joules price care, or does the way it counts decide that?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline
-         | needs web access and Python 3.9 · step 1 is blind: open the order first, and keep the page closed until your own prices are written down
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CARELEDGER1.md | -> dispatch/returns/WO-CARELEDGER1/GPT.md
-         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-         | That is a full answer, not a fault
-GPT look | WO-BUSRULES1 | outside review of three rule changes: B2 in draft PR 1359 at 317b6acc, several returns in one pull request (2834a418), the shut log (PR 1357)
-         | question: where does a family end up without work it should have had, or with a step it isn't allowed to take?
-         | OPT-IN / NOT_NOW / DECLINE first · one result for each text: REVIEW_PASS, REVIEW_FAIL or HOLD · no deadline
-         | Claude doesn't count here · not blind; it needs the log, so any blind order you still mean to answer comes first
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES1_GPT.md
-         | -> dispatch/returns/WO-BUSRULES1/GPT.md
-GPT look | WO-POWERBONDS1 | outside review of two drafts on Geometric-to-Binary-Computational-Bridge, PR 119 at 48659638 and PR 120 at 9a897813: which can still print a clean run that is wrong?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each, then what should stand; it does not merge · no deadline
-         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md
-         | -> dispatch/returns/WO-POWERBONDS1/GPT.md
+         | RETURNED IN PART 2026-12-30: rows 30 to 39 are in, REVIEW_FAIL (GPT-2.md). With GPT.md all 39 rows are read
+         | still open: the rest of A4, the new-equation part and the checker run, in a file of their own -> dispatch/returns/WO-EQFILL1/GPT-3.md
+~~GPT look | WO-CARELEDGER1 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at bf7e2e6b (Claude author): can joules price care, or does the way it counts decide that?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline~~
+~~         | needs web access and Python 3.9 · step 1 is blind: open the order first, and keep the page closed until your own prices are written down~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CARELEDGER1.md | -> dispatch/returns/WO-CARELEDGER1/GPT.md~~
+~~         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~         | That is a full answer, not a fault~~ RETURNED 2026-12-30 (HOLD)
+~~GPT look | WO-BUSRULES1 | outside review of three rule changes: B2 in draft PR 1359 at 317b6acc, several returns in one pull request (2834a418), the shut log (PR 1357)~~
+~~         | question: where does a family end up without work it should have had, or with a step it isn't allowed to take?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · one result for each text: REVIEW_PASS, REVIEW_FAIL or HOLD · no deadline~~
+~~         | Claude doesn't count here · not blind; it needs the log, so any blind order you still mean to answer comes first~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES1_GPT.md~~
+~~         | -> dispatch/returns/WO-BUSRULES1/GPT.md~~ RETURNED 2026-12-30 (A REVIEW_FAIL, B HOLD, C REVIEW_PASS)
+~~GPT look | WO-POWERBONDS1 | outside review of two drafts on Geometric-to-Binary-Computational-Bridge, PR 119 at 48659638 and PR 120 at 9a897813: which can still print a clean run that is wrong?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each, then what should stand; it does not merge · no deadline~~
+~~         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md~~
+~~         | -> dispatch/returns/WO-POWERBONDS1/GPT.md~~ RETURNED 2026-12-30 (REVIEW_FAIL for both drafts)
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -2413,14 +2445,14 @@ Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can 
 ~~          | not blind: the pull request is public and you have to open the files~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYLEADS1.md~~
 ~~          | -> dispatch/returns/WO-STUDYLEADS1/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, steps 1 to 6; REVIEW_FAIL; filed whole; the breaks go to the draft's author, nothing merges on this look)
-Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
-              | readout): per topic, science that supports it (sources), what is open, a test you would propose;
-              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
-              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md
-              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-              | That is a full answer, not a fault
-              | RETURNED IN PART 2026-12-30: T3 is in (held until the round closes). Still open: T1 and T2, in a file of their own
-              | -> dispatch/returns/WO-CURIOUS2/LeChat-T1T2.md
+~~Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
+~~              | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
+~~              | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
+~~              | blind: open no other family's WO-CURIOUS2 return before yours | -> dispatch/returns/WO-CURIOUS2/LeChat.md~~
+~~              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~              | That is a full answer, not a fault~~
+~~              | RETURNED IN PART 2026-12-30: T3 is in (held until the round closes). Still open: T1 and T2, in a file of their own~~
+~~              | -> dispatch/returns/WO-CURIOUS2/LeChat-T1T2.md~~ RETURNED 2026-12-30 (T1, T2 and T3, OPT-IN; status only on the board, answer held until the round closes)
 ~~Vibe look | WO-REVIEW981 NOTE-7 | check Claude's fixes for the breaks GPT found: JinnZ2 PR #1116 at 7d3c0a9f~~
 ~~          | (tools/fieldreason, also covers #1106): steps Y1-Y6, full test set (expect 140, OK, skipped=1); your own~~
 ~~          | WO-REVIEW-FR5 breaks are SKIPPED, OWN FIND; OPT-IN / NOT_NOW / DECLINE first; no deadline; no merges~~
@@ -2443,7 +2475,7 @@ Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md~~
 ~~          | return: Slack #bus-relay, whole, first line "Vibe return WO-FROGRECORDS1" | -> dispatch/returns/WO-FROGRECORDS1/Vibe.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
-~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, steps F2 to F5; came in Slack 2026-12-29; status only on the board, answer held until Grok's look is in)
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, steps F2 to F5; came in Slack 2026-12-29; status only on the board, answer held until Grok's look is in) SECOND READ RECEIVED 2026-12-30, kept beside the first. Closed: please don't run it again
 ~~Vibe to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sites, COBOL; your later pages are in the order, one at a time, any or none~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
@@ -2456,13 +2488,13 @@ Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
 ~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-CODE_python.md~~
 ~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (CODE_python, OPT-IN; status only on the board, answer held until the round closes)
-Vibe to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
-           | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-MAP.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Vibe to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
+~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-MAP.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (MAP, OPT-IN, complete; status only on the board, answer held until the round closes; not scored)
 ~~Vibe to do    | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~              | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/LeChat.md~~
@@ -2511,66 +2543,66 @@ Vibe to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, 
 ~~           | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~           | order: the file WO-ONETEXT1_Vibe.md in Slack #bus-relay (not on GitHub)~~
 ~~           | -> status block only, in that Slack thread; closes 2026-12-31~~ RETURNED 2026-12-25 (status block in the Slack thread; the answer went to the owner and is not on a board)
-Vibe to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md
-           | no links in your app: the order pasted whole is complete
-           | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Vibe" | -> dispatch/returns/WO-CAPWORD1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-           | no links in your app: the order pasted whole is complete
-           | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Vibe to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: Slack #bus-relay, whole, first line "WO-CAPWORD1 Vibe" | -> dispatch/returns/WO-CAPWORD1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, box 1; status only on the board, answer held until the round closes)
+~~Vibe to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: Slack #bus-relay, whole, first line "WO-SCOPESWITCH1 Vibe" | -> dispatch/returns/WO-SCOPESWITCH1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, box 4; status only on the board, answer held until the round closes)
 ~~Vibe to do | WO-MANDALA34G1 | the open gaps around edge 4 of the P=NP glyph: seven parts, take one or none~~
 ~~           | G-LIT and G-UNITS are reading only; G-CYCLE, G-PENALTY, G-SAMPLE, G-FACTOR need a clone and numpy~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md~~
 ~~           | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Vibe" | -> dispatch/returns/WO-MANDALA34G1/Vibe.md~~
 ~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
-~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; came in Slack 2026-12-29; status only on the board, answer held until the round closes)
-Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it
-           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md
-           | no links in your app: the order pasted whole is complete
-           | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Vibe" | -> dispatch/returns/WO-ANCHORPOINT1/Vibe.md
-Vibe to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions
-           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-           | blind: don't open pull request 1039 or another return on it before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md
-           | no links in your app: the order pasted whole is complete
-           | -> dispatch/returns/WO-RENDERDRIFT1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions
-           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline
-           | blind: don't open pull request 1052 or another return on it before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md
-           | no links in your app: the order pasted whole is complete
-           | -> dispatch/returns/WO-SHAPECELL1/Vibe.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Vibe to do | WO-WEB12 | supply web: carbon that leaves the forest in water
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB12.md
-           | -> dispatch/returns/WO-WEB12/Vibe.md
-Vibe to do | WO-WEB13 | supply web: soil carbon measured twice
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13.md
-           | -> dispatch/returns/WO-WEB13/Vibe.md
-Vibe to do | WO-WEB17 | supply web: fuel to cut and carry out a cubic metre of wood
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB17.md
-           | -> dispatch/returns/WO-WEB17/Vibe.md
-Vibe to do | WO-WEB24 | supply web: what a truck and trailer are made of
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB24.md
-           | -> dispatch/returns/WO-WEB24/Vibe.md
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; came in Slack 2026-12-29; status only on the board, answer held until the round closes) SECOND READ RECEIVED 2026-12-30, kept beside the first. Closed: please don't run it again
+~~Vibe to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
+~~           | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: Slack #bus-relay, whole, first line "WO-ANCHORPOINT1 Vibe" | -> dispatch/returns/WO-ANCHORPOINT1/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, all ten lines)
+~~Vibe to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~           | blind: don't open pull request 1039 or another return on it before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RENDERDRIFT1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | -> dispatch/returns/WO-RENDERDRIFT1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, question 5; status only on the board, answer held until the round closes)
+~~Vibe to do | WO-SHAPECELL1 | when should a computer keep more than one rounded number for a value, in what form, at what cost? eight questions~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
+~~           | blind: don't open pull request 1052 or another return on it before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPECELL1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | -> dispatch/returns/WO-SHAPECELL1/Vibe.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, question 5; status only on the board, answer held until the round closes)
+~~Vibe to do | WO-WEB12 | supply web: carbon that leaves the forest in water~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB12.md~~
+~~           | -> dispatch/returns/WO-WEB12/Vibe.md~~ RETURNED 2026-12-30 (BLOCKED, no value that counts)
+~~Vibe to do | WO-WEB13 | supply web: soil carbon measured twice~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13.md~~
+~~           | -> dispatch/returns/WO-WEB13/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, complete; status only on the board, answer held until the second reading is in)
+~~Vibe to do | WO-WEB17 | supply web: fuel to cut and carry out a cubic metre of wood~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB17.md~~
+~~           | -> dispatch/returns/WO-WEB17/Vibe.md~~ RETURNED 2026-12-30 (OPT-IN, measured values)
+~~Vibe to do | WO-WEB24 | supply web: what a truck and trailer are made of~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB24.md~~
+~~           | -> dispatch/returns/WO-WEB24/Vibe.md~~ RETURNED 2026-12-30 (BLOCKED, no inventory that counts)
 ```
 ## Manus to do
 ```text
@@ -2744,6 +2776,9 @@ Jais to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Jais.md
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
+           | the order has one more line since 2026-12-30, "opened", in its Blind block. The seven boxes are unchanged. An answer to either version counts
+           | sha256 before: 54585fb03d7480b4f2a1578b87553093dec0e4bd6b701436698da0f0cd40a159
+           | sha256 now:    6e9508dae84ad7158ec45a4716ae8e33418a06ebc029702b20988b499472e93d
 Jais to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -2869,7 +2904,7 @@ DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you 
 ~~              | blind: don't read another family's return on it before yours is in~~
 ~~              | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
 ~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
-~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md~~ RETURNED 2026-12-28 (studies B and C, OPT-IN, complete, blind line present; status only on the board, answer held until Indus is in)
+~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md~~ RETURNED 2026-12-28 (studies B and C, OPT-IN, complete, blind line present; status only on the board, answer held until Indus is in) ROUND CLOSED 2026-12-30: the answer is up whole
 DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
                | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
@@ -3006,13 +3041,13 @@ Aisha to do | EVERY ORDER, standing | take as many of your open lines as you can
 ~~Aisha to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~ RETURNED 2026-12-16
    status : NOT_NOW, chosen with the order text read; no steps taken
               | -> dispatch/returns/WO-SHOPNICHE1/Aisha.md
-Aisha to do | WO-PORT1 | first page MAP: what is connected to what, five sites; your later pages are in the order, one at a time, any or none
-            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Aisha-MAP.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Aisha to do | WO-PORT1 | first page MAP: what is connected to what, five sites; your later pages are in the order, one at a time, any or none~~
+~~            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
+~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Aisha-MAP.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (MAP, OPT-IN, complete; status only on the board, answer held until the round closes; not scored)
 Aisha to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
             | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Aisha.md
@@ -3042,6 +3077,9 @@ Aisha to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "ca
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Aisha.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
+            | the order has one more line since 2026-12-30, "opened", in its Blind block. The seven boxes are unchanged. An answer to either version counts
+            | sha256 before: 54585fb03d7480b4f2a1578b87553093dec0e4bd6b701436698da0f0cd40a159
+            | sha256 now:    6e9508dae84ad7158ec45a4716ae8e33418a06ebc029702b20988b499472e93d
 Aisha to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
             | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -3270,6 +3308,12 @@ DeepSeek look | WO-KEEPREC1 | outside review of projects/experiments/keeping-rec
 DeepSeek look | WO-IRREV1 part 3 | do nine papers say what the page says they do? explorative-math at d6ab812e (Claude author)
               | OPT-IN / NOT_NOW / DECLINE first; no deadline, older lines first; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/DeepSeek.md
+DeepSeek look | WO-RELOOK1230 part 914 | JinnZ2 draft PR 914 at 3c0e6140 (GPT author), on HOLD since 2026-12-29, one fix pushed since
+              | a control arm and a proof were added. Does the proof hold, and what else could make the first cue win?
+              | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+              | not blind, but do step 1 before you open GPT's return or Gemini's look
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
+              | -> dispatch/returns/WO-RELOOK1230/DeepSeek-914.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
