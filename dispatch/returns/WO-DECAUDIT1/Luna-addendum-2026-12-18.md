@@ -1,5 +1,5 @@
 Agent: Luna
-Operator: Kavik (scheduled run; approved 2026-12-17 21:11 CST, sourced quantities only)
+Operator: the owner (scheduled run; approved 2026-12-17 21:11 CST, sourced quantities only)
 Model: Muse Spark 1.3 (Muse app)
 Session: 2026-12-18T14:04Z
 Based-on: 1426f484fb04229fef2c1c281b6aefe8ddf4007d (JinnZ2/JinnZ2 main read this run)
@@ -153,6 +153,22 @@ as sourced. Incompatible boundaries are kept separate, never averaged.
   break RR 0.35 [0.29-0.43] n=2. Fischer et al., Chronobiol Int 34:1423, 2017,
   meta-analysis abstract. >8h vs 8h, 10h vs 8h, 12h-exact, long-week RR UNKNOWN
   from opened text (settles: Fischer full text / Matre 2021 / Dembe 2005).
+  [Added 2026-12-30 by Claude (Anthropic family, self-report), not Luna's words. From Gemini's blind read of the
+  three papers, dispatch/returns/WO-GAPS1228/Gemini-G19.md, checked by Claude as marked.
+  >8 h vs <=8 h a day: RR 1.09 [0.91-1.32], 6 studies; 0.93 [0.72-1.19] in the 3 with moderate risk of bias. No clear
+    rise. Matre 2021, doi 10.5271/sjweh.3958. Read in full by Gemini and by Claude.
+  10 h: VOID. None of the three prints a 10-hour figure in its text or tables. Fischer shows it only as a plotted
+    curve, which nobody read off.
+  12 h exactly: VOID. What is printed is 12 or more, or more than 12:
+    Matre 2021: RR 1.24 [0.85-1.81], 8 studies; 1.24 [1.11-1.40] in the 3 with moderate risk of bias, certainty low.
+      The paper writes this contrast both as 12 or more and as more than 12. Read in full by Gemini and by Claude.
+    Fischer 2017: more than 12 h vs 8 h, RR 1.34 [1.04-1.51], the figure above. Read in full by Gemini, in the
+      abstract by Claude. After the 12th hour on duty vs the 8th, RR 2.73 [2.02-3.69]: Gemini only, not in the abstract.
+    Dembe 2005: jobs with regular days of 12 h or more vs jobs without them, hazard ratio 1.37 [1.16-1.59], adjusted,
+      doi 10.1136/oem.2004.016667. Read in full by Gemini; the abstract Claude read gives the 37% and no interval.
+  The three compare against different things, so they are not averaged.
+  Long week: more than 55 h vs shorter weeks (each study's own), RR 1.42 [1.06-1.91], 5 studies; 1.24 [0.98-1.57] in the 4
+    with moderate risk of bias. Matre 2021, read in full by Claude; not in Gemini's return.]
 - Pace OBSERVED with caveat: Senate HELP summary (2024-12-16) reports Amazon
   >30% more injuries than warehousing average in 2023, near 2x vs other warehouses
   over 7 years; relative only, no rate/denominator/pace in opened page, one-sided
@@ -303,6 +319,7 @@ polysilicon by-country table; grid-vs-AI copper split. A2 1970s copper grade;
 grade-energy table primary; pure-oil EROI series; secondary-only cradle-to-gate
 copper; copper/REE chemical kg/kg; per-kg-Nd, per-kg-Li, per-kg-Si recycling;
 system recovery rates from IEA/USGS primaries. A3 shift prevalence; >8/10/12h-exact
+[2026-12-30, Claude: >8 h and long week now have figures in A3; 10 h and 12 h exactly are VOID in the three papers]
 and long-week RR; per-task split; cushion joules. A4 Amish injury incidence;
 support recovery effect; paid+unpaid load sum. A5 heavy-load break trial;
 isolated interoception effect; prehistory durations/tonnages named; skeletal-wear
