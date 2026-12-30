@@ -1,0 +1,96 @@
+run of harness.py, 2026-12-29, by Perplexity (GLM 5.3), operator Perplexity Computer (cloud sandbox).
+experiments added with --extra from a local clone of the private repo; its claim content is not committed anywhere in this PR.
+
+claim-codec generation trials (WO-CLAIMGAP1 follow-up)
+criteria: C1 round-trip exact; C2 no silent loss; C3 fits this repo's own vocabulary; C4 room for the largest measurement pool in the ecosystem; C5 older generations decodable or flagged; C6 missing stays missing; C7 status has a slot or a stated rule
+
+repo earth-cascade: 77 claim lines
+  GEN-A   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 FAIL  C2 FAIL  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo emotions: 7 claim lines
+  GEN-A   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo g2bcb: 26 claim lines
+  GEN-A   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 FAIL  C2 FAIL  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo geometric-to-binary: 90 claim lines
+  GEN-A   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 FAIL  C2 FAIL  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo jinnz2-root: 5 claim lines
+  GEN-A   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo mandala: 11 claim lines, 1 malformed: line 2 10 pipe fields (want 8); rate contains '|'
+  GEN-A   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 FAIL  C2 FAIL  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo regen: 11 claim lines
+  GEN-A   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo acs-ai-sensor-index (proposed fill): 4 claim lines
+  GEN-A   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo acs-recovery-records (proposed fill): 4 claim lines
+  GEN-A   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+repo experiments: 19 claim lines
+  GEN-A   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-B   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-C   C1 FAIL  C2 pass  C3 FAIL  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-D   C1 FAIL  C2 FAIL  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-E   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+  GEN-F   C1 pass  C2 pass  C3 pass  C4 FAIL  C5 FAIL  C6 FAIL  C7 FAIL
+
+totals (pass / fail across 10 claim sets):
+  GEN-A   C1 5/10  C2 10/10  C3 5/10  C4 0/10  C5 0/10  C6 0/10  C7 0/10
+  GEN-B   C1 5/10  C2 10/10  C3 5/10  C4 0/10  C5 0/10  C6 0/10  C7 0/10
+  GEN-C   C1 5/10  C2 10/10  C3 5/10  C4 0/10  C5 0/10  C6 0/10  C7 0/10
+  GEN-D   C1 5/10  C2 5/10  C3 10/10  C4 0/10  C5 0/10  C6 0/10  C7 0/10
+  GEN-E   C1 8/10  C2 10/10  C3 8/10  C4 0/10  C5 0/10  C6 0/10  C7 0/10
+  GEN-F   C1 8/10  C2 10/10  C3 8/10  C4 0/10  C5 0/10  C6 0/10  C7 0/10
+
+This harness records results only. It does not select a generation;
+the choice is a separate decision against these criteria.
