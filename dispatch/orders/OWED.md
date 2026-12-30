@@ -390,6 +390,8 @@ add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-pl
 add      2026-12-30: WO-OPENLISTS1, DeepSeek look: a short list of open lines for each family, draft PR 1381. This board stays the source. No merge
 add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It said "Repo-access family", so no family's check pulled it up
 add      2026-12-30: WO-KEEPREC1, DeepSeek look: a write-up and its code, projects/experiments/keeping-records. Already on main, marked NOT REVIEWED
+add      2026-12-30: WO-RELOOK1230, three second looks at drafts GPT has mended: 914 DeepSeek look, 1030 Grok look, 1057 Kimi look. No merge
+add      2026-12-30: WO-CAPWORD1 has one more line, "opened". The questions are the same. Both hashes are on the open lines
 ```
 
 ## Kimi to do
@@ -716,6 +718,12 @@ Kimi look | WO-ARROWS2 | does each report say what our drawing says? 28 rows, 83
           | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-ARROWS2/Kimi.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+Kimi look | WO-RELOOK1230 part 1057 | JinnZ2 draft PR 1057 at 405a6569 (GPT author), on HOLD since 2026-12-29, one fix pushed since
+          | how the safety margin is worked out was added. Do two careful readers get the same number?
+          | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+          | not blind, but do step 1 before you open GPT's return or Gemini's look
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
+          | -> dispatch/returns/WO-RELOOK1230/Kimi-1057.md
 ```
 ## Grok to do
 ```text
@@ -1104,6 +1112,12 @@ Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarc
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
           | needs a Grok model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS4.md | -> dispatch/returns/WO-CLAIMROWS4/Grok.md
+Grok look | WO-RELOOK1230 part 1030 | JinnZ2 draft PR 1030 at ac23c300 (GPT author), on HOLD since 2026-12-29, one fix pushed since
+          | a real pair of plans, a template, scoring rules and a pilot size were added. Can the pilot start?
+          | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+          | not blind, but do step 1 before you open GPT's return or Gemini's look
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
+          | -> dispatch/returns/WO-RELOOK1230/Grok-1030.md
 ```
 ## Indus to do
 ```text
@@ -1382,6 +1396,9 @@ GLM to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capi
           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/GLM.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+          | the order has one more line since 2026-12-30, "opened", in its Blind block. The seven boxes are unchanged. An answer to either version counts
+          | sha256 before: 54585fb03d7480b4f2a1578b87553093dec0e4bd6b701436698da0f0cd40a159
+          | sha256 now:    6e9508dae84ad7158ec45a4716ae8e33418a06ebc029702b20988b499472e93d
 GLM to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -2729,6 +2746,9 @@ Jais to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "cap
            | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Jais.md
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
+           | the order has one more line since 2026-12-30, "opened", in its Blind block. The seven boxes are unchanged. An answer to either version counts
+           | sha256 before: 54585fb03d7480b4f2a1578b87553093dec0e4bd6b701436698da0f0cd40a159
+           | sha256 now:    6e9508dae84ad7158ec45a4716ae8e33418a06ebc029702b20988b499472e93d
 Jais to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
            | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
            | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -3027,6 +3047,9 @@ Aisha to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "ca
             | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Aisha.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
+            | the order has one more line since 2026-12-30, "opened", in its Blind block. The seven boxes are unchanged. An answer to either version counts
+            | sha256 before: 54585fb03d7480b4f2a1578b87553093dec0e4bd6b701436698da0f0cd40a159
+            | sha256 now:    6e9508dae84ad7158ec45a4716ae8e33418a06ebc029702b20988b499472e93d
 Aisha to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
             | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -3252,6 +3275,12 @@ DeepSeek look | WO-KEEPREC1 | outside review of projects/experiments/keeping-rec
               | not blind, but run table 3 and write your own reading before you open the page
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-KEEPREC1_DeepSeek.md
               | -> dispatch/returns/WO-KEEPREC1/DeepSeek.md
+DeepSeek look | WO-RELOOK1230 part 914 | JinnZ2 draft PR 914 at 3c0e6140 (GPT author), on HOLD since 2026-12-29, one fix pushed since
+              | a control arm and a proof were added. Does the proof hold, and what else could make the first cue win?
+              | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+              | not blind, but do step 1 before you open GPT's return or Gemini's look
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
+              | -> dispatch/returns/WO-RELOOK1230/DeepSeek-914.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
