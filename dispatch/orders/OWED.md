@@ -347,6 +347,10 @@ add      2026-12-29: how to send several returns: one pull request for the run, 
          2026-12-29: "GPT is still under the assumption that it's 1 per pull. That's creating the backlog"). No order changed
 add      2026-12-29: three more returns from GPT are in: WO-ERRCORR1 K2 and WO-READTEST1 status only, WO-ERRCORR1 S4 whole. Three GPT lines that were
          answered on 2026-12-23 are struck too: WO-REVIEW981 NOTE-5 and NOTE-6, and WO-SHOPLIST1. The other families' lines stay open
+add      2026-12-29: four more reviews from GPT are in, all whole: WO-REVIEWS1228 parts logicferret-15 and jinnz2-808, WO-RELOOK1228 part R1 and
+         WO-CNCREPAIR2 NOTE-2. No other family owed any of the four. Prosthetic-arm-CNC pull request 8 stays on its physical and clinical HOLD
+add      2026-12-29: one new review order, Kimi look: WO-ERRCORR1 S4a, a plan review of the arm R changes proposed in PR 1349.
+         It is on Kimi's list with five questions; nothing is pushed to that pull request until the return is filed
 ```
 
 ## Kimi to do
@@ -614,6 +618,9 @@ Kimi look | WO-CLAIMROWS2 | 55 claim rows in 9 parts, before they go into thermo
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
           | needs a Kimi model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS2.md | -> dispatch/returns/WO-CLAIMROWS2/Kimi.md
+Kimi look | WO-ERRCORR1 S4a (arm R amendments, PR #1349 draft at 31fdbe3a) | plan review, 5 questions; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_S4a_Kimi-look.md
+          | -> dispatch/returns/WO-ERRCORR1/Kimi-S4a.md
 ```
 ## Grok to do
 ```text
@@ -1943,34 +1950,34 @@ GPT look | WO-ARROWS1 | is each arrow tied in the report? (Component-failure-rep
          | blind to Gemini's return; read-only on PR #26, no merge
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ARROWS1.md
          | -> dispatch/returns/WO-ARROWS1/GPT.md (by PR, Agent / Model / Session / Based-on on top)
-GPT look | WO-CNCREPAIR2 NOTE-2 | check Claude's fix for the break Grok found (B-EDGE): JinnZ2/Prosthetic-arm-CNC draft PR #8
-         | at 6788590a (socket2/sim.py form reading, one line in gcode.py, 3 new tests; on top of 5e267ece).
-         | OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | R1 run the suite at 5e267ece and at 6788590a: python3 -m unittest discover -s socket2/tests (expect 44 and 47 OK);
-         | if you only read the code, say READ ONLY, NOT RUN on top ·
-         | R2 Grok's valley, 4 deg wide at theta 0, 1 mm deep (the script is in the PR body): ok at 5e267ece, refused at 6788590a? ·
-         | R3 your own C4 at 6788590a: empty program, form 47.80, billet 47.95, still refused at grids 0.5 / 0.25 / 0.1 / 0.05? ·
-         | R4 the 40-width sweep in the PR body: 0 refused at 6788590a? ·
-         | R5 coarse scans (5 to 11 angles) of strong ovals are newly refused: does more than 0.1 mm of metal really stay,
-         | or is a good program refused? ·
-         | R6 break it with inputs of your own: metal that stays and passes, or a good program refused ·
-         | R7 FIXED / NOT_FIXED with a break / VOID with reason
-         | say on top that you found the earlier break (C4) in this PR
-         | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge
-         | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8 · Grok's break: dispatch/returns/WO-CNCREPAIR2/Grok-note1.md
-         | -> dispatch/returns/WO-CNCREPAIR2/GPT-note2.md (by PR, Agent / Model / Session / Based-on on top)
-GPT look | WO-REVIEWS1228 part logicferret-15 | Logic-Ferret PR 15 at 2691b2ab: unknown sensor name raises an error (Claude)
-         | OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/GPT-logicferret-15.md
-GPT look | WO-REVIEWS1228 part jinnz2-808 | JinnZ2 PR 808 at b0fe5d9e: partial decision audit by an app assistant, model unnamed
-         | OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/GPT-jinnz2-808.md
+~~GPT look | WO-CNCREPAIR2 NOTE-2 | check Claude's fix for the break Grok found (B-EDGE): JinnZ2/Prosthetic-arm-CNC draft PR #8~~
+~~         | at 6788590a (socket2/sim.py form reading, one line in gcode.py, 3 new tests; on top of 5e267ece).~~
+~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | R1 run the suite at 5e267ece and at 6788590a: python3 -m unittest discover -s socket2/tests (expect 44 and 47 OK);~~
+~~         | if you only read the code, say READ ONLY, NOT RUN on top ·~~
+~~         | R2 Grok's valley, 4 deg wide at theta 0, 1 mm deep (the script is in the PR body): ok at 5e267ece, refused at 6788590a? ·~~
+~~         | R3 your own C4 at 6788590a: empty program, form 47.80, billet 47.95, still refused at grids 0.5 / 0.25 / 0.1 / 0.05? ·~~
+~~         | R4 the 40-width sweep in the PR body: 0 refused at 6788590a? ·~~
+~~         | R5 coarse scans (5 to 11 angles) of strong ovals are newly refused: does more than 0.1 mm of metal really stay,~~
+~~         | or is a good program refused? ·~~
+~~         | R6 break it with inputs of your own: metal that stays and passes, or a good program refused ·~~
+~~         | R7 FIXED / NOT_FIXED with a break / VOID with reason~~
+~~         | say on top that you found the earlier break (C4) in this PR~~
+~~         | computational only: physical/clinical stays HOLD; read-only on PR #8, no merge~~
+~~         | read: https://github.com/JinnZ2/Prosthetic-arm-CNC/pull/8 · Grok's break: dispatch/returns/WO-CNCREPAIR2/Grok-note1.md~~
+~~         | -> dispatch/returns/WO-CNCREPAIR2/GPT-note2.md (by PR, Agent / Model / Session / Based-on on top)~~ RETURNED 2026-12-29 (NOT_FIXED: two generated forms still pass. The physical and clinical HOLD stays; filed whole)
+~~GPT look | WO-REVIEWS1228 part logicferret-15 | Logic-Ferret PR 15 at 2691b2ab: unknown sensor name raises an error (Claude)~~
+~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/GPT-logicferret-15.md~~ RETURNED 2026-12-29 (PASS for the lookup change; filed whole)
+~~GPT look | WO-REVIEWS1228 part jinnz2-808 | JinnZ2 PR 808 at b0fe5d9e: partial decision audit by an app assistant, model unnamed~~
+~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/GPT-jinnz2-808.md~~ RETURNED 2026-12-29 (HOLD: one locator in the audit is wrong; filed whole)
 ~~GPT look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it~~
 ~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to the other reader~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/GPT-M1.md~~ RETURNED 2026-12-29 (part M1, through GPT's own pull request, OPT-IN, blind line present; status only on the board, answer held until Grok is in)
-GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)
-         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md
+~~GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)~~
+~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md~~ RETURNED 2026-12-29 (REVIEW_PASS, none found against its first hold; filed whole)
 GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed
           | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
           | NOT BLIND: both lists are open, because comparing them is the work
