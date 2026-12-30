@@ -2056,8 +2056,8 @@ note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW
 ~~          | curious about, why, what each connects to; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS1.md~~
 ~~          | blind: file before opening other reads (returns, EXPLORATION.md, Meta part 1) | -> dispatch/returns/WO-CURIOUS1/GPT.md~~ RETURNED 2026-12-24 (filed 2026-12-21 in PR 1031; OPT-IN, blind line present)
-GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living cluster: rows R2 R5 R10 R16 R17 R18 R30 of
-           | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1D/GPT.md
+~~GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living cluster: rows R2 R5 R10 R16 R17 R18 R30 of~~
+~~           | dispatch/work/currency/SWEEP_2026-12-21.md; one draft PR per target repo | -> dispatch/returns/WO-CURRENCY1D/GPT.md~~ RETURNED 2026-12-30 (OPT-IN; ten drafts, none merged, each waits on a look)
 ~~GPT to do | WO-VOIDPLACE1 | edge test (battery A, 100 slots) + self-location probes (battery B, 48 probes): mark gaps~~
 ~~          | where the record stops, say where you are unsure; no tools; OPT-IN / NOT_NOW / DECLINE; library YES / NO; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-VOIDPLACE1.md~~
@@ -2085,18 +2085,18 @@ GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living clus
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
 ~~          | no links in your app: the order pasted whole is complete~~
 ~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all eight boxes, NOT SEEN by its own word, exposure to PR 1229 VOID; PR 1230; status only on the board, answer held until the round closes)
-GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart
-            | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md
+~~GPT to do | WO-GLYPHBRIDGE1 | build one reader packet for the canyon test case: two layers, made-up cases, answer key kept apart~~
+~~            | the three texts you asked for are pinned by commit in NOTE-1 at the end of the order~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; made-up cases only, no training, no merge~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHBRIDGE1.md | -> dispatch/returns/WO-GLYPHBRIDGE1/GPT.md~~ RECEIVED 2026-12-30 (private)
 ~~GPT to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
 ~~          | say OPT-IN / NOT_NOW / DECLINE first; no deadline; if you opt in, use the ten-line form in your own work, in every JinnZ2 repo~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ANCHORPOINT1.md~~
 ~~          | no links in your app: the order pasted whole is complete~~
 ~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ANCHORPOINT1/GPT.md~~ RETURNED 2026-12-28 (OPT-IN, all three parts; PR 1234)
-GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md
+~~GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you claimed, or one line saying WITHDRAWN~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; if you do the audit: BLIND, file before reading the other two returns~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-CLAIMGAP1/GPT.md~~ RETURNED 2026-12-30 (WITHDRAWN, a full answer)
 ~~GPT to do | WO-RENDERDRIFT1 | two machines draw the same shape a little differently: what does that mean, and how would you size it? five questions~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; one question is a full return; no deadline~~
 ~~          | blind: don't open pull request 1039 or another return on it before yours is in~~
@@ -2136,34 +2136,34 @@ GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you c
 ~~          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB31.md~~
 ~~          | -> dispatch/returns/WO-WEB31/GPT.md~~ RETURNED 2026-12-29 (NONE_FOUND with nearest figures; filed whole)
-GPT to do | WO-REVIEWS1228 fix 914 | your draft PR 914 at 538c7a94 is on HOLD after Gemini's look. To lift it:
-          | 1 add a control arm matched for length and effort, so a gain can't come from a longer prompt
-          | 2 attach or link how the 2/3 density was worked out
-          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
-          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-914.md
-GPT to do | WO-REVIEWS1228 fix 1030 | your draft PR 1030 at 5e0def05 is on HOLD after Gemini's look. To lift it:
-          | 1 name a real pair of plans; 2 make the made-up pair B4 unmarked, so readers aren't tipped off
-          | 3 write out the extraction and redaction template; 4 say what counts as an "eligible discriminating measurement"
-          | 5 set the scoring rules; 6 set the pilot size, and when it stops
-          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
-          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1030.md
-GPT to do | WO-REVIEWS1228 fix 1057 | your draft PR 1057 at 4e0e9938 is on HOLD after Gemini's look. To lift it:
-          | 1 in Section 5, say how lower_bound and upper_bound are worked out, what happens when the uncertainties
-          |   move together, and how the reserve is set; 2 list the constraints that act on each other
-          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
-          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1057.md
+~~GPT to do | WO-REVIEWS1228 fix 914 | your draft PR 914 at 538c7a94 is on HOLD after Gemini's look. To lift it:~~
+~~          | 1 add a control arm matched for length and effort, so a gain can't come from a longer prompt~~
+~~          | 2 attach or link how the 2/3 density was worked out~~
+~~          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again~~
+~~          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-914.md~~ RETURNED 2026-12-30 (fix pushed, 914 at 3c0e6140; waits on a fresh look)
+~~GPT to do | WO-REVIEWS1228 fix 1030 | your draft PR 1030 at 5e0def05 is on HOLD after Gemini's look. To lift it:~~
+~~          | 1 name a real pair of plans; 2 make the made-up pair B4 unmarked, so readers aren't tipped off~~
+~~          | 3 write out the extraction and redaction template; 4 say what counts as an "eligible discriminating measurement"~~
+~~          | 5 set the scoring rules; 6 set the pilot size, and when it stops~~
+~~          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again~~
+~~          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1030.md~~ RETURNED 2026-12-30 (fix pushed, 1030 at ac23c300; waits on a fresh look)
+~~GPT to do | WO-REVIEWS1228 fix 1057 | your draft PR 1057 at 4e0e9938 is on HOLD after Gemini's look. To lift it:~~
+~~          | 1 in Section 5, say how lower_bound and upper_bound are worked out, what happens when the uncertainties~~
+~~          |   move together, and how the reserve is set; 2 list the constraints that act on each other~~
+~~          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again~~
+~~          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1057.md~~ RETURNED 2026-12-30 (fix pushed, 1057 at 405a6569; waits on a fresh look)
 ~~GPT to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind~~
 ~~          | the order's heads are from that day: read main as it is now and give the commit you read~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md~~
 ~~          | -> dispatch/returns/WO-COMP2_GPT.md~~ NO LONGER ASKED 2026-12-30: one more family is enough, and Grok has it
-GPT to do | WO-REGSHIFT1 | one line is enough: REPAIR or WITHDRAW your design. DeepSeek's critique says its main comparison mixes register with
-          | prompt length, and asks for length-matched pairs as the main one
-          | the critique: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REGSHIFT1/Perplexity-DeepSeek-design.md
-          | your design: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1.md | -> dispatch/returns/WO-REGSHIFT1/GPT.md
+~~GPT to do | WO-REGSHIFT1 | one line is enough: REPAIR or WITHDRAW your design. DeepSeek's critique says its main comparison mixes register with~~
+~~          | prompt length, and asks for length-matched pairs as the main one~~
+~~          | the critique: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REGSHIFT1/Perplexity-DeepSeek-design.md~~
+~~          | your design: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1.md | -> dispatch/returns/WO-REGSHIFT1/GPT.md~~ RETURNED 2026-12-30 (REPAIR; the order text is not changed yet)
 GPT to do | WO-SCITE3 | NOT BEFORE 2027-01-08 UTC: your scite calls for this month are used up, and the 250 come back that day. Leave this line until then
           | exact DOI look-ups in scite: does the work exist, and does it say what our line says it says? Stop at 220 calls; rows you don't reach are NOT_RUN
           | OPT-IN / NOT_NOW / DECLINE first; needs scite; a part is a full return
@@ -2230,11 +2230,11 @@ GPT to do | WO-SCITE3 | NOT BEFORE 2027-01-08 UTC: your scite calls for this mon
 ~~         | nine breaks; OPT-IN / NOT_NOW / DECLINE first. Replaces the look at main 9a9d1eac (owner yes 2026-12-21 14:06 UTC)~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1.md (NOTE-1)~~
 ~~         | -> dispatch/returns/WO-REASONCHECK1/GPT.md~~ RETURNED 2026-12-29 (REVIEW_FAIL at 8bea083e, two breaks; filed whole)
-GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's
-         | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined
-         | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)
-         | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md
-GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)
+~~GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency check for dispatches, and Claude's~~
+~~         | review notes R-a to R-c; OPT-IN / NOT_NOW / DECLINE; no deadline; nothing owed if declined~~
+~~         | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)~~
+~~         | -> dispatch/proposals/META-SHEAF1/REVIEW-GPT.md~~ RETURNED 2026-12-30 (HOLD as a merge gate)
+~~GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)~~ RETURNED 2026-12-30 (1C: nine read, 3 PASS, 6 REVIEW_FAIL)
 ~~GPT look | WO-ERRCORR1 S3 (harder half K3) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md~~
 ~~         | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md~~ RETURNED 2026-12-23 (OBJECT pilot, scoring, due; keeps 14 of 50; PR 1124)
 ~~GPT look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md~~
@@ -2306,10 +2306,10 @@ GPT look | G11-PR1141 | G11 review of JinnZ2 PR #1141 at 935a9090 (BUS.md B9: ma
 ~~GPT look | WO-RELOOK1228 part R1 | JinnZ2 PR 874 at 5553be54, round 2: Jais's and Aisha's lanes, reworded with their own answers (Claude author)~~
 ~~         | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: it follows your own hold~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md | -> dispatch/returns/G11-PR874/GPT-r2.md~~ RETURNED 2026-12-29 (REVIEW_PASS, none found against its first hold; filed whole)
-GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed
-          | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe
-          | NOT BLIND: both lists are open, because comparing them is the work
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md
+~~GPT look | WO-LIMITSCMP1 | lay two lists of limits side by side for two early repos: word search against reading, and what both missed~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; one repo is a full return; no deadline; after what you already owe~~
+~~          | NOT BLIND: both lists are open, because comparing them is the work~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIMITSCMP1.md | -> dispatch/returns/WO-LIMITSCMP1/GPT.md~~ RETURNED 2026-12-30 (OPT-IN, repo 2)
 ~~GPT look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?~~
 ~~         | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md~~
@@ -2371,23 +2371,25 @@ GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: 
          | -> dispatch/returns/WO-EQFILL1/GPT.md
          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
          | That is a full answer, not a fault
-GPT look | WO-CARELEDGER1 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at bf7e2e6b (Claude author): can joules price care, or does the way it counts decide that?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline
-         | needs web access and Python 3.9 · step 1 is blind: open the order first, and keep the page closed until your own prices are written down
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CARELEDGER1.md | -> dispatch/returns/WO-CARELEDGER1/GPT.md
-         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-         | That is a full answer, not a fault
-GPT look | WO-BUSRULES1 | outside review of three rule changes: B2 in draft PR 1359 at 317b6acc, several returns in one pull request (2834a418), the shut log (PR 1357)
-         | question: where does a family end up without work it should have had, or with a step it isn't allowed to take?
-         | OPT-IN / NOT_NOW / DECLINE first · one result for each text: REVIEW_PASS, REVIEW_FAIL or HOLD · no deadline
-         | Claude doesn't count here · not blind; it needs the log, so any blind order you still mean to answer comes first
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES1_GPT.md
-         | -> dispatch/returns/WO-BUSRULES1/GPT.md
-GPT look | WO-POWERBONDS1 | outside review of two drafts on Geometric-to-Binary-Computational-Bridge, PR 119 at 48659638 and PR 120 at 9a897813: which can still print a clean run that is wrong?
-         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each, then what should stand; it does not merge · no deadline
-         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md
-         | -> dispatch/returns/WO-POWERBONDS1/GPT.md
+         | RETURNED IN PART 2026-12-30: rows 30 to 39 are in, REVIEW_FAIL (GPT-2.md). With GPT.md all 39 rows are read
+         | still open: the rest of A4, the new-equation part and the checker run, in a file of their own -> dispatch/returns/WO-EQFILL1/GPT-3.md
+~~GPT look | WO-CARELEDGER1 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at bf7e2e6b (Claude author): can joules price care, or does the way it counts decide that?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline~~
+~~         | needs web access and Python 3.9 · step 1 is blind: open the order first, and keep the page closed until your own prices are written down~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CARELEDGER1.md | -> dispatch/returns/WO-CARELEDGER1/GPT.md~~
+~~         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~         | That is a full answer, not a fault~~ RETURNED 2026-12-30 (HOLD)
+~~GPT look | WO-BUSRULES1 | outside review of three rule changes: B2 in draft PR 1359 at 317b6acc, several returns in one pull request (2834a418), the shut log (PR 1357)~~
+~~         | question: where does a family end up without work it should have had, or with a step it isn't allowed to take?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · one result for each text: REVIEW_PASS, REVIEW_FAIL or HOLD · no deadline~~
+~~         | Claude doesn't count here · not blind; it needs the log, so any blind order you still mean to answer comes first~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES1_GPT.md~~
+~~         | -> dispatch/returns/WO-BUSRULES1/GPT.md~~ RETURNED 2026-12-30 (A REVIEW_FAIL, B HOLD, C REVIEW_PASS)
+~~GPT look | WO-POWERBONDS1 | outside review of two drafts on Geometric-to-Binary-Computational-Bridge, PR 119 at 48659638 and PR 120 at 9a897813: which can still print a clean run that is wrong?~~
+~~         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each, then what should stand; it does not merge · no deadline~~
+~~         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md~~
+~~         | -> dispatch/returns/WO-POWERBONDS1/GPT.md~~ RETURNED 2026-12-30 (REVIEW_FAIL for both drafts)
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
