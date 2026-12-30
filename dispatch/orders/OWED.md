@@ -349,6 +349,8 @@ add      2026-12-29: three more returns from GPT are in: WO-ERRCORR1 K2 and WO-R
          answered on 2026-12-23 are struck too: WO-REVIEW981 NOTE-5 and NOTE-6, and WO-SHOPLIST1. The other families' lines stay open
 add      2026-12-29: four more reviews from GPT are in, all whole: WO-REVIEWS1228 parts logicferret-15 and jinnz2-808, WO-RELOOK1228 part R1 and
          WO-CNCREPAIR2 NOTE-2. No other family owed any of the four. Prosthetic-arm-CNC pull request 8 stays on its physical and clinical HOLD
+add      2026-12-29: one new review order, Kimi look: WO-ERRCORR1 S4a, a plan review of the arm R changes proposed in PR 1349.
+         It is on Kimi's list with five questions; nothing is pushed to that pull request until the return is filed
 ```
 
 ## Kimi to do
@@ -616,6 +618,9 @@ Kimi look | WO-CLAIMROWS2 | 55 claim rows in 9 parts, before they go into thermo
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
           | needs a Kimi model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS2.md | -> dispatch/returns/WO-CLAIMROWS2/Kimi.md
+Kimi look | WO-ERRCORR1 S4a (arm R amendments, PR #1349 draft at 31fdbe3a) | plan review, 5 questions; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_S4a_Kimi-look.md
+          | -> dispatch/returns/WO-ERRCORR1/Kimi-S4a.md
 ```
 ## Grok to do
 ```text
