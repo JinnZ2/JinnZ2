@@ -43,9 +43,21 @@ python3 tools/method_draw/method_draw.py --seed <SHA> --method A --method B --me
     --family Grok --family Kimi --family "Indus:-A"      # Indus said it can't run A
 ```
 
+```text
+seed       the full 40-character SHA, lower case; a second round is "<SHA>|round 2". The tool refuses anything else.
+           --practice takes any seed, and its output then opens with PRACTICE, so it can't pass for a draw
+names      spaces at the ends are dropped and a run of spaces counts as one. No comma, "|" or ":-" in a name
+```
+
 By hand, with nothing but `sha256sum`: sort the families by the hash of `SEED|1|family|NAME` and the methods by the
-hash of `SEED|1|method|NAME`, then deal the methods round the families (first take out any method nobody can run). If someone got a method they can't run, drop
-the whole deal and do it again with `SEED|2|...`. The first deal with no clash stands.
+hash of `SEED|1|method|NAME`, then deal the methods round the families (first take out any method nobody can run). If
+someone got a method they can't run, drop the whole deal and do it again with `SEED|2|...`. The first deal with no
+clash stands.
+
+A can't-run entry tilts the odds for the others, and no draw can avoid that: the method one family can't take has to go
+to someone else. Four families, three methods, one of them ruled out for one family: each of the other three drew that
+method in about 42 of 100 draws, and each of the other two methods in about 29. So a can't-run is said before the seed
+is known, with its reason, and the result names it.
 
 Why that seed: a number the order's writer picks could be tried over and over until the draw looks good. A commit's SHA
 exists only once the lists are fixed. It isn't proof against someone who remakes the commit many times to steer it;
@@ -123,9 +135,11 @@ method is a decision that may need an anchor point.
 ## Checked how
 
 ```text
-tests      10 pass. Two draws were worked out with sha256sum and match the tool. Over 6,000 seeds each possible deal
+tests      14 pass. Two draws were worked out with sha256sum and match the tool. Over 6,000 seeds each possible deal
            of three methods to three families came up about equally often, with and without a can't-run entry
-planted    11 errors, one at a time, in a scratch copy of the tool. Two still passed at first: the try number left
-           out of the hash, and a method nobody can run left in the deck. Tests for both were added; now 11 of 11 fail
-not yet    no family but Claude has run it, and no question has been drawn
+planted    24 errors, one at a time, in a scratch copy of the tool: 24 of 24 made a test fail
+review     Gemini, WO-REVIEW1222, 2026-12-29: worked a draw out by hand and matched it. Found that spaces were trimmed
+           in one list only, that any seed was taken, and that a comma in a name worked in one place and not the other.
+           All three reran true and are fixed here. No family but Claude has looked at the fixes
+not yet    no question has been drawn
 ```

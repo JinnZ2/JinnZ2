@@ -72,13 +72,54 @@ class Draw(unittest.TestCase):
             with self.assertRaises(ValueError, msg=(seed, m, f)):
                 md.draw(seed, m, f)
 
-    def test_command_line(self):
+    def test_spaces_do_not_change_a_name_anywhere(self):
+        # Gemini WO-REVIEW1222 C1, break 1: only the method list was trimmed
+        want = md.draw("s", ["A x", "B"], {"x": {"A x"}, "y": set()})
+        for m, f, c in ((" A x ", "x", "A x"), ("A x", " x ", " A  x "), ("A  x", "x", "A\tx")):
+            self.assertEqual(md.draw("s", [m, "B"], {f: {c}, "y": set()}), want)
+        for m, f in ((["A", " A"], ["x"]), (["A", "a"], ["x"]), (["A", "B"], ["x", "x "]),
+                     (["A", "B"], ["Grok", "grok"]),
+                     (["Caf\u00e9", "Cafe\u0301"], ["x"])):
+            with self.assertRaises(ValueError, msg=(m, f)):
+                md.draw("s", m, {n: set() for n in f})
+
+    def test_seed_with_stray_spaces_is_refused(self):
+        for seed in ("", " ", " s", "s ", "s\n", "a  b"):
+            with self.assertRaises(ValueError, msg=repr(seed)):
+                md.draw(seed, ABC, {"x": set()})
+
+    def test_names_the_command_line_cannot_carry_are_refused(self):
+        # Gemini WO-REVIEW1222 C1, break 3: draw() took "A,B", the command line split it
+        for bad in ("A,B", "A|B", "A:-B", ""):
+            for m, f in (([bad, "C"], {"x": set()}), (ABC, {bad: set()})):
+                with self.assertRaises(ValueError, msg=(m, f)):
+                    md.draw("s", m, f)
+
+    def cli(self, *args):
         out, err = io.StringIO(), io.StringIO()
         with contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
-            self.assertEqual(md.main(["--seed", "s", "--method", "A", "--method", "B", "--family", "x:-A", "--family", "y"]), 0)
-            self.assertEqual(md.main(["--seed", "s", "--method", "A", "--family", "x", "--family", "x"]), 2)
-        self.assertIn("DRAWN     x -> B\nDRAWN     y -> A\n", out.getvalue())
-        self.assertIn("listed twice", err.getvalue())
+            code = md.main(list(args))
+        return code, out.getvalue(), err.getvalue()
+
+    def test_command_line(self):
+        ab = ("--method", "A", "--method", "B", "--family", "x:- A ", "--family", " y")
+        code, out, _ = self.cli("--seed", "0123456789" * 4, *ab)
+        self.assertEqual(code, 0)
+        self.assertIn("DRAWN     x -> B\nDRAWN     y -> A\n", out)
+        self.assertNotIn("PRACTICE", out)
+        code, _, err = self.cli("--seed", "0123456789" * 4, "--method", "A", "--family", "x", "--family", "x ")
+        self.assertEqual(code, 2)
+        self.assertIn("listed twice", err)
+
+    def test_command_line_wants_a_commit_as_the_seed(self):
+        # Gemini WO-REVIEW1222 C1, break 2: --seed 1 was accepted
+        one = ("--method", "A", "--family", "x")
+        for seed in ("1", "s", "0123456789", "ABCDEF0123" * 4, "0123456789" * 4 + " ", "0123456789" * 4 + "|round 1"):
+            self.assertEqual(self.cli("--seed", seed, *one)[0], 2, seed)
+        self.assertEqual(self.cli("--seed", "0123456789" * 4 + "|round 2", *one)[0], 0)
+        code, out, _ = self.cli("--practice", "--seed", "1", *one)
+        self.assertEqual(code, 0)
+        self.assertTrue(out.startswith("PRACTICE"))
 
 
 # families in digest order: Kimi a18a, Indus b352, Grok b3fd; methods: B 6c64, A a259, C b67a

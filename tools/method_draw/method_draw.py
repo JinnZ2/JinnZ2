@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """method_draw.py: chance decides which family takes which method. Rules: dispatch/METHOD_DRAW.md.
 
-    python3 tools/method_draw/method_draw.py --seed SEED --method M1 --method M2 \\
+    python3 tools/method_draw/method_draw.py --seed SHA --method M1 --method M2 \\
         --family Grok --family Kimi --family "Indus:-M2"
 
 "Indus:-M2" means Indus said before the draw that it can't run M2 (several: "Indus:-M2,M3").
 Only families that already said yes go in. Same seed and same lists give the same draw, whatever order they are
 typed in. Python 3 standard library, no network.
+
+SHA is the full 40-character commit that put the lists on main, in lower case; a second round adds "|round 2". Any
+other seed needs --practice, and the output then says PRACTICE: a seed someone picked can be tried until it suits.
+Names: spaces at the ends are dropped and a run of spaces counts as one, the same way everywhere; no '|', ',' or ':-'.
 
 How the draw is made, so it can be redone by hand with sha256sum:
   try 1: sort the families by sha256("SEED|1|family|NAME") and the methods by sha256("SEED|1|method|NAME").
@@ -19,7 +23,9 @@ written by: Claude (Anthropic family, self-report) · method draw · 2026-12-28 
 """
 import argparse
 import hashlib
+import re
 import sys
+import unicodedata
 
 MAX_TRIES = 100000
 
@@ -28,21 +34,25 @@ def _key(*parts):
     return hashlib.sha256("|".join(parts).encode("utf-8")).hexdigest()
 
 
+def _name(n):
+    return " ".join(unicodedata.normalize("NFC", n).split())
+
+
 def _names(names, what):
-    out = [n.strip() for n in names]
-    if not out or any(not n or "|" in n for n in out):
-        raise ValueError(f"every {what} needs a name, without '|'")
-    if len(set(out)) != len(out):
+    out = [_name(n) for n in names]
+    if not out or any(not n or re.search(r"[|,]|:-", n) for n in out):
+        raise ValueError(f"every {what} needs a name, without '|', ',' or ':-'")
+    if len({n.casefold() for n in out}) != len(out):
         raise ValueError(f"a {what} is listed twice")
     return out
 
 
 def draw(seed, methods, families):
     """families: {name: set of methods it can't run}. Returns (tries used, {family: method}, methods nobody took)."""
-    if not seed.strip():
-        raise ValueError("no seed: it is fixed and written down before the draw")
+    if not seed or seed != _name(seed):
+        raise ValueError("no seed, or stray spaces in it: it is fixed and written down before the draw")
     methods = _names(methods, "method")
-    _names(families, "family")
+    families = dict(zip(_names(families, "family"), ({_name(c) for c in cant} for cant in families.values())))
     for f, cant in families.items():
         if cant - set(methods):
             raise ValueError(f"{f} can't run {sorted(cant - set(methods))}, which is not on the method list")
@@ -60,23 +70,29 @@ def draw(seed, methods, families):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description="Draw which family takes which method (dispatch/METHOD_DRAW.md)")
-    p.add_argument("--seed", required=True, help="fixed and written down before the draw")
+    p.add_argument("--seed", required=True, help="the full SHA of the commit that put the lists on main")
+    p.add_argument("--practice", action="store_true", help="allow any seed; the output says PRACTICE")
     p.add_argument("--method", action="append", required=True)
     p.add_argument("--family", action="append", required=True, help='NAME or "NAME:-M2,M3" for methods it can\'t run')
     a = p.parse_args(argv)
     try:
+        if not a.practice and not re.fullmatch(r"[0-9a-f]{40}(\|round [2-9])?", a.seed):
+            raise ValueError("the seed is not a full commit SHA in lower case (a second round adds '|round 2'); "
+                             "to try the tool out, add --practice")
         names, fams = [], {}
         for x in a.family:
             name, _, cant = x.partition(":-")
-            names.append(name.strip())
-            fams[name.strip()] = {c.strip() for c in cant.split(",") if c.strip()}
+            names.append(name)
+            fams[_name(name)] = {_name(c) for c in cant.split(",") if c.strip()}
         _names(names, "family")
         k, got, left = draw(a.seed, a.method, fams)
     except ValueError as e:
         print(f"NO DRAW: {e}", file=sys.stderr)
         return 2
+    if a.practice:
+        print("PRACTICE  not a draw: the seed was picked by hand")
     print(f"seed      {a.seed}")
-    print(f"methods   {', '.join(sorted(m.strip() for m in a.method))}")
+    print(f"methods   {', '.join(sorted(map(_name, a.method)))}")
     limits = {f: f" (can't run {', '.join(sorted(c))})" if c else "" for f, c in fams.items()}
     print("families  " + ", ".join(f + limits[f] for f in sorted(fams)))
     print(f"try       {k}")
