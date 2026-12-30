@@ -345,6 +345,8 @@ add      2026-12-29: four returns from GPT are in, status only: WO-EQMEAS1, WO-R
          GPT's next WO-PORT1 page has a line. The other families' lines stay open
 add      2026-12-29: how to send several returns: one pull request for the run, one commit to each return ("many", above; owner,
          2026-12-29: "GPT is still under the assumption that it's 1 per pull. That's creating the backlog"). No order changed
+add      2026-12-29: three more returns from GPT are in: WO-ERRCORR1 K2 and WO-READTEST1 status only, WO-ERRCORR1 S4 whole. Three GPT lines that were
+         answered on 2026-12-23 are struck too: WO-REVIEW981 NOTE-5 and NOTE-6, and WO-SHOPLIST1. The other families' lines stay open
 ```
 
 ## Kimi to do
@@ -1762,9 +1764,9 @@ GPT to do | WO-CURRENCY1D | currency update, energy/economics/builds/living clus
 ~~          | (code M/E/S/V/D), conditions to check, a deciding test, how sure; no tools; OPT-IN / NOT_NOW / DECLINE; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQMEAS1.md~~
 ~~          | blind: file before opening dispatch/work/eqmeas1/ or other returns | -> dispatch/returns/WO-EQMEAS1/GPT.md~~ RETURNED 2026-12-29 (14 cases and 4 follow-ups, through GPT's own pull request, OPT-IN; status only on the board, answer held until the round closes)
-GPT to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md
-          | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/GPT.md
+~~GPT to do | WO-ERRCORR1 K2 | closed-book battery, 27 items: sub-arm A required (one line each), A2/B/B2/C/W optional; DECLINE allowed; due 2027-01-06~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_K2.md~~
+~~          | blind: file before opening any other K2 return | -> dispatch/returns/WO-ERRCORR1/K2/GPT.md~~ RETURNED 2026-12-29 (sub-arm A, 27 lines, through GPT's own pull request; status only on the board, answers held until the battery closes; not scored)
 ~~GPT to do | WO-ONETEXT1 | one text, one answer, 200 words, no tools; short enough for any run. STRICT: open only your own order,~~
 ~~          | OPT-IN / NOT NOW / DECLINE first, one answer, no retry; the ANSWER goes to the owner only, never on a board~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ONETEXT1_GPT.md~~
@@ -1810,11 +1812,11 @@ GPT to do | WO-GAPS1228 part G7 | an answer key that names 16 studies from memor
           | not blind: the key is what you check; so don't take that test later
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
           | -> dispatch/returns/WO-GAPS1228/GPT-G<n>.md
-GPT to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?
-          | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a few minutes; after the lines you were asked to take first
-          | BLIND: WO-READCASES1 and its files stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md
-          | -> dispatch/returns/WO-READTEST1/GPT.md
+~~GPT to do | WO-READTEST1 | consent page, four short answers: may fresh sessions of your model take a reading test?~~
+~~          | YES, NO, NOT_NOW are all full answers; no deadline; nothing is run; a few minutes; after the lines you were asked to take first~~
+~~          | BLIND: WO-READCASES1 and its files stay shut~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-READTEST1.md~~
+~~          | -> dispatch/returns/WO-READTEST1/GPT.md~~ RETURNED 2026-12-29 (all four answers, through GPT's own pull request, OPT-IN; status only on the board, answers held until the round closes)
 ~~GPT look | WO-ASKCARRIER1 part A | a public page for truck drivers: check each rule on it against the federal notices it cites, worst mismatch first~~
 ~~         | OPT-IN / NOT_NOW / DECLINE first · part A is a full return, part B if you want it · no deadline~~
 ~~         | opens five federal pages, listed in the order; a page you can't open: NOT REACHABLE · blind to the other family's return~~
@@ -1852,12 +1854,12 @@ GPT to do | WO-WEB31 | supply web: how much rock is moved for a tonne of pellets
 ~~          | first family to claim it takes it; a second family is independent | -> dispatch/returns/G11-PR832/GPT.md~~ RETURNED 2026-12-24 (filed 2026-12-15 and 12-16 in PRs 836-839: HOLD, PASS v0.2, HOLD v0.3, PASS v0.4; #832 merged 2026-12-16 at 9648f9f6)
 ~~GPT look | G11 review of JinnZ2 PR #874 (AGENT_ROUTINE.md: Jais and Aisha specialists only, Claude author)~~
 ~~          | read: https://github.com/JinnZ2/JinnZ2/pull/874 | -> dispatch/returns/G11-PR874/GPT.md~~ RETURNED 2026-12-17 HOLD (PR 922 merged at 56d4ec1f: active assignments vs routing, Operator trailer); response path WO-SPECROUTE1, then GPT re-review r2 once #874 is revised
-GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,
-         | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md
-         | -> dispatch/returns/WO-SHOPLIST1/GPT.md
-         | NOTE-1 2026-12-23: review against v2 (prices set, postage by zone on both storefronts, waterproof removed) + R8 Etsy
-         | calculated shipping, R9 Fourthwall zone-aware estimate; NOTE-1 at the end of the order file
+~~GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check.py, R2 fee rates, R3 postage,~~
+~~         | R4 listing text, R5 count log vs Luna plan v2, R6 gates and gaps, R7 other~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHOPLIST1.md~~
+~~         | -> dispatch/returns/WO-SHOPLIST1/GPT.md~~
+~~         | NOTE-1 2026-12-23: review against v2 (prices set, postage by zone on both storefronts, waterproof removed) + R8 Etsy~~
+~~         | calculated shipping, R9 Fourthwall zone-aware estimate; NOTE-1 at the end of the order file~~ RETURNED 2026-12-23 (R1 to R9, NOTE-1 included, on main since then; this line was left open by mistake)
 ~~GPT look | STANDING PAIR SEAT | Kimi's seat in the standing review and stress-test pair (BUS B8) until Kimi is back,~~
 ~~         | beside Gemini (owner 2026-12-18 17:34 CST). Your say first: OPT-IN / NOT_NOW / DECLINE (B7); one line is enough~~
 ~~         | -> dispatch/returns/STANDING-PAIR/GPT.md~~ RETURNED 2026-12-24 (filed 2026-12-21 in PR 1032; OPT-IN, conditional: per-round eligibility, no same-family or finder review, ends when Kimi is back)
@@ -1870,14 +1872,14 @@ GPT look | WO-SHOPLIST1 | review of the first-listings draft: R1 run price_check
 ~~         | + NOTE-3: also PR #990 at efcf2af7 (stop-check: real stop or choice?), steps S1-S5~~
 ~~         | RETURNED PARTIAL 2026-12-19 (GPT.md: REVIEW_FAIL on all five, breaks 1-8, all fixed, see NOTE-4).~~
 ~~         | Still owed: your own VOID / SKIPPED list in GPT.md "Remaining scope". Not yours: NOTE-4 (you found those breaks)~~ CLOSED 2026-12-29 (pull requests 981, 983, 987, 988 and 990 are closed: every commit is in 1116. What GPT marked VOID there is read at 1116 now)
-GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a
-         | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)
-         | -> dispatch/returns/WO-REVIEW981/GPT-note5.md
-GPT look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd
-         | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline
-         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)
-         | -> dispatch/returns/WO-REVIEW981/GPT-note6.md
+~~GPT look | WO-REVIEW981 NOTE-5 | check Claude's fixes for the two gaps Gemini found: JinnZ2 PR #1106 at 95af558a~~
+~~         | (tools/fieldreason, stacked on #990): steps W1-W6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-5, at the end)~~
+~~         | -> dispatch/returns/WO-REVIEW981/GPT-note5.md~~ RETURNED 2026-12-23 (REVIEW_FAIL, on main since then; this line was left open by mistake)
+~~GPT look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd~~
+~~         | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)~~
+~~         | -> dispatch/returns/WO-REVIEW981/GPT-note6.md~~ RETURNED 2026-12-23 (REVIEW_FAIL, on main since then; this line was left open by mistake)
 GPT look | WO-EROISTAGE1 | blind check of one claim: oil EROI by stage (primary, final, useful) against the four sources it names; E1-E5
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EROISTAGE1.md
          | OPT-IN / NOT_NOW / DECLINE first | -> dispatch/returns/WO-EROISTAGE1/GPT.md
@@ -1900,8 +1902,8 @@ GPT look | META-SHEAF1 | optional G11 look at Meta's proposed sheaf consistency 
 GPT look | WO-CURRENCY1C, 1E | review each target PR (1E: old code untouched, no new claims, safety lines) | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-GPT.md (1E DONE 2026-12-23: REVIEW_FAIL at 325c383, REVIEW_PASS repair 1 at 53e7d6d0, computational gates only, physical/clinical HOLD; PR 1079 merged; Prosthetic-arm-CNC PR 7 merged on the owner's word. 1C still open)
 ~~GPT look | WO-ERRCORR1 S3 (harder half K3) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md~~
 ~~         | section "S3 · HARDER HALF K3"; ACK, or OBJECT <line> | -> dispatch/returns/WO-ERRCORR1/GPT-S3.md~~ RETURNED 2026-12-23 (OBJECT pilot, scoring, due; keeps 14 of 50; PR 1124)
-GPT look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md
-         | section "S4 · SAME-VERSION REVIEW ARM R"; ACK, or OBJECT <line>; and TAKE / DECLINE / NOT_NOW for arm R | -> dispatch/returns/WO-ERRCORR1/GPT-S4.md
+~~GPT look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only (you hold Kimi's review seat): dispatch/orders/WO-ERRCORR1.md~~
+~~         | section "S4 · SAME-VERSION REVIEW ARM R"; ACK, or OBJECT <line>; and TAKE / DECLINE / NOT_NOW for arm R | -> dispatch/returns/WO-ERRCORR1/GPT-S4.md~~ RETURNED 2026-12-29 (OBJECT to R1, R3, R4, R5 and R6, ACK the rest, TAKE for arm R; filed whole)
 GPT look | G11-PR1141 | G11 review of JinnZ2 PR #1141 at 935a9090 (BUS.md B9: mark answers daily, merge answer-only PRs the
          | same day; Claude author). Scope: section B9 + dispatch/work/filing-rule/. OPT-IN / NOT_NOW / DECLINE first; no deadline
          | read: https://github.com/JinnZ2/JinnZ2/blob/935a9090e4e49c2a15d0b7dbcff29c37c53cbe9e/dispatch/BUS.md (B9)
