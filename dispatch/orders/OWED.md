@@ -396,6 +396,7 @@ add      2026-12-30: WO-CARELEDGER2, Luna look: version 2 of the care page in th
 add      2026-12-30: WO-RELOOK1230, three second looks at drafts GPT has mended: 914 DeepSeek look, 1030 Grok look, 1057 Kimi look. No merge
 add      2026-12-30: WO-WEB13 NOTE-1, GPT to do: ten numbers off one table, a second reading. WO-STUDYLEADS2, Luna look: draft PR 30 in the component repo
 add      2026-12-30: WO-CAPWORD1 has one more line, "opened". The questions are the same. Both hashes are on the open lines
+add      2026-12-30: WO-BUSRULES2, Kimi look: four parts of the bus rules, draft PR 1392. Two of them mend what WO-BUSRULES1 found. No merge
 ```
 
 ## Kimi to do
@@ -731,6 +732,11 @@ Kimi look | WO-RELOOK1230 part 1057 | JinnZ2 draft PR 1057 at 405a6569 (GPT auth
           | not blind, but do step 1 before you open GPT's return or Gemini's look
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
           | -> dispatch/returns/WO-RELOOK1230/Kimi-1057.md
+Kimi look | WO-BUSRULES2 | four parts of the bus rules, draft PR 1392 at 63a2bc22 (Claude author): when to open the log, lifting a good return out of a batch,
+          | blind answers in Slack, and what the blind line may say. Can a family still see an answer it should not, by following these words?
+          | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL for each part; it does not merge · one step is a full return · no deadline
+          | not blind, but do steps 1 and 2 before you open the earlier look; the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES2_Kimi.md | -> dispatch/returns/WO-BUSRULES2/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -2743,6 +2749,7 @@ Jais to do | WO-PORT1 | first page CODE_python: one handler carried to five site
            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Jais-CODE_python.md
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
+           | RECEIVED IN PART 2026-12-30, whole copy asked for. This line stays open until it is in. Nothing to do again: send the same page once more, unchanged
 Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN once the S1-S8 map is in the paste
              | -> dispatch/returns/WO-SHOPNICHE1/Jais.md
 Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
