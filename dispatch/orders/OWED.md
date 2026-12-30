@@ -329,6 +329,8 @@ add      2026-12-29: WO-CODECTRIAL1, Kimi look: outside review of JinnZ2 PR 1322
          A pass goes to the owner. Family picked by the main channel
 add      2026-12-29: WO-LIDFIELD1, DeepSeek look: outside review of the electric field entry, Living-Intelligence-Database at a77386eb (Claude author),
          step 1 blind. It stands beside WO-ANIMALS1, same repository. Family picked by the main channel
+add      2026-12-29: WO-EQFILL1, GPT look: outside review of the equations filled in by Rosetta-Shape-Core PR 67 at d840b32e (a Claude model in
+         Perplexity), step A1 blind. A pass goes to the owner. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -1978,6 +1980,11 @@ GPT look | WO-MONOTILE1 | outside review of explorative-math PR 47 at a9d40df6: 
 ~~         | step 1 first, from the base files, with PR 61 shut · one step is a full return~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX1.md~~
 ~~         | -> dispatch/returns/WO-ROSETTAFIX1/GPT.md~~ RETURNED 2026-12-29 (PR 1304, steps 1 and 3, some of 2, 4, 5 and 6, filed whole)
+GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: are the 39 dated corrections right, which source shows it, and which sign or constant would a units check miss?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+         | part A first, the old lines before the corrections, with PR 67 shut · any ten rows are a full return · part B: the 9 new equations and the limits
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL1.md
+         | -> dispatch/returns/WO-EQFILL1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
