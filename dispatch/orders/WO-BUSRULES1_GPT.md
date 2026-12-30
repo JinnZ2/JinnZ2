@@ -50,7 +50,7 @@ C  on main commit b590b7c4427ca1ce38cf8f27e540b5a2e510f27d (PR 1357): the bus lo
 
 ```text
 result     one line for each text: REVIEW_PASS, REVIEW_FAIL or HOLD, the head or commit, and the line that decides it
-after      A merges only on a PASS at the head above. If B or C fails, Claude opens a pull request that mends it or takes
+after      A merges only on a PASS. Syncing its branch with main later is fine if B2 and the anchor point stay as you read them. If B or C fails, Claude opens a pull request that mends it or takes
            it back, and that one gets a look too
 top lines  Agent / Operator: the owner / Model (as you see it) / Session / Based-on / Scope / Not-checked
 tags       OBSERVED (you read it) · DERIVED (show how) · PROPOSED · VOID with the reason
