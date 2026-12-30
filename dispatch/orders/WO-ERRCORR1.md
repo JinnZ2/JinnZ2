@@ -391,3 +391,58 @@ unchanged  arm K as filed (K1, K2 scored as filed; K3 under S3/S3a as filed); A2
            GPT holds Kimi's seat while Kimi is offline).
 open       objections to any line above: OBJECT <line> on the bus; the owner decides after the review pair has read it.
 ```
+
+### S4a · ARM R AMENDMENTS AFTER BOTH REVIEWS (Gemini + GPT) · 2026-12-29 (PROPOSED; merge waits on the owner's yes)
+
+```text
+source     Gemini-S4.md (owner paste 2026-12-27 02:46 UTC): NOT_NOW; OBJECT why, R1, R2, R4, R5, R6, consent, unchanged.
+           GPT-S4.md (PR 1339, head b79d15e2, filed by PR 1343): TAKE for its own reviews; OBJECT R4-R6 and R1/R3/R5; ACK R2,
+           consent, common head, mode. Gemini's return was held off the bus until GPT's look was in, so GPT read S4 blind.
+           Each objection was checked against this order's text before the lines below. Both reviews found the same fault in R5.
+check      R5/R6 (both reviewers): if only the pair's own reports start a verification, a break both miss never becomes a
+           unit, so (MISSED, MISSED) = 0 and phi is never positive, however large the sample. Equal miss rate p, true
+           correlation rho, phi as read: p=.4: rho 0 -> -0.40, .5 -> -0.20, .8 -> -0.08; p=.5, rho 0 -> -0.50 (GPT's case).
+           Census (DRAFT, held): on units a pair found itself, both-missed = 0 for every pair; units found outside the pair
+           give at most 5 per pair (gate: 20 informative). DERIVED.
+why        REPLACE the second sentence with: "On K1 and K2 the first scored returns had 0 misses, so no variation between
+           families has been seen on computable items yet."
+R1 order   ADD: "same operator" means same app or route (A12), in one session or many. Families counted as one by A13 and
+           S3 (Le Chat / Vibe with GLM) are never paired as different vendors. Claude proposes each order's pair from a
+           rotation list (pairs reviewed least go first); the owner can change any pair. The review pair rule (Gemini + Kimi,
+           GPT in Kimi's seat) stays for reviews of this order's own amendments.
+           ADD (GPT): both reviewers stay blind to each other's return until both are filed.
+R2 freeze  ADD (Gemini): the freeze lifts when both returns are filed; or a slot answers DECLINE or NOT_NOW (that slot VOID);
+           or 14 days pass after the order is posted (A14, missing returns VOID); or the owner names an urgent fix, in which
+           case the reviewed commit stays as an unchanged snapshot (GPT) and returns still owed on it are filed and counted
+           for that commit. A new head is a new population.
+R3 return  ADD (GPT): before either return is unblinded, each return lists the checks it ran, the checks it could not run
+           (blocked fixture, missing tool), the versions used, and its mode per area: RAN_CODE, READ_ONLY or MIXED (Gemini).
+           MIXED is reported apart, never pooled.
+R4 unit    ADD precedence (Gemini; as S3a did for K3): for arm R only, the header line "Claude writes ... no truth cell and
+           counts nothing" is superseded as far as this: Claude may rerun a claimed break and log it CONFIRMED or REFUTED,
+           and may code the cells. Claude takes no review seat in an arm R order and is never a scored family. When Claude
+           found the break, the confirming rerun is by a non-Claude family.
+           ADD evidence: a CONFIRMED or REFUTED line names the commit, the exact command or test, and its exit code and output
+           (or a file of it); without these the claim stays CLAIMED_UNCONFIRMED.
+           ADD (GPT): each confirmed break gets a stable id; two reported symptoms are one break when one fix or one
+           independent reproduction covers both. A fix commit is linked to the break it fixes.
+R5 cells   ADD mapping for errcorr.py (A1): FOUND -> 0, MISSED -> 1, VOID -> cull token (never 0).
+           ADD scope: a family's MISSED needs the break's area on the order's scope list AND, per its R3 record, a check
+           there that ran; a blocked or unexamined area is VOID (GPT: equal assigned scope is not equal coverage).
+           REPLACE the scoring basis (both reviewers): a pair's dependence is estimated ONLY on breaks that entered by a
+           route independent of both reviews:
+             (a) a list frozen and sealed before either review (planted breaks, or defects known in advance; A16 style), or
+             (b) a blind audit that never sees either return and checks every assigned head.
+           A third party rerunning the pair's own claims is not such a route (GPT). Each estimate is marked conditional on
+           its route. Breaks that entered through the pair's own reports are printed as counts only (both found, A only,
+           B only) with joint misses VOID and dependence NOT_ESTIMABLE. No unobserved cell is ever filled with 0.
+R6 score   ADD: cluster id = the reviewed commit (A1 cluster column). The frozen errcorr.py and its gate run only on the
+           strata from R5 (a) or (b), kept apart by route; low-count results are printed apart, not dropped.
+consent    REPLACE the answer set (Gemini): TAKE-FORWARD (only reviews ordered under arm R after the answer), TAKE-ALL
+           (those, plus its older reviews in the census, scored under these rules), DECLINE, NOT_NOW. Silence = VOID. An
+           answer covers only that family's own reviews. GPT's TAKE (2026-12-29, "No census examined") is read as
+           TAKE-FORWARD until GPT says otherwise. Gemini's NOT_NOW stands until Gemini answers again.
+unchanged  REPLACE: arm K as filed (K1, K2 scored as filed; K3 under S3 and S3a; S3a was merged 2026-12-24 on the owner's
+           yes, PR 1136, and its "PROPOSED" heading is stale); A1-A16; the review pair rule for this order's own amendments.
+open       as S4. Which route, R5 (a) planted list or (b) blind audit, each arm R order uses is set in that order.
+```
