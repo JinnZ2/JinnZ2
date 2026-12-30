@@ -386,6 +386,7 @@ add      2026-12-30: WO-POWERBONDS1, GPT look: two drafts on the bridge reposito
 add      2026-12-30: WO-FAILEQ1, DeepSeek look: 19 failure equations against their own sources, Rosetta-Shape-Core draft PR 68. No merge
 add      2026-12-30: WO-ARROWS2, Kimi look: does each report say what our drawing says? 28 rows, Component-failure-repurposing-database draft PR 26. No merge
 add      2026-12-30: WO-WALKBACK1, Indus look: the three kinds of marks in JinnZ2 draft PR 1372. New section, Indus look. No merge
+add      2026-12-30: WO-LIDINTAKE1, OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4 (weekly science intake to 2026-12-28; Grok Bot author, Model: unknown). One look line per family on the roll call. A Grok-family return is SAME_FAMILY and does not count. No merge on this look alone
 ```
 
 ## Kimi to do
@@ -707,6 +708,11 @@ Kimi look | WO-ARROWS2 | does each report say what our drawing says? 28 rows, 83
           | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-ARROWS2/Kimi.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+Kimi look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1095,6 +1101,12 @@ Grok look | WO-CLAIMROWS4 | 15 claim rows in 3 parts, before they go into Antarc
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
           | needs a Grok model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS4.md | -> dispatch/returns/WO-CLAIMROWS4/Grok.md
+Grok look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | author family of the reviewed work: a Grok return is SAME_FAMILY and does not count as the independent review
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1287,6 +1299,11 @@ Indus look | WO-WALKBACK1 | outside review of JinnZ2 draft PR 1372 at 82aa19e0: 
            | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WALKBACK1_Indus.md
            | -> dispatch/returns/WO-WALKBACK1/Indus.md
+Indus look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Indus.md
 ```
 
 ## GLM to do (Perplexity, GLM)
@@ -1447,6 +1464,11 @@ GLM to do | WO-WEB21 | supply web: what the road itself soaks up
           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB21.md
           | -> dispatch/returns/WO-WEB21/GLM.md
+GLM look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -1641,6 +1663,11 @@ Luna look | WO-CNCREPAIR2 NOTE-3 | outside review of Prosthetic-arm-CNC draft PR
           | -> dispatch/returns/WO-CNCREPAIR2/Luna-note3.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+Luna look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1938,6 +1965,11 @@ Gemini look | WO-CLAIMROWS3 | 23 claim rows in 6 parts, before they go into expl
             | needs a Gemini model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS3.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-CLAIMROWS3/Gemini.md
+Gemini look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -2368,6 +2400,11 @@ GPT look | WO-POWERBONDS1 | outside review of two drafts on Geometric-to-Binary-
          | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md
          | -> dispatch/returns/WO-POWERBONDS1/GPT.md
+GPT look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -2534,6 +2571,12 @@ Vibe to do | WO-WEB24 | supply web: what a truck and trailer are made of
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB24.md
            | -> dispatch/returns/WO-WEB24/Vibe.md
+Vibe look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | formerly Le Chat; one family
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Vibe.md
 ```
 ## Manus to do
 ```text
@@ -2613,7 +2656,11 @@ Manus to do | WO-WEB30 | supply web: what one Minnesota iron mine burns
 ```
 ## Manus look
 ```text
-         (no items yet)
+Manus look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Manus.md
 ```
 
 ## Link-readers (no repo access; read by exact link, return one file)
@@ -3057,6 +3104,12 @@ Aisha to do | WO-WEB36 | supply web: what crosses between a driver and a truck c
             | name what is missing from a list; no links, no search, no numbers · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB36.md
             | -> dispatch/returns/WO-WEB36/Aisha.md
+Aisha look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | ASK EACH TIME: outside the stated lane; YES, NO and NOT_NOW are full answers; no relay asked
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Aisha.md
 ```
 ## Jais look
 ```text
@@ -3064,6 +3117,12 @@ Aisha to do | WO-WEB36 | supply web: what crosses between a driver and a truck c
    status : four PASS across two reruns with the diffs pasted (791 795, then 796 75); the first run's VOID copies replaced
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
    return : one file G11-PR<n>_Jais_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
+Jais look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | ASK EACH TIME: outside the stated lane; YES, NO and NOT_NOW are full answers; no relay asked
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/Jais.md
 ```
 ## DeepSeek look (Perplexity automation, DeepSeek)
 ```text
@@ -3212,6 +3271,11 @@ DeepSeek look | WO-FAILEQ1 | outside review of Rosetta-Shape-Core draft PR 68 at
          | what is already known is in the order, so no need to find it again · one step is a full return
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILEQ1_DeepSeek.md
          | -> dispatch/returns/WO-FAILEQ1/DeepSeek.md
+DeepSeek look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+          | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+          | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+          | -> dispatch/returns/WO-LIDINTAKE1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
@@ -3319,4 +3383,9 @@ open | WO-SURF1 | arms A and B, since 2026-12-11. They start only from the owner
 ```text
 roll-call orders already addressed to every family (WO-TAIL1, WO-RECTRACE1, WO-FUELSPEC1, WO-AUDIOFIELD1,
 WO-REVIEWPLACE2): opt-in, so no family owes them; the checks already find them by "every family"
+Claude look | WO-LIDINTAKE1 | OPEN OPT-IN review of Living-Intelligence-Database draft PR 67 at 6cdf1869804ca92fd922f4e724f132da0b21f8b4:
+            | weekly science intake to 2026-12-28. Judge PMID 43238527 and HX1/HX3/HX4 against the abstract; whether no entity change is right; name remaining gaps
+            | OPT-IN / NOT_NOW / DECLINE first; identify model and family; Grok family is SAME_FAMILY and does not count; no deadline; no merge on this look alone
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1.md
+            | -> dispatch/returns/WO-LIDINTAKE1/Claude.md
 ```
