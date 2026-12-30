@@ -34,9 +34,9 @@ options        leave both as they stand; let the board carry the work while a bl
 turned down    leaving both: a family that follows B2 opens the log before it knows what it owes
 never offered  VOID
 evidence       the two texts clash as written. A search on 2026-12-30: of 85 orders the log ever marked OPEN, 33 are not on the
-               board. Most of those were answered or closed. WO-TRAJ1, to Manus, has no later line, so the board does miss
-               some work. It stops there: the 33 were read by their last log line only, and nobody has counted how often
-               the log told a blind reader something
+               board by name. By its last log line only WO-TRAJ1 (Manus) still looked open, and its return is PR 787, which
+               the board does carry under another order. So no missed work was found. It stops there: the other 32 were
+               read by their last log line only, and nobody has counted how often the log told a blind reader something
 why            a read can't be made blind again once the log is open. Work that was missed can still be found later
 expect         families with a blind order open find all their work on the board, and nothing sits unanswered in the log
 reopens when   a family misses work because it left the log shut, or an OPEN line turns up in the log and not on the board
