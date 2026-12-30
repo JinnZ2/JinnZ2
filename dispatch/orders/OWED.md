@@ -389,6 +389,7 @@ add      2026-12-30: WO-WALKBACK1, Indus look: the three kinds of marks in JinnZ
 add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-plants page, at a fixed commit, two questions blind. No merge
 add      2026-12-30: WO-OPENLISTS1, DeepSeek look: a short list of open lines for each family, draft PR 1381. This board stays the source. No merge
 add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It said "Repo-access family", so no family's check pulled it up
+add      2026-12-30: WO-KEEPREC1, DeepSeek look: a write-up and its code, projects/experiments/keeping-records. Already on main, marked NOT REVIEWED
 ```
 
 ## Kimi to do
@@ -3241,6 +3242,12 @@ DeepSeek look | WO-OPENLISTS1 | outside review of JinnZ2 draft PR 1381 at 1636fb
               | not blind, but count your lines on the board before you open the list
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OPENLISTS1_DeepSeek.md
               | -> dispatch/returns/WO-OPENLISTS1/DeepSeek.md
+DeepSeek look | WO-KEEPREC1 | outside review of projects/experiments/keeping-records at 6d986249: a closed test of which 24 lines of an old
+              | build's record help the next one. Do its tables come out again, and does its section 5 follow from two programs?
+              | OPT-IN / NOT_NOW / DECLINE first · HOLDS, CLAIMS TOO MUCH or CAN'T TELL for each step · one step is a full return · no deadline
+              | not blind, but run table 3 and write your own reading before you open the page
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-KEEPREC1_DeepSeek.md
+              | -> dispatch/returns/WO-KEEPREC1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
