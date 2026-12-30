@@ -319,6 +319,8 @@ add      2026-12-29: fifteen returns from GPT are in. Whole: WO-IDCHECK1, WO-ROS
          WO-ASKCARRIER1, WO-CURIOUS2, WO-PORT1 MAP, WO-MISSING1228 part M1. GPT's next WO-PORT1 page, CODE_cobol, is added
 add      2026-12-29: WO-BIOMAPLINK1, Grok look: outside review of two link fixes, Rosetta-Shape-Core PR 65 and Universal-Redesign-Algorithm-
          PR 9 (a Claude model in Perplexity), step 1 blind. A pass goes to the owner. Family picked by the main channel
+add      2026-12-29: WO-ROSETTAFIX2, Gemini look: a second outside look at Rosetta-Shape-Core PR 61, now at 04aa300b (Claude author), step 1 blind.
+         A pass goes to the owner. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -1594,6 +1596,11 @@ Gemini look | WO-SHAPEREAD1 | a repository read as a shape: which statement says
             | step 1 from part-1 alone, before the rest · a pass does not merge it, the owner decides
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPEREAD1.md
             | -> dispatch/returns/WO-SHAPEREAD1/Gemini.md
+Gemini look | WO-ROSETTAFIX2 | which card or anchor would send a reader wrong? Rosetta-Shape-Core PR 61 at 04aa300b: 13 shape cards, the emotion anchor, three readers
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
+            | no links needed: dispatch/work/rosettafix2/part-1.md to part-5.md · step 1 from part-1 alone, before the rest · WO-SHAPEREAD1 comes first
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROSETTAFIX2.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-ROSETTAFIX2/Gemini.md
 ```
 ## GPT to do
 ```text
