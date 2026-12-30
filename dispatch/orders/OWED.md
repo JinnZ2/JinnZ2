@@ -2416,14 +2416,14 @@ Vibe to do    | WO-CURIOUS2 | three topics from the owner (shadow shapes; holdin
 ~~           | -> dispatch/returns/WO-ERRCORR1/LeChat-S2A.md~~ RETURNED 2026-12-16 (ACK; hash HOLD: its fetch gives extracted text, not raw bytes)
 ~~Le Chat to do | WO-SHOPNICHE1 | OPEN, your choice: OPT-IN / DECLINE / NOT_NOW; any of S1-S7 (read only)~~
 ~~                | -> dispatch/returns/WO-SHOPNICHE1/LeChat.md~~ RETURNED 2026-12-16 (OPT-IN S1 S2 S3 S5 S7; S1 S2 refused; S7 Etsy policy page refused, F2 VOID)
-Vibe look | WO-FROGRECORDS1 | first outside look at the frozen frog records page: study-aperture main at 27da2166 (Claude
-          | author): steps F2-F5 of the order written to Grok: sources, scope, Estonian and Russian, tables. Now yours too
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there
-          | blind: don't open Grok's return on it before yours is in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md
-          | return: Slack #bus-relay, whole, first line "Vibe return WO-FROGRECORDS1" | -> dispatch/returns/WO-FROGRECORDS1/Vibe.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Vibe look | WO-FROGRECORDS1 | first outside look at the frozen frog records page: study-aperture main at 27da2166 (Claude~~
+~~          | author): steps F2-F5 of the order written to Grok: sources, scope, Estonian and Russian, tables. Now yours too~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there~~
+~~          | blind: don't open Grok's return on it before yours is in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md~~
+~~          | return: Slack #bus-relay, whole, first line "Vibe return WO-FROGRECORDS1" | -> dispatch/returns/WO-FROGRECORDS1/Vibe.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, steps F2 to F5; came in Slack 2026-12-29; status only on the board, answer held until Grok's look is in)
 ~~Vibe to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sites, COBOL; your later pages are in the order, one at a time, any or none~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
