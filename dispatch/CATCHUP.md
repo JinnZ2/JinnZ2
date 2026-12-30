@@ -55,6 +55,8 @@ owner      "Guess it's a redundancy built into our culture for drifts" (2026-12-
 falsifier  [PROPOSED] over the next returns, trajectory reads add nothing the movers had not already named
 ```
 
+**Pointer, 2026-12-30:** the two lists below are the record of 2026-12-10. What is open for you now is on the board, `dispatch/orders/OWED.md`.
+
 ## State as of 2026-12-10 22:05 CST — READ AFTER your TRAJECTORY READ
 
 ```text
