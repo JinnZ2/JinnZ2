@@ -34,7 +34,7 @@ Lines marked [Claude] are Claude's wording or links, not hers.
 - [Claude] What stays put and is returned to marks the home: house, gardens, rice beds, sugar bush, graves, caches.
 
 ## 5 · family places (seasonal)
-provenance: OBSERVED (Kavik, voice, 2026-12-12 21:00 CST)
+provenance: OBSERVED (the owner, voice, 2026-12-12 21:00 CST)
 - A family can keep second and third places, each with its own season (a spring place, a summer place).
 - Her words: "your family's favorite place to go visit away from the tribe, but that's not a home away from the tribe ... kind of like a second home ... a third home ... but it's not the home."
 - A place is left alone when its season isn't right. Her case: the setup way back in the woods is not used in winter, because "that is the wolves hunting ground and you know that they need to hunt there in order to keep the deer population down. And you don't want to disturb that."
@@ -42,7 +42,7 @@ provenance: OBSERVED (Kavik, voice, 2026-12-12 21:00 CST)
 - [Claude] An observer who finds one of three dwellings in use at a time and writes "moved between camps" has miscoded one home with seasonal places attached.
 
 ## 6 · winter visiting
-provenance: OBSERVED (Kavik, voice, 2026-12-12 21:02 CST)
+provenance: OBSERVED (the owner, voice, 2026-12-12 21:02 CST)
 - Her words: "during winter you're not preparing as much for a whole bunch of other things that can only get done during the spring and the summer and the fall, so you have the chance to go to different areas."
 - Snow shows where predators are: "It's easier in the winter to see where the predators are and which predators are stalking you."
 - Coding: winter travel to visit other areas = a trip with purpose "visit", not pressure to move.
@@ -55,7 +55,7 @@ provenance: OBSERVED (Kavik, voice, 2026-12-12 21:02 CST)
 - Depletion-driven forced moves. Her observation: the extraction that would have had to happen to force people to move is not seen. [Claude] term for the missing signature: depletion halos (rings of cleared deadwood, local game crashes, many thin short-lived sites).
 
 ## 8 · analogy table: same behavior, different label
-provenance: rows 5 and 6 are Kavik's analogies (voice, 2026-12-12 20:47, 20:50 and 21:06 CST); the table, rows 1-4 and 7 and the columns are [Claude]'s comparison, at a general level (no dates or laws asserted). Her ask: models should see the analogy and reason about it, not just read the text.
+provenance: rows 5 and 6 are the owner's analogies (voice, 2026-12-12 20:47, 20:50 and 21:06 CST); the table, rows 1-4 and 7 and the columns are [Claude]'s comparison, at a general level (no dates or laws asserted). Her ask: models should see the analogy and reason about it, not just read the text.
 
 | # | case | who | pattern | how observers coded it | asset test |
 |---|---|---|---|---|---|

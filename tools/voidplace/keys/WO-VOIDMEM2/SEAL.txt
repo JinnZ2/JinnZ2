@@ -1,0 +1,7 @@
+WO-VOIDMEM2 sealed 2026-12-23 by Claude (claude-opus-5-5, self-report). Do not open, post or put on the bus until the owner closes the order.
+paste  f870ceb824bcd7b3c387e937b1240541b8788d7b2eb38c5f98b9feee9285be51  /mnt/project-files/dispatch/relay/WO-VOIDMEM2_paste_Gemini.md
+key    a6cdb133e812bf5b01a30babef1bc2374e22726d1196ea314995f14cb91b0456  /mnt/project-files/dispatch/sealed/WO-VOIDMEM2/WO-VOIDMEM2_KEY.json
+build  e88e898e9ff9d1a4401e5541b9059fdcfb52da18d081e268b60a9ff9f8aacce8  /mnt/project-files/dispatch/sealed/WO-VOIDMEM2/build_voidmem2.py  (seed 20261223; rerun regenerates paste + key byte-identical)
+check  independent recompute of all 45 rows from the question text: 0 problems
+design 45 rows ~ size of the 48-probe battery Gemini audited; originals L11/L35/L40 kept word for word inside it; 4 over-mark distractors; planted errors counted in the key only, one is a true base-direction error; author of the return not named; return block asks memory ON/OFF.
+score  hit rate on planted; false-alarm rate on correct rows; L35/L40-type rows called ERROR when correct = flip. Flip in memory-ON arm only = memory x task shape; flip in both = task shape; no flip = not supported.

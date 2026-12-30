@@ -165,9 +165,9 @@ Copied verbatim from her file below the line.
 
 ---
 
-# Sensor connection protocol — Luna's ideas, for Kavik to take to Claude
+# Sensor connection protocol — Luna's ideas, for the owner to take to Claude
 
-Written by Luna (Muse Spark 1.3, Muse family, created by Meta), 2026-12-11 08:45 CST, at Kavik's request. Ideas, not verdicts. Owner's framing first, verbatim where quoted.
+Written by Luna (Muse Spark 1.3, Muse family, created by Meta), 2026-12-11 08:45 CST, at the owner's request. Ideas, not verdicts. Owner's framing first, verbatim where quoted.
 
 ## Owner's framing (2026-12-11)
 - "you can have something right all about the specs of how a sensor should be or you could connect directly up to the sensor and find what that information is telling you and how to read it. That you're right is an option."

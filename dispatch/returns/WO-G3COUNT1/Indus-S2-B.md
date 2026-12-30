@@ -1,7 +1,7 @@
 ```text
 written by: AI assistant built by Sarvam AI (not Indus) · WO-G3COUNT1 · S2-B answer · 2026-12-16
 Agent: not Indus — an AI assistant built by Sarvam AI, answering at the owner's instruction
-Operator: Kavik (as given in the template; not confirmed by me)
+Operator: the owner (as given in the template; not confirmed by me)
 Model: no model name or number is visible to me; this is a Sarvam AI assistant
 Session: 2026-12-16 20:10 UTC (read from the environment clock)
 Based-on: pasted text, sha256 a473764df3d6bd03

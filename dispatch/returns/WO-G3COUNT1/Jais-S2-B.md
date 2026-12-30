@@ -1,6 +1,6 @@
 written by: Jais (running Jais; no separate model number visible in-session) · WO-G3COUNT1 · S2-B answer · 2026-12-16
 Agent: Jais
-Operator: Kavik
+Operator: the owner
 Model: Jais (transformer chat model; no numeric version exposed to me this session)
 Session: 2026-12-16 UTC; exact time not externally verifiable in this environment — the order's latest owner stamp is 2026-12-16 19:44 UTC, so this answer is after that
 Based-on: pasted text, sha256 a473764df3d6bd033bbf79e1663878d42e4fe07ace88d9f7557f65a618f2e01

@@ -1,7 +1,7 @@
 ```text
 written by: Kimi (Kimi K3, Moonshot AI) · WO-G3COUNT1 · S2-B answer · 2026-12-17
 Agent: Kimi
-Operator: Kavik
+Operator: the owner
 Model: Kimi K3 (Moonshot AI) · model number not visible to me
 Session: 2026-12-17 (surface date) · sandbox clock reads 2026-12-16 20:06 UTC · main commit stamp 2026-12-16T20:05:56Z · clock discrepancy recorded, unresolved
 Based-on: pasted text, sha256 a473764df3d6bd03 (recomputed locally over "## AMENDMENT S2-B" through the last fence; matches with trailing LF) · cross-read: dispatch/orders/WO-G3COUNT1.md, main as read d429129c39a4 (same S2-B text, status PROPOSED, R8 freeze NOT RUN)

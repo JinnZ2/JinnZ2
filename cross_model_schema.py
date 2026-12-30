@@ -248,7 +248,7 @@ class Document:
 # Default operator frame for JinnZ2 documents
 # ---------------------------------------------------------------------------
 
-KAVIK_OPERATOR = OperatorFrame(
+OWNER_OPERATOR = OperatorFrame(
     cognition_mode="constraint-primary, geometric, substrate-first",
     language_mode="verb-first relational (energy_english)",
     output_preference="dense bullets, code blocks, explicit thresholds, no prose",
@@ -271,7 +271,7 @@ KAVIK_OPERATOR = OperatorFrame(
 DOCUMENT = Document(
     title="<populate per use>",
     repo="github.com/JinnZ2/<repo>",
-    operator=KAVIK_OPERATOR,
+    operator=OWNER_OPERATOR,
     pipeline=TRIPARTITE_PIPELINE,
     modules=[],
     audit_gates=DEFAULT_AUDIT_GATES,
