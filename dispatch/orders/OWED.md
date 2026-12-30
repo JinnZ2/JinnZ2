@@ -380,6 +380,7 @@ add      2026-12-30: Kimi look, WO-BUS2: two new lines for the bus rules, draft 
 add      2026-12-30: DeepSeek look, WO-RECTRACE1 (draft PR 1363); GPT to do, one line on WO-REGSHIFT1; WO-COMP2 is now Grok's alone
 add      2026-12-30: Gemini's look at PR 787 is in as far as it survives, status only. Its line now asks for the two questions left
 add      2026-12-30: Gemini's later read on PR 787 is in, status only. Gemini owes nothing more on 787
+add      2026-12-30: Luna's look at Prosthetic-arm-CNC draft PR 8, WO-CNCREPAIR2 NOTE-3, is up. The physical and clinical HOLD stays
 ```
 
 ## Kimi to do
@@ -1609,6 +1610,14 @@ Luna look | WO-RELOOK1168 | outside review of JinnZ2 PR 1168 at bb2fda04: which 
           | Claude, GLM, Kimi and Gemini don't count here · step 1 first, from the reads · one step is a full return, reading only
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1168_Luna.md
           | -> dispatch/returns/WO-RELOOK1168/Luna.md
+Luna look | WO-CNCREPAIR2 NOTE-3 | outside review of Prosthetic-arm-CNC draft PR 8 at 6235dfcc: what can this mould program do that its own text doesn't say?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | Claude, GPT, Grok, GLM and DeepSeek don't count here · steps 1 to 3 are reading only · one step is a full return
+          | physical and clinical HOLD stays; not for fabrication, machine use or clinical use
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CNCREPAIR2_NOTE3_Luna.md
+          | -> dispatch/returns/WO-CNCREPAIR2/Luna-note3.md
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+          | That is a full answer, not a fault
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
