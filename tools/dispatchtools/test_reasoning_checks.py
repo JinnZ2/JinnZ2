@@ -2,6 +2,7 @@
 written by: Claude (claude-opus-5-5) · reasoning checks tests · 2026-12-19 · co-authored, CC0
 run: cd tools/dispatchtools && python3 -m unittest test_reasoning_checks
 2026-12-21: ReviewBreaks1008 adds one test per break B1-B9 from the Gemini review (PR 1008), Claude.
+2026-12-30: ReviewBreaksGPT adds tests for the two breaks in GPT's review of PR 1019 (WO-REASONCHECK1 NOTE-1), Claude.
 """
 import contextlib
 import io
@@ -353,6 +354,54 @@ class ReviewBreaks1008(unittest.TestCase):
                                               "skipped_reasons": {"absence_check": {"reason": "DOES_NOT_FIT",
                                                                                     "condition": "nope"}}}})
         self.assertEqual(out["status"], "FINDINGS")
+
+
+class ReviewBreaksGPT(unittest.TestCase):
+    """GPT's REVIEW_FAIL on PR 1019 at 8bea083e: break 1 (plain absence wording missed), break 2 (infinity HOLDS)"""
+
+    def _verdict(self, claim):
+        return ac.check_claim({"claim": claim, "scope_groups": ["offline"],
+                               "sources": [{"id": "s", "kind": "online_survey"}]})["verdict"]
+
+    def test_g1_plain_absence_wording(self):
+        for claim in ("None failed", "The failure count was zero", "Failures were never seen",
+                      "No evidence of failure", "None of the units failed", "Zero failures were recorded",
+                      "There were no injuries", "The count is 0", "It has never happened", "0 deaths",
+                      "Deaths remained at zero", "No one was hurt"):
+            self.assertEqual(self._verdict(claim), "NEGATIVE_ON_UNMEASURED", claim)
+
+    def test_g1_controls_that_are_not_absence(self):
+        for claim in ("The failure count was not zero", "The count wasn't zero", "Failures were seen in 12 units",
+                      "The rate was 0.4 per year", "It was zero degrees at the dock", "10 failures were recorded",
+                      "5.0 failures a year", "Failures are not rare", "Breakage is not uncommon",
+                      "Nonetheless two failed", "The non-zero count held", "It was held at 0 C", "Non-zero cases were seen",
+                      "None other than the maker said so"):
+            self.assertEqual(self._verdict(claim), "UNMEASURED_GAPS", claim)
+
+    def _drift(self, value, rng=(0, None)):
+        return bd.check({"claim_id": "c", "as_of": "2025", "conditions": [{"var": "T", "range": list(rng)}]},
+                        {"as_of": "2026", "readings": [{"var": "T", "value": value, "tag": "OBSERVED", "source": "x"}]})
+
+    def test_g2_infinite_reading_never_holds(self):
+        for v in ("1e999", "inf", "-inf", "Infinity", float("inf"), json.loads("1e999"), 10 ** 400):
+            for rng in ((0, None), (None, 0), (None, None)):
+                res = self._drift(v, rng)
+                self.assertEqual(res["verdict"], "DRIFTED", (str(v)[:12], rng))
+                self.assertIn("READING_INVALID:T", res["flags"])
+
+    def test_g2_invalid_is_told_apart_from_out_of_range(self):
+        out = self._drift(-5)
+        self.assertEqual(out["verdict"], "DRIFTED")
+        self.assertNotIn("READING_INVALID:T", out["flags"])
+        self.assertIn("outside", out["conditions"][0]["note"])
+        for v in (0, "0", 1e308, "12.5"):
+            self.assertEqual(self._drift(v)["verdict"], "HOLDS", v)
+
+    def test_g2_unreadable_bound_never_holds(self):
+        for rng in ((float("nan"), None), (0, float("nan")), ("low", None), (0, float("inf"))):
+            res = self._drift(5, rng)
+            self.assertEqual(res["verdict"], "PARTIAL", rng)
+            self.assertIn("RANGE_INVALID:T", res["flags"])
 
 
 class Toolbox(unittest.TestCase):

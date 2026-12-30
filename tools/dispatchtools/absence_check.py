@@ -39,6 +39,10 @@ measurement. It reads channels, not truth: REACHABLE does not mean anyone in the
 Fixes 2026-12-21 (Claude, from the WO-REASONCHECK1 Gemini review, PR 1008, breaks B1-B4): unknown requirements and
 unknown scope groups no longer fail open (B1, B2); includes cannot override carries_only (B3); more absence wording
 (B4).
+Fixes 2026-12-30 (Claude, from GPT's review of PR 1019, break 1): plain absence wording is read too ("none failed",
+"the count was zero", "never seen"); "not rare", "not zero" and a measured 0.4 are not absence wording. It is still a
+word list: a claim can deny something in words it does not hold, so UNMEASURED_GAPS without the stronger verdict does
+not show that the claim is free of absence wording.
 
 usage:
   python3 absence_check.py CLAIM.json [--json]        one claim record, or {"claims": [...]}
@@ -107,8 +111,17 @@ KIND_CARRIES_ONLY = {
     "vendor_spec": [],
 }
 
+# events and harms a claim can say there were none of. PROPOSED starter list.
+_EVENTS = (r"(?:failures?|faults?|breaks?|breakdowns?|deaths?|fatalit(?:y|ies)|injur(?:y|ies)|accidents?|incidents?|"
+           r"crashes|crash|errors?|losses|loss|problems?|complaints?|harms?|effects?|signs?|instances?|events?)")
+# "not rare" and "isn't uncommon" say the opposite, so a word right after a "not" is not read as absence.
 ABSENCE_WORDS = re.compile(
-    r"\b(no evidence|(?:little|limited|scant|sparse|insufficient|weak) evidence|not supported|"
+    r"(?<!\bnot )(?<!n't )(?<!\bnon-)(?<!\d[.,])(?<!\w)"
+    r"(none(?! (?:other than|the less|too)\b)|(?:no one|nobody) (?:was|were|is|has|had|got|died|reported|saw)|"
+    r"(?:is|was|were|are|remain(?:s|ed)?|stay(?:s|ed)?|at|of) (?:at )?(?:zero|0)(?![\w%-]|[.,]\d| ?(?:degrees?|°|[CFK]\b))|"
+    r"(?:no|zero|0) (?:[a-z]+ )?" + _EVENTS + r"|"
+    r"never (?:yet )?(?:been )?(?:seen|observed|found|detected|recorded|documented|measured|failed|fails|happened|"
+    r"happens|occurred|occurs)|no evidence|(?:little|limited|scant|sparse|insufficient|weak) evidence|not supported|"
     r"no (?:studies|data|reports?) (?:show|find|support)|no record of|"
     r"(?:no|zero|few) (?:known )?(?:reports?|cases?|studies|records?|accounts?)|not documented|undocumented|"
     r"never reported|not reported|does not occur|rarely|rare|"

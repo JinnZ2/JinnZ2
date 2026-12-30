@@ -97,7 +97,10 @@ Fixed 2026-12-21 for the 9 breaks (B1-B9) in the WO-REASONCHECK1 Gemini review (
 requirements and scope groups no longer read CLEAR; includes cannot override carries_only; more absence wording;
 a place shift is DRIFTED; duplicate readings are all compared; true/false and NaN are not numbers; a DOES_NOT_FIT
 naming an unknown or irrelevant condition is weight-shaped and fails; NOT_AVAILABLE keeps a BUILT tool in the
-controls (UNAVAILABLE_BUT_BUILT). 44 tests. GPT's look at the same checks is still owed.
+controls (UNAVAILABLE_BUT_BUILT). 44 tests.
+Fixed 2026-12-30 for the two breaks in GPT's review of PR 1019 (REVIEW_FAIL): plain absence wording ("none failed",
+"the count was zero", "never seen") now reads as absence wording, and "not zero" or "not rare" does not; an infinite
+reading no longer HOLDS inside an open range, and a reading or bound that is not a finite number is flagged. 49 tests.
 Not established: use by any family on a real run. PROPOSED until a second family has run them on a case of its own.
 
 ```text

@@ -25,16 +25,23 @@ Each claim record carries its conditions. A current observation is compared agai
                   PLACE_UNREAD       the claim names a place and the observation does not
                   READING_DUPLICATE:x  more than one reading for x: every one is compared, and any SHIFTED wins
                   READING_NO_VALUE:x   a reading with no value counts as UNREAD, never as the state "none"
+                  READING_INVALID:x  a reading for a range condition is not a finite number
+                  RANGE_INVALID:x    the claim's own range has a bound that is not a finite number or null
                   STALE_UNREAD       older than its own recheck interval with conditions left UNREAD
                   NEW_VARIABLE:x     the observer marked a reading notable and the claim never carried x
 
 Range: [lo, hi] (null for an open end). State: "value" or ["allowed", "values"]. Dates: YYYY, YYYY-MM or YYYY-MM-DD.
 Every reading carries a tag (OBSERVED / DERIVED / PROPOSED) and a source; a reading without a source is flagged.
-A range condition takes only finite numbers: true/false, NaN and text are SHIFTED ("not a number"), not read as 1/0.
+A range condition takes only finite numbers: true/false, NaN, infinity (also a number too large to hold, like 1e999)
+and text are SHIFTED ("not a finite number") and flagged READING_INVALID:x, so a reading that can't be used is told
+apart from a good reading outside the range. A range whose own bound is not a finite number or null leaves the
+condition UNREAD, flagged RANGE_INVALID:x.
 
 Fixes 2026-12-21 (Claude, from the WO-REASONCHECK1 Gemini review, PR 1008, breaks B5-B7): PLACE_SHIFT no longer
 returns HOLDS (B5); duplicate readings for one variable are all compared (B6); booleans and NaN are not numbers and a
 missing value does not match the state "none" (B7).
+Fixes 2026-12-30 (Claude, from GPT's review of PR 1019, break 2): an infinite reading no longer HOLDS inside a range
+with an open end; a reading that is not a finite number is flagged, and so is a range bound that is not one.
 
 usage:
   python3 baseline_drift.py check CLAIM.json OBS.json [--json]      one claim (or {"claims": [...]}) vs observation
@@ -63,21 +70,36 @@ def parse_date(s):
         return None
 
 
+def finite(x):
+    """-> float, or None when x is not a finite number (true/false, NaN, infinity, text, too large to hold)"""
+    if isinstance(x, bool):
+        return None
+    try:
+        v = float(x)
+    except (TypeError, ValueError, OverflowError):
+        return None
+    return v if math.isfinite(v) else None
+
+
+def range_bounds(cond):
+    """-> (lo, hi, ok); null is an open end, any other bound has to be a finite number"""
+    lo, hi = (list(cond["range"] or []) + [None, None])[:2]
+    flo, fhi = finite(lo), finite(hi)
+    return flo, fhi, not ((lo is not None and flo is None) or (hi is not None and fhi is None))
+
+
 def compare(cond, reading):
     """-> HOLDS / SHIFTED / UNREAD, with a note"""
     val = reading.get("value")
     if val is None:
         return "UNREAD", "reading has no value (VOID)"
     if "range" in cond:
-        lo, hi = (cond["range"] + [None, None])[:2]
-        try:
-            if isinstance(val, bool):
-                raise ValueError("bool")
-            v = float(val)
-            if math.isnan(v):
-                raise ValueError("nan")
-        except (TypeError, ValueError):
-            return "SHIFTED", f"reading {val!r} is not a number for a range condition"
+        lo, hi, ok = range_bounds(cond)
+        if not ok:
+            return "UNREAD", "a bound of the range is not a finite number (VOID)"
+        v = finite(val)
+        if v is None:
+            return "SHIFTED", f"reading {str(val)[:40]!r} is not a finite number for a range condition"
         if (lo is not None and v < lo) or (hi is not None and v > hi):
             return "SHIFTED", f"{v} outside [{lo}, {hi}]"
         return "HOLDS", f"{v} inside [{lo}, {hi}]"
@@ -110,6 +132,11 @@ def check(claim, obs):
         if var not in readings:
             rows.append({"var": var, "status": "UNREAD", "note": "no current reading (VOID)"})
             continue
+        if "range" in c:
+            if not range_bounds(c)[2]:
+                flags.append(f"RANGE_INVALID:{var}")
+            if any(r.get("value") is not None and finite(r["value"]) is None for r in readings[var]):
+                flags.append(f"READING_INVALID:{var}")
         # B6: every reading for the variable is compared; SHIFTED outranks HOLDS outranks UNREAD
         results = [(compare(c, r), r) for r in readings[var]]
         rank = {"SHIFTED": 0, "HOLDS": 1, "UNREAD": 2}
