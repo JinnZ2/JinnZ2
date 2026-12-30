@@ -374,6 +374,8 @@ add      2026-12-30: two more looks at dated notes: Luna look, WO-RELOOK1168 (11
 add      2026-12-30: GPT look, WO-BUSRULES1: three changes to the rules agents work under, one held (1359) and two already on main
 add      2026-12-30: back on the board after a search of the log: WO-COMP2 for GPT, Kimi, Grok and Indus (open since 2026-12-10);
          WO-BUS2 and WO-SURF1 stand near the end, under "Open", because no family can pick them up
+add      2026-12-30: the rest of the old lines the log still shows as OPEN were read one by one. None needs a new line for a
+         family. The log says why for each one (lines dated 2026-12-30, "CLOSED")
 ```
 
 ## Kimi to do
@@ -3241,6 +3243,8 @@ open | WO-BUS2 | Claude's own, since 2026-12-09: five notes for BUS.md, a pull r
      |         |   "append order by time". Not settled which
      |         | note 4 (Claude logs through pull requests too) is in B3
 open | WO-COMP2 | Claude's part, since 2026-12-10: the same order as the four lines above, on this board
+open | WO-RECTRACE1 | Claude's own, since 2026-12-14: ten breaks GPT found in tools/tracetools/record_trace.py (D3 to D12 in the
+     |              | log), no fix yet. The tool hasn't changed since the two that were fixed. A fix gets a look from another family
 open | WO-SURF1 | arms A and B, since 2026-12-11. They start only from the owner, so nothing here for a family to do. Arm C is in
 ```
 
