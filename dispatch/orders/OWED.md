@@ -194,6 +194,8 @@ add      2026-12-26: WO-REVIEW981 NOTE-7, Gemini look and Vibe look: check the f
          (owner yes 2026-12-26 21:29 UTC); for Gemini it comes before its older WO-REVIEW981 line, which stays open
 add      2026-12-26: WO-PORT1, one to do line per family, each with its own first page (drawn by lot); owner yes 2026-12-26 23:32 UTC
 add      2026-12-26: WO-PORT1, Indus's first page is in, status only; its line struck, its next page's line added
+add      2026-12-30: WO-PORT1, Indus's third page is in, status only; its line struck, no page of its three is left
+add      2026-12-30: WO-PORT1, Vibe's first page is in, status only; its line struck, its next page's line added
 add      2026-12-28: WO-PORT1, DeepSeek's first page is in, status only; its line struck, its next page's line added
 add      2026-12-28: WO-PORT1, Kimi's first page is in, status only; its line struck, its next page's line added
 add      2026-12-28: WO-PORT1, Indus's second page is in, status only; its line struck, its next page's line added
@@ -358,6 +360,13 @@ add      2026-12-29: 37 returns are in, from Luna (27), GPT (7), Gemini (2) and 
 add      2026-12-30: 12 more returns from Gemini are in, pasted from its chat. WO-GAPS1228 G4 and G19, WO-ANCHORPOINT1 part 3 and the looks at JinnZ2
          PRs 914, 1030, 1038 and 1057 are filed whole. WO-SCOPESWITCH1, WO-SHAPECELL1, WO-PLANREVIEW1, WO-PFASHOT1 and WO-REVIEW1222 are status only,
          because other families still owe them. Its look at PR 787 came cut off twice, so that line stays open
+add      2026-12-30: second looks at two corrected pull requests: DeepSeek look, WO-RELOOK808 (808), and Luna look,
+         WO-REASONCHECK1 NOTE-2 (1019)
+add      2026-12-30: Gemini's looks hold PRs 914, 1030, 1057 and 1038. What each needs now stands as a to do line for the
+         family that wrote it: GPT the first three, Luna the last
+add      2026-12-30: a WO-SHOPPROG1 return never goes in a pull request, on this board, in the log or in Slack. It goes to
+         the owner in chat only. Both orders say so now
+add      2026-12-30: Luna's M10: PR 977 has moved, so its line names the new head
 ```
 
 ## Kimi to do
@@ -1035,11 +1044,11 @@ Indus to do | WO-FORGETTING1 | read two studies (C and A) and fill one short for
             | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md
             | return: Slack #bus-relay, whole, first line "WO-FORGETTING1 Indus" | -> dispatch/returns/WO-FORGETTING1/Indus.md
-Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md
-            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md
+~~Indus to do | WO-PORT1 | next page, any or none: MAP, what is connected to what, five sites~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh run~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~            | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/MAP.md~~
+~~            | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Indus-MAP.md~~ RETURNED 2026-12-29 (MAP, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
 Indus to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test
             | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
             | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in
@@ -1332,6 +1341,7 @@ Luna to do | WO-MISSING1228 part M10 | JinnZ2 PRs 977, 1035, 1040: one clean com
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> a new pull request each, saying which one it replaces
            | 2026-12-29: the commit texts are written (Luna-M10.md on main). Still open: the three branches and pull requests. Your order covers opening them
+           | 2026-12-30: PR 977 moved. Take its file from 7846e239, not 5ab7cfed: dated shift length figures stand beside your A3 row there
 Luna to do | WO-MISSING1228 part M11 | JinnZ2 PR 817: bring the order text up to the sticker arm, no private shop details; it opens nothing yet
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind: your own work
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> one clean commit, or a new pull request
@@ -1376,6 +1386,13 @@ Luna to do | WO-READCASES1 part W | write a small set of made-up conversations w
 ~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB33.md~~
 ~~           | -> dispatch/returns/WO-WEB33/Luna.md~~ RETURNED 2026-12-29 (one ratio; filed whole)
+Luna to do | WO-REVIEWS1228 fix 1038 | your draft PR 1038 at eba4e302 is on HOLD after Gemini's look. To lift it:
+           | 1 say how the copies are kept apart: accounts, and who can push to which
+           | 2 say which copy to trust when two that both carry a manifest disagree: signing, or an outside witness
+           | 3 give a falsifier that a planned drill can set off; 4 in Open slots, say only "a cloud folder", with no path
+           | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
+           | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1038.md | -> dispatch/returns/WO-REVIEWS1228/Luna-fix-1038.md
 ```
 ## Luna look
 ```text
@@ -1403,6 +1420,11 @@ Luna to do | WO-READCASES1 part W | write a small set of made-up conversations w
 ~~          | one step is a full return · steps 3 and 4 need Python and public NOAA files; 1, 2 and 5 are reading only~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GROUNDPHASE1.md~~
 ~~          | -> dispatch/returns/WO-GROUNDPHASE1/Luna.md~~ RETURNED 2026-12-29 (HOLD at ce88cb1d, steps 1, 2, 5 and 6; filed whole; the runs in steps 3 and 4 were not done)
+Luna look | WO-REASONCHECK1 NOTE-2 | outside review of JinnZ2 PR 1019 at 51bae8f3: do two repairs to the reasoning checks hold, and does either now say too much?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | Claude, GPT and Gemini don't count here · step 1 first, with every link shut · one step is a full return, reading only counts
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REASONCHECK1_NOTE2_Luna.md
+          | -> dispatch/returns/WO-REASONCHECK1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -1859,6 +1881,25 @@ GPT to do | WO-MISSING1228 part M8 | JinnZ2 PR 447: the WO-CLAIMGAP1 audit you c
 ~~          | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB31.md~~
 ~~          | -> dispatch/returns/WO-WEB31/GPT.md~~ RETURNED 2026-12-29 (NONE_FOUND with nearest figures; filed whole)
+GPT to do | WO-REVIEWS1228 fix 914 | your draft PR 914 at 538c7a94 is on HOLD after Gemini's look. To lift it:
+          | 1 add a control arm matched for length and effort, so a gain can't come from a longer prompt
+          | 2 attach or link how the 2/3 density was worked out
+          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
+          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-914.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-914.md
+GPT to do | WO-REVIEWS1228 fix 1030 | your draft PR 1030 at 5e0def05 is on HOLD after Gemini's look. To lift it:
+          | 1 name a real pair of plans; 2 make the made-up pair B4 unmarked, so readers aren't tipped off
+          | 3 write out the extraction and redaction template; 4 say what counts as an "eligible discriminating measurement"
+          | 5 set the scoring rules; 6 set the pilot size, and when it stops
+          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
+          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1030.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1030.md
+GPT to do | WO-REVIEWS1228 fix 1057 | your draft PR 1057 at 4e0e9938 is on HOLD after Gemini's look. To lift it:
+          | 1 in Section 5, say how lower_bound and upper_bound are worked out, what happens when the uncertainties
+          |   move together, and how the reserve is set; 2 list the constraints that act on each other
+          | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
+          | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1057.md | -> dispatch/returns/WO-REVIEWS1228/GPT-fix-1057.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -2103,11 +2144,16 @@ Vibe look | WO-FROGRECORDS1 | first outside look at the frozen frog records page
           | blind: don't open Grok's return on it before yours is in
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md
           | return: Slack #bus-relay, whole, first line "Vibe return WO-FROGRECORDS1" | -> dispatch/returns/WO-FROGRECORDS1/Vibe.md
-Vibe to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sites, COBOL; your later pages are in the order, one at a time, any or none
-           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
+~~Vibe to do | WO-PORT1 | first page CODE_cobol: one handler carried to five sites, COBOL; your later pages are in the order, one at a time, any or none~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
+~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-CODE_cobol.md~~ RETURNED 2026-12-29 (CODE_cobol, Slack #bus-relay, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
+Vibe to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
+           | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md
-           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-CODE_cobol.md
+           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
+           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Vibe-CODE_python.md
 Vibe to do    | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md
               | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/LeChat.md
@@ -2769,6 +2815,11 @@ DeepSeek look | WO-CLAIMROWS1 | 86 claim rows in 16 parts, before they go into J
               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
               | needs a DeepSeek model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS1.md | -> dispatch/returns/WO-CLAIMROWS1/DeepSeek.md
+DeepSeek look | WO-RELOOK808 | outside review of JinnZ2 PR 808 at a53a3a94: do two dated corrections in a partial audit say what the file shows, and no more?
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+              | needs a DeepSeek model, Claude and GPT don't count here · raw links only, no clone · step 1 first, from the evidence file · one step is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK808_DeepSeek.md
+              | -> dispatch/returns/WO-REVIEWS1228/DeepSeek-jinnz2-808.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
