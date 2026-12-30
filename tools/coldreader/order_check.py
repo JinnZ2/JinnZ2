@@ -24,8 +24,13 @@ SHORT_SHA = re.compile(r"\b[0-9a-f]{7,39}\b")
 INHERITED = re.compile(r"\b(rules?\s+as\s+(WO-\S+|before|above|usual)|as\s+before|per\s+prior|"
                        r"same\s+rules\s+as|as\s+in\s+WO-\S+)", re.I)
 VAGUE_LIST = re.compile(r"\ball\s+(\d+\s+)?(listed|named|the)\s+(breaks|items|cases)\b", re.I)
-# where a blind line stops: the next line that is a numbered step or carries a step's result
-BLIND_END = re.compile(r"\n(?=\s*(?:\*\*)?(?:step\s*\d|\d+[a-z]?\s*[:.)])|[^\n]*\bexpected\b[^\n]*\bgot\b)", re.I)
+# the blind line, read on its own (see _blind_text and _blind)
+BLIND_KEY = re.compile(r"^([\s>*-]*)blind(?:\*\*)?(?:\s*:\s*(?:\*\*)?\s*(.*)|\s{2,}(.+)|\s*)$", re.I)
+BLIND_WORD = re.compile(r"\b(NOT BLIND|BLIND|VOID)\b")
+UNSETTLED = re.compile(r"\s*(?:[|/?]|,?\s*(?:or\s+)?(?:NOT BLIND|BLIND|VOID)\b)")
+PART_NAME = re.compile(r"(?i:the|rest|and|to|all|others?|steps?|parts?|rows?|[a-z]{0,3}\d+[a-z]?)|[A-Z]\w*")
+NEXT_LINE = re.compile(r"\s*(?:\*\*)?(?:step\s*\d|\d+[a-z]?\s*[:.)]|(?-i:[A-Z]{1,3}\d+[a-z]?\b|"
+                       r"[A-Z][\w -]{1,30}(?:\*\*)?:(?:\s|\*\*|$)))|.*\bexpected\b.*\bgot\b", re.I)
 TAGS = {"[C]": "copied", "[R]": "recomputed", "[NC]": "not checked"}
 MISSING_STATES = {"MISSING", "BLOCKED", "UNKNOWN", "NOT_APPLICABLE", "NEED-MISSING", "VOID"}
 VERDICTS = {"MATCH", "MISMATCH"} | MISSING_STATES
@@ -71,20 +76,71 @@ def _heads(field, what):
     return v
 
 
+def _part_names(text):
+    return all(PART_NAME.fullmatch(w) for w in re.split(r"[\s.,/&+():*-]+", text) if w)
+
+
+def _entry(text, at=0):
+    """The state that opens an entry at this place, after at most a part name ('S2-S5 NOT BLIND'); else None."""
+    m = BLIND_WORD.search(text, at, at + 80)
+    if not m or not _part_names(text[at:m.start()]) or UNSETTLED.match(text, m.end()):
+        return None
+    return m
+
+
+def _blind_text(text, first=False):
+    """The blind line and what is indented under it; None when there is no such line. _fields joins every line up to
+    the next known key, so a result line or an unknown 'Scope:' line passed as the reason (planted-line test,
+    2026-12-28; Gemini WO-REVIEW1222 A2). A line further out than 'blind:', or on its level, is only read when it
+    is itself an entry ('S2 NOT BLIND: ...'). An order states its own line first; a later one is the return form it
+    carries, so check_order reads only the first."""
+    out, indent, bare = None, 0, False
+    for line in text.splitlines():
+        m = BLIND_KEY.match(line)
+        if m and m.group(3) and not _entry(m.group(3)):  # 'blind     BLIND to ...' as aligned orders write it
+            m = None
+        if m and first and out is not None:
+            break
+        if m:
+            said = m.group(2) or m.group(3) or ""
+            out, indent, bare = (out or []) + [said], len(m.group(1)), not said and ":" not in line
+        elif out is None or indent is None:
+            continue
+        elif _entry(line) or (line.strip() and not NEXT_LINE.match(line)
+                              and (bare or len(line) - len(line.lstrip()) > indent)):
+            out.append(line)
+            bare = False
+        else:
+            indent = None
+    return None if out is None else "\n".join(out).strip()
+
+
 def _blind(field, states):
-    """The blind line names a state in capitals (WORK_ORDER_FORMAT.md, "Blind, or say where it
-    isn't"); NOT BLIND and VOID say why. By-step lines separate their parts with '·' or ';'.
-    A result line ("step 1: expected ...") is not part of it: 'step' is no known key, so _fields
-    joins it on, and its words would pass as the reason (planted-line test, 2026-12-28)."""
-    field = BLIND_END.split(field)[0]
-    parts = re.split(r"\b(NOT BLIND|BLIND|VOID)\b", field)
-    found = parts[1::2]
+    """An entry opens with its state in capitals, after at most a part name: 'S2-S5 NOT BLIND: why'. A new entry
+    starts after '·', ';' or a new line, or after a comma, a full stop or 'and' when it names its part. A state named
+    later, inside a reason, is only a word in the reason (Gemini WO-REVIEW1222 A2: 'BLIND: do not mark VOID' was
+    refused). NOT BLIND and VOID say why, in any script."""
+    entries = []
+    for piece in re.split(r"[·;\n]", field):
+        end = None
+        for stop, at in [(0, 0)] + [m.span() for m in re.finditer(r"[.,]\s+|\s+and\s+", piece)]:
+            m = _entry(piece, at)
+            if m and (at == 0 or (m.start() >= end and re.search(r"\w", piece[at:m.start()]))):
+                if at:
+                    entries[-1][1] = piece[end:stop]
+                entries.append([m.group(1), piece[m.end():]])
+                end = m.end()
+            elif at == 0:
+                break
+        if end is None and entries:
+            entries[-1][1] += " " + piece
+        elif end is None and piece.strip():
+            break
     v = []
-    if not found or any(x not in states for x in found):
-        v.append(f"BLIND_STATE: 'blind:' must say {' or '.join(states)}")
-    for state, after in zip(found, parts[2::2]):
-        why = re.split(r"[·;]", after)[0]
-        if state != "BLIND" and state in states and not re.search(r"[A-Za-z]{2}", why):
+    if not entries or any(s not in states for s, _ in entries):
+        v.append(f"BLIND_STATE: 'blind:' must open with {' or '.join(states)}, each part with its own")
+    for state, why in entries:
+        if state != "BLIND" and state in states and sum(c.isalpha() for c in why) < 2:
             v.append(f"BLIND_REASON: {state} gives no reason: what was shown or seen first"
                      + (", or why it can't be told" if state == "VOID" else ""))
     return v
@@ -95,6 +151,7 @@ def check_order(text):
     if not re.search(r"\bWO-[A-Za-z0-9.]+", text):
         v.append("ORDER_ID: no WO-<id> in the order")
     f = _fields(text)
+    f["blind"] = _blind_text(text, first=True)
     for k in ORDER_FIELDS:
         if not f.get(k):
             v.append(f"FIELD_MISSING: '{k}:' absent or empty")
@@ -131,6 +188,7 @@ def check_return(text, addressee=None):
     if not m:
         v.append("RETURN_LINE: no 'RETURN, <runner>, WO-<id>, <date>' line")
     f = _fields(text)
+    f["blind"] = _blind_text(text)
     for k in RETURN_FIELDS:
         if not f.get(k):
             v.append(f"FIELD_MISSING: no '{k}:' found under the expected key or a listed "

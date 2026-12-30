@@ -100,12 +100,18 @@ NOT BLIND  the return still counts for what it checked. It doesn't count as a se
 ANCHORED   the mark on some earlier returns reads as NOT BLIND
 layouts    an order or return with its own layout still carries the line, beside Agent / Model / Session
 tip-offs   this bus is public. If saying why would show a runner what is being held back, write
-           "NOT BLIND: reason held until the round closes", and fill it in when it closes
+           "NOT BLIND: reason held until the round closes". Whoever closes the round fills it in, and the round
+           isn't closed while one is still held. The line still tells people that something was shown. In a
+           return, where even that gives it away, write "VOID: held until the round closes"
+form       each part opens with its state in capitals: "S1 BLIND: why · S2-S5 NOT BLIND: why". A reason that runs
+           on is indented under the line. The order's own line comes before any return form it carries
 start      orders and returns written after this merges. Earlier ones keep their text; a line added to
            one is a dated note at its end, taken from the record, VOID where the record doesn't show it
 ```
 `tools/coldreader/order_check.py` reports a missing line, a line with no state, and a NOT BLIND or VOID with
-no reason. It reads the form only. It can't tell whether the line is true.
+no reason. It reads the form only. It can't tell whether the line is true. Nor, often, can the runner: what a model
+met in training, what a relay changed on the way, and what an earlier turn in the same chat left behind may not show.
+BLIND means "nothing I know of", and VOID is there for the rest.
 
 ## Missing values (Kimi, cold-reader package 02, ninth invariant)
 
