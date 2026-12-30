@@ -28,7 +28,7 @@ Prepare packets preserving the substantive physics with source identity and purp
 - B1: blinded physical-content audit, with source labels concealed.
 - B2: same audit with authentic purpose/source labels visible.
 - B3 (label null): identical technical content under neutral randomized identifiers; any change in physical findings between equivalent packets is label sensitivity, not new physical evidence. Use fresh evaluation sessions or counterbalanced disjoint packet assignments; record contamination and carryover.
-- B4 (positive control): synthetic, clearly marked plan pair with a known missing dependency, one shared assumption, and one deliberately incompatible scope. Check sensitivity and false matches before real plans.
+- B4 (positive control): synthetic plan pair unmarked in reader materials with a known missing dependency, one shared assumption, and one deliberately incompatible scope. Check sensitivity and false matches before real plans.
 - Negative control: dimensionally similar but non-equivalent quantities with distinct boundary conditions; correct result is no join.
 
 Pre-register packet assignment, prompts, source access and scoring before evaluations. Freeze evaluator outputs separately before comparison. No evaluation is independent merely because a family name differs; record actual shared source/access paths, app, model self-report and prior reads. No family is obliged to participate.
@@ -60,4 +60,14 @@ Replicate on a distinct physical system (e.g., energy or thermal transport) usin
 ## Deliverables
 Frozen packet manifest and hashes; independent extraction records; relation/provenance graph; join and nonjoin register; discriminating-measurement register; null/positive/negative-control results; cross-domain comparison; complete unresolved ledger.
 
-Decisions remaining: genuine source pair, pilot size and evaluator consent; what constitutes an eligible discriminating measurement must be set before scoring; independent review before any adoption.
+Remaining gates include source eligibility, evaluator consent and independent review.
+
+## Pilot amendment · 2026-12-30
+
+PROPOSED Candidate pair for a Michigan comparator: Eagle Project Quality Assurance Project Plan (2004, referenced in Eagle Mine 2025 annual report §5, Michigan EGLE) and the Eagle Mine Community Environmental Monitoring Program annual Work Plan (https://swpcemp.org/about/). Compare groundwater monitoring at the mine only. This is a Marquette County comparator. Baraga remains HOLD. Shared agreements and budget make independence a live question. Obtain both complete versions, verify overlapping wells, periods and separately authored methods, and trace common inputs before allocation. Stop if unavailable or unmatched.
+
+Extraction record, one per claim: packet ID | original file hash and page/line | exact passage | quantity and unit | interval and station | boundary | mechanism | assumption and upstream source | uncertainty | measurable rival | missing observation. Restricted redaction log: ID | span | original | replacement | reason | purpose leakage | second checker. Replace organization, author, objective and revealing headers with neutral codes in B1/B3, retain quantities, dependencies and qualifying context. Withhold leaking packets when redaction would alter meaning. Keep the crosswalk apart.
+
+Eligibility requires two explicit rival predictions for the same observable at the same location and time, a feasible measurement with units, resolution and uncertainty, and nonoverlapping predicted intervals after widening each by measurement error. Count duplicate observables under the same conditions once. Overlap is unresolved. Two independent blinded scorers freeze admissible matches and incompatible joins before release, score one per exact supported match and zero otherwise. Count false joins, misses and abstentions separately. Resolve conflicts by a third blinded review, retain unresolved cases outside scored denominators and report their count.
+
+Freeze 12 fresh sessions, three per B1–B4, randomized with one packet per session. Seal B4 identity and key away from readers. Internally run B4 first in isolated sessions. Require all three to recover both planted features and reject the incompatible join. Stop on any miss, leak, changed input or failed eligibility gate. Otherwise stop at 12 with no outcome-driven extension. Report per arm accepted unique gaps/proposals, recovered/keyed gaps, false joins/forbidden pairs and B3 discrepancies/matched claims. Zero denominators are VOID. Pilot only.
