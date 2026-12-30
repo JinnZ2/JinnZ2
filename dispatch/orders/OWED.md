@@ -385,6 +385,7 @@ add      2026-12-30: WO-SCITE3, GPT to do from 2027-01-08 UTC, the day the scite
 add      2026-12-30: WO-POWERBONDS1, GPT look: two drafts on the bridge repository that cover the same ground, PRs 119 and 120. No merge
 add      2026-12-30: WO-FAILEQ1, DeepSeek look: 19 failure equations against their own sources, Rosetta-Shape-Core draft PR 68. No merge
 add      2026-12-30: WO-ARROWS2, Kimi look: does each report say what our drawing says? 28 rows, Component-failure-repurposing-database draft PR 26. No merge
+add      2026-12-30: WO-WALKBACK1, Indus look: the three kinds of marks in JinnZ2 draft PR 1372. New section, Indus look. No merge
 ```
 
 ## Kimi to do
@@ -1278,6 +1279,16 @@ Indus to do | WO-WEB25 | supply web: what the I-35W bridge in Minneapolis weighe
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md~~
 ~~            | return: Slack #bus-relay, whole, first line "WO-COMP2 Indus" | -> dispatch/returns/WO-COMP2_Indus.md~~ NO LONGER ASKED 2026-12-30: one more family is enough, and Grok has it
 ```
+
+## Indus look
+```text
+Indus look | WO-WALKBACK1 | outside review of JinnZ2 draft PR 1372 at 82aa19e0: how many marks must you read before you know where you are?
+           | rerun the script, count one track with your own code, then say whether each conclusion follows from what was run
+           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WALKBACK1_Indus.md
+           | -> dispatch/returns/WO-WALKBACK1/Indus.md
+```
+
 ## GLM to do (Perplexity, GLM)
 ```text
 GLM to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
