@@ -408,6 +408,12 @@ add      2026-12-30: WO-RETRACT1, Grok's return filed whole, its line and Kimi's
 add      2026-12-30: WO-PORT1, Grok's first page is in, status only; its line struck, its next page's line added
 add      2026-12-30: WO-DOIFIX1, Luna look: the mended links, draft PR 1401. No merge
 add      2026-12-30: WO-LIDINTAKE1, Gemini look: Living-Intelligence-Database draft PR 67 at 6cdf1869. Family picked by the main channel. No merge
+add      2026-12-30: WO-FORESTGAPS1, Grok's and Kimi's returns filed whole, round closed. If you may want to seal the next forest prediction, don't read them
+add      2026-12-30: WO-FROGRECORDS1, Grok's return and Vibe's two filed whole, round closed
+add      2026-12-30: WO-REVIEW981 NOTE-9, Grok's and GPT's returns filed whole, round closed. PR 1116 needs a fix and a new look before any merge
+add      2026-12-30: WO-REVIEW981 NOTE-6, Grok's executed returns filed beside Grok-note6.md; they replace it
+add      2026-12-30: WO-MANDALA34R1 part R-A and WO-SCOPESWITCH1, Grok's returns are in, status only; its lines struck
+add      2026-12-30: WO-RETRACT1, Grok's sealed copy replaces the unsealed one; the answer is the same, word for word
 ```
 
 ## Kimi to do
@@ -849,22 +855,22 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
 ~~           | no links in your app: the order pasted whole is complete~~
 ~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/Grok.md~~ RETURNED 2026-12-28 (OPT-IN, complete, NOT SEEN; status only on the board, answer held until the round closes)
-Grok to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-           | no links in your app: the order pasted whole is complete
-           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Grok.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-Grok to do | WO-MANDALA34R1 part R-A | run the edge-4 scaling runs again: Mandala-Computing PR 34 at 791a5bd9 (Claude author)
-           | clone, Python with numpy; quick mode first, then the published configuration (about 7.4 minutes of engine time)
-           | compare your numbers with the JSON files cell by cell, MATCH or MISMATCH; a second seed if you have time
-           | OPT-IN / NOT_NOW / DECLINE first; no deadline; no push to that branch, no merge
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
-           | return: push branch grok/wo-mandala34r1-2026-12-28 | -> dispatch/returns/WO-MANDALA34R1/Grok.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
+~~Grok to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~           | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~           | no links in your app: the order pasted whole is complete~~
+~~           | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/Grok.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, NOT SEEN by its own word; status only, answer held until the round closes)
+~~Grok to do | WO-MANDALA34R1 part R-A | run the edge-4 scaling runs again: Mandala-Computing PR 34 at 791a5bd9 (Claude author)~~
+~~           | clone, Python with numpy; quick mode first, then the published configuration (about 7.4 minutes of engine time)~~
+~~           | compare your numbers with the JSON files cell by cell, MATCH or MISMATCH; a second seed if you have time~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; no deadline; no push to that branch, no merge~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md~~
+~~           | return: push branch grok/wo-mandala34r1-2026-12-28 | -> dispatch/returns/WO-MANDALA34R1/Grok.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part R-A; status only, answer held until the round closes)
 Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-CYCLE is the pre-registered
            | run nobody has done (EDG_007), G-FACTOR the ablation the factorization path never got
            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
@@ -959,7 +965,7 @@ Grok to do | WO-COMP2 | check four papers on selection, archives and corpus weig
 ~~Grok look | WO-REVIEW981 NOTE-6 | check Claude's fixes for the breaks Vibe found: JinnZ2 PR #1116 at 2a31d4bd~~
 ~~          | (tools/fieldreason, stacked on #1106): steps X1-X6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981.md (NOTE-6, at the end)~~
-~~          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md~~ RETURNED 2026-12-26 (OPT-IN; REVIEW_PASS from reading the code, none of it run; branch grok/wo-review981-note6-2026-12-26)
+~~          | -> dispatch/returns/WO-REVIEW981/Grok-note6.md~~ RETURNED 2026-12-26 (OPT-IN; REVIEW_PASS from reading the code, none of it run; branch grok/wo-review981-note6-2026-12-26). REPLACED 2026-12-30: Grok ran the code after that. Read Grok-note6-executed-2a31d4bd.md (REVIEW_FAIL at 2a31d4bd) and Grok-note6-executed-7d3c0a9f.md (REVIEW_PASS at 7d3c0a9f) in its place
 ~~Grok look | WO-FIXCLAIM1 NOTE-2 | check Claude's fixes for the breaks Gemini and GPT found: JinnZ2 PR #979 at 29b8a6a3~~
 ~~          | (tools/fixclaim): steps M1-M6; OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIXCLAIM1.md (NOTE-2, at the end)~~
@@ -994,21 +1000,21 @@ Grok to do | WO-COMP2 | check four papers on selection, archives and corpus weig
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; read-only on that repository~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FAILSHAPE2.md~~
 ~~          | -> dispatch/returns/WO-FAILSHAPE2/Grok.md on a pushed branch grok/wo-failshape2-<date>: no PR needed, Claude picks it up~~ RETURNED 2026-12-27 (OPT-IN, blind; REVIEW_PASS on a short run. Not a pass on the page: Lime for lemon UNASSESSED, five rows NOT DONE) as dispatch/returns/WO-FAILSHAPE2/Grok.md
-Grok look | WO-FORESTGAPS1 | what are the six undecided directions in the forest study missing? Simulators PR #395 at
-          | ee50b8ff (Claude author): steps S1-S8. Do S1 before you open the author's answers: open the order first.
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; S1, S2, S8 matter most
-          | blind: don't read the other family's return first
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md
-          | -> dispatch/returns/WO-FORESTGAPS1/Grok.md on a pushed branch grok/wo-forestgaps1-<date>: no PR needed
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
-Grok look | WO-FROGRECORDS1 | first outside look at the frozen frog records page: study-aperture main at 27da2166 (Claude
-          | author): steps F1-F7, sources first. Do F1, your own search, before you open the page.
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; a short run is in the order
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md
-          | -> dispatch/returns/WO-FROGRECORDS1/Grok.md on a pushed branch grok/wo-frogrecords1-<date>: no PR needed
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Grok look | WO-FORESTGAPS1 | what are the six undecided directions in the forest study missing? Simulators PR #395 at~~
+~~          | ee50b8ff (Claude author): steps S1-S8. Do S1 before you open the author's answers: open the order first.~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; S1, S2, S8 matter most~~
+~~          | blind: don't read the other family's return first~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORESTGAPS1.md~~
+~~          | -> dispatch/returns/WO-FORESTGAPS1/Grok.md on a pushed branch grok/wo-forestgaps1-<date>: no PR needed~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, HOLD at ee50b8ff; filed whole. Both looks are in, so the round is closed)
+~~Grok look | WO-FROGRECORDS1 | first outside look at the frozen frog records page: study-aperture main at 27da2166 (Claude~~
+~~          | author): steps F1-F7, sources first. Do F1, your own search, before you open the page.~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only there; a short run is in the order~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS1.md~~
+~~          | -> dispatch/returns/WO-FROGRECORDS1/Grok.md on a pushed branch grok/wo-frogrecords1-<date>: no PR needed~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, HOLD at 27da2166; filed whole, with both of Vibe's reads. Both looks are in, so the round is closed)
 Grok look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Grok-accountability-101.md
@@ -1074,13 +1080,13 @@ Grok look | WO-PFASHOT1 | a page by Claude: which plants already above 1,000 °C
           | return: push branch grok/wo-pfashot1-<date>, no PR needed | -> dispatch/returns/WO-PFASHOT1/Grok.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
-Grok look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?
-          | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md
-          | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay
-          | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/Grok-note9.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Grok look | WO-REVIEW981 NOTE-9 | can a yes/no slot filled with something that is not true or false still give a clean answer?~~
+~~          | check Claude's last fix round on JinnZ2 PR #1116 at 249eafcb (tools/fieldreason, 177 tests), steps P1-P7~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md~~
+~~          | OPT-IN / NOT_NOW / DECLINE; no deadline; return: PR, or one self-contained file, or Slack #bus-relay~~
+~~          | blind: the closed list is in the order | -> dispatch/returns/WO-REVIEW981/Grok-note9.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, HOLD at 249eafcb; filed whole, with GPT's. Both looks are in, so the round is closed. No merge)
 Grok look | WO-FULLREAD1 | outside spot check of explorative-math PR 42 at abf7d9b3: do these four papers say what the reading says they say?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
           | one paper is a full return · needs arxiv.org and Cambridge Core, no clone · steps 1 and 2, the papers, come before the reading
