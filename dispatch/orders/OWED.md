@@ -390,6 +390,7 @@ add      2026-12-30: WO-PFASHOT2, DeepSeek look: a correction to the PFAS hot-pl
 add      2026-12-30: WO-OPENLISTS1, DeepSeek look: a short list of open lines for each family, draft PR 1381. This board stays the source. No merge
 add      2026-12-30: WO-CURRENCY1C (rest) now names one family, Kimi to do. It said "Repo-access family", so no family's check pulled it up
 add      2026-12-30: WO-KEEPREC1, DeepSeek look: a write-up and its code, projects/experiments/keeping-records. Already on main, marked NOT REVIEWED
+add      2026-12-30: WO-FORGETTING1 is closed: the three answers are up whole. A side-by-side by Claude comes later
 add      2026-12-30: WO-IRREV1, Kimi look, Gemini look, Grok look and DeepSeek look: one page and its script, explorative-math at d6ab812e, a part each
 ```
 
@@ -480,7 +481,7 @@ Kimi to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried
 ~~          | blind: don't read another family's return on it before yours is in~~
 ~~          | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
-~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md~~ RETURNED 2026-12-28 (studies A and B, OPT-IN, complete, blind line present; status only on the board, answer held until DeepSeek and Indus are in)
+~~          | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/Kimi.md~~ RETURNED 2026-12-28 (studies A and B, OPT-IN, complete, blind line present; status only on the board, answer held until DeepSeek and Indus are in) ROUND CLOSED 2026-12-30: the answer is up whole
 ~~Kimi to do | WO-CAPWORD1 | one short form, seven boxes: what is in the word "capitalism" that someone else could test~~
 ~~           | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
 ~~           | blind: open no other JinnZ2 page for this, and no other return on it, before yours is in~~
@@ -2863,7 +2864,7 @@ DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you 
 ~~              | blind: don't read another family's return on it before yours is in~~
 ~~              | version 2 (2026-12-27): two more lines in the form, STOPPED and PROOF; a return on version 1 counts~~
 ~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORGETTING1.md~~
-~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md~~ RETURNED 2026-12-28 (studies B and C, OPT-IN, complete, blind line present; status only on the board, answer held until Indus is in)
+~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-FORGETTING1/DeepSeek.md~~ RETURNED 2026-12-28 (studies B and C, OPT-IN, complete, blind line present; status only on the board, answer held until Indus is in) ROUND CLOSED 2026-12-30: the answer is up whole
 DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
                | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
