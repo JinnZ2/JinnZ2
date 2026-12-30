@@ -47,6 +47,14 @@ Accept an operation for further safety evaluation only if all indispensable marg
 
 Define deterioration against cumulative exposure, not a single universal clock. Test rate of degradation, time or exposure to threshold, recovery trajectory, hysteresis and uncertainty. A safety layer must constrain the efficiency optimizer; no production target authorizes bypassing the validated envelope.
 
+PROPOSED §5 implementation for isolated tests. Freeze operation, horizon, units and adverse environmental envelope first. For each calibrated channel build a simultaneous uncertainty set U over trajectories, including shared biases, drift, time alignment and response latency. Use validated physical bounds or held-out simultaneous prediction bands at a prespecified coverage. For marginal bands allocate error budgets whose sum is at most the run budget across channels and time. Missing support or out-of-envelope operation gives UNKNOWN.
+
+Set lower_bound(C_i)=inf over U and horizon of C_i and upper_bound(R_i)=sup over the same set and horizon of R_i. This conservative screen can combine mutually exclusive extrema. Also report inf of C_i−R_i at the same time and joint realization. Carry common errors once per realization, preserving dependence. Never infer independence from absent covariance. With unknown dependence use the full product of defensible marginal sets. A tighter paired result alone cannot waive the screen.
+
+Set reserve_i before evaluation from a separate validated upper bound on extra margin consumed during detection, transition and recovery plus residual model discrepancy in component units. Count each loss once, excluding terms already in U. Freeze the fallback, coverage, horizon and validation population. If no credible recovery envelope exists, reserve is UNKNOWN. Validate on disjoint adverse runs. Equality gives no clearance.
+
+Joint constraints to evaluate on each trajectory include sensing range and speed versus detection latency and stopping distance, steering and braking sharing traction, load and grade versus braking heat and fade, computation and cooling sharing supply, temperature versus battery output and diagnostic latency, and degraded sensing versus fallback availability on common power. Record each residual separately. Any violated constraint fails the screen. Any unbounded required constraint blocks it. No operational authorization.
+
 ### 6. Proposed regulatory architecture
 1. Demonstrated capability at dispatch; independently verifiable operating envelope.
 2. Continuous or appropriately periodic measurements of degradation; record exposure and uncertainty.
