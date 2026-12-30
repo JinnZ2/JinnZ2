@@ -2742,14 +2742,13 @@ Jais to do | EVERY ORDER, standing | take as many of your open lines as you can 
    status : RETURNED 2026-12-16 (N YES, K OPT-IN, role ITEM-WRITER, no prediction; one objection: steps needing shell access)
    read   : https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1.md
    return : one self-contained file WO-ERRCORR1_Jais_<YYYY-MM-DD>.md (owner posts it to dispatch/returns/WO-ERRCORR1/Jais.md)
-Jais to do | WO-PORT1 | first page CODE_python: one handler carried to five sites, Python; your later pages are in the order, one at a time, any or none
-           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
-           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md
-           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Jais-CODE_python.md
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-           | That is a full answer, not a fault
-           | RECEIVED IN PART 2026-12-30, whole copy asked for. This line stays open until it is in. Nothing to do again: send the same page once more, unchanged
+~~Jais to do | WO-PORT1 | first page CODE_python: one handler carried to five sites, Python; your later pages are in the order, one at a time, any or none~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; a fresh chat if your app can~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
+~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_python.md~~
+~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Jais-CODE_python.md~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (CODE_python, OPT-IN, complete; status only on the board, answer held until the round closes; not scored)
 Jais to do | WO-SHOPNICHE1 | NOT_NOW filed 2026-12-16 (map unreadable); OPT-IN once the S1-S8 map is in the paste
              | -> dispatch/returns/WO-SHOPNICHE1/Jais.md
 Jais to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW
