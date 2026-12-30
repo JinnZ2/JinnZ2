@@ -351,6 +351,7 @@ add      2026-12-29: four more reviews from GPT are in, all whole: WO-REVIEWS122
          WO-CNCREPAIR2 NOTE-2. No other family owed any of the four. Prosthetic-arm-CNC pull request 8 stays on its physical and clinical HOLD
 add      2026-12-29: one new review order, Kimi look: WO-ERRCORR1 S4a, a plan review of the arm R changes proposed in PR 1349.
          It is on Kimi's list with five questions; nothing is pushed to that pull request until the return is filed
+add      2026-12-29: one new review order, GPT look: WO-CARELEDGER1, on the care page in thermodynamic-accountability-framework. Step 1 is blind
 ```
 
 ## Kimi to do
@@ -2039,6 +2040,10 @@ GPT look | WO-EQFILL1 | outside review of Rosetta-Shape-Core PR 67 at d840b32e: 
          | part A first, the old lines before the corrections, with PR 67 shut · any ten rows are a full return · part B: the 9 new equations and the limits
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL1.md
          | -> dispatch/returns/WO-EQFILL1/GPT.md
+GPT look | WO-CARELEDGER1 | outside review of docs/case-studies/care_dynamics/ in thermodynamic-accountability-framework, on main at bf7e2e6b (Claude author): can joules price care, or does the way it counts decide that?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner · no deadline
+         | needs web access and Python 3.9 · step 1 is blind: open the order first, and keep the page closed until your own prices are written down
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CARELEDGER1.md | -> dispatch/returns/WO-CARELEDGER1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
