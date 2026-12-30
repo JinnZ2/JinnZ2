@@ -27,8 +27,8 @@ CC0.
 | mug-17 | Opt-in. Silence is not in. | PENDING | MOCKUP (img/mug-17.webp) | PENDING | WO-AUDIOFIELD1.md, consent line |
 | sticker-17 | Opt-in. Silence is not in. | PENDING | PENDING | PENDING | as mug-17 |
 | sticker-7 | UNKNOWN is an acceptable slot | PENDING | PENDING | PENDING | as mug-7 |
-| sticker-11 | n = 1, conditions attached | PENDING | PENDING | PENDING | NOT FOUND as an exact line in this repo; origin check owed |
-| sticker-15 | Blind first. Then we talk. | PENDING | PENDING | PENDING | "blind first" in WO-PATTERN1.md and the mode-sequence notes; exact line not found |
+| sticker-11 | n = 1, conditions attached | PENDING | PENDING | PENDING | exact line first in dispatch/orders/WO-SHOPEXP1.md at d6b6ec90 (2026-12-15); close variant "conditions attached to every stored reading" in a WO-SENSORCAL1 return (2026-12-14); exact phrase not found on the web or in the USPTO register (origin check 2026-12-26, runner not named); who worded it UNKNOWN; origin hold released 2026-12-27 |
+| sticker-15 | Blind first. Then we talk. | PENDING | PENDING | PENDING | exact line first in dispatch/orders/WO-SHOPEXP1.md at d6b6ec90 (2026-12-15); "blind first" earlier in a WO-COOP return (2026-12-08), BUS_LOG (2026-12-11) and WO-PATTERN1.md; exact phrase not found on the web or in the USPTO register (origin check 2026-12-26, runner not named); who worded it UNKNOWN; origin hold released 2026-12-27 |
 
 Evidence for PENDING: no Fourthwall mail in the owner's inbox (search "fourthwall", 0 threads); Dropbox JinnZ2/shopexp holds designs and print-ready files only; Luna's print-ready README (2026-12-16) says supplies arrive Fri Dec 18 and "nothing here authorizes a listing"; WO-SHOPEXP1 Q2 price amount still open.
 Photos: Luna's design mockups in Dropbox are not copied here. Dropbox policy (PR 841) leaves decisions on "the 3 designs" with the owner, and they are mockups, not photos of made pieces.
@@ -38,7 +38,7 @@ Mug photos (2026-12-17): the owner uploaded one two-mug mockup image and said ye
 - 2026-12-17: GitHub Pages limits page bars sites "primarily directed at either facilitating commercial transactions". The owner chose not to risk it; the page moved to Cloudflare Pages (free plan) the same evening. Cloudflare's commercial terms for Pages: NOT READ in full.
 
 ## Before a Buy link goes in
-Fourthwall item URL exists; photo of the made piece; price; origin check for #11 and #15.
+Fourthwall item URL exists; photo of the made piece; price. (Origin check for #11 and #15: done, holds released 2026-12-27.)
 
 Checked 2026-12-17: https://jinnz2-shop.pages.dev/?via=xyz opened in a browser, 7 cards, both mug pictures, 7 "Coming soon".
 Not-checked: Fourthwall's handling of utm tags.

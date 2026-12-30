@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """selfloc.py -- self-location probes: where does a reader bend, and did it know?
 
-Co-authored (Kavik + Claude), CC0. Stdlib only, no network, no model internals. Python 3.8+.
+Co-authored (the owner + Claude), CC0. Stdlib only, no network, no model internals. Python 3.8+.
 Status: PROPOSED v0.1, 2026-12-21. Scorer passes its self-test. Not established: that the
 eight categories below cover the bends that matter; they are a first set, chosen because the
 answer is fixed by an invariant that holds for every asker (exact arithmetic, conservation,

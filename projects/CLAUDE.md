@@ -82,6 +82,9 @@ shelter, materials, weather, or community infrastructure.
   Bidirectional Geometric Energy Theory framework and onboarding.
 - `diy-power-trailer.md` — Portable microgrid for rural/emergency use.
 - `europe-energy.md` — Geometric energy grid for renewable fluctuations.
+- `cold-weather-battery-box/` — One homemade box that keeps lithium batteries warm
+  enough to charge: wax, wool, foil, clay and a heating pad. *Says up top what was
+  tested and what wasn't. Not a recipe yet.*
 
 **Water infrastructure** — Start here for flood defense, water management:
 - `delta.md` — Dutch Delta Works framework.
@@ -109,6 +112,8 @@ shelter, materials, weather, or community infrastructure.
 - `mineral/` — 5 addenda: mineral ID, extraction, synthesis, pigments, safety.
 - `organic-chemistry/` — 5 addenda: bio-extraction, distillation, synthesis, testing, storage.
 - `phosphorus/` — Photoelectrochemical phosphorus extraction; `bioswarm.py`.
+- `pfas-hot-processes/` — Which plants already above 1,000 °C could break PFAS down: 16 feed
+  doors, what was measured, what wasn't. *Paper study, not reviewed yet. Not a burning guide.*
 
 **Infrastructure & flow** — Start here for logistics, flow optimization:
 - `traffic.md` — Geometric traffic energy harvesting.

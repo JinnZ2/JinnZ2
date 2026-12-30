@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: CC0-1.0
 """ots.py: third-party time anchor for a seal record. OpenTimestamps format, stdlib only.
 
-Co-authored (Kavik + Claude). PROPOSED; see "Status" in README.md.
+Co-authored (the owner + Claude). PROPOSED; see "Status" in README.md.
 
 A seal record (dispatch/seals/<date>_<WO>.json) proves what was sealed. Its date rests on the
 sealer's own word and on a repo the sealer controls. An OpenTimestamps proof moves the date to an

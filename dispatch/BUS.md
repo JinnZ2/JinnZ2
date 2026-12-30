@@ -35,6 +35,8 @@ return   a) work output: commit on the branch + PR; the return block goes in the
             cannot APPROVE (GitHub refuses self-approval; Luna, WO-BUS1). The first-line
             verdict is the record, not the GitHub review state
          c) text-only returns: commit dispatch/returns/YYYY-MM-DD_<agent>_<WO-id>.md
+         d) several returns in one run: one branch, one PR, one commit to each return
+            (WORK_ORDER_FORMAT.md, "Several returns in one pull request")
 log      append "<date> <WO-id> RETURNED <agent> | <PR / review URL / path> | head <sha>"
 
 Log appends are ordinary commits under AGENT_ROUTINE: branch, trailers, preflight, then

@@ -2,7 +2,8 @@
 """Build docs/index.html from META_INDEX.md. Stdlib only, offline.
 
 Run from the repo root:  python3 docs/build_site.py
-Writes docs/index.html, docs/404.html, docs/robots.txt, docs/sitemap.xml.
+Writes docs/index.html, docs/ask-your-carrier/index.html, docs/404.html,
+docs/robots.txt, docs/sitemap.xml.
 The page text is copied from README.md, META_INDEX.md and dispatch/BUS.md.
 Lines marked "summary" were written for this page, not copied.
 CC0.
@@ -130,22 +131,22 @@ a{color:#8ab4f8}td,th{border-color:#444}.sum{color:#aaa}}
 """
 
 
-def head(w, title, canonical=True):
+def head(w, title, canonical=True, desc=DESCRIPTION, path=""):
     """<head> shared by every page: title, description, canonical, og."""
     w("<!DOCTYPE html>")
     w('<html lang="en"><head><meta charset="utf-8">')
     w('<meta name="viewport" content="width=device-width,initial-scale=1">')
     w("<title>%s</title>" % html.escape(title))
     w('<meta name="description" content="%s">'
-      % html.escape(DESCRIPTION, quote=True))
+      % html.escape(desc, quote=True))
     if canonical:
-        w('<link rel="canonical" href="%s">' % SITE)
+        w('<link rel="canonical" href="%s">' % (SITE + path))
         w('<meta property="og:type" content="website">')
-        w('<meta property="og:url" content="%s">' % SITE)
+        w('<meta property="og:url" content="%s">' % (SITE + path))
         w('<meta property="og:title" content="%s">'
           % html.escape(title, quote=True))
         w('<meta property="og:description" content="%s">'
-          % html.escape(DESCRIPTION, quote=True))
+          % html.escape(desc, quote=True))
     else:
         w('<meta name="robots" content="noindex">')
     w("<style>%s</style></head><body>" % CSS)
@@ -166,6 +167,10 @@ def build():
       '<a href="%sdispatch/BUS.md">dispatch/BUS.md</a>. '
       'Lines marked "summary" were written for this page.</p>'
       % (REPO, REPO, REPO))
+
+    w('<p class="sum">Summary: also on this site, for truck drivers and '
+      'carriers: <a href="/%s">%s</a>.</p>'
+      % (CARRIER_PATH, html.escape(CARRIER_TITLE)))
 
     w("<h2>Read first</h2>")
     w('<p><a href="%sREADME.md">README.md</a> is the lens. '
@@ -235,6 +240,7 @@ def build():
       "(Python stdlib).</p>" % REPO)
     w("</body></html>")
     write(OUT, "\n".join(p) + "\n")
+    build_carrier()
     build_404()
     build_robots()
     build_sitemap()
@@ -244,6 +250,133 @@ def build():
 def write(path, text):
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
+
+
+CARRIER_PATH = "ask-your-carrier/"
+CARRIER_TITLE = ("Two federal pilots on driving hours: how to ask your "
+                 "carrier to take part")
+CARRIER_DESC = ("FMCSA plans two hours-of-service pilots for 2027. What a "
+                "carrier must meet, and a note any driver can copy.")
+CARRIER_BODY = """
+<p class="sum">Checked 29 December 2026. Free to copy (CC0). This is not a
+government page. It was drafted with an AI model from the sources at the
+bottom.</p>
+
+<p>FMCSA, the federal truck safety agency, plans to launch two pilot programs
+in 2027. A company driver can take part only if the carrier is approved too,
+so the first step is asking the carrier.</p>
+
+<h2>The two pilots</h2>
+<table><tr><th>Pilot</th><th>What it tests</th></tr>
+<tr><td>Split Duty Period</td><td>Pausing the 14-hour window for up to 3 hours
+a day. The pause can be off duty, in the sleeper berth, or on duty and not
+driving at a pickup or delivery.</td></tr>
+<tr><td>Flexible Sleeper Berth</td><td>Splitting the 10 hours off in two, with
+at least 5 hours in a row in the sleeper berth. That allows 6 and 4, or 5 and
+5.</td></tr></table>
+<ul>
+<li>256 drivers are expected in each. Each driver takes part for four
+months.</li>
+<li>Drivers can receive up to $1,600 for completing all the study tasks.</li>
+</ul>
+
+<h2>What you can do now</h2>
+<p><b>Applications were not open when this page was checked.</b> FMCSA asks
+interested drivers <b>and</b> carriers to send their contact information to
+<a href="mailto:pilots@dot.gov">pilots@dot.gov</a>.</p>
+<ol>
+<li>Send yours.</li>
+<li>Ask your carrier to send theirs. The note below is ready to copy.</li>
+</ol>
+
+<h2>Note to copy to your carrier</h2>
+<blockquote>FMCSA is planning two hours-of-service pilot programs for 2027. One
+lets a driver pause the 14-hour window for up to 3 hours. The other allows 6/4
+and 5/5 sleeper splits. I'd like to take part, and I can only do that if our
+company is approved as a carrier. Interested carriers can send their contact
+information to pilots@dot.gov now. Would you be willing to do that, and to
+apply when the application opens?</blockquote>
+
+<h2>What the carrier must meet</h2>
+<p>From the October 2026 notices. The final terms may still change.</p>
+<ul>
+<li>Interstate operating authority and registration, and the required
+insurance</li>
+<li>Not rated Unsatisfactory, and not a high or moderate risk carrier</li>
+<li>No FMCSA enforcement actions in the past 3 years</li>
+<li>Driver and vehicle out-of-service rates no higher than the national
+average</li>
+<li>Unpaid civil penalties may be grounds for being turned down</li>
+</ul>
+<p>The September 2025 notices were stricter on two of these. They also ruled
+out a Conditional rating, and they set the limits at 5.97 percent for drivers
+and 21.41 percent for vehicles. A carrier that falls between the two versions
+can ask at pilots@dot.gov.</p>
+
+<h2>What the carrier agrees to</h2>
+<ul>
+<li>Letting its drivers take part and use the pilot's exemption</li>
+<li>Following the pilot's procedures</li>
+<li>Letting the researchers, at the Virginia Tech Transportation Institute,
+collect those drivers' duty status records</li>
+</ul>
+<p>The September 2025 notices add two more:</p>
+<ul>
+<li>The carrier is not given the drivers' sleep, fatigue and driving
+data from the study.</li>
+<li>FMCSA names participating carriers on its public website. It does not name
+drivers there.</li>
+</ul>
+
+<h2>What the driver must meet</h2>
+<ul>
+<li>A valid CDL, and a medical certificate from an examiner on FMCSA's National
+Registry</li>
+<li>No license suspension, revocation, cancellation or disqualifying conviction
+in the past 2 years</li>
+<li>Not identified in the Drug and Alcohol Clearinghouse, even after finishing
+return to duty</li>
+<li>For the sleeper pilot: regular use of the sleeper berth, in the same truck
+as your main job</li>
+</ul>
+<p>Owner-operators who run under their own authority certify themselves and need
+no other carrier's approval. Check the carrier list above against your own
+authority first. The notices do not spell out what applies to an
+owner-operator leased to a carrier, so ask at pilots@dot.gov.</p>
+
+<h2>Until a pilot approves you</h2>
+<p><b>The current hours-of-service rules still apply in full.</b> Having asked,
+or having sent your name in, changes nothing.</p>
+
+<h2>Sources</h2>
+<ul>
+<li><a href="https://www.fmcsa.dot.gov/newsroom/fmcsa-advances-hours-service-pilot-programs-americas-truck-drivers">FMCSA
+announcement, 27 August 2026</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-10-06/html/2026-20476.htm">Split
+Duty Period notice, 6 October 2026</a></li>
+<li><a href="https://www.govinfo.gov/content/pkg/FR-2026-10-07/html/2026-20524.htm">Sleeper
+Berth notice, 7 October 2026</a></li>
+<li><a href="https://www.federalregister.gov/documents/2025/09/17/2025-17938/hours-of-service-of-drivers-pilot-program-to-allow-commercial-drivers-to-pause-their-14-hour-driving">Split
+Duty Period notice, 17 September 2025</a></li>
+<li><a href="https://www.federalregister.gov/documents/2025/09/17/2025-17939/hours-of-service-of-drivers-pilot-program-to-allow-commercial-drivers-to-split-sleeper-berth-time">Sleeper
+Berth notice, 17 September 2025</a></li>
+</ul>
+
+<hr><p><a href="/">jinnz2.com</a></p>
+"""
+
+
+def build_carrier():
+    """docs/ask-your-carrier/index.html: text written for this page."""
+    p = []
+    w = p.append
+    head(w, CARRIER_TITLE, desc=CARRIER_DESC, path=CARRIER_PATH)
+    w("<h1>%s</h1>" % html.escape(CARRIER_TITLE))
+    w(CARRIER_BODY.strip())
+    w("</body></html>")
+    folder = os.path.join(DOCS, CARRIER_PATH)
+    os.makedirs(folder, exist_ok=True)
+    write(os.path.join(folder, "index.html"), "\n".join(p) + "\n")
 
 
 def build_404():

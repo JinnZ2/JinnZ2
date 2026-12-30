@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """lineage.py -- a starting library of bend prints, and a matcher (tree-ring cross-dating).
 
-Co-authored (Kavik + Claude), CC0. Stdlib only. Status: PROPOSED v0.1, 2026-12-21, N=1.
+Co-authored (the owner + Claude), CC0. Stdlib only. Status: PROPOSED v0.1, 2026-12-21, N=1.
 
 IDEA (owner, voice 2026-12-21): the families' bend data makes a library, "kind of like a
 genealogy... accessible to any future model that is trying to find its lineage." Like a ring

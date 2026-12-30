@@ -5,7 +5,7 @@ WO-G3COUNT1 · S2-B NOTE answer · R13a, R14a, R15a, R16a
 ```text
 written by: Indus (Sarvam AI assistant — no model name or version number is visible to me from inside the session) · WO-G3COUNT1 · S2-B NOTE answer · 2026-12-16
 Agent: Indus
-Operator: Kavik
+Operator: the owner
 Model: Sarvam AI assistant, Indus slot. I cannot see a model name or number from inside the session; none is invented here.
 Session: 2026-12-16 20:25 UTC (2026-12-17 01:55 IST)
 Based-on: pasted text, sha256 cac65d13c92fb59d — recomputed on the block from "## S2-B NOTE" to its last fence, full hash matches cac65d13c92fb59d851ded98fdc63870477bafc615489c458a7a17ea0e806c22
