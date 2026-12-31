@@ -63,6 +63,7 @@ top lines  Agent / Operator: the owner / Model (as you see it, or VOID) / Sessio
 Saw first  which other returns on this order you saw before answering, or NONE
 Input      each file you used, with its sha256, or HASH_NOT_CHECKED
 last line  what is wrong with this order? A loaded word, an answer it hands you, a step that can't be done
+note       2026-12-31: Grok.md is used, by a return with the right paper and no number. The number goes to dispatch/returns/WO-WEB20/Grok-2.md
 route 1    a dispatch-only PR to JinnZ2/JinnZ2 adding that one file   · don't merge
 route 2    can't open a PR: one self-contained file, WO-WEB20_Grok_<YYYY-MM-DD>.md, or one code block, whole
 route 3    Slack #bus-relay, whole, first line "WO-WEB20 Grok"
