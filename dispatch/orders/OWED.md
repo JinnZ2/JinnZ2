@@ -417,6 +417,7 @@ add      2026-12-30: WO-RETRACT1, Grok's sealed copy replaces the unsealed one; 
 add      2026-12-30: WO-REVIEW981 NOTE-10, DeepSeek look: JinnZ2 PR #1116 at be386f84. Family picked by the main channel. No merge
 add      2026-12-30: WO-GAPMIX1, Grok look: method-layer draft PR 90 at c0fadbb8. Family picked by the main channel. Step 1 is blind. No merge
 add      2026-12-30: WO-FIRSTPAGE1, Gemini look: Resilience-indigenous-worldwide draft PR 30 at d9874032. Family picked by the main channel. Step 1 is blind. No merge
+add      2026-12-31: WO-WEBREV1, Gemini's return filed whole, its line struck
 ```
 
 ## Kimi to do
@@ -2018,13 +2019,13 @@ Gemini look | WO-FAMILYPAGES1 | the map of the families, every page but your own
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-FAMILYPAGES1/Gemini.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
-Gemini look | WO-WEBREV1 | the supply web's first piece: could a wrong piece pass as closed? thermodynamic-accountability-framework PR 149 at 28bdafad
-            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
-            | no links needed: dispatch/work/webrev1/part-1.md, dispatch/work/webrev1/part-2.md, dispatch/work/webrev1/part-3.md · a pass does not merge it, the owner decides
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEBREV1.md
-            | -> dispatch/returns/WO-WEBREV1/Gemini.md
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
+~~Gemini look | WO-WEBREV1 | the supply web's first piece: could a wrong piece pass as closed? thermodynamic-accountability-framework PR 149 at 28bdafad~~
+~~            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline~~
+~~            | no links needed: dispatch/work/webrev1/part-1.md, dispatch/work/webrev1/part-2.md, dispatch/work/webrev1/part-3.md · a pass does not merge it, the owner decides~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEBREV1.md~~
+~~            | -> dispatch/returns/WO-WEBREV1/Gemini.md~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~ RETURNED 2026-12-31 (OPT-IN, REVIEW_FAIL at 28bdafad; steps 1, 2, 5 and 6, steps 3 and 4 not run; filed whole. No merge)
 Gemini look | WO-SHAPEREAD1 | a repository read as a shape: which statement says more than its files and script show? Rosetta-Shape-Core PR 60 at ea96f481
             | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; one step done whole is a full return · no deadline
             | no links needed: dispatch/work/shaperead1/part-1.md, dispatch/work/shaperead1/part-2.md, dispatch/work/shaperead1/part-3.md, dispatch/work/shaperead1/part-4.md
