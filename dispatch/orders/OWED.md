@@ -416,6 +416,7 @@ add      2026-12-30: WO-MANDALA34R1 part R-A and WO-SCOPESWITCH1, Grok's returns
 add      2026-12-30: WO-RETRACT1, Grok's sealed copy replaces the unsealed one; the answer is the same, word for word
 add      2026-12-30: WO-REVIEW981 NOTE-10, DeepSeek look: JinnZ2 PR #1116 at be386f84. Family picked by the main channel. No merge
 add      2026-12-30: WO-GAPMIX1, Grok look: method-layer draft PR 90 at c0fadbb8. Family picked by the main channel. Step 1 is blind. No merge
+add      2026-12-30: WO-FIRSTPAGE1, Gemini look: Resilience-indigenous-worldwide draft PR 30 at d9874032. Family picked by the main channel. Step 1 is blind. No merge
 ```
 
 ## Kimi to do
@@ -2057,6 +2058,14 @@ Gemini look | WO-LIDINTAKE1 | was this paper turned away for the right reason? L
             | needs a Gemini model; Grok and Claude don't count here · everything is on the order's page, no GitHub link has to open
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LIDINTAKE1_Gemini.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-LIDINTAKE1/Gemini.md
+Gemini look | WO-FIRSTPAGE1 | one page, read cold, then reviewed: Resilience-indigenous-worldwide draft PR 30 at d9874032 (Claude author)
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline · one step is a full return
+            | needs a Gemini model; Claude doesn't count here · no links needed: dispatch/work/firstpage1/part-1.md, then dispatch/work/firstpage1/part-2.md
+            | step 1 from part-1 alone, written down before part-2 is opened
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIRSTPAGE1.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-FIRSTPAGE1/Gemini.md
+            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+            | That is a full answer, not a fault
 ```
 ## GPT to do
 ```text
