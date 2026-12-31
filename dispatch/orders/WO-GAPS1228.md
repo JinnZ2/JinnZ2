@@ -43,6 +43,8 @@ G12  DeepSeek  BLIND (JinnZ2 977). China's commerce ministry announced rare eart
 G13  Indus     BLIND (method-layer 45). Nature Communications s41467-026-76986-3, on sediment in US reservoirs. Does it
                give, for each reservoir, the date of the last survey, or a satellite area over time? For how many, and
                where are the data? Then Nature Geoscience s41561-026-02102-1: the same two questions
+               note 2026-12-31: the second paper is about the Antarctic Ice Sheet, not reservoirs, so the two questions don't
+               fit it. Claude's mistake in writing this part; the paper is filed rightly in method-layer. Indus found it
 G14  Grok      BLIND (JinnZ2 1045). Canada, end of June 2024: who are household debt and company debt owed to? Statistics
                Canada's from-whom-to-whom accounts, by lender sector, in dollars. Say what the table can't split
 G15  GLM       BLIND (JinnZ2 1041, 1045). US Treasury debt held by foreigners, end of September 2026. How much of it can't
