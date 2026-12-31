@@ -460,6 +460,7 @@ add      2026-12-31: WO-CURRENCYFIX1, DeepSeek to do: the five WO-CURRENCY1C dra
 add      2026-12-31: WO-ROOTNOTE1, GPT look: one source note, JinnZ2 draft PR 1424 at fb6ebcff. Family picked by the main channel
 add      2026-12-31: method-layer PR 91, the scope moves page, version 7, is merged on the owner's yes, at a55c8866. Kimi's WO-SCOPEMOVES3 return is the look it had
 add      2026-12-31: WO-DEFRULE1, Gemini look: a cold read of EPA's DEF warranty memo and rule, for thermodynamic-accountability-framework draft PR 155 at 2ae7d71c. Family picked by the main channel
+add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-FORM1 returns in JinnZ2 draft PR 1427 at d656d59a. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -3619,6 +3620,11 @@ DeepSeek look | WO-ZOOM1 | is each thing Zoom.md claims about the code true of t
               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first
               | step 1 is BLIND: do it before you open Zoom.md · steps 1 to 4 are reading only, step 5 needs a clone and numpy · one step is a full return
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOM1.md | -> dispatch/returns/WO-ZOOM1/DeepSeek.md
+              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+DeepSeek look | WO-FORMSIDE1 | does each family's line in this comparison say what that family's own return says? JinnZ2 draft PR 1427 at d656d59a (GLM author, edited by Claude)
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first
+              | reading only, from raw links, one return at a time · one return checked is a full answer · Claude's sealed WO-FORM1 answer stays closed
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORMSIDE1.md | -> dispatch/returns/WO-FORMSIDE1/DeepSeek.md
               | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 
