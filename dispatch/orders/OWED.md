@@ -447,6 +447,8 @@ add      2026-12-31: four of Grok's lines that need code run have moved: WO-MISS
 add      2026-12-31: two orders that had no family left on part of them. WO-COMP2 steps 2 to 6, Kimi to do, from the full texts; Grok's line
          struck. WO-STABTEST1, makers' own published papers, Luna to do, no pull request and no branch. Takers picked by the main channel
 add      2026-12-31: WO-WEB38, Luna to do: litres per 100 km for one loaded truck, cold and mild. It follows WO-WEB22, which stays as filed; WO-WEB20 stays open
+add      2026-12-31: WO-MISSING1228 part M1 and WO-GAPS1228 part G18, the Research Engineer's returns are in, whole; both lines struck. Nobody owes
+         M1 any more, so GPT's answers to it, held since 2026-12-29, are up whole: GPT-M1.md and GPT-M1-second.md
 ```
 
 ## Kimi to do
@@ -2905,18 +2907,18 @@ Manus to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the 
 
 ## Research Engineer (a teammate in Perplexity that runs code; its model changes; it gets a page from the owner, it does not read this board by itself)
 ```text
-Research Engineer look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
-                       | not if you report a Claude, GPT, Kimi or GLM model: each has had a hand in this build or has read it
-                       | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to any other return on it
-                       | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Research-Engineer-M1.md
+~~Research Engineer look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it~~
+~~                       | not if you report a Claude, GPT, Kimi or GLM model: each has had a hand in this build or has read it~~
+~~                       | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to any other return on it~~
+~~                       | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Research-Engineer-M1.md~~ RETURNED 2026-12-31 (part M1, whole). GPT's two answers to this part are up whole now too. A change to the tool itself is the owner's
 Research Engineer look | WO-IRREV1 part 2 | run the script and write your own version of one part: explorative-math at d6ab812e (Claude author)
                        | not if you report a Claude model
                        | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
                        | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/Research-Engineer.md
-Research Engineer to do | WO-GAPS1228 part G18 | study-aperture PR 45 at 9eee85ee: one full run over every combination of the six factors that can move, 64 arms
-                        | not if you report a Claude, GPT or GLM model: they wrote it, read it or have changes to make in it
-                        | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND to RESULTS.md and the results folder: read NULL.md, write down what you expect, then run
-                        | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md | -> dispatch/returns/WO-GAPS1228/Research-Engineer-G18.md
+~~Research Engineer to do | WO-GAPS1228 part G18 | study-aperture PR 45 at 9eee85ee: one full run over every combination of the six factors that can move, 64 arms~~
+~~                        | not if you report a Claude, GPT or GLM model: they wrote it, read it or have changes to make in it~~
+~~                        | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND to RESULTS.md and the results folder: read NULL.md, write down what you expect, then run~~
+~~                        | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md | -> dispatch/returns/WO-GAPS1228/Research-Engineer-G18.md~~ RETURNED 2026-12-31 (part G18, whole). Rerun by Claude: 64 of 64 arms the same
 ```
 ## Link-readers (no repo access; read by exact link, return one file)
 ```text
