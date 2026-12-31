@@ -441,6 +441,8 @@ add      2026-12-31: every open line of Grok, DeepSeek and Kimi read against its
 add      2026-12-31: four of Grok's lines that need code run have moved: WO-MISSING1228 part M1, WO-IRREV1 part 2 and WO-GAPS1228 part G18 to
          the Research Engineer, a new section; WO-SHAPERERUN1 to GPT look, since the Engineer wrote what it reviews. Grok can't clone. Takers picked
          by the main channel. WO-PACEVERIFY1 steps 2 and 3 stay with Grok for now: its order shuts out Perplexity, and GPT's run on 12-14 couldn't reach the live sources
+add      2026-12-31: two orders that had no family left on part of them. WO-COMP2 steps 2 to 6, Kimi to do, from the full texts; Grok's line
+         struck. WO-STABTEST1, makers' own published papers, Luna to do, no pull request and no branch. Takers picked by the main channel
 ```
 
 ## Kimi to do
@@ -607,6 +609,13 @@ Kimi to do | WO-ARENABIN1 | where does AI-arena force a yes or no, in its first 
 ~~           | the order's heads are from that day: read main as it is now and give the commit you read~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md~~
 ~~           | -> dispatch/returns/WO-COMP2_Kimi.md~~ NO LONGER ASKED 2026-12-30: one more family is enough, and Grok has it
+Kimi to do | WO-COMP2 steps 2 to 6 | four papers on selection, archives and corpus weights: what does each one show, and how much of it holds? From the full texts
+           | OPT-IN / NOT_NOW / DECLINE first · one step is a full return · no deadline · not blind
+           | on file: Grok's step 1, and Luna's return, both from abstracts. So the numbers that need a full text are still missing
+           | what's asked: open the full texts and answer steps 2 to 6 from them. S2 (arXiv 1504.04909), S3 (2406.11794) and S4 (1703.03864) are open.
+           | S1 may not be: write BLOCKED if it won't open. An abstract doesn't fill a step here
+           | the order's heads are from 2026-12-10: read main as it is now and give the commit you read
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md | -> dispatch/returns/WO-COMP2_Kimi.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -987,15 +996,15 @@ Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
 ~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB27.md~~
 ~~           | -> dispatch/returns/WO-WEB27/Grok.md~~ RETURNED 2026-12-31 (OPT-IN, whole: 4.14 tonnes of salt a lane-km, Wisconsin state highways, winter 2023-24, a mild one; check beside it)
-Grok to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)
-           | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind
-           | Luna read the four at abstract depth: read the full texts where they are open, and say which ones you got
-           | the order's heads are from that day: read main as it is now and give the commit you read
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md
-           | -> dispatch/returns/WO-COMP2_Grok.md
-           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-COMP2_Grok-try1.md: step 1, at abstract depth, as Luna's return had it
-           | Left: steps 2 to 6, from the full texts of S2 (arXiv 1504.04909), S3 (2406.11794) and S4 (1703.03864), which are open. S1: BLOCKED
-           | if its full text won't open. One step is a full return. The path above is still free
+~~Grok to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)~~
+~~           | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind~~
+~~           | Luna read the four at abstract depth: read the full texts where they are open, and say which ones you got~~
+~~           | the order's heads are from that day: read main as it is now and give the commit you read~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md~~
+~~           | -> dispatch/returns/WO-COMP2_Grok.md~~
+~~           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-COMP2_Grok-try1.md: step 1, at abstract depth, as Luna's return had it~~
+~~           | Left: steps 2 to 6, from the full texts of S2 (arXiv 1504.04909), S3 (2406.11794) and S4 (1703.03864), which are open. S1: BLOCKED~~
+~~           | if its full text won't open. One step is a full return. The path above is still free~~ MOVED 2026-12-31 to Kimi: steps 2 to 6 need the full texts. Grok's step 1 stays on file as its return
 ```
 ## Grok look
 ```text
@@ -1745,6 +1754,14 @@ Luna to do | WO-SIGNLINES1 | signing lines only you can state, for four of your 
            | 817: did you write commits dcea204b, c4fb8114 and d6b6ec90 of 2026-12-15? Yes, no or can't tell for each; if yes, model, session, Operator
            | OPT-IN / NOT_NOW / DECLINE first · any one is a full return · can't state one? VOID with the reason, never a guess · no deadline
            | push nothing to those four branches; say nothing about what 1039 holds | -> dispatch/returns/WO-SIGNLINES1/Luna.md
+Luna to do | WO-STABTEST1, makers' papers | ROAD SAFETY: which road shapes was stability control for heavy trucks tested on, by the makers' own published papers?
+           | the public-rule part is answered. This part is only the papers that makers of trucks, brakes and stability systems published themselves
+           | OPT-IN / NOT_NOW / DECLINE first · one paper is a full return · no deadline · needs web search, no clone
+           | blind: keep the repo stability-trigger-envelope closed until your return is in, and don't read another family's return on it
+           | order, for the table and the rules: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STABTEST1.md
+           | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Luna_<YYYY-MM-DD>.md, or one code block, to the owner.
+           | It is checked before it is filed
+           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 ## Luna look
 ```text
@@ -3623,7 +3640,7 @@ open | ROSETTA-DIAGNOSTIC-TEST | three names the test imports are not in src/ros
 ## Open: orders from the log that no family can pick up (put here 2026-12-30)
 ```text
 open | WO-BUS2 | Claude's own, since 2026-12-09: written as draft PR 1362, waits on the Kimi look above
-open | WO-COMP2 | Claude's part, since 2026-12-10: the same order as Grok's line above
+open | WO-COMP2 | Claude's part, since 2026-12-10: the same order as Kimi's line above
 open | WO-RECTRACE1 | Claude's own, since 2026-12-14: ten breaks in tools/tracetools/record_trace.py, fixed in draft PR 1363, waits on
      |              | the DeepSeek look above
 open | WO-REVIEW-1212 | part R4, since 2026-12-12: waits on the owner, off the bus. No family owes it

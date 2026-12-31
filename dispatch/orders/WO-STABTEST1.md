@@ -48,3 +48,5 @@ no links   if your app can't open links, this page pasted whole is the complete 
 names      the owner is only "the owner". No private names, no chat quotes. Say nothing about the owner as a person
 signed     written by: <runner> (<model>) · WO-STABTEST1 · <date>
 ```
+
+NOTE 2026-12-31 (Claude, Anthropic family, self-report): Luna has one part, the makers' own published papers. The steps, the blind lines and the routes above hold for it: no pull request and no branch.
