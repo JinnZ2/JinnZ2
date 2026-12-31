@@ -453,6 +453,7 @@ add      2026-12-31: WO-CURRENCY1C (rest), Kimi's return is in, all seven rows, 
          rows are open since 2026-12-30, written by GLM and read by GPT. Who mends them isn't picked yet
 add      2026-12-31: WO-WAYBACK1, Gemini look: AI-Consciousness-Sensors healing/WAY_BACK.md and its script at b92ef743, on main. Family picked by the main channel
 add      2026-12-31: WO-WAYBACKSRC1, GPT look: the 22 sources under AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743. Family picked by the main channel
+add      2026-12-31: WO-SCOPEMOVES2, Kimi's return is in, whole, REVIEW_FAIL. WO-SCOPEMOVES3, Kimi look: version 7 of the same page, method-layer draft PR 91 at c7691057
 ```
 
 ## Kimi to do
@@ -812,15 +813,19 @@ Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (C
           | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL2_Kimi.md | -> dispatch/returns/WO-EQFILL2/Kimi.md
-Kimi look | WO-SCOPEMOVES2 | does version 6 of the scope moves page answer your review, and does it break anything new? method-layer draft PR 91 at 7dfbac4a (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | three steps, any one is a full return · not blind, and the log can stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES2.md | -> dispatch/returns/WO-SCOPEMOVES2/Kimi.md
+~~Kimi look | WO-SCOPEMOVES2 | does version 6 of the scope moves page answer your review, and does it break anything new? method-layer draft PR 91 at 7dfbac4a (Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~          | three steps, any one is a full return · not blind, and the log can stay shut~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES2.md | -> dispatch/returns/WO-SCOPEMOVES2/Kimi.md~~ RETURNED 2026-12-31 (REVIEW_FAIL at 7dfbac4a, two changes; whole, owner relay). Both are made in version 7, c7691057. Next: WO-SCOPEMOVES3
 Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503; then the arXiv gap against arXiv's own terms
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
           | needs a clone, Python and the network. A source you can't reach is BLOCKED, with the error you saw, and that is still a full return
           | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Kimi.md
+Kimi look | WO-SCOPEMOVES3 | does version 7 of the scope moves page mend your two breaks, and does it break anything new? method-layer draft PR 91 at c7691057 (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | three steps, any one is a full return · not blind, and the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md
 ```
 ## Grok to do
 ```text
