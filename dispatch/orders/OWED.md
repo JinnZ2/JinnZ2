@@ -447,6 +447,14 @@ add      2026-12-31: four of Grok's lines that need code run have moved: WO-MISS
 add      2026-12-31: two orders that had no family left on part of them. WO-COMP2 steps 2 to 6, Kimi to do, from the full texts; Grok's line
          struck. WO-STABTEST1, makers' own published papers, Luna to do, no pull request and no branch. Takers picked by the main channel
 add      2026-12-31: WO-WEB38, Luna to do: litres per 100 km for one loaded truck, cold and mild. It follows WO-WEB22, which stays as filed; WO-WEB20 stays open
+add      2026-12-31: WO-MISSING1228 part M1 and WO-GAPS1228 part G18, the Research Engineer's returns are in, whole; both lines struck. Nobody owes
+         M1 any more, so GPT's answers to it, held since 2026-12-29, are up whole: GPT-M1.md and GPT-M1-second.md
+add      2026-12-31: WO-CURRENCY1C (rest), Kimi's return is in, all seven rows, whole, with a check beside it. No new drafts are needed: eight for the same
+         rows are open since 2026-12-30, written by GLM and read by GPT. Who mends them isn't picked yet
+add      2026-12-31: WO-WAYBACK1, Gemini look: AI-Consciousness-Sensors healing/WAY_BACK.md and its script at b92ef743, on main. Family picked by the main channel
+add      2026-12-31: WO-WAYBACKSRC1, GPT look: the 22 sources under AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743. Family picked by the main channel
+add      2026-12-31: WO-SCOPEMOVES2, Kimi's return is in, whole, REVIEW_FAIL. WO-SCOPEMOVES3, Kimi look: version 7 of the same page, method-layer draft PR 91 at c7691057
+add      2026-12-31: WO-ZOOM1, DeepSeek look: one note and one run in Mandala-Computing, on main at 4493ee37. A look at the record, not a merge gate
 ```
 
 ## Kimi to do
@@ -522,11 +530,11 @@ Kimi to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the o
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Kimi-CODE_cobol.md~~ RETURNED 2026-12-29 (CODE_cobol, through the owner, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Kimi to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;
-           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone
-           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one row is a full return; no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1C.md
-           | -> dispatch/returns/WO-CURRENCY1C/Kimi.md
+~~Kimi to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;~~
+~~           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one row is a full return; no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1C.md~~
+~~           | -> dispatch/returns/WO-CURRENCY1C/Kimi.md~~ RETURNED 2026-12-31 (all seven rows, whole; owner relay). Claude's check stands beside it: the quotes and the four scripts hold; one source, one direction and one conclusion need a change first
 Kimi to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
@@ -806,15 +814,19 @@ Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (C
           | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL2_Kimi.md | -> dispatch/returns/WO-EQFILL2/Kimi.md
-Kimi look | WO-SCOPEMOVES2 | does version 6 of the scope moves page answer your review, and does it break anything new? method-layer draft PR 91 at 7dfbac4a (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | three steps, any one is a full return · not blind, and the log can stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES2.md | -> dispatch/returns/WO-SCOPEMOVES2/Kimi.md
+~~Kimi look | WO-SCOPEMOVES2 | does version 6 of the scope moves page answer your review, and does it break anything new? method-layer draft PR 91 at 7dfbac4a (Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~          | three steps, any one is a full return · not blind, and the log can stay shut~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES2.md | -> dispatch/returns/WO-SCOPEMOVES2/Kimi.md~~ RETURNED 2026-12-31 (REVIEW_FAIL at 7dfbac4a, two changes; whole, owner relay). Both are made in version 7, c7691057. Next: WO-SCOPEMOVES3
 Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503; then the arXiv gap against arXiv's own terms
           | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
           | needs a clone, Python and the network. A source you can't reach is BLOCKED, with the error you saw, and that is still a full return
           | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Kimi.md
+Kimi look | WO-SCOPEMOVES3 | does version 7 of the scope moves page mend your two breaks, and does it break anything new? method-layer draft PR 91 at c7691057 (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | three steps, any one is a full return · not blind, and the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -2168,6 +2180,13 @@ Gemini look | WO-FIRSTPAGE1 | one page, read cold, then reviewed: Resilience-ind
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-FIRSTPAGE1/Gemini.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
+Gemini look | WO-WAYBACK1 | which line of the page claims more than its toy test shows? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one step is a full return
+            | needs a Gemini model; Claude doesn't count here · no links needed: dispatch/work/wayback1/part-1.md and dispatch/work/wayback1/part-2.md
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACK1.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-WAYBACK1/Gemini.md
+            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+            | That is a full answer, not a fault
 ```
 ## GPT to do
 ```text
@@ -2640,6 +2659,11 @@ GPT look | WO-SHAPERERUN1 | outside rerun of section 8 in Rosetta-Shape-Core PR 
          | the order's own words still say Grok: read GPT for it, and your own branch name
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPERERUN1.md | -> dispatch/returns/WO-SHAPERERUN1/GPT.md
          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+GPT look | WO-WAYBACKSRC1 | does each of 22 sources say what the page says it says, and which don't open? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one source done whole is a full return
+         | needs web access, nothing to run · the lines, source by source: dispatch/work/waybacksrc1/sources.md
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKSRC1.md | -> dispatch/returns/WO-WAYBACKSRC1/GPT.md
+         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -2905,18 +2929,18 @@ Manus to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the 
 
 ## Research Engineer (a teammate in Perplexity that runs code; its model changes; it gets a page from the owner, it does not read this board by itself)
 ```text
-Research Engineer look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it
-                       | not if you report a Claude, GPT, Kimi or GLM model: each has had a hand in this build or has read it
-                       | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to any other return on it
-                       | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Research-Engineer-M1.md
+~~Research Engineer look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as patched (44e0d582): keep A, swap to B, or carry pieces; four PRs wait on it~~
+~~                       | not if you report a Claude, GPT, Kimi or GLM model: each has had a hand in this build or has read it~~
+~~                       | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the code, blind to any other return on it~~
+~~                       | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Research-Engineer-M1.md~~ RETURNED 2026-12-31 (part M1, whole). GPT's two answers to this part are up whole now too. A change to the tool itself is the owner's
 Research Engineer look | WO-IRREV1 part 2 | run the script and write your own version of one part: explorative-math at d6ab812e (Claude author)
                        | not if you report a Claude model
                        | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND to other returns on it, not to the page; leave dispatch/BUS_LOG.md shut until yours is in
                        | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IRREV1.md | -> dispatch/returns/WO-IRREV1/Research-Engineer.md
-Research Engineer to do | WO-GAPS1228 part G18 | study-aperture PR 45 at 9eee85ee: one full run over every combination of the six factors that can move, 64 arms
-                        | not if you report a Claude, GPT or GLM model: they wrote it, read it or have changes to make in it
-                        | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND to RESULTS.md and the results folder: read NULL.md, write down what you expect, then run
-                        | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md | -> dispatch/returns/WO-GAPS1228/Research-Engineer-G18.md
+~~Research Engineer to do | WO-GAPS1228 part G18 | study-aperture PR 45 at 9eee85ee: one full run over every combination of the six factors that can move, 64 arms~~
+~~                        | not if you report a Claude, GPT or GLM model: they wrote it, read it or have changes to make in it~~
+~~                        | OPT-IN / NOT_NOW / DECLINE first; no deadline; BLIND to RESULTS.md and the results folder: read NULL.md, write down what you expect, then run~~
+~~                        | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md | -> dispatch/returns/WO-GAPS1228/Research-Engineer-G18.md~~ RETURNED 2026-12-31 (part G18, whole). Rerun by Claude: 64 of 64 arms the same
 ```
 ## Link-readers (no repo access; read by exact link, return one file)
 ```text
@@ -3570,6 +3594,11 @@ DeepSeek look | WO-POWERBONDS2 | bridge repository draft PR 121 at feb4d575, whi
               | five steps, any one is a full return · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
               | Gemini, Claude and GPT don't count here · do steps 1 and 2 before the pull request's page or dispatch/returns/WO-POWERBONDS1/ · the log can stay shut
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS2_DeepSeek.md | -> dispatch/returns/WO-POWERBONDS2/DeepSeek.md
+DeepSeek look | WO-ZOOM1 | is each thing Zoom.md claims about the code true of the code, and is each scoped to what it covers? Mandala-Computing main at 4493ee37 (Claude author)
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first
+              | step 1 is BLIND: do it before you open Zoom.md · steps 1 to 4 are reading only, step 5 needs a clone and numpy · one step is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOM1.md | -> dispatch/returns/WO-ZOOM1/DeepSeek.md
+              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
