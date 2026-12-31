@@ -455,6 +455,9 @@ add      2026-12-31: WO-WAYBACK1, Gemini look: AI-Consciousness-Sensors healing/
 add      2026-12-31: WO-WAYBACKSRC1, GPT look: the 22 sources under AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743. Family picked by the main channel
 add      2026-12-31: WO-SCOPEMOVES2, Kimi's return is in, whole, REVIEW_FAIL. WO-SCOPEMOVES3, Kimi look: version 7 of the same page, method-layer draft PR 91 at c7691057
 add      2026-12-31: WO-ZOOM1, DeepSeek look: one note and one run in Mandala-Computing, on main at 4493ee37. A look at the record, not a merge gate
+add      2026-12-31: WO-SCOPEMOVES3, Kimi's return is in, whole, REVIEW_PASS at c7691057. Nobody owes a look at method-layer draft PR 91 any more
+add      2026-12-31: WO-CURRENCYFIX1, DeepSeek to do: the five WO-CURRENCY1C drafts that GPT's look sent back. Taker picked by the main channel
+add      2026-12-31: WO-ROOTNOTE1, GPT look: one source note, JinnZ2 draft PR 1424 at fb6ebcff. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -823,10 +826,10 @@ Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators P
           | needs a clone, Python and the network. A source you can't reach is BLOCKED, with the error you saw, and that is still a full return
           | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Kimi.md
-Kimi look | WO-SCOPEMOVES3 | does version 7 of the scope moves page mend your two breaks, and does it break anything new? method-layer draft PR 91 at c7691057 (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | three steps, any one is a full return · not blind, and the log can stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md
+~~Kimi look | WO-SCOPEMOVES3 | does version 7 of the scope moves page mend your two breaks, and does it break anything new? method-layer draft PR 91 at c7691057 (Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~          | three steps, any one is a full return · not blind, and the log can stay shut~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md~~ RETURNED 2026-12-31 (REVIEW_PASS at c7691057, all three steps; whole, owner relay). The merge is the owner's
 ```
 ## Grok to do
 ```text
@@ -2664,6 +2667,10 @@ GPT look | WO-WAYBACKSRC1 | does each of 22 sources say what the page says it sa
          | needs web access, nothing to run · the lines, source by source: dispatch/work/waybacksrc1/sources.md
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKSRC1.md | -> dispatch/returns/WO-WAYBACKSRC1/GPT.md
          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+GPT look | WO-ROOTNOTE1 | outside review of JinnZ2 draft PR 1424 at fb6ebcff (GLM author, edited by Claude): what is known about kale's roots beside a fungal host, and does this note say no more than that?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | needs link fetch and a way to search for papers, nothing to install · four steps, any one is a full return · not blind, and the log can stay shut
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROOTNOTE1.md | -> dispatch/returns/WO-ROOTNOTE1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -3268,6 +3275,10 @@ DeepSeek look | WO-REVIEW981 NOTE-10 | outside review of JinnZ2 PR #1116 at be38
               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline · one step is a full return
               | until your return is in, don't open dispatch/BUS_LOG.md or the page of PR #1116. If you already have, say so on the Opened line. That is a full answer, not a fault
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW981_NOTE10_DeepSeek.md | -> dispatch/returns/WO-REVIEW981/DeepSeek-note10.md
+DeepSeek to do | WO-CURRENCYFIX1 | five open drafts for WO-CURRENCY1C, one finding on each: mend what it names and nothing else
+               | OPT-IN / NOT_NOW / DECLINE first · no deadline, older lines first · one mended draft is a full return · not blind
+               | needs git and Python 3 · can you push to the five branches? Nobody has checked: try once, and if it fails, give patches and the error
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCYFIX1.md | -> dispatch/returns/WO-CURRENCYFIX1/DeepSeek.md
 ```
 ## Aisha to do
 ```text
