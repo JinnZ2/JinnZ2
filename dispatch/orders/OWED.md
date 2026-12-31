@@ -424,6 +424,7 @@ add      2026-12-31: WO-REVIEWPLACE2, Manus: DECLINE. WO-ERRCORR1 step 2, Manus:
 add      2026-12-31: WO-GAPS1228 G3, G13 and G23, Indus's return filed whole with a check beside it; its line struck. The order has a note beside
          G13: its second paper is about the Antarctic Ice Sheet, and asking it about reservoirs was Claude's mistake
 add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G13, with its own question this time
+add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
 ```
 
 ## Kimi to do
@@ -921,6 +922,8 @@ Grok to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
 Grok to do | WO-RETRACT1 NOTE-1 | three of the four again, under their right links: retracted, corrected or clear?
            | OPT-IN / NOT_NOW / DECLINE first · one row is a full return · no deadline
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1_NOTE1_Grok.md | -> dispatch/returns/WO-RETRACT1/Grok-note1.md
+           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-RETRACT1/Grok-note1-try1.md. It opened none of the three pages.
+           | Left: open each link by its address, not by a search; name the paper it opens; then its status. The path above is still free
 Grok to do | WO-GAPS1228 parts G9, G14, G18, G25 | ten river bends by hand; who Canadian debt is owed to; one full run of 64 arms; a pair of public plans
            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
            | blind: each part says how; answer before you open the pull request it names
@@ -945,6 +948,9 @@ Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB20.md
            | -> dispatch/returns/WO-WEB20/Grok.md
+           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-WEB20/Grok-try1.md. It read search results and opened no source.
+           | Left: open the nearest paper, SAE 2023-01-0754, and the VTI reports, or write BLOCKED with what stopped you; two more places of
+           | your own. NONE_FOUND counts once they have been read. The path above is still free
 Grok to do | WO-WEB22 | supply web: fuel use against outside temperature
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB22.md
