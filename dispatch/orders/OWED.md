@@ -449,6 +449,8 @@ add      2026-12-31: two orders that had no family left on part of them. WO-COMP
 add      2026-12-31: WO-WEB38, Luna to do: litres per 100 km for one loaded truck, cold and mild. It follows WO-WEB22, which stays as filed; WO-WEB20 stays open
 add      2026-12-31: WO-MISSING1228 part M1 and WO-GAPS1228 part G18, the Research Engineer's returns are in, whole; both lines struck. Nobody owes
          M1 any more, so GPT's answers to it, held since 2026-12-29, are up whole: GPT-M1.md and GPT-M1-second.md
+add      2026-12-31: WO-CURRENCY1C (rest), Kimi's return is in, all seven rows, whole, with a check beside it. No new drafts are needed: eight for the same
+         rows are open since 2026-12-30, written by GLM and read by GPT. Who mends them isn't picked yet
 ```
 
 ## Kimi to do
@@ -524,11 +526,11 @@ Kimi to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the o
 ~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md~~
 ~~           | page: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/work/port1/takers/CODE_cobol.md~~
 ~~           | blind: file before opening dispatch/seals/ or other returns | -> dispatch/returns/WO-PORT1/Kimi-CODE_cobol.md~~ RETURNED 2026-12-29 (CODE_cobol, through the owner, OPT-IN, complete, blind line present; status only on the board, answer held until the round closes; not scored)
-Kimi to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;
-           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone
-           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one row is a full return; no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1C.md
-           | -> dispatch/returns/WO-CURRENCY1C/Kimi.md
+~~Kimi to do | WO-CURRENCY1C (rest) | rows R1 R8 R9 R14 R15 R19 R30: R1 verbatim repo quote at head SHA for each target;~~
+~~           | M-move runs R8 R14 R19 R30 (Noise-as-Information-Sensor); start from Gemini's R2 return | needs a family that can clone~~
+~~           | OPT-IN / NOT_NOW / DECLINE first, for all or part; one row is a full return; no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1C.md~~
+~~           | -> dispatch/returns/WO-CURRENCY1C/Kimi.md~~ RETURNED 2026-12-31 (all seven rows, whole; owner relay). Claude's check stands beside it: the quotes and the four scripts hold; one source, one direction and one conclusion need a change first
 Kimi to do | WO-PORT1 | next page, any or none: CODE_python, one handler carried to five sites, Python
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; a fresh chat if your app can
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PORT1.md
