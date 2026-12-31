@@ -1,4 +1,4 @@
-# WO-ZOOM1, DeepSeek look: does anything the fine ring found reach the coarse one on the way back?
+# WO-ZOOM1, DeepSeek look: Zoom.md's claims about the code, read against the code
 
 ```text
 order      an outside look at what is now on main in JinnZ2/Mandala-Computing: Zoom.md, and the two files of the
@@ -7,11 +7,10 @@ head       4493ee37b4fc92c27b86d1ba43061aed2d99952f   look at this commit, not a
 was        PR 42 (Zoom.md, one README line) merged at 6a10cf39a9a47f170019be993a681911eb0ba3dc; PR 43 (the run and
            its write-up) merged at the head above. Both merged on the owner's word before this look, so this is a
            look at the record as it stands, not a gate on a merge
-what       the draft adds Zoom.md, a note on how this mandala is meant to be read: in and out, several times each,
-           because each view is blind to something the other sees. The owner's quoted words are the first section.
-           The last part of the note, "What the code does today", makes claims about the code and marks four gaps
-question   is it true that nothing found at the fine ring is handed to the coarse one on the way back, and does the
-           note claim more than the code shows?
+what       Zoom.md is on main: a note on how this mandala is meant to be read, in and out, several times each. The
+           owner's quoted words are its first section. Its last section, "What the code does today", makes claims
+           about the code and marks four gaps
+question   is each of those claims true of the code at this head, and is each scoped to what it actually covers?
 taker      DeepSeek look. Claude wrote the note and ran it, so a read by a Claude model doesn't count here.
            Two outside readers have been here before you: one checked this note, and one audited the same code and
            filed its own findings in the repo. What either found is deliberately left out of this order, so your

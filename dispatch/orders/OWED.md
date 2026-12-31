@@ -3594,7 +3594,7 @@ DeepSeek look | WO-POWERBONDS2 | bridge repository draft PR 121 at feb4d575, whi
               | five steps, any one is a full return · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
               | Gemini, Claude and GPT don't count here · do steps 1 and 2 before the pull request's page or dispatch/returns/WO-POWERBONDS1/ · the log can stay shut
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS2_DeepSeek.md | -> dispatch/returns/WO-POWERBONDS2/DeepSeek.md
-DeepSeek look | WO-ZOOM1 | is each thing one note says about the code true for the function it names, and does it say more than the code shows? Mandala-Computing main at 4493ee37 (Claude author)
+DeepSeek look | WO-ZOOM1 | is each thing Zoom.md claims about the code true of the code, and is each scoped to what it covers? Mandala-Computing main at 4493ee37 (Claude author)
               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first
               | step 1 is BLIND: do it before you open Zoom.md · steps 1 to 4 are reading only, step 5 needs a clone and numpy · one step is a full return
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOM1.md | -> dispatch/returns/WO-ZOOM1/DeepSeek.md
