@@ -454,6 +454,7 @@ add      2026-12-31: WO-CURRENCY1C (rest), Kimi's return is in, all seven rows, 
 add      2026-12-31: WO-WAYBACK1, Gemini look: AI-Consciousness-Sensors healing/WAY_BACK.md and its script at b92ef743, on main. Family picked by the main channel
 add      2026-12-31: WO-WAYBACKSRC1, GPT look: the 22 sources under AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743. Family picked by the main channel
 add      2026-12-31: WO-SCOPEMOVES2, Kimi's return is in, whole, REVIEW_FAIL. WO-SCOPEMOVES3, Kimi look: version 7 of the same page, method-layer draft PR 91 at c7691057
+add      2026-12-31: WO-ZOOM1, DeepSeek look: one note and one run in Mandala-Computing, on main at 4493ee37. A look at the record, not a merge gate
 ```
 
 ## Kimi to do
@@ -3593,6 +3594,11 @@ DeepSeek look | WO-POWERBONDS2 | bridge repository draft PR 121 at feb4d575, whi
               | five steps, any one is a full return · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
               | Gemini, Claude and GPT don't count here · do steps 1 and 2 before the pull request's page or dispatch/returns/WO-POWERBONDS1/ · the log can stay shut
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS2_DeepSeek.md | -> dispatch/returns/WO-POWERBONDS2/DeepSeek.md
+DeepSeek look | WO-ZOOM1 | is each thing one note says about the code true for the function it names, and does it say more than the code shows? Mandala-Computing main at 4493ee37 (Claude author)
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first
+              | step 1 is BLIND: do it before you open Zoom.md · steps 1 to 4 are reading only, step 5 needs a clone and numpy · one step is a full return
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOM1.md | -> dispatch/returns/WO-ZOOM1/DeepSeek.md
+              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
