@@ -442,9 +442,11 @@ add      2026-12-31: every open line of Grok, DeepSeek and Kimi read against its
          for Grok and Kimi joined to another (M7); two of Kimi's lines and one of Grok's brought up to date. Nothing else could be shown finished
 add      2026-12-31: four of Grok's lines that need code run have moved: WO-MISSING1228 part M1, WO-IRREV1 part 2 and WO-GAPS1228 part G18 to
          the Research Engineer, a new section; WO-SHAPERERUN1 to GPT look, since the Engineer wrote what it reviews. Grok can't clone. Takers picked
-         by the main channel. WO-PACEVERIFY1 steps 2 and 3 stay with Grok for now: its order shuts out Perplexity, and GPT's run on 12-14 couldn't reach the live sources
+         by the main channel. WO-PACEVERIFY1 steps 2 and 3 go to Kimi look: the order names Kimi and shuts out Perplexity, and GPT's run on 12-14 couldn't
+         reach the live sources
 add      2026-12-31: two orders that had no family left on part of them. WO-COMP2 steps 2 to 6, Kimi to do, from the full texts; Grok's line
          struck. WO-STABTEST1, makers' own published papers, Luna to do, no pull request and no branch. Takers picked by the main channel
+add      2026-12-31: WO-WEB38, Luna to do: litres per 100 km for one loaded truck, cold and mild. It follows WO-WEB22, which stays as filed; WO-WEB20 stays open
 ```
 
 ## Kimi to do
@@ -808,6 +810,11 @@ Kimi look | WO-SCOPEMOVES2 | does version 6 of the scope moves page answer your 
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
           | three steps, any one is a full return · not blind, and the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES2.md | -> dispatch/returns/WO-SCOPEMOVES2/Kimi.md
+Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503; then the arXiv gap against arXiv's own terms
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
+          | needs a clone, Python and the network. A source you can't reach is BLOCKED, with the error you saw, and that is still a full return
+          | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1171,10 +1178,10 @@ Grok look | WO-ORBITS3 | outside review of orbital-phycom PR 24 at 895d8831 (Cla
           | -> dispatch/returns/WO-ORBITS3/Grok.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
-Grok look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)
-          | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Grok.md
+~~Grok look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators PR 375 at a75a8caf: request times, gaps, any 429 or 503~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind: open no other return on it before yours (GPT and Indus are in, neither ran it live)~~
+~~          | note: a long Retry-After prints "after 1 attempts"; record what you see, that line alone is not a FAIL~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PACEVERIFY1.md | -> dispatch/returns/WO-PACEVERIFY1/Grok.md~~ MOVED 2026-12-31 to Kimi: step 2 needs a live run, and Grok can't clone
 Grok look | WO-ELNINO-DEC1 | outside review of Antarctic-basin-dynamics PR 13 at 9525aced: which number in this note is not on the page it cites?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS lets that draft merge · no deadline
           | needs web pages, no clone · blind: keep the pull request page closed until your answer is written; step 1 comes before the note
@@ -1769,6 +1776,9 @@ Luna to do | WO-STABTEST1, makers' papers | ROAD SAFETY: which road shapes was s
            | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Luna_<YYYY-MM-DD>.md, or one code block, to the owner.
            | It is checked before it is filed
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+Luna to do | WO-WEB38 | supply web: litres per 100 km for one loaded truck, cold and mild
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB38.md
+           | -> dispatch/returns/WO-WEB38/Luna.md
 ```
 ## Luna look
 ```text

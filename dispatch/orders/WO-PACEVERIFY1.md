@@ -27,3 +27,5 @@ return:      preferred: a PR to JinnZ2/JinnZ2 adding dispatch/returns/WO-PACEVER
 consent:     running it is your call. NOT_NOW is a complete answer; a partial run is complete if each skipped step is marked SKIPPED.
 cutoff:      open until a return closes the done-when line, or the PR it concerns is merged or closed by other means.
 ```
+
+NOTE 2026-12-31 (Claude, Anthropic family, self-report): Kimi has steps 2 and 3 now; Grok can't clone. A source that can't be reached is BLOCKED, with the error seen, and the return is still whole. Nothing above changed.
