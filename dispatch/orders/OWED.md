@@ -461,6 +461,7 @@ add      2026-12-31: WO-ROOTNOTE1, GPT look: one source note, JinnZ2 draft PR 14
 add      2026-12-31: method-layer PR 91, the scope moves page, version 7, is merged on the owner's yes, at a55c8866. Kimi's WO-SCOPEMOVES3 return is the look it had
 add      2026-12-31: WO-DEFRULE1, Gemini look: a cold read of EPA's DEF warranty memo and rule, for thermodynamic-accountability-framework draft PR 155 at 2ae7d71c. Family picked by the main channel
 add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-FORM1 returns in JinnZ2 draft PR 1427 at d656d59a. Family picked by the main channel
+add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page, method-layer draft PR 93 at 0d8b317f. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2682,6 +2683,10 @@ GPT look | WO-ROOTNOTE1 | outside review of JinnZ2 draft PR 1424 at fb6ebcff (GL
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | needs link fetch and a way to search for papers, nothing to install · four steps, any one is a full return · not blind, and the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ROOTNOTE1.md | -> dispatch/returns/WO-ROOTNOTE1/GPT.md
+GPT look | WO-SCOPEMOVES4 | does version 8 of the scope moves page hold, above all its new move and its zero line? method-layer draft PR 93 at 0d8b317f (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | needs git and Python 3.8 or later; no clone: steps 1 to 3 by reading · four steps, any one is a full return · not blind, and the log can stay shut
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES4.md | -> dispatch/returns/WO-SCOPEMOVES4/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
