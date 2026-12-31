@@ -423,6 +423,7 @@ add      2026-12-31: WO-SCOPESWITCH1, DeepSeek's return is in, status only; its 
 add      2026-12-31: WO-REVIEWPLACE2, Manus: DECLINE. WO-ERRCORR1 step 2, Manus: NOT_NOW, after the step closed. No line was open for either
 add      2026-12-31: WO-GAPS1228 G3, G13 and G23, Indus's return filed whole with a check beside it; its line struck. The order has a note beside
          G13: its second paper is about the Antarctic Ice Sheet, and asking it about reservoirs was Claude's mistake
+add      2026-12-31: WO-PAPERLINE1, Kimi look: a field that keeps each paper's own question beside it, draft PR 1415
 ```
 
 ## Kimi to do
@@ -763,6 +764,9 @@ Kimi look | WO-BUSRULES2 | four parts of the bus rules, draft PR 1392 at 63a2bc2
           | OPT-IN / NOT_NOW / DECLINE first · PASS, HOLD or REVIEW_FAIL for each part; it does not merge · one step is a full return · no deadline
           | not blind, but do steps 1 and 2 before you open the earlier look; the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BUSRULES2_Kimi.md | -> dispatch/returns/WO-BUSRULES2/Kimi.md
+Kimi look | WO-PAPERLINE1 | one new field in the order format, draft PR 1415 at 520e3800 (Claude author): would it have stopped a paper going out with the wrong question?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, HOLD or REVIEW_FAIL; it does not merge · one step is a full return · no deadline · not blind
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PAPERLINE1_Kimi.md | -> dispatch/returns/WO-PAPERLINE1/Kimi.md
 Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (Claude and DeepSeek authors): where is each of 18 equations false as written, and which false line does the checker let by?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, HOLD or REVIEW_FAIL for each question; it does not merge · one question is a full return · no deadline
           | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
