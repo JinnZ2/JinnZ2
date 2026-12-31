@@ -92,6 +92,7 @@ G17  GLM       biological-access-energy-accounting 2. BLIND to expected_outcome:
                constructed_condition for MI08, MI11 and MI14, build one small made-up case for each, then compare
 G18  Grok      study-aperture 45. BLIND to RESULTS.md: read NULL.md, write down what you expect, then run run_factors.py
                over every combination of the six factors that can move (64). It makes no model calls
+               moved 2026-12-31 to the Research Engineer in Perplexity: it needs code run. Not if it reports a Claude, GPT or GLM model
 G23  Indus     JinnZ2 1033, prime35_study. BLIND to nothing: a count anyone can repeat. For markers from primes 3, 5 and
                7, each alone and in pairs: list the start cells and short routes, and count how many starts share the same
                run of markers. Which prime does the work of telling places apart?
