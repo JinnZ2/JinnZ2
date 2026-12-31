@@ -429,6 +429,8 @@ add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits onl
 add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
 add      2026-12-31: WO-WEB20, WO-WEB22 and WO-WEB27, Grok's three returns filed whole. 22 and 27 struck. 20 stays open for the number, with a new path
 add      2026-12-31: WO-COMP2, Grok's step 1 filed whole as a first try. The line stays open for steps 2 to 6 from the full texts
+add      2026-12-31: Grok's WO-RETRACT1 NOTE-1, filed whole with a check beside it; line struck. Grok's WO-GAPMIX1 step 1, filed whole; line struck
+add      2026-12-31: WO-GAPMIX1 steps 2 to 7, GPT look: they need a clone, which Grok hasn't got. Family picked by the main channel. No merge
 ```
 
 ## Kimi to do
@@ -926,11 +928,11 @@ Grok to do | WO-SHAPECELL1 | when should a computer keep more than one rounded n
 ~~           | return: push branch grok/wo-retract1-<date>, no PR needed | -> dispatch/returns/WO-RETRACT1/Grok.md~~
 ~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, all 402 rows, filed whole: 0 retracted, 5 corrected, 393 clear, 4 links that don't exist)
-Grok to do | WO-RETRACT1 NOTE-1 | three of the four again, under their right links: retracted, corrected or clear?
-           | OPT-IN / NOT_NOW / DECLINE first · one row is a full return · no deadline
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1_NOTE1_Grok.md | -> dispatch/returns/WO-RETRACT1/Grok-note1.md
-           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-RETRACT1/Grok-note1-try1.md. It opened none of the three pages.
-           | Left: open each link by its address, not by a search; name the paper it opens; then its status. The path above is still free
+~~Grok to do | WO-RETRACT1 NOTE-1 | three of the four again, under their right links: retracted, corrected or clear?~~
+~~           | OPT-IN / NOT_NOW / DECLINE first · one row is a full return · no deadline~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RETRACT1_NOTE1_Grok.md | -> dispatch/returns/WO-RETRACT1/Grok-note1.md~~
+~~           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-RETRACT1/Grok-note1-try1.md. It opened none of the three pages.~~
+~~           | Left: open each link by its address, not by a search; name the paper it opens; then its status. The path above is still free~~ RETURNED 2026-12-31 (OPT-IN, whole; all three rows clear at Crossref, with a check beside it; the preprint server's own pages BLOCKED)
 Grok to do | WO-GAPS1228 parts G9, G14, G18, G25 | ten river bends by hand; who Canadian debt is owed to; one full run of 64 arms; a pair of public plans
            | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
            | blind: each part says how; answer before you open the pull request it names
@@ -951,6 +953,7 @@ Grok to do | WO-STABTEST1 | ROAD SAFETY: which road shapes was stability control
            | own chat. It is checked before it is filed
            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
            | That is a full answer, not a fault
+           | 2026-12-31: a return is in by chat, being checked
 Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB20.md
@@ -1193,14 +1196,14 @@ Grok look | WO-RELOOK1230 part 1030 | JinnZ2 draft PR 1030 at ac23c300 (GPT auth
           | not blind, but do step 1 before you open GPT's return or Gemini's look
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
           | -> dispatch/returns/WO-RELOOK1230/Grok-1030.md
-Grok look | WO-GAPMIX1 | outside look at method-layer draft PR 90 at c0fadbb8 (Claude author): does the repaired weekly gap search hide, merge or misname anything?
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | step 1 first, from the order alone, with the pull request text shut · step 1 alone is a full return
-          | needs git and Python 3.8 or later for steps 2 to 7, no installs, no key
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPMIX1.md
-          | -> dispatch/returns/WO-GAPMIX1/Grok.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Grok look | WO-GAPMIX1 | outside look at method-layer draft PR 90 at c0fadbb8 (Claude author): does the repaired weekly gap search hide, merge or misname anything?~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~          | step 1 first, from the order alone, with the pull request text shut · step 1 alone is a full return~~
+~~          | needs git and Python 3.8 or later for steps 2 to 7, no installs, no key~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPMIX1.md~~
+~~          | -> dispatch/returns/WO-GAPMIX1/Grok.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (OPT-IN, step 1 whole; steps 2 to 7 need a clone and are GPT's now)
 ```
 ## Indus to do
 ```text
@@ -2547,6 +2550,13 @@ GPT look | WO-STUDYWATCH4 GPT | page check of the weekly study watch 2026-12-30 
          | open each hit's own page: numbers, the "does not show" line, the direction against its fill; 9 partial rows first, then 1 confirms open, then 22 bounds
          | a page that won't open is NOT_OPENED, never filled in · leave dispatch/BUS_LOG.md shut until your return is in
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STUDYWATCH4_GPT.md | -> dispatch/returns/WO-STUDYWATCH4/GPT.md
+GPT look | WO-GAPMIX1 steps 2 to 7 | outside look at method-layer draft PR 90 at c0fadbb8 (Claude author): does the repaired weekly gap search hide, merge or misname anything?
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge
+         | one step is a full return · no deadline; most use before Wed 2027-01-06, the scheduled job's first real run · step 6 is about that run
+         | needs git and Python 3.8 or later, no installs, no key
+         | step 1 is open to you too: do it first, blind, and leave dispatch/returns/WO-GAPMIX1/ shut until it is written down
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPMIX1.md | -> dispatch/returns/WO-GAPMIX1/GPT.md
+         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
