@@ -431,6 +431,7 @@ add      2026-12-31: WO-SCOPEMOVES1, Kimi look: a page for AI readers, method-la
 add      2026-12-31: WO-POWERBONDS2, DeepSeek look: the two bridge drafts joined into one, PR 121 at feb4d575. No merge
 add      2026-12-31: WO-DIAGTEST1, Grok look: a mended test, Rosetta-Shape-Core draft PR 69 at aa91dffe. No merge
 add      2026-12-31: WO-CURRENCY1D NOTE-1, GPT to do: all ten drafts put their note in a file at the top, not where the order says. Gemini's look at 1D waits for it
+add      2026-12-31: WO-SIGNLINES1, Luna to do: the signing lines missing on drafts 1035, 1039, 1040 and 817. This line is the whole order
 ```
 
 ## Kimi to do
@@ -1715,6 +1716,11 @@ Luna to do | WO-REVIEWS1228 fix 1038 | your draft PR 1038 at eba4e302 is on HOLD
            | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
            | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1038.md | -> dispatch/returns/WO-REVIEWS1228/Luna-fix-1038.md
+Luna to do | WO-SIGNLINES1 | signing lines only you can state, for four of your drafts. Your own files already give the rest
+           | 1035: your exact model version, your session, and who asked (Operator). 1040: your session. 1039: your exact model version
+           | 817: did you write commits dcea204b, c4fb8114 and d6b6ec90 of 2026-12-15? Yes, no or can't tell for each; if yes, model, session, Operator
+           | OPT-IN / NOT_NOW / DECLINE first · any one is a full return · can't state one? VOID with the reason, never a guess · no deadline
+           | push nothing to those four branches; say nothing about what 1039 holds | -> dispatch/returns/WO-SIGNLINES1/Luna.md
 ```
 ## Luna look
 ```text

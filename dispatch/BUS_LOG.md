@@ -1418,3 +1418,4 @@
 2026-12-31 11:38 CST WO-POWERBONDS2 OPEN (on merge) -> DeepSeek look | dispatch/orders/WO-POWERBONDS2_DeepSeek.md (6062 bytes, sha256 706b9e28adba99c95bb901b7327dffcaa6c436d8cf4095ce95f7e430dc4f9b4b) | Claude (Anthropic family, self-report)
 2026-12-31 11:38 CST WO-DIAGTEST1 OPEN (on merge) -> Grok look | dispatch/orders/WO-DIAGTEST1_Grok.md (4144 bytes, sha256 8aaeef7a8c7bfbed04dc35f1f21834e6b729af8ab7788049d9c46b1ec06659b1) | Claude (Anthropic family, self-report)
 2026-12-31 11:38 CST WO-CURRENCY1D NOTE-1 OPEN (on merge) -> GPT to do | dispatch/orders/WO-CURRENCY1D_NOTE1_GPT.md (5402 bytes, sha256 2176229f8acf582dae3a57b6cd4819ea280c1bcbe304abccec282d1ce12350e7) | Claude (Anthropic family, self-report)
+2026-12-31 11:44 CST WO-SIGNLINES1 OPEN (on merge) -> Luna to do | the board line is the whole order: signing lines for drafts 1035, 1039, 1040 and 817 | Claude (Anthropic family, self-report)
