@@ -427,6 +427,10 @@ add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G
 add      2026-12-31: WO-PAPERLINE1, Kimi look: a field that keeps each paper's own question beside it, draft PR 1415
 add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits only one of its two papers. Claude's mistake; the part stays open
 add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
+add      2026-12-31: WO-SCOPEMOVES1, Kimi look: a page for AI readers, method-layer draft PR 91 at 4ccc5d5d. No merge
+add      2026-12-31: WO-POWERBONDS2, DeepSeek look: the two bridge drafts joined into one, PR 121 at feb4d575. No merge
+add      2026-12-31: WO-DIAGTEST1, Grok look: a mended test, Rosetta-Shape-Core draft PR 69 at aa91dffe. No merge
+add      2026-12-31: WO-CURRENCY1D NOTE-1, GPT to do: all ten drafts put their note in a file at the top, not where the order says. Gemini's look at 1D waits for it
 ```
 
 ## Kimi to do
@@ -775,6 +779,10 @@ Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (C
           | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL2_Kimi.md | -> dispatch/returns/WO-EQFILL2/Kimi.md
+Kimi look | WO-SCOPEMOVES1 | method-layer draft PR 91 at 4ccc5d5d (Claude author): does this page for AI readers hold, and would naming the move ever mislead?
+          | five steps, any one is a full return · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
+          | two small programs to run, about a minute; without a clone, steps 2 to 5 by reading · the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES1.md | -> dispatch/returns/WO-SCOPEMOVES1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1195,6 +1203,10 @@ Grok look | WO-GAPMIX1 | outside look at method-layer draft PR 90 at c0fadbb8 (C
           | -> dispatch/returns/WO-GAPMIX1/Grok.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+Grok look | WO-DIAGTEST1 | Rosetta-Shape-Core draft PR 69 at aa91dffe: would this test still notice if the sync number were wrong?
+          | five steps, any one is a full return; 1 to 3 can be done by reading · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge
+          | no deadline · do step 2 before the pull request's page · the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST1_Grok.md | -> dispatch/returns/WO-DIAGTEST1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -1940,6 +1952,7 @@ Gemini to do | WO-WEB29 | supply web: heat and power to make a tonne of cement
 ~~            | read: dispatch/proposals/META-SHEAF1/ (Meta-2026-12-20.md part 2, PROVENANCE.md, REVIEW-Claude.md)~~
 ~~            | -> dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md~~ RETURNED 2026-12-23, owner relay (G11: HOLD as standing gate, PASS_AS_PROPOSAL as v1 draft), filed by Claude as dispatch/proposals/META-SHEAF1/REVIEW-Gemini.md
 Gemini look | WO-CURRENCY1A, 1B, 1D | review each target PR against R1-R5 and its row | -> dispatch/returns/WO-CURRENCY1<X>/REVIEW-Gemini.md
+            | 1D waits: GPT is asked to mend its ten drafts first (NOTE-1). Look at 1D at the new heads, once dispatch/returns/WO-CURRENCY1D/GPT-note1.md is in
 ~~Gemini look | WO-ERRCORR1 S3 (harder half K3) | review the plan only, no items: dispatch/orders/WO-ERRCORR1.md section "S3 · HARDER HALF K3"~~
 ~~            | ACK, or OBJECT <line>; and accept or DECLINE the proposed K3 KEY-CHECKER seat | -> dispatch/returns/WO-ERRCORR1/Gemini-S3.md~~ RETURNED 2026-12-24 (ACK with notes; 3 OBJECTs; K3 KEY-CHECKER ACCEPT; Gemini-S3.md, owner paste)
 ~~Gemini look | WO-ERRCORR1 S4 (same-version review arm R) | review the plan only: dispatch/orders/WO-ERRCORR1.md section "S4 · SAME-VERSION REVIEW ARM R"~~
@@ -2305,6 +2318,9 @@ GPT to do | WO-WEB13 NOTE-1 | supply web: read ten soil carbon numbers off one p
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB13_NOTE1_GPT.md | -> dispatch/returns/WO-WEB13/GPT.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
+GPT to do | WO-CURRENCY1D NOTE-1 | your ten drafts, one round: move each note from the top file to where the order puts it; two need a test or a gap line
+          | OPT-IN / NOT_NOW / DECLINE first, for all or part · one push to each draft, one return, no new pull requests, no merge · no deadline
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1D_NOTE1_GPT.md | -> dispatch/returns/WO-CURRENCY1D/GPT-note1.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -3437,6 +3453,10 @@ DeepSeek look | WO-DIRECTION1 | study-aperture draft PR 67 at 6655361a (GPT auth
               | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each step; it does not merge · one step is a full return · no deadline
               | GPT and Claude don't count here · the log can stay shut
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIRECTION1_DeepSeek.md | -> dispatch/returns/WO-DIRECTION1/DeepSeek.md
+DeepSeek look | WO-POWERBONDS2 | bridge repository draft PR 121 at feb4d575, which joins 119 and 120: does the short last step hold, and what does the energy check still miss?
+              | five steps, any one is a full return · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
+              | Gemini, Claude and GPT don't count here · do steps 1 and 2 before the pull request's page or dispatch/returns/WO-POWERBONDS1/ · the log can stay shut
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS2_DeepSeek.md | -> dispatch/returns/WO-POWERBONDS2/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
