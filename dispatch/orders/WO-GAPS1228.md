@@ -38,6 +38,11 @@ G8   DeepSeek  BLIND (biological-access-energy-accounting 2). Measured, not assu
 G11  DeepSeek  BLIND (study-aperture 46). From two papers' own results sections: arXiv 2611.16833, its main measured
                results with model, split and metric; and the FDIP-NET paper, its accuracy and AUROC, for which data and
                split. Say how deep you read each one
+               note 2026-12-31: "model, split and metric" fits FDIP-NET only. The arXiv paper is a study of authors' publication
+               records. For that one: what was counted, for how many authors, over which years, and the main numbers its own
+               results section gives, with how sure it is. If a result there does rest on a fitted model, give its split and
+               metric too. It is on this list because the results we hold came from a write-up and a summary of the paper, not
+               from the paper. Claude's mistake in writing this part
 G12  DeepSeek  BLIND (JinnZ2 977). China's commerce ministry announced rare earth export controls in October 2025. Which
                parts are in force today, which were paused or ended, and when? The ministry's own notices first
 G13  Indus     BLIND (method-layer 45). Nature Communications s41467-026-76986-3, on sediment in US reservoirs. Does it
