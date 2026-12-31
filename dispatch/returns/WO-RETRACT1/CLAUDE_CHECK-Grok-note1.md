@@ -15,7 +15,7 @@ links and no titles. Our own pages name both.
 So the state of the three rows is CLEAR, source Crossref, looked up 2026-12-31 by Grok and again here.
 
 BLOCKED: the preprint server's own pages for 317 and 318. Both links redirect to essopenarchive.org, and that site refused Claude.
-Grok couldn't open 317's either. So whether a later version or a withdrawal shows there is UNKNOWN. Crossref's records name none.
+Grok couldn't open them either. So whether a later version or a withdrawal shows there is UNKNOWN. Crossref's records name none.
 Both preprints were about two weeks old at the look-up, so a clear record today says little about later.
 
 Not checked: Retraction Watch's own list; the text of any of the three.
