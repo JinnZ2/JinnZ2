@@ -458,6 +458,8 @@ add      2026-12-31: WO-ZOOM1, DeepSeek look: one note and one run in Mandala-Co
 add      2026-12-31: WO-SCOPEMOVES3, Kimi's return is in, whole, REVIEW_PASS at c7691057. Nobody owes a look at method-layer draft PR 91 any more
 add      2026-12-31: WO-CURRENCYFIX1, DeepSeek to do: the five WO-CURRENCY1C drafts that GPT's look sent back. Taker picked by the main channel
 add      2026-12-31: WO-ROOTNOTE1, GPT look: one source note, JinnZ2 draft PR 1424 at fb6ebcff. Family picked by the main channel
+add      2026-12-31: method-layer PR 91, the scope moves page, version 7, is merged on the owner's yes, at a55c8866. Kimi's WO-SCOPEMOVES3 return is the look it had
+add      2026-12-31: WO-DEFRULE1, Gemini look: a cold read of EPA's DEF warranty memo and rule, for thermodynamic-accountability-framework draft PR 155 at 2ae7d71c. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2188,6 +2190,14 @@ Gemini look | WO-WAYBACK1 | which line of the page claims more than its toy test
             | needs a Gemini model; Claude doesn't count here · no links needed: dispatch/work/wayback1/part-1.md and dispatch/work/wayback1/part-2.md
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACK1.md
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-WAYBACK1/Gemini.md
+            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+            | That is a full answer, not a fault
+Gemini look | WO-DEFRULE1 | what did EPA count about DEF failures, and what does its new rule change, for which engines and when? A cold read of two public EPA documents, for thermodynamic-accountability-framework draft PR 155 at 2ae7d71c (GLM author, edited by Claude)
+            | OPT-IN / NOT_NOW / DECLINE first · READ, REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · step 1 is a full return
+            | needs a Gemini model and the open web; GLM and Claude don't count here · no GitHub links needed, no parts to copy: the order has the two addresses
+            | blind: don't open PR 155 until steps 1 to 3 are written down
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DEFRULE1.md
+            | return: whole, in your chat reply; save nothing to Drive, no pull request | -> dispatch/returns/WO-DEFRULE1/Gemini.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
 ```
