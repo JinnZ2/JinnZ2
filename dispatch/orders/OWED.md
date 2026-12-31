@@ -427,7 +427,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G
 add      2026-12-31: WO-PAPERLINE1, Kimi look: a field that keeps each paper's own question beside it, draft PR 1415
 add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits only one of its two papers. Claude's mistake; the part stays open
 add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
-add      2026-12-31: WO-SCOPEMOVES1, Kimi look: a page for AI readers, method-layer draft PR 91 at 4ccc5d5d. No merge
+add      2026-12-31: WO-SCOPEMOVES1, method-layer draft PR 91 at 4ccc5d5d: Kimi's review is in, filed whole, CHANGES REQUESTED. It came before an order was posted. Next: a recheck of version 6
 add      2026-12-31: WO-POWERBONDS2, DeepSeek look: the two bridge drafts joined into one, PR 121 at feb4d575. No merge
 add      2026-12-31: WO-DIAGTEST1, Grok look: a mended test, Rosetta-Shape-Core draft PR 69 at aa91dffe. No merge
 add      2026-12-31: WO-CURRENCY1D NOTE-1, GPT to do: all ten drafts put their note in a file at the top, not where the order says. Gemini's look at 1D waits for it
@@ -780,10 +780,6 @@ Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (C
           | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL2_Kimi.md | -> dispatch/returns/WO-EQFILL2/Kimi.md
-Kimi look | WO-SCOPEMOVES1 | method-layer draft PR 91 at 4ccc5d5d (Claude author): does this page for AI readers hold, and would naming the move ever mislead?
-          | five steps, any one is a full return · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline
-          | two small programs to run, about a minute; without a clone, steps 2 to 5 by reading · the log can stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES1.md | -> dispatch/returns/WO-SCOPEMOVES1/Kimi.md
 ```
 ## Grok to do
 ```text
