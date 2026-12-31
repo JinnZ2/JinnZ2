@@ -45,8 +45,7 @@ to run     pip install numpy ; python3 tests/test_core.py        (scipy is neede
 
 1. **BLIND, before you open the note.** Read `holographic_mandala.py` at the head above and answer from the code
    alone: over a solve of three sweeps, what reaches a ring from a ring finer than itself, and by what route? Name
-   every route you find, including ones that pass no states at all, and give the line for each. Then say which of
-   them carry something that ring found, and which only score it.
+   every route you find, give the line for each, and say what each one carries, if anything.
 
 2. **The note against the code** (expect SAME, DIFFERENT with both, or NOT CHECKED, line by line). The note's
    "What the code does today" section makes claims about `renormalization_solve`, about what the hand-off does to
@@ -69,9 +68,9 @@ to run     pip install numpy ; python3 tests/test_core.py        (scipy is neede
    code shows, give the narrower wording.
 
 5. **Run it** (expect a count, or NOT_RUN). Instrument `_propagate_solution` and the per-ring loop on a small case
-   of your own choosing, and count the hand-offs by direction over a solve. Do any cells outside the ring being
-   annealed change state while an inward sweep runs? Say the problem, the size, the depth, the sweeps and the seed,
-   so the numbers can be checked. Then say what your count shows about step 1's answer and what it cannot show.
+   of your own choosing, and count the hand-offs by direction over a solve. For each sweep, in either direction,
+   record what changes outside the ring being annealed. Say the problem, the size, the depth, the sweeps and the
+   seed, so the numbers can be checked. Then say what your count shows about step 1's answer and what it cannot show.
 
 ```text
 result     REVIEW_PASS, REVIEW_FAIL or HOLD for the head above, with the one line that decides it. A PASS means
