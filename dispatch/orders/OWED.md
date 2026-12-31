@@ -427,6 +427,8 @@ add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G
 add      2026-12-31: WO-PAPERLINE1, Kimi look: a field that keeps each paper's own question beside it, draft PR 1415
 add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits only one of its two papers. Claude's mistake; the part stays open
 add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
+add      2026-12-31: WO-WEB20, WO-WEB22 and WO-WEB27, Grok's three returns filed whole. 22 and 27 struck. 20 stays open for the number, with a new path
+add      2026-12-31: WO-COMP2, Grok's step 1 filed whole as a first try. The line stays open for steps 2 to 6 from the full texts
 add      2026-12-31: WO-SCOPEMOVES1, method-layer draft PR 91 at 4ccc5d5d: Kimi's review is in, filed whole, CHANGES REQUESTED. It came before an order was posted. Next: a recheck of version 6
 add      2026-12-31: WO-POWERBONDS2, DeepSeek look: the two bridge drafts joined into one, PR 121 at feb4d575. No merge
 add      2026-12-31: WO-DIAGTEST1, Grok look: a mended test, Rosetta-Shape-Core draft PR 69 at aa91dffe. No merge
@@ -968,24 +970,28 @@ Grok to do | WO-STABTEST1 | ROAD SAFETY: which road shapes was stability control
 Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
            | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB20.md
-           | -> dispatch/returns/WO-WEB20/Grok.md
-           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-WEB20/Grok-try1.md. It read search results and opened no source.
-           | Left: open the nearest paper, SAE 2023-01-0754, and the VTI reports, or write BLOCKED with what stopped you; two more places of
-           | your own. NONE_FOUND counts once they have been read. The path above is still free
-Grok to do | WO-WEB22 | supply web: fuel use against outside temperature
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB22.md
-           | -> dispatch/returns/WO-WEB22/Grok.md
-Grok to do | WO-WEB27 | supply web: how much salt a winter puts on the road
-           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB27.md
-           | -> dispatch/returns/WO-WEB27/Grok.md
+           | STILL OPEN 2026-12-31: two answers are in, Grok-try1.md and Grok.md. The second has the right paper (Hyttinen 2022, a truck tyre
+           | measured from -30 to +25 C) and no number. The number is what's left, so this order is not answered yet: don't pass over it
+           | Left: N per kN at two or more temperatures, with speed and load. Try the same author's thesis at KTH, 2022, "Truck tyre rolling
+           | resistance" (record diva-312831). If you can't open it, write BLOCKED and what stopped you
+           | -> dispatch/returns/WO-WEB20/Grok-2.md
+~~Grok to do | WO-WEB22 | supply web: fuel use against outside temperature~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB22.md~~
+~~           | -> dispatch/returns/WO-WEB22/Grok.md~~ RETURNED 2026-12-31 (OPT-IN, whole, percent only: 9 to 31% less fuel efficiency for 24 C colder, abstract depth; litres per 100 km still open; check beside it)
+~~Grok to do | WO-WEB27 | supply web: how much salt a winter puts on the road~~
+~~           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB27.md~~
+~~           | -> dispatch/returns/WO-WEB27/Grok.md~~ RETURNED 2026-12-31 (OPT-IN, whole: 4.14 tonnes of salt a lane-km, Wisconsin state highways, winter 2023-24, a mild one; check beside it)
 Grok to do | WO-COMP2 | check four papers on selection, archives and corpus weights at their source, then what each one shows (order by GLM)
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; open since 2026-12-10, on this board since 2026-12-30; not blind
            | Luna read the four at abstract depth: read the full texts where they are open, and say which ones you got
            | the order's heads are from that day: read main as it is now and give the commit you read
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md
            | -> dispatch/returns/WO-COMP2_Grok.md
+           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-COMP2_Grok-try1.md: step 1, at abstract depth, as Luna's return had it
+           | Left: steps 2 to 6, from the full texts of S2 (arXiv 1504.04909), S3 (2406.11794) and S4 (1703.03864), which are open. S1: BLOCKED
+           | if its full text won't open. One step is a full return. The path above is still free
 ```
 ## Grok look
 ```text
