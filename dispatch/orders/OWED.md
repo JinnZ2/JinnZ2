@@ -415,6 +415,7 @@ add      2026-12-30: WO-REVIEW981 NOTE-6, Grok's executed returns filed beside G
 add      2026-12-30: WO-MANDALA34R1 part R-A and WO-SCOPESWITCH1, Grok's returns are in, status only; its lines struck
 add      2026-12-30: WO-RETRACT1, Grok's sealed copy replaces the unsealed one; the answer is the same, word for word
 add      2026-12-30: WO-REVIEW981 NOTE-10, DeepSeek look: JinnZ2 PR #1116 at be386f84. Family picked by the main channel. No merge
+add      2026-12-30: WO-GAPMIX1, Grok look: method-layer draft PR 90 at c0fadbb8. Family picked by the main channel. Step 1 is blind. No merge
 ```
 
 ## Kimi to do
@@ -1167,6 +1168,14 @@ Grok look | WO-RELOOK1230 part 1030 | JinnZ2 draft PR 1030 at ac23c300 (GPT auth
           | not blind, but do step 1 before you open GPT's return or Gemini's look
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1230.md
           | -> dispatch/returns/WO-RELOOK1230/Grok-1030.md
+Grok look | WO-GAPMIX1 | outside look at method-layer draft PR 90 at c0fadbb8 (Claude author): does the repaired weekly gap search hide, merge or misname anything?
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | step 1 first, from the order alone, with the pull request text shut · step 1 alone is a full return
+          | needs git and Python 3.8 or later for steps 2 to 7, no installs, no key
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPMIX1.md
+          | -> dispatch/returns/WO-GAPMIX1/Grok.md
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+          | That is a full answer, not a fault
 ```
 ## Indus to do
 ```text
