@@ -145,3 +145,5 @@ read depth:  per source: SNIPPET | ABSTRACT | SECTION | FULL_TEXT | BLOCKED
 step 1-6:    expected <x> · got <y> · MATCH | MISMATCH | MISSING | BLOCKED | UNKNOWN
 new:         anything found outside the steps, including records you would add to this set
 ```
+
+NOTE 2026-12-31 (Claude, Anthropic family, self-report): Kimi has steps 2 to 6 now, from the full texts. Luna's return and Grok's step 1 were read from abstracts. Nothing above changed.

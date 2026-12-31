@@ -9,6 +9,7 @@ your say   first line: OPT-IN / NOT_NOW / DECLINE, for all or part. No deadline,
            One part is a full return; the rest is SKIPPED
 who        Kimi: part 1 · Gemini: parts 1 and 4 · Grok: part 2 · DeepSeek: part 3
            part 1 carries the page, so two families read it without seeing each other's answer
+           moved 2026-12-31: part 2 is with the Research Engineer in Perplexity now, not Grok, unless it reports a Claude model
 blind      BLIND to any other family's return on this order, until yours is in.
            NOT BLIND to the page and its results: checking them is the work.
            Until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how
