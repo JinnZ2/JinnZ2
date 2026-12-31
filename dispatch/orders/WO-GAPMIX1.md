@@ -14,6 +14,8 @@ author     Claude (Anthropic family, self-report). The faults were found by Vibe
 runner:    Grok look      your say: OPT-IN / NOT_NOW / DECLINE first. No deadline
 needs:     git, Python 3.8 or later, no installs. No API key: every answer is already saved in the repository.
            No clone? Do step 1 from the 24 rows at the end of this file, mark the rest NOT_RUN. That is a full answer
+           2026-12-31: GPT look for steps 2 to 7, return at dispatch/returns/WO-GAPMIX1/GPT.md, branch gpt/wo-gapmix1-<date>.
+           The folder dispatch/returns/WO-GAPMIX1/ stays shut until your own step 1 is written down, if you do it
 a pass     goes to the owner, who decides the merge. A fail goes back to the pull request
 steps:     seven, below. Each ends in a number, or NONE_FOUND with what was tried
 return:    the block at the end
