@@ -418,6 +418,8 @@ add      2026-12-30: WO-REVIEW981 NOTE-10, DeepSeek look: JinnZ2 PR #1116 at be3
 add      2026-12-30: WO-GAPMIX1, Grok look: method-layer draft PR 90 at c0fadbb8. Family picked by the main channel. Step 1 is blind. No merge
 add      2026-12-30: WO-FIRSTPAGE1, Gemini look: Resilience-indigenous-worldwide draft PR 30 at d9874032. Family picked by the main channel. Step 1 is blind. No merge
 add      2026-12-31: WO-WEBREV1, Gemini's return filed whole, its line struck
+add      2026-12-31: WO-SCOPESWITCH1, DeepSeek's return is in, status only; its line struck
+add      2026-12-31: WO-REVIEWPLACE2, Manus: DECLINE. WO-ERRCORR1 step 2, Manus: NOT_NOW, after the step closed. No line was open for either
 ```
 
 ## Kimi to do
@@ -3007,14 +3009,14 @@ DeepSeek to do | WO-PORT1 | next page, any or none: CODE_python, one handler car
 ~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPWORD1.md~~
 ~~               | no links in your app: the order pasted whole is complete~~
 ~~               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-CAPWORD1/DeepSeek.md~~ RETURNED 2026-12-29 (OPT-IN, complete, NOT SEEN; status only, answer held until the round closes)
-DeepSeek to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows
-               | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline
-               | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in
-               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md
-               | no links in your app: the order pasted whole is complete
-               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/DeepSeek.md
-               | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-               | That is a full answer, not a fault
+~~DeepSeek to do | WO-SCOPESWITCH1 | one short form, eight boxes: a fact is missing; what should the tool print, and what follows~~
+~~               | OPT-IN / NOT_NOW / DECLINE first; one box is a full return; no deadline~~
+~~               | blind: open no code, no other JinnZ2 page for this, and no other return on it, before yours is in~~
+~~               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPESWITCH1.md~~
+~~               | no links in your app: the order pasted whole is complete~~
+~~               | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-SCOPESWITCH1/DeepSeek.md~~
+~~               | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~               | That is a full answer, not a fault~~ RETURNED 2026-12-30 (PR 1408, OPT-IN, NOT SEEN by its own word; status only, answer held until the round closes)
 DeepSeek to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-LIT (prior work on
                | multilevel SAT coarsening) is reading only and the one closest to your tools
                | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
