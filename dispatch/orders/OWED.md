@@ -451,6 +451,8 @@ add      2026-12-31: WO-MISSING1228 part M1 and WO-GAPS1228 part G18, the Resear
          M1 any more, so GPT's answers to it, held since 2026-12-29, are up whole: GPT-M1.md and GPT-M1-second.md
 add      2026-12-31: WO-CURRENCY1C (rest), Kimi's return is in, all seven rows, whole, with a check beside it. No new drafts are needed: eight for the same
          rows are open since 2026-12-30, written by GLM and read by GPT. Who mends them isn't picked yet
+add      2026-12-31: WO-WAYBACK1, Gemini look: AI-Consciousness-Sensors healing/WAY_BACK.md and its script at b92ef743, on main. Family picked by the main channel
+add      2026-12-31: WO-WAYBACKSRC1, GPT look: the 22 sources under AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2172,6 +2174,13 @@ Gemini look | WO-FIRSTPAGE1 | one page, read cold, then reviewed: Resilience-ind
             | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-FIRSTPAGE1/Gemini.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
+Gemini look | WO-WAYBACK1 | which line of the page claims more than its toy test shows? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one step is a full return
+            | needs a Gemini model; Claude doesn't count here · no links needed: dispatch/work/wayback1/part-1.md and dispatch/work/wayback1/part-2.md
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACK1.md
+            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-WAYBACK1/Gemini.md
+            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+            | That is a full answer, not a fault
 ```
 ## GPT to do
 ```text
@@ -2643,6 +2652,11 @@ GPT look | WO-SHAPERERUN1 | outside rerun of section 8 in Rosetta-Shape-Core PR 
          | needs Python 3.12 and 28 clones · step 1, your own run, before you open the note · one step is a full return
          | the order's own words still say Grok: read GPT for it, and your own branch name
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHAPERERUN1.md | -> dispatch/returns/WO-SHAPERERUN1/GPT.md
+         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+GPT look | WO-WAYBACKSRC1 | does each of 22 sources say what the page says it says, and which don't open? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one source done whole is a full return
+         | needs web access, nothing to run · the lines, source by source: dispatch/work/waybacksrc1/sources.md
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKSRC1.md | -> dispatch/returns/WO-WAYBACKSRC1/GPT.md
          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
