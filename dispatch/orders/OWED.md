@@ -425,6 +425,7 @@ add      2026-12-31: WO-GAPS1228 G3, G13 and G23, Indus's return filed whole wit
          G13: its second paper is about the Antarctic Ice Sheet, and asking it about reservoirs was Claude's mistake
 add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G13, with its own question this time
 add      2026-12-31: WO-PAPERLINE1, Kimi look: a field that keeps each paper's own question beside it, draft PR 1415
+add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits only one of its two papers. Claude's mistake; the part stays open
 ```
 
 ## Kimi to do
@@ -3066,6 +3067,7 @@ DeepSeek to do | WO-SHAPECELL1 | when should a computer keep more than one round
 DeepSeek to do | WO-GAPS1228 parts G8, G11, G12 | measured energy efficiencies; two papers' own results; what China's export controls say today
                | OPT-IN / NOT_NOW / DECLINE first, per part; one part is a full return; no deadline; after what you already owe
                | blind: each part says how; answer before you open the pull request it names
+               | note 2026-12-31 under G11 in the order: its two papers need different questions. Read it before you start that part
                | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GAPS1228.md
                | -> dispatch/returns/WO-GAPS1228/DeepSeek-G<n>.md
                | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.

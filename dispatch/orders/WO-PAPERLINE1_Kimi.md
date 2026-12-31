@@ -28,7 +28,11 @@ page       Claude (Anthropic family, self-report) · 2026-12-31 · co-authored, 
    would start filling it in without looking?
 4. **Get round it.** Follow the field to the letter and still send a paper out with a wrong question. How short is the way? Can
    QUESTION LOST be used to drop a paper quietly?
-5. **Smaller or better.** Is there a shorter wording, or a check a script could do, that catches the same mistakes? Write it.
+5. **Two papers, one part.** In both faults found so far, two papers shared one part of an order, and one question was spread over
+   the two. The second is G11 in the same order, with its note on main. Should the rule be "one paper, one line, one question"? Try it
+   on the four orders: where does it mend something, where does it break up a question that needs two papers side by side, and what
+   does it add?
+6. **Smaller or better.** Is there a shorter wording, or a check a script could do, that catches the same mistakes? Write it.
 
 ```text
 G13        https://raw.githubusercontent.com/JinnZ2/JinnZ2/9bad1dbc0a7f44ec8532121e5f84a9dd92729fd8/dispatch/orders/WO-GAPS1228.md
