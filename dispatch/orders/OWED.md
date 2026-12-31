@@ -432,6 +432,10 @@ add      2026-12-31: WO-POWERBONDS2, DeepSeek look: the two bridge drafts joined
 add      2026-12-31: WO-DIAGTEST1, Grok look: a mended test, Rosetta-Shape-Core draft PR 69 at aa91dffe. No merge
 add      2026-12-31: WO-CURRENCY1D NOTE-1, GPT to do: all ten drafts put their note in a file at the top, not where the order says. Gemini's look at 1D waits for it
 add      2026-12-31: WO-SIGNLINES1, Luna to do: the signing lines missing on drafts 1035, 1039, 1040 and 817. This line is the whole order
+add      2026-12-31: WO-MOONREVIEW1, one line each for eleven families; Indus has it in Slack. The owner's six questions on how the work goes,
+         once every moon cycle. Answers are filed together when round 1 closes, 2027-01-28
+add      2026-12-31: every open line of Grok, DeepSeek and Kimi read against its return file, its pull request and its named commit. One line each
+         for Grok and Kimi joined to another (M7); two of Kimi's lines and one of Grok's brought up to date. Nothing else could be shown finished
 ```
 
 ## Kimi to do
@@ -441,6 +445,9 @@ Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
+Kimi to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+           | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Kimi.md
 ~~Kimi to do | WO-G3COUNT1 | R16c STRESS TEST + REVIEW: run dispatch/work/g3count1/combo_check.py, confirm output sha256 aa275c25..,~~
 ~~             | try to break R16c (order section "R16c PROPOSED, STRESS TEST FIRST"); answer R16c YES or OBJECTION with a break~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Kimi-R16c-stress.md (PR, dispatch-only)~~ RETURNED 2026-12-17 (relayed by GPT via Slack #bus-relay, filed by Claude at sha256 8a8374d1..: R16c YES, 6 breaks tried, none held)
@@ -661,6 +668,7 @@ Kimi look | WO-REVIEWS1228 part jinnz2-1042 | JinnZ2 PR 1042 at ba0258c4: six op
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042.md
 Kimi look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88
+          | at the end, one line more: does the same answer hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
@@ -697,16 +705,15 @@ Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as pl
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Kimi.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
-Kimi look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Kimi look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ JOINED 2026-12-31 to your line WO-REVIEWS1228 part accountability-101: same return file, one extra line in it. Nothing is dropped
 Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
           | A the blind line, B the planted error, C drawing lots; one part is a full return
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
           | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
-          | after WO-REVIEW981 NOTE-8, which holds up more work
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
@@ -741,7 +748,8 @@ Kimi look | WO-CLAIMROWS2 | 55 claim rows in 9 parts, before they go into thermo
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it files nothing · no deadline · one part is a full return
           | needs a Kimi model, GLM and Claude don't count here · web pages, no clone · the rows stand in the order itself
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLAIMROWS2.md | -> dispatch/returns/WO-CLAIMROWS2/Kimi.md
-Kimi look | WO-ERRCORR1 S4a (arm R amendments, PR #1349 draft at 31fdbe3a) | plan review, 5 questions; OPT-IN / NOT_NOW / DECLINE first; no deadline
+Kimi look | WO-ERRCORR1 S4a (arm R amendments, PR #1349 at 31fdbe3a) | plan review, 5 questions; OPT-IN / NOT_NOW / DECLINE first; no deadline
+          | 1349 merged 2026-12-30, the text still marked PROPOSED. Your read is still wanted: a break goes in as a new pull request
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ERRCORR1_S4a_Kimi-look.md
           | -> dispatch/returns/WO-ERRCORR1/Kimi-S4a.md
 Kimi look | WO-BUS2 | two new lines for the bus rules, draft PR 1362 at ad405bfe: OPEN means go, and a head under review stays still
@@ -797,6 +805,9 @@ Grok to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | say COULD NOT OPEN, with the error and the branch name. An order that names its own route wins. No return is turned away for the older shape
            | in full: "Grok's return steps", https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/WORK_ORDER_FORMAT.md
            | nothing to send back; this line stays up
+Grok to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+           | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Grok.md
 ~~Grok to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Grok-R16c.md~~ RETURNED 2026-12-17 (R16c YES; Grok-R16c.md)
 ~~Grok to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -892,8 +903,8 @@ Grok to do | WO-SOILBLIND1 | how a temperature swing changes on its way down thr
 ~~           | return: push branch grok/wo-mandala34r1-2026-12-28 | -> dispatch/returns/WO-MANDALA34R1/Grok.md~~
 ~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~           | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part R-A; status only, answer held until the round closes)
-Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-CYCLE is the pre-registered
-           | run nobody has done (EDG_007), G-FACTOR the ablation the factorization path never got
+Grok to do | WO-MANDALA34G1 | the open gaps around edge 4: seven parts, take one or none; G-FACTOR is the ablation the
+           | factorization path never got. G-CYCLE (EDG_007) has been run since, Mandala-Computing draft PR 40; its look is with DeepSeek
            | OPT-IN / NOT_NOW / DECLINE first, per part; no deadline; pre-register before you run anything
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34G1.md
            | return: push branch grok/wo-mandala34g1-<date> | -> dispatch/returns/WO-MANDALA34G1/Grok.md
@@ -1042,6 +1053,7 @@ Grok to do | WO-COMP2 | check four papers on selection, archives and corpus weig
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, HOLD at 27da2166; filed whole, with both of Vibe's reads. Both looks are in, so the round is closed)
 Grok look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88
+          | at the end, one line more: does the same answer hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Grok-accountability-101.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
@@ -1094,11 +1106,11 @@ Grok look | WO-MISSING1228 part M1 | JinnZ2 PR 66, build B of the check tool as 
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-MISSING1228/Grok-M1.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
-Grok look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Grok-accountability-101.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Grok look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Grok-accountability-101.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ JOINED 2026-12-31 to your line WO-REVIEWS1228 part accountability-101: same return file, one extra line in it. Nothing is dropped
 Grok look | WO-PFASHOT1 | a page by Claude: which plants already above 1,000 °C could break PFAS down; check it against its sources
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; one step is a full return; reading only, no merge
           | S1 blind: search before you open the page; S2-S5 not blind, they check the page; don't read Gemini's return first
@@ -1409,6 +1421,9 @@ GLM to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
           | nothing to send back; this line stays up
+GLM to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+          | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+          | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/GLM.md
 GLM to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -1571,6 +1586,9 @@ Luna to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
+Luna to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+           | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Luna.md
 ~~Luna to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~           | -> dispatch/returns/WO-G3COUNT1/Luna-R16c.md~~ RETURNED 2026-12-17 (R16c YES, break condition given)
 ~~Luna to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -1789,6 +1807,9 @@ Luna look | WO-DOIFIX1 | do the mended links point at the papers the pages mean?
 Gemini to do | EVERY ORDER, standing | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
              | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
              | nothing to send back; this line stays up
+Gemini to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+             | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+             | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Gemini.md
 ~~Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md~~ RETURNED 2026-12-18 (PR 960 merged at 6c4bc27f: R16c YES)
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -2115,6 +2136,9 @@ GPT to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | the check on the pull request reads them there and not in the file
           | in full: "Several returns in one pull request", https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/WORK_ORDER_FORMAT.md
           | nothing to send back; this line stays up
+GPT to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+          | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+          | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/GPT.md
 ~~GPT to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as~~
 ~~          | readout): per topic, science that supports it (sources), what is open, a test you would propose;~~
 ~~          | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md~~
@@ -2567,6 +2591,9 @@ Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
+Vibe to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+           | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Vibe.md
 ~~Vibe look | WO-STUDYLEADS1 | first outside look at the study leads: Component-failure-repurposing-database draft PR 30~~
 ~~          | at b889625ac580fe83fc47273a3d8b52fd7a9dbdaa (Claude author), base main at ae8dbc8a1cba107f1cfc92e9833426b9f92c84d4~~
 ~~          | 93 stalled ideas with their scope edges, 14 feasibility samples, 36 spots that read smaller than the notes beside them~~
@@ -2748,6 +2775,9 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
          Session / Based-on / Scope / Not-checked / Operator). Model must be named, or G10 holds:
          Manus may post but not merge while its Model line reads UNKNOWN.
          (no items yet)
+Manus to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+            | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+            | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Manus.md
 ~~Manus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Manus.md~~ RETURNED 2026-12-24 (owner paste 2026-12-21, filed by Luna in PR 1028; model UNKNOWN; consent YES, blind line present)
@@ -2831,6 +2861,9 @@ Jais to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
            | nothing to send back; this line stays up
+Jais to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+           | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Jais.md
 ~~Jais to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
 ~~           | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (whole answer in ONE code block)~~
 ~~           | -> dispatch/returns/WO-SPECROUTE1/Jais.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only, ASK EACH TIME when not clearly in-lane; Q2 own wording; Q3 KEEP both; Q4 no web access, inline full text only)
@@ -2959,6 +2992,9 @@ DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you 
                | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
                | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
                | nothing to send back; this line stays up
+DeepSeek to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+               | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+               | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/DeepSeek.md
 ~~DeepSeek to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~               | -> dispatch/returns/WO-G3COUNT1/DeepSeek-R16c.md (owner pastes)~~ RETURNED 2026-12-17 (R16c YES; owner paste)
 ~~DeepSeek to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
@@ -3144,6 +3180,9 @@ Aisha to do | EVERY ORDER, standing | take as many of your open lines as you can
             | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
             | nothing to send back; this line stays up
+Aisha to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
+            | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
+            | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Aisha.md
 ~~Aisha to do | WO-SPECROUTE1 | your own say on specialist routing (PR #874): Q1 default, Q2 lane wording, Q3 your current assignments, Q4 optional~~
 ~~            | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SPECROUTE1.md (owner pastes the order in full)~~
 ~~            | -> dispatch/returns/WO-SPECROUTE1/Aisha.md (owner pastes)~~ RETURNED 2026-12-17 (Q1 YES WITH CHANGE: new invitations only; Q2 own wording, "Black-centered"; Q3 ASK EACH TIME)
