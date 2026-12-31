@@ -417,6 +417,7 @@ add      2026-12-30: WO-RETRACT1, Grok's sealed copy replaces the unsealed one; 
 add      2026-12-30: WO-REVIEW981 NOTE-10, DeepSeek look: JinnZ2 PR #1116 at be386f84. Family picked by the main channel. No merge
 add      2026-12-30: WO-GAPMIX1, Grok look: method-layer draft PR 90 at c0fadbb8. Family picked by the main channel. Step 1 is blind. No merge
 add      2026-12-30: WO-FIRSTPAGE1, Gemini look: Resilience-indigenous-worldwide draft PR 30 at d9874032. Family picked by the main channel. Step 1 is blind. No merge
+add      2026-12-31: WO-FROGRECORDS2, GPT look: version 2 of the frozen frog records page, study-aperture main at f83f8678, corrected after Grok's and Vibe's looks
 ```
 
 ## Kimi to do
@@ -2511,6 +2512,9 @@ GPT look | WO-ORBITS5 | outside look at orbital-phycom PR 20 at ce1c4c36 (Claude
 ~~         | Gemini and Claude don't count here, each wrote one · do step 1 before you open either pull request's page · one step is a full return~~
 ~~         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-POWERBONDS1_GPT.md~~
 ~~         | -> dispatch/returns/WO-POWERBONDS1/GPT.md~~ RETURNED 2026-12-30 (REVIEW_FAIL for both drafts)
+GPT look | WO-FROGRECORDS2 | outside look at version 2 of the frozen frog records page, study-aperture main at f83f8678 (Claude author): does it say what its sources say, and no more?
+         | OPT-IN / NOT_NOW / DECLINE first, for all or part · steps R1 to R5 · one step is a full return · no deadline · needs web access, nothing to run
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FROGRECORDS2.md | -> dispatch/returns/WO-FROGRECORDS2/GPT.md
 GPT look | WO-STUDYWATCH4 GPT | page check of the weekly study watch 2026-12-30 on main at 51528f38 (Claude author): which row's fill condition does its paper not meet?
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it decides nothing, a person audits · one row checked whole is a full return · no deadline
          | open each hit's own page: numbers, the "does not show" line, the direction against its fill; 9 partial rows first, then 1 confirms open, then 22 bounds
