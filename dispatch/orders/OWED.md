@@ -429,7 +429,7 @@ add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits onl
 add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
 add      2026-12-31: WO-WEB20, WO-WEB22 and WO-WEB27, Grok's three returns filed whole. 22 and 27 struck. 20 stays open for the number, with a new path
 add      2026-12-31: WO-COMP2, Grok's step 1 filed whole as a first try. The line stays open for steps 2 to 6 from the full texts
-add      2026-12-31: WO-SCOPEMOVES1, method-layer draft PR 91 at 4ccc5d5d: Kimi's review is in, filed whole, CHANGES REQUESTED. It came before an order was posted. Next: a recheck of version 6
+add      2026-12-31: WO-SCOPEMOVES1, method-layer draft PR 91 at 4ccc5d5d: Kimi's review is in, filed whole, CHANGES REQUESTED. It came before an order was posted. Next: a recheck of version 6, WO-SCOPEMOVES2, Kimi look, at 7dfbac4a
 add      2026-12-31: WO-POWERBONDS2, DeepSeek look: the two bridge drafts joined into one, PR 121 at feb4d575. No merge
 add      2026-12-31: WO-DIAGTEST1, Grok look: a mended test, Rosetta-Shape-Core draft PR 69 at aa91dffe. No merge
 add      2026-12-31: WO-CURRENCY1D NOTE-1, GPT to do: all ten drafts put their note in a file at the top, not where the order says. Gemini's look at 1D waits for it
@@ -802,6 +802,10 @@ Kimi look | WO-EQFILL2 | outside look at Rosetta-Shape-Core PR 67 at fdc86bbe (C
           | question 1 first, by the script in the order; keep the pull request, the notes and dispatch/returns/WO-EQFILL1/ shut until then
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-EQFILL2_Kimi.md | -> dispatch/returns/WO-EQFILL2/Kimi.md
+Kimi look | WO-SCOPEMOVES2 | does version 6 of the scope moves page answer your review, and does it break anything new? method-layer draft PR 91 at 7dfbac4a (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | three steps, any one is a full return · not blind, and the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES2.md | -> dispatch/returns/WO-SCOPEMOVES2/Kimi.md
 ```
 ## Grok to do
 ```text
