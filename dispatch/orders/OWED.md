@@ -423,6 +423,7 @@ add      2026-12-31: WO-SCOPESWITCH1, DeepSeek's return is in, status only; its 
 add      2026-12-31: WO-REVIEWPLACE2, Manus: DECLINE. WO-ERRCORR1 step 2, Manus: NOT_NOW, after the step closed. No line was open for either
 add      2026-12-31: WO-GAPS1228 G3, G13 and G23, Indus's return filed whole with a check beside it; its line struck. The order has a note beside
          G13: its second paper is about the Antarctic Ice Sheet, and asking it about reservoirs was Claude's mistake
+add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G13, with its own question this time
 ```
 
 ## Kimi to do
@@ -1304,6 +1305,10 @@ Indus to do | EVERY ORDER, standing | take as many of your open lines as you can
 ~~            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md~~
 ~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; status only on the board, answer held until the round closes)
+Indus to do | WO-ICEFLOOR1 | an Antarctic paper asked its own question: how much ice loss is already committed, and does any coastal code build for it?
+            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind; replaces the second half of WO-GAPS1228 G13
+            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ICEFLOOR1.md
+            | return: Slack #bus-relay, one file, your usual steps | -> dispatch/returns/WO-ICEFLOOR1/Indus.md
 Indus to do | WO-GLYPHREAD1 | WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Indus.md
 ~~Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
