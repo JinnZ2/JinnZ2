@@ -483,4 +483,138 @@ Sources read at source for section 12, 2027-01-01:
 - Alaska Energy Authority:
   https://www.akenergyauthority.org/Portals/0/What%20We%20Do/Renewable%20Energy%20and%20Energy%20Efficiency/Electric%20Vehicles/AKEVWG/2024.03.22%20EV%20Cold%20Weather%20Data%20Collection%20and%20Results%20Presentation.pdf
 
+## 13. Semi idle fuel burn at deep cold (2027-01-01, per the owner's direction)
+
+Direction (2027-01-01, 05:22 CST, owner text): "Search the semi's idle
+fuel burn at deep cold". Scope: the owner's O9 term for a stopped or
+holding semi - how much fuel per hour the engine burns to keep the
+vehicle's homeostasis running in cold, and what that implies for how long
+a tank of fuel holds heat.
+
+13.1 Coldest measured idle data found: Rutgers/NJDOT study
+(FHWA-NJ-2006-014, read at source 2027-01-01). Five trucks, dynamometer,
+three ambient temperatures, two idle speeds, heater operation. OBSERVED:
+
+- 600 rpm: 0 F = 0.53 gal/hr; 65 F = 0.46 gal/hr; 90 F = 0.57 gal/hr.
+- 1200 rpm: 0 F = 1.16 gal/hr; 65 F = 1.07 gal/hr; 90 F = 1.37 gal/hr.
+- Average across all trucks and temperatures: 0.52 gal/hr at 600 rpm,
+  1.20 gal/hr at 1200 rpm.
+
+Reading, DERIVED: at 0 F the low-idle burn is 0.07 gal/hr above the 65 F
+value - about 15 percent. Cabin heat at low idle rides on waste heat; the
+cold penalty at low idle is small. The large cold effect is idle SPEED:
+fast idle at 0 F burns 2.2 times the low-idle rate.
+
+13.2 Real-world fleet idle rates (Frey and Kuo, Journal of the Air and
+Waste Management Association 2009, read at source 2027-01-01). In-use
+trucks, portable emission measurement. OBSERVED:
+
+- Fleet A: mean 0.55 gal/hr at about 601 rpm; 95 percent range
+  0.40-0.63 gal/hr.
+- Fleet B: mean 0.51 gal/hr at about 690 rpm; 95 percent range
+  0.25-1.00 gal/hr.
+- Average fuel use varied 0.47-0.65 gal/hr (Fleet A) and 0.46-0.58
+  (Fleet B) across temperatures.
+- At moderate to low temperature, the base-engine fuel rate at 600 rpm was
+  relatively insensitive to ambient temperature (Fleet A); Fleet B showed
+  highest rates at temperature extremes.
+- APU fuel use 0.24-0.41 gal/hr.
+
+13.3 Environmental-chamber extended idle (EPA/TTI data used in EPA's
+MOVES extended-idle rates, presented 2017, read at source 2027-01-01).
+Fifteen tractors, model years 2005-2012, soaked overnight 12 hours with
+no preconditioning, idled until emissions stabilized; cold condition
+30 F with the heating system on. OBSERVED: EPA adopted a single
+stabilized extended-idle CO2 rate of 7,151 g/hr for all 2007+ trucks,
+with no cold/hot split. Two of the cold tests ran above 1,000 rpm because
+the engine's cold ambient protection strategy raised idle speed by itself.
+DERIVED: 7,151 g CO2/hr at about 10,180 g CO2 per gallon of diesel is
+about 0.70 gal/hr, stabilized, chamber-cold with heater.
+
+13.4 Standard planning rates, for scale (primary government sources, read
+at source). OBSERVED:
+
+- EPA/NHTSA heavy-duty Phase 2 rule: main-engine idle adopted at 0.8
+  gal/hr (ACEEE argued 0.47).
+- DOE Alternative Fuels Data Center: idling 0.6-1.5 gal/hr depending on
+  load; diesel-fired heater (heat only) 0.04-0.08 gal/hr; APU 0.2-0.5.
+- Argonne ANL/ESD-43: about 1 gal/hr with HVAC operating, 5 bhp load at
+  1,000 rpm (TMC 1995), about 128,500 Btu/h.
+- Argonne idling worksheet: tractor-semitrailer, class 8: 0.64 gal/hr no
+  load, 1.15 gal/hr with load (TMC).
+- Argonne lists the three winter reasons drivers idle: heat or cool the
+  cab, keep the fuel warm, keep the engine warm for restart.
+
+13.5 Manufacturer cold-idle behavior and the damage terms (read at
+source). OBSERVED:
+
+- PACCAR MX-13 maintenance recommendations: prolonged low idle rpm, high
+  idle time at low ambient temperatures, and low coolant temperature can
+  damage the engine and aftertreatment. If a truck must be idled in cold
+  ambient, raise engine speed to 1,000 rpm until the cab is warm and
+  coolant reaches at least 150 F, then reduce to 850 rpm; extended idling
+  in extreme cold may require more than 850 rpm.
+- Cummins (via ORNL owner's-manual summary): ECM raises low idle from
+  700 to as high as 875 rpm when coolant is below 158 F.
+- Navistar 13L: cold ambient protection raises low idle from 600 to as
+  high as 1,000 rpm.
+- Navistar manual: 3 to 5.5 liters (0.75 to 1.5 gallons) of fuel per hour
+  at idle.
+
+Note against the owner's damage frame: at deep cold the engine control
+itself forces fast idle (roughly doubling fuel burn, 13.1), and the
+manufacturer-documented engine and aftertreatment damage at cold comes
+from prolonged LOW idle with low coolant temperature - the cold edge
+punishes both stopping and idling too low.
+
+13.6 Homeostasis duration, DERIVED (tank size is the owner's number;
+rates are the measured ones above). Hours of engine idle heat per full
+tank = tank gallons divided by gal/hr:
+
+- 150 gal: 283 h (about 11.8 days) at 0.53; 129 h (5.4 days) at 1.16.
+- 200 gal: 377 h (about 15.7 days) at 0.53; 172 h (7.2 days) at 1.16.
+- 300 gal: 566 h (about 23.6 days) at 0.53; 259 h (10.8 days) at 1.16.
+- Diesel-fired bunk heater, heat only, 0.04-0.08 gal/hr: 200 gal holds
+  2,500-5,000 h, about three to seven months.
+
+Against the passenger-BEV term in section 12.3 (60 kWh held a 72 F cabin
+about 15 h at 0 F): the semi's engine-idle heat reservoir is roughly 25
+to 100 times longer per tank, and the bunk heater's is far longer still.
+The semi's stationary homeostasis at deep cold is fuel-limited, not
+heat-limited - waste heat at idle exceeds cabin demand, which is why the
+measured cold penalty at low idle is only about 15 percent (13.1).
+
+13.7 Voids. No measured idle fuel rate below 0 F (about -18 C) was found;
+at -30 C the rate is void. The owner's tank size, idle rpm strategy, and
+bunk-heater fit are owner-known, not assumed. Semi battery and parasitic
+drain at deep cold, diesel gelling and DEF freezing rates at sustained
+deep cold were not searched this pass. The 15 percent low-idle cold
+penalty is measured at 0 F; extrapolating it to -30 C is not supported by
+anything read here.
+
+13.8 Applied to the ledger, 2027-01-01: O9 gains the semi idle term -
+measured 0.46-0.57 gal/hr low idle across 0-90 F, 1.16 gal/hr fast idle
+at 0 F, engine idle heat duration in days per tank, bunk-heater duration
+in months. O9 stays open; below 0 F and the two biology skill gaps
+(sections 11, 12.6) remain the open terms.
+
+Sources read at source for section 13, 2027-01-01:
+
+- Rutgers/NJDOT:
+  https://www.nj.gov/transportation/business/research/reports/FHWA-NJ-2006-014.pdf
+- Frey and Kuo, JAWMA 2009:
+  https://www.tandfonline.com/doi/full/10.3155/1047-3289.59.7.857
+- EPA/TTI extended idle and APU rates:
+  https://www.epa.gov/sites/default/files/2017-01/documents/emission-rates-extended-idle-aux-power-units.pdf
+- DOE AFDC, long-haul truck idling:
+  https://afdc.energy.gov/files/u/publication/hdv_idling_2015
+- Argonne ANL/ESD-43:
+  https://www.osti.gov/servlets/purl/771201
+- Argonne idling worksheet:
+  https://www.anl.gov/sites/www/files/2018-02/idling_worksheet.pdf
+- PACCAR MX-13 maintenance recommendations:
+  https://partsandservice.peterbilt.com/img/pb/guides/MX_Maintenance_Recommendations_Paccar_MX_Engine.pdf
+- ORNL summary of OEM idling recommendations:
+  https://info.ornl.gov/sites/publications/files/pub61263.pdf
+
 Agent: Perplexity Computer (GLM 5.3, self-report), thread bdf3cfc9-8790-4583-8de1-84ebe16b438a
