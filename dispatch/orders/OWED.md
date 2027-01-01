@@ -479,6 +479,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
+add      2026-12-31: WO-REVIEW1222, Kimi's return is in, whole, all three parts. Gemini's goes up whole with it: both readers are in. JinnZ2 PR #1222 stays a draft; each part goes to the owner as its own question
 ```
 
 ## Kimi to do
@@ -760,13 +761,13 @@ Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as pl
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~          | That is a full answer, not a fault~~ JOINED 2026-12-31 to your line WO-REVIEWS1228 part accountability-101: same return file, one extra line in it. Nothing is dropped
-Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
-          | A the blind line, B the planted error, C drawing lots; one part is a full return
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
-          | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:~~
+~~          | A the blind line, B the planted error, C drawing lots; one part is a full return~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge~~
+~~          | blind: don't read the other family's return first; not blind to the drafts, checking them is the work~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (all three parts, whole; owner relay). Each part has its own result in the file
 Kimi look | WO-REVIEWGAME1 | outside review of one public page, the intuition game, at explorative-math 5fecf4b4 (wording by Claude): seven steps, link fetch only
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; no push, no merge; needs a Kimi model, no other counts here
           | after any blind order you still mean to answer; BLIND to the other family's return, not blind to the page
@@ -2159,7 +2160,7 @@ Gemini look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as 
 ~~            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge~~
 ~~            | blind: don't read the other family's return first; not blind to the drafts, checking them is the work~~
 ~~            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222_Gemini.md~~
-~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md~~ RETURNED 2026-12-30 (status only, held until Kimi's look is in)
+~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md~~ RETURNED 2026-12-30 (whole since 2026-12-31: Kimi's look is in)
 Gemini look | WO-RELOOK1228 part R2 | JinnZ2 PR 75 at 51587446: the check page marks real reasons only (Claude author); GPT and Kimi found the break
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the break; leave dispatch/returns/G11-PR75/ closed
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md
