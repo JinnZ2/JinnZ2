@@ -478,6 +478,7 @@ add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files 
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
+add      2026-12-31: WO-MANUSREV1, Kimi's return is in, status only. File a is skipped by the order's own rule and can come later. No placeholder mark comes off yet
 ```
 
 ## Kimi to do
@@ -749,11 +750,11 @@ Kimi look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: pilot r
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L3.md
           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
           | That is a full answer, not a fault
-Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3b, 4
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Kimi.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3b, 4~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Kimi.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (parts 1, 2, 3b and 4, file a skipped by the order's rule; status only, held until Grok's and Gemini's reads are in)
 ~~Kimi look | WO-MISSING1228 part M7 | same clone note as WO-REVIEWS1228 part accountability-101, in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4): one extra line in that return~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md~~
