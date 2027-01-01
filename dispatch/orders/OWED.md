@@ -1741,7 +1741,7 @@ GLM to do | WO-MOMRPULL1 NOTE-1 | for Perplexity, who owns the branch: no check 
 GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note (O8) and on ledger rows S1, O8 and O9, as they stand in draft PR 1476 at d1748899
           | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only · not blind: your own page, questions and not findings · one answered step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERRANGE1.md | -> dispatch/returns/WO-WINTERRANGE1/GLM.md
-GLM to do | WO-IDLEBURN1 | seven short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at d1748899
+GLM to do | WO-IDLEBURN1 | eight short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at d1748899
           | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading, and one web search · not blind: your own work, questions and not findings · one answered step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDLEBURN1.md | -> dispatch/returns/WO-IDLEBURN1/GLM.md
 ```
