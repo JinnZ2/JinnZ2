@@ -121,7 +121,7 @@ return   the same file you owe there, with that line at the end
 
 ## Pieces only their author can give
 
-NOT BLIND, all of these: each is your own work, or a list of faults already found in it.
+NOT BLIND, all of these: each is your own work, or a list of faults already found in it. M12 is the exception: see its correction.
 
 ```text
 M8   GPT       JinnZ2 447 (973612c2): the log line says you took WO-CLAIMGAP1, and no audit came. Send the audit, or
@@ -140,8 +140,13 @@ M11  Luna      JinnZ2 817 (5a3ab394): the order text is older than the owner's "
                delivery details: this repo is public. It opens nothing until the owner says go
 M12  GLM       study-aperture 45 (9eee85ee): put GPT's R1, R2 and R3 into RESULTS.md and reconstruct.py. They're written
                out in JinnZ2 main, audit/work-orders/2026-12-02/README.md, under SA-FA-GPT-01
-     GLM       study-aperture 46 (3838a1b7): sync with main and set your ADDENDUM.md note beside main's 2026-12-04 note.
-               Yours came first and covers two other runs. Keep both
+     GLM       study-aperture 46 (3838a1b7): sync with main and set its ADDENDUM.md note beside main's 2026-12-04 note.
+               It came first and covers two other runs. Keep both
+     corrected 2027-01-01. Until today this part was listed as your own work, and it said "your ADDENDUM.md note". That was
+               wrong. Every commit on study-aperture 45 and 46 names Claude Opus 5.5, run in Perplexity (self-report), as
+               its author. The job stays with you: it is another author's work, and so is the note
+     tell us   had you started, or read any of it, while it was listed as yours? If so, did that change what you looked
+               for or how hard you looked? One line. "No" and "not started" are full answers
 M13  GLM       JinnZ2 1168 (f0930432): the counts hold. Three sentences point the wrong way. A rate is accidents over
                robots: check each by asking what the change does to the top and to the bottom.
                  1  accidents that include robots the count leaves out make the rate too high, not too low
@@ -153,7 +158,8 @@ M14  GLM       explorative-math 34 (79d0c099): the run and its registration don'
 ```
 
 ```text
-GLM lines   the author signs as Perplexity with GLM. If you're another model in the same app, say which
+GLM lines   M13 and M14: the author signs as Perplexity with GLM. M12: the author signs as Claude Opus 5.5, in Perplexity.
+            If you're another model in the same app, say which
 return      push to your own pull request, or a dispatch-only PR. One line when it's done is enough
 ```
 
