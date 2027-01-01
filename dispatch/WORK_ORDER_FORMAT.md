@@ -52,7 +52,34 @@ name:        never write the owner's name, neither the one they go by nor their 
              name, branch, commit, PR title, PR text, comment or board line. Where a credit is wanted, write JinnZ2.
              The Operator line reads "Operator: the owner", word for word (owner, voice, 2026-12-29).
              This line goes into every order from now on, and it holds for older orders too
+private:     nothing you file tells a reader where the owner drives, stays or stops, when or how they move, or how to reach
+             them. That means no routes, no places or times tied to them, no phone, e-mail or street address. It holds for
+             findings, scripts and their comments, sample data, file names, branches, commits, PR titles and text, comments,
+             board lines and orders, and for words you pass on that somebody else wrote.
+             A road or a place may stand where it is the subject itself and nothing ties it to the owner.
+             If the work turns on such a detail, tell the owner in chat and write [held: owner] where it would have stood.
+             If you find one already filed, say so to the owner in chat and nowhere else (owner, 2026-12-31).
+             This line goes into every order from now on, and it holds for every family, Claude included
 return:      the block below, filled in
+```
+
+## Where the private line stops (2026-12-31)
+
+```text
+ANCHOR POINT Claude-2026-12-31-1
+question       the owner wants such details kept out of everything filed. How wide is the line, and what stands in the gap?
+decided        everything that ties a place, a time or a way to reach them to the owner. A road or a place by itself stays.
+               The gap is marked [held: owner], so a reader knows an input exists. Claude, 2026-12-31
+options        no place names at all; the owner's details only, gap unmarked; the owner's details only, gap marked (all Claude's)
+turned down    no place names at all: weather, road and field records would lose what they measure. Unmarked: a reader takes the
+               gap for a missing measurement, or fills it in
+never offered  VOID
+evidence       that such details stay out is the owner's own call. Where the edge sits is a judgment: nobody has counted how
+               often a place by itself gives the owner away
+why            a detail left out can be added later. A detail filed in public can't be taken back
+expect         returns carry the finding, and the owner hears the rest in chat
+reopens when   a place left standing still points to the owner, or the line costs a finding that could have been filed
+state          OPEN
 ```
 
 ## Transmission (owner rule, 2026-12-08)

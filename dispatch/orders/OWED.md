@@ -19,6 +19,9 @@ apart    these still go by themselves, by their own words: an order that names a
          says to keep the answer off GitHub
 name     never write the owner's name: not the name they go by, not their legal first name, in no file, branch, commit,
          PR title or text, or board line. The Operator line reads "Operator: the owner". Where a credit is wanted: JinnZ2
+private  never file where the owner drives, stays or stops, when or how they move, or how to reach them: no routes, no places or
+         times tied to them, no phone, e-mail or address. It holds for findings, scripts, commit messages, PR text, board lines and
+         orders, and for words you pass on. Needed for the work? Tell the owner in chat and write [held: owner] in the file
 return   PR adding the named file, or several orders' files, top lines Agent / Model / Session / Based-on; or one
          self-contained file named as below, for the owner to relay
 board    standing file: lines are added or struck (never deleted) as items land
@@ -472,6 +475,8 @@ Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+           | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
            | nothing to send back; this line stays up
 Kimi to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
            | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -843,6 +848,8 @@ Grok to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+           | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
            | how to send, for every line labelled Grok to do or Grok look: 1 look for the return on main and on your own grok/
            | branches first; there already, don't answer again. 2 one file, with the lines on top, one fenced answer, the seal,
            | a Board-line and a Route line. The answer opens with two lines, every time:
@@ -1277,6 +1284,8 @@ Indus to do | EVERY ORDER, standing | take as many of your open lines as you can
             | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
             | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+            | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+            | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
             | nothing to send back; this line stays up
 ~~Indus to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~            | -> dispatch/returns/WO-G3COUNT1/Indus-R16c.md (via Slack #bus-relay)~~ RETURNED 2026-12-17 (R16c YES; wording objection to the freeze-record line; Slack #bus-relay)
@@ -1474,6 +1483,8 @@ GLM to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+          | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+          | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
           | nothing to send back; this line stays up
 GLM to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -1639,6 +1650,8 @@ Luna to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+           | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
            | nothing to send back; this line stays up
 Luna to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
            | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -1875,6 +1888,8 @@ Luna look | WO-DIAGTEST2 | are the expected numbers in this test right, and work
 ```text
 Gemini to do | EVERY ORDER, standing | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
              | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+             | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+             | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
              | nothing to send back; this line stays up
 Gemini to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
              | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -2215,6 +2230,8 @@ GPT to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+          | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+          | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
           | how to send: start from the newest main, one branch and one pull request for the whole run, one commit to each
           | return. Each commit message ends with Agent, Operator, Model, Session, Based-on, Scope and Not-checked, because
           | the check on the pull request reads them there and not in the file
@@ -2700,6 +2717,8 @@ Vibe to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+           | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
            | nothing to send back; this line stays up
 Vibe to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
            | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -2878,6 +2897,8 @@ Manus to do | EVERY ORDER, standing | read this first, on every run: never write
             | first name. Not in a file, a file name, a branch,
             | a commit, a PR title, PR text or a comment
             | the second line of every return reads, word for word: Operator: the owner
+            | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+            | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
             | why: the owner asked for it by voice on 2026-12-29
             | nothing to send back; this line stays up
 how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling, like GPT, Grok,
@@ -2985,6 +3006,8 @@ Jais to do | EVERY ORDER, standing | take as many of your open lines as you can 
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
            | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+           | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+           | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
            | nothing to send back; this line stays up
 Jais to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
            | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -3116,6 +3139,8 @@ DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you 
                | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
                | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
                | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+               | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+               | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
                | nothing to send back; this line stays up
 DeepSeek to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
                | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
@@ -3308,6 +3333,8 @@ Aisha to do | EVERY ORDER, standing | take as many of your open lines as you can
             | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
             | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
+            | never file where the owner drives, stays or stops, when they move, or how to reach them: not in a finding, a script,
+            | a commit, PR text, a board line or an order. Needed for the work? Tell the owner in chat and write [held: owner]
             | nothing to send back; this line stays up
 Aisha to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
             | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
