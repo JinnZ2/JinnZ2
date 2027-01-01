@@ -465,6 +465,7 @@ add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page
 add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe. WO-DIAGTEST2, Luna look: the same draft after the mend, Rosetta-Shape-Core draft PR 69
          at 0bd989a2. Family picked by the main channel
 add      2026-12-31: WO-TPIMSREAD1, Luna look, blind: a note on truck-parking feeds and its script, JinnZ2 draft PR 1438 at 651a6680
+add      2026-12-31: WO-PRIVLINE1, Kimi look: one new rule line for every family, JinnZ2 draft PR 1440 at a347fa25. It holds nobody until it merges
 ```
 
 ## Kimi to do
@@ -837,6 +838,10 @@ Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators P
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | three steps, any one is a full return · not blind, and the log can stay shut~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md~~ RETURNED 2026-12-31 (REVIEW_PASS at c7691057, all three steps; whole, owner relay). The merge is the owner's
+Kimi look | WO-PRIVLINE1 | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | four steps, any one is a full return · reading only, made-up cases only · not blind
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md
 ```
 ## Grok to do
 ```text
