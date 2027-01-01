@@ -478,6 +478,7 @@ add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files 
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
+add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only
 ```
 
 ## Kimi to do
@@ -713,32 +714,35 @@ Kimi to do | WO-COMP2 steps 2 to 6 | four papers on selection, archives and corp
 ~~          | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-FAILSHAPE3/Kimi.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (through the owner; OPT-IN, blind; 5 rows PASS, 1 FAIL, 2 UNASSESSED, no verdict on the whole page) as dispatch/returns/WO-FAILSHAPE3/Kimi.md. One point checked beside it: CLAUDE_CHECK.md
-Kimi look | WO-REVIEWS1228 part jinnz2-1042 | JinnZ2 PR 1042 at ba0258c4: six opt-in orders on public debt data (GPT); PR 1045 waits on it
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042.md
-Kimi look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88
-          | at the end, one line more: does the same answer hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
-Kimi look | WO-REVIEWS1228 part jinnz2-1041 | JinnZ2 PR 1041 at 7f3eddd0: map of who owes whom, Treasury pilot (GPT)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1041.md
+~~Kimi look | WO-REVIEWS1228 part jinnz2-1042 | JinnZ2 PR 1042 at ba0258c4: six opt-in orders on public debt data (GPT); PR 1045 waits on it~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042.md~~ RETURNED 2026-12-31 (whole; owner relay)
+~~Kimi look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88~~
+~~          | at the end, one line more: does the same answer hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (status only, held until Grok's read is in). The one extra line is still open, just below
+Kimi look | WO-MISSING1228 part M7 | one line only: does your answer on part accountability-101 hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> one line in your chat or a one-line file; Claude adds it to dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
+~~Kimi look | WO-REVIEWS1228 part jinnz2-1041 | JinnZ2 PR 1041 at 7f3eddd0: map of who owes whom, Treasury pilot (GPT)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1041.md~~ RETURNED 2026-12-31 (whole; owner relay)
 Kimi look | WO-REVIEWS1228 part jinnz2-1043 | JinnZ2 PR 1043 at 0407974b: three proposed orders on tracing relations (GPT)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1043.md
-Kimi look | WO-REVIEWS1228 part accountability-102 | thermodynamic-accountability-framework PR 102 at 47106b9f: a registered rerun that mostly did not run, two readers (Manus)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-102.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
-Kimi look | WO-REVIEWS1228 part bioaccess-1 | biological-access-energy-accounting PR 1 at 54fdd6d2: notes from screenshots; lands before 2 and 3 (Perplexity)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-1.md
-Kimi look | WO-REVIEWS1228 part bioaccess-2 | biological-access-energy-accounting PR 2 at 2676b5f1: first source pass (Perplexity)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-2.md
+~~Kimi look | WO-REVIEWS1228 part accountability-102 | thermodynamic-accountability-framework PR 102 at 47106b9f: a registered rerun that mostly did not run, two readers (Manus)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-102.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (status only, held until Grok's read is in)
+~~Kimi look | WO-REVIEWS1228 part bioaccess-1 | biological-access-energy-accounting PR 1 at 54fdd6d2: notes from screenshots; lands before 2 and 3 (Perplexity)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-1.md~~ RETURNED 2026-12-31 (whole; owner relay)
+~~Kimi look | WO-REVIEWS1228 part bioaccess-2 | biological-access-energy-accounting PR 2 at 2676b5f1: first source pass (Perplexity)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-2.md~~ RETURNED 2026-12-31 (whole; owner relay)
 Kimi look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus); 362 and 363 wait on it
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L4.md
