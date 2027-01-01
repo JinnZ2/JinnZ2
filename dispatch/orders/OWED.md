@@ -464,6 +464,7 @@ add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-F
 add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page, method-layer draft PR 93 at 0d8b317f. Family picked by the main channel
 add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe. WO-DIAGTEST2, Luna look: the same draft after the mend, Rosetta-Shape-Core draft PR 69
          at 0bd989a2. Family picked by the main channel
+add      2026-12-31: WO-ZOOMCORE1, GPT look, and WO-ZOOMBENCH1, Kimi look: two drafts on Mandala-Computing, 45 at 39bd0f51 and 46 at 26314f7e. Neither merges on a look
 ```
 
 ## Kimi to do
@@ -836,6 +837,10 @@ Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators P
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | three steps, any one is a full return · not blind, and the log can stay shut~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md~~ RETURNED 2026-12-31 (REVIEW_PASS at c7691057, all three steps; whole, owner relay). The merge is the owner's
+Kimi look | WO-ZOOMBENCH1 | do the numbers come back the same on a rerun, and does every arm pay the same budget? Mandala-Computing draft PR 46 at 26314f7e (Perplexity author, running Gemini, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | five steps, any one is a full return · steps 1 and 2 need a clone and numpy, steps 3 to 5 are reading only · not blind, and the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOMBENCH1.md | -> dispatch/returns/WO-ZOOMBENCH1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -2693,6 +2698,10 @@ GPT look | WO-SCOPEMOVES4 | does version 8 of the scope moves page hold, above a
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | needs git and Python 3.8 or later; no clone: steps 1 to 3 by reading · four steps, any one is a full return · not blind, and the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES4.md | -> dispatch/returns/WO-SCOPEMOVES4/GPT.md
+GPT look | WO-ZOOMCORE1 | is each change right, and should the new behaviour be the default for every caller? Mandala-Computing draft PR 45 at 39bd0f51 (Perplexity author, running Gemini, self-report)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | five steps, any one is a full return · steps 1 to 4 are reading only, step 5 needs a clone and numpy · not blind, and the log can stay shut
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOMCORE1.md | -> dispatch/returns/WO-ZOOMCORE1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
