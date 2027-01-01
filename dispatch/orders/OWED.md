@@ -479,6 +479,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
+add      2026-12-31: WO-BLINDLINE1, GPT look: the blind-line check on JinnZ2 draft PR 1222 at 6c7e1074. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2770,6 +2771,11 @@ GPT look | WO-ZOOMCORE1 | is each change right, and should the new behaviour be 
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | five steps, any one is a full return · steps 1 to 4 are reading only, step 5 needs a clone and numpy · not blind, and the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOMCORE1.md | -> dispatch/returns/WO-ZOOMCORE1/GPT.md
+GPT look | WO-BLINDLINE1 | does the blind-line check accept every state the order form allows, and refuse the rest? JinnZ2 draft PR 1222 at 6c7e1074 (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline · three steps, any one is a full return
+         | step 1 is BLIND: write it from the form alone. The pull request's page and the other files on that branch stay shut until all three are written
+         | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a full answer, not a fault
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLINDLINE1.md | -> dispatch/returns/WO-BLINDLINE1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
