@@ -485,6 +485,8 @@ add      2027-01-01: who wrote it, corrected. WO-MISSING1228 part M12 called stu
          1, 2 and 3, thermodynamic-accountability-framework 99. Their readers are asked whether their own family wrote any of it. A Perplexity
          co-author line alone never says which model wrote a commit
 add      2026-12-31: WO-ORDERCENSUS1, Luna to do: a list of written orders that no family holds, by name and place. Family picked by the main channel, on the owner's yes
+add      2027-01-01: WO-SADDLELOOK1, Kimi look: a script and its review page, Mathematic-economics draft PR 126. WO-CURRENCYFIX1 NOTE-1, GPT look: the five mended
+         WO-CURRENCY1C drafts at their new heads. Both families picked by the main channel
 ```
 
 ## Kimi to do
@@ -870,6 +872,10 @@ Kimi look | WO-OQ1READ1 | do the sources say what this possibility for OQ-1 says
           | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OQ1READ1.md | -> dispatch/returns/WO-OQ1READ1/Kimi.md
 ~~Kimi look | WO-PRIVLINE1 | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)~~
+Kimi look | WO-SADDLELOOK1 | what does this script measure, and is the review page beside it right? Mathematic-economics draft PR 126 at 201cab9c
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · three steps, any one is a full return · no deadline
+          | step 1 is BLIND: take the code with the command in the order, and leave the page, the pull request and dispatch/BUS_LOG.md shut until the order says
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SADDLELOOK1.md | -> dispatch/returns/WO-SADDLELOOK1/Kimi.md
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | four steps, any one is a full return · reading only, made-up cases only · not blind~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md~~ MOVED to GPT 2026-12-31 on the owner's yes: Kimi's list is long
@@ -2789,6 +2795,10 @@ GPT look | WO-ZOOMCORE1 | is each change right, and should the new behaviour be 
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | five steps, any one is a full return · steps 1 to 4 are reading only, step 5 needs a clone and numpy · not blind, and the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOMCORE1.md | -> dispatch/returns/WO-ZOOMCORE1/GPT.md
+GPT look | WO-CURRENCYFIX1 NOTE-1 | do the mends answer your five findings? The WO-CURRENCY1C drafts at their new heads; the patches are already on
+         | OPT-IN / NOT_NOW / DECLINE first · one verdict for each draft; a PASS goes to the owner, it does not merge · one draft is a full return · no deadline, older lines first
+         | Python 3 helps; no push. One question more: two extra files that the commits don't mention
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCYFIX1_NOTE1_GPT.md | -> dispatch/returns/WO-CURRENCYFIX1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
