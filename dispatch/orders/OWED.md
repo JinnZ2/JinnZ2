@@ -478,6 +478,7 @@ add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files 
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
+add      2026-12-31: WO-LOOKS1228, Kimi's parts L3 and L4 are in: L4 whole, L3 status only while Grok and Gemini still have it
 ```
 
 ## Kimi to do
@@ -739,16 +740,16 @@ Kimi look | WO-REVIEWS1228 part bioaccess-1 | biological-access-energy-accountin
 Kimi look | WO-REVIEWS1228 part bioaccess-2 | biological-access-energy-accounting PR 2 at 2676b5f1: first source pass (Perplexity)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-2.md
-Kimi look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus); 362 and 363 wait on it
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L4.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
-Kimi look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: pilot results and two test kits, three readers (Manus); PR 50 closes with it
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L3.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Kimi look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus); 362 and 363 wait on it~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L4.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (whole; owner relay). Both readers of this part are in
+~~Kimi look | WO-LOOKS1228 part L3 | Rosetta-Shape-Core PR 55 at d6d477ae: pilot results and two test kits, three readers (Manus); PR 50 closes with it~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L3.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (status only, held until Grok's and Gemini's reads are in)
 Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as placeholders: parts 1, 2, 3b, 4
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANUSREV1.md | -> dispatch/returns/WO-MANUSREV1/Kimi.md
