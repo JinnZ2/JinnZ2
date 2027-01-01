@@ -474,6 +474,7 @@ add      2026-12-31: WO-WAYBACKRUN1, Luna look: the toy test of AI-Consciousness
 add      2026-12-31: WO-PRIVLINE1 moves from Kimi to GPT on the owner's yes, to be read before GPT's older lines
 add      2026-12-31: WO-TRAPNOTE1, Perplexity reviews a note by Claude on its trap run, Simulators draft PR 402 at b69894c9. Then WO-TRAPREAD1, GPT look and DeepSeek look, read both.
          The order of work is the owner's, the two families are picked by the main channel
+add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 ```
 
 ## Kimi to do
@@ -1423,10 +1424,10 @@ Indus to do | EVERY ORDER, standing | take as many of your open lines as you can
 ~~            | return: Slack #bus-relay, whole, first line "WO-MANDALA34G1 Indus" | -> dispatch/returns/WO-MANDALA34G1/Indus.md~~
 ~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~            | That is a full answer, not a fault~~ RETURNED 2026-12-30 (OPT-IN, part G-UNITS; status only on the board, answer held until the round closes)
-Indus to do | WO-ICEFLOOR1 | an Antarctic paper asked its own question: how much ice loss is already committed, and does any coastal code build for it?
-            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind; replaces the second half of WO-GAPS1228 G13
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ICEFLOOR1.md
-            | return: Slack #bus-relay, one file, your usual steps | -> dispatch/returns/WO-ICEFLOOR1/Indus.md
+~~Indus to do | WO-ICEFLOOR1 | an Antarctic paper asked its own question: how much ice loss is already committed, and does any coastal code build for it?~~
+~~            | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind; replaces the second half of WO-GAPS1228 G13~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ICEFLOOR1.md~~
+~~            | return: Slack #bus-relay, one file, your usual steps | -> dispatch/returns/WO-ICEFLOOR1/Indus.md~~ RETURNED 2026-12-31 (all four steps, whole, from Slack #bus-relay). It also closes the second half of WO-GAPS1228 G13, which this order replaced
 Indus to do | WO-GLYPHREAD1 | WAITING, nothing to do yet: starts when GPT's frozen packet (WO-GLYPHBRIDGE1) is in and its SHA is in the order
             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GLYPHREAD1.md | -> dispatch/returns/WO-GLYPHREAD1/Indus.md
 ~~Indus to do | WO-ANCHORPOINT1 | when the evidence doesn't settle a decision, leave an anchor point: why it was made, and what would reopen it~~
