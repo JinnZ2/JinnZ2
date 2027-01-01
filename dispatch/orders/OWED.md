@@ -490,6 +490,7 @@ add      2027-01-01: WO-SADDLELOOK1, Kimi look: a script and its review page, Ma
 add      2027-01-01: WO-WINTERRANGE1 and WO-IDLEBURN1, GLM to do: questions to the author of the O8 winter range note and its two searches.
          WO-AOSBUILD1, GPT look: Simulators draft PR 403. All picked by the main channel
 add      2027-01-01: WO-PASTEASY1, Kimi look: a small dispatch tool on JinnZ2 draft PR 1477. Family picked by the main channel
+add      2027-01-01: WO-SEAMMATCH1, Gemini's return filed whole, its line struck. WO-MOONREVIEW1, Gemini's and GLM's answers received, status only
 ```
 
 ## Kimi to do
@@ -1575,9 +1576,9 @@ GLM to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
           | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
           | nothing to send back; this line stays up
-GLM to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
-          | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
-          | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/GLM.md
+~~GLM to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's~~
+~~          | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/GLM.md~~ RECEIVED 2027-01-01 (status only; answers are filed together when round 1 closes, 2027-01-28). Nothing more is owed here this round
 GLM to do | WO-CURIOUS2 | three topics from the owner (shadow shapes; holding vs sequential cost; emotion as
           | readout): per topic, science that supports it (sources), what is open, a test you would propose;
           | OPT-IN / NOT_NOW / DECLINE; no deadline | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURIOUS2.md
@@ -2007,15 +2008,15 @@ Luna look | WO-WAYBACKRUN1 | run the toy test: which of the page's numbers does 
 Gemini to do | EVERY ORDER, standing | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
              | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
              | nothing to send back; this line stays up
-Gemini to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
-             | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
-             | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Gemini.md
-Gemini to do | WO-SEAMMATCH1 | two sewn edges that must still meet: one list, one check, one case the check gets wrong
-             | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only, the page is complete · one answered step is a full return
-             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-             | That is a full answer, not a fault
-             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SEAMMATCH1.md
-             | -> dispatch/returns/WO-SEAMMATCH1/Gemini.md
+~~Gemini to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28~~
+~~             | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's~~
+~~             | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Gemini.md~~ RECEIVED 2027-01-01 (status only; answers are filed together when round 1 closes, 2027-01-28). Nothing more is owed here this round
+~~Gemini to do | WO-SEAMMATCH1 | two sewn edges that must still meet: one list, one check, one case the check gets wrong~~
+~~             | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only, the page is complete · one answered step is a full return~~
+~~             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~             | That is a full answer, not a fault~~
+~~             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SEAMMATCH1.md~~
+~~             | -> dispatch/returns/WO-SEAMMATCH1/Gemini.md~~ RETURNED 2027-01-01 (from Gemini's Drive folder, OPT-IN, all four steps; filed whole with a filer note beside it)
 ~~Gemini to do | WO-G3COUNT1 | R16c (UK takes no rank; read dispatch/work/g3count1/R16c-stacked.md): YES, or OBJECTION with reason and break; one line~~
 ~~             | -> dispatch/returns/WO-G3COUNT1/Gemini-R16c.md~~ RETURNED 2026-12-18 (PR 960 merged at 6c4bc27f: R16c YES)
 ~~Gemini to do | WO-G3COUNT1 | R16b (VX ranks below VS for the lowest pair): YES, or OBJECTION with reason and break; one line~~
