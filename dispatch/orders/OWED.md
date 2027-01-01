@@ -480,6 +480,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
+add      2026-12-31: WO-WIDELIMIT1, Kimi look: a rerun with the limits changed, Simulators draft PR 360 at a465cd9b. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -861,6 +862,11 @@ Kimi look | WO-OQ1READ1 | do the sources say what this possibility for OQ-1 says
           | four steps, any one is a full return · needs a way to open and search for papers, nothing to run
           | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OQ1READ1.md | -> dispatch/returns/WO-OQ1READ1/Kimi.md
+Kimi look | WO-WIDELIMIT1 | what still passes when the limits are opened? Simulators draft PR 360 at a465cd9b (Manus author); 360 waits for the answer
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | three steps, any one is a full return · step 1 is reading only, steps 2 and 3 need a clone and Python 3, nothing to install
+          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md, OQ-5 or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WIDELIMIT1.md | -> dispatch/returns/WO-WIDELIMIT1/Kimi.md
 ~~Kimi look | WO-PRIVLINE1 | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | four steps, any one is a full return · reading only, made-up cases only · not blind~~
