@@ -480,6 +480,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
+add      2026-12-31: WO-SADDLEASK1, GLM to do (Perplexity): two questions about Mathematic-economics draft PR 127, at 3f4a3a80
 ```
 
 ## Kimi to do
@@ -1685,6 +1686,9 @@ GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note
 GLM to do | WO-MOMRPULL1 NOTE-1 | for Perplexity, who owns the branch: no check guards the checksums of the four files that are gone. Two smaller repairs with it. biological-access-energy-accounting PR 3, at 2181761e
           | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1_NOTE1_GLM.md | -> dispatch/returns/WO-MOMRPULL1/GLM-2.md
+GLM to do | WO-SADDLEASK1 | for Perplexity, who wrote it: two questions about the saddle index draft, Mathematic-economics PR 127 at 3f4a3a80
+          | OPT-IN / NOT_NOW / DECLINE first, for each; any one is a full return; best the session that wrote it; no deadline; not blind
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SADDLEASK1.md | -> dispatch/returns/WO-SADDLEASK1/Perplexity.md
 ```
 ## Luna to do
 ```text
