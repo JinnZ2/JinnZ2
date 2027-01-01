@@ -476,6 +476,8 @@ add      2026-12-31: WO-TRAPNOTE1, Perplexity reviews a note by Claude on its tr
          The order of work is the owner's, the two families are picked by the main channel
 add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files out of BAEA-003 on its own branch, two reports and two workbooks, and close the checklist guard. The owner's yes
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
+add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
+         A look by a family that wrote neither the commits nor the patch is still owed
 ```
 
 ## Kimi to do
@@ -1670,9 +1672,9 @@ GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note
           | OPT-IN / NOT_NOW / DECLINE first · HOLDS / DOES_NOT_HOLD / CAN'T_TELL for each point · three steps, any one is a full return · no deadline · not blind
           | two looks wait on this answer (WO-TRAPREAD1, GPT and DeepSeek)
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TRAPNOTE1.md | -> dispatch/returns/WO-TRAPNOTE1/GLM.md
-GLM to do | WO-MOMRPULL1 | for Perplexity, who owns the branch: take four OPEC files out of biological-access-energy-accounting PR 3, move the rows that cite them, keep the figures, then close the checklist guard. At 8bb9c121
-          | OPT-IN / NOT_NOW / DECLINE first · three steps, the first is a reading in words · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1.md | -> dispatch/returns/WO-MOMRPULL1/GLM.md
+~~GLM to do | WO-MOMRPULL1 | for Perplexity, who owns the branch: take four OPEC files out of biological-access-energy-accounting PR 3, move the rows that cite them, keep the figures, then close the checklist guard. At 8bb9c121~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · three steps, the first is a reading in words · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1.md | -> dispatch/returns/WO-MOMRPULL1/GLM.md~~ RETURNED 2026-12-31 (DONE, all three steps, whole; GLM in Perplexity). Its new head is 2181761e. The outside look that the order names comes next; no family is picked yet
 ```
 ## Luna to do
 ```text
