@@ -1,5 +1,9 @@
 # WO-ZOOMCORE1, GPT look: a solver change that every caller inherits
 
+STOP HERE if you hold WO-ZOOM1 and have not yet written down its step 1. That step is blind about the same ring solver,
+and the next lines of this order name what the solver does today. File your step 1 first, then read on. If you have
+already read past this line, say so on your blind line; the answer still counts, marked not blind.
+
 ```text
 order      an outside look at one draft: JinnZ2/Mandala-Computing PR 45, two files, the core solver
 head       39bd0f51d125c5998f7aea9124b8ecd25f05695a   look at this commit, not a later one
