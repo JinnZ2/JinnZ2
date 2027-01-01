@@ -21,7 +21,7 @@ NEW 2, NEW 3,      "funded" became "recommended": the bill has not passed
 309, 383, NEW 4    S6 is one compound in a pilot furnace. The temperature ladder, S21, is what shows
                    fluorocarbon gas rising as temperature falls
 073                a pointer to a nearby open draft added
-not recommended    526 added; 500 taken off the list and marked VOID
+not recommended    526 added
 header             status line; what the record check did not see
 ```
 
@@ -31,10 +31,10 @@ header             status line; what the record check did not see
 CHECKED      all six proposal PDFs and the commission's recommendation and process pages, each at its own address:
              the dollar figures, dates, quoted milestones and fluorine-count claims held
 CHECKED      none of the six names CF4, C2F6, tetrafluoromethane, hexafluoroethane, perfluorocarbon or PFC
+CHECKED      the cycle's topic page, end to end: seventeen titles carry PFAS or forever chemicals
 NOT CHECKED  the prior award histories
 NOT CHECKED  the contents of the adopted bill
-NOT CHECKED  whether 2027-500 is in this cycle
-NOT CHECKED  the nine unopened PFAS proposals, and 006 and 227
+NOT CHECKED  the twelve unopened PFAS proposals, and 057 and 263
 NOT CHECKED  whether Weber 2025 supports the study's S6 figures
 ```
 
@@ -298,12 +298,9 @@ Two other PFAS proposals in the cycle were recommended: 2027-006
 (Simcik, biosolids PFAS burden, $799,000) and 2027-227 (MPCA, sulfate,
 chloride and PFAS wastewater treatment technologies, $570,000).
 Not recommended among PFAS-adjacent proposals: 2027-108, 2027-251,
-2027-253, 2027-289, 2027-490, 2027-504, 2027-524, 2027-530.
+2027-253, 2027-289, 2027-490, 2027-500, 2027-504, 2027-524, 2027-530.
 [filer: added] 2027-526 (Solar-Driven Near-Zero-Liquid-Discharge) was also
 not recommended.
-[filer: 2027-500 removed from the list] It is not on the recommendations page,
-and it was not among the PFAS titles the filer read, so whether it is in this
-cycle is VOID.
 
 --------------------------------------------------------------------
 What is new for the study, and what is not
@@ -312,13 +309,14 @@ NEW 1. [filer: wording replaced] None of the six proposals read runs above
   600 C, so for these six the hot-process question (cement, ash melting,
   blast furnace) is untouched, and the UK kiln work already in the record
   remains the only live fluorine count at furnace temperatures. The cycle
-  holds 434 proposals and at least fifteen carry PFAS or forever chemicals in
-  the title. Nine of those were not opened (108, 251, 253, 289, 490, 504, 524,
-  526, 530), nor were the two recommended PFAS proposals 006 (biosolids) and
-  227 (MPCA treatment technologies), and the cycle's topic page is itself cut
-  off partway. A title carries no temperature. So the cycle as a whole is VOID
-  on this, and biosolids work is where a hotter process would sit if one is
-  in it.
+  holds 434 proposals, and seventeen on its topic page carry PFAS or forever
+  chemicals in the title. Eleven of those were not opened (108, 227, 251, 253,
+  289, 490, 500, 504, 524, 526, 530), nor was 006, a recommended biosolids
+  proposal that the topic page doesn't list. Two more titles could bear on
+  PFAS without the word: 057 (persistent industrial chemicals, recommended)
+  and 263 (trifluoroacetic acid). A title carries no temperature. So the cycle
+  as a whole is VOID on this. Biosolids work (006, 500) is where a hotter
+  process would sit if one is in it.
 
 NEW 2. [filer: wording replaced] Two joined chains doing all three jobs are
   in the commission's recommendation bill, adopted 2026-12-16:
