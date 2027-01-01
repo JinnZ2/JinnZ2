@@ -9,6 +9,8 @@ The user's request, verbatim: "I also dont need that rule to commit and merge as
 ```
 0 READ      repo rules (CLAUDE.md / AGENTS.md / CONTRIBUTING*) + the files you will touch
 1 SYNC      fetch; note base = current default-branch head
+            before you count commits, or say behind or ahead: python3 tools/clone_check.py <repo>
+            (a shallow clone counts wrong, exits 0 and says nothing; new sessions often start on one)
 2 CLAIM     branch named <agent>/<area>/<topic> (e.g. claude/audit/sss-anchor),
             push it and open a DRAFT PR right after the first commit, so other agents
             see who holds which paths before the work is done

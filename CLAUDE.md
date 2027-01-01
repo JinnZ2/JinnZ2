@@ -3,6 +3,10 @@
 This file tells AI assistants how to understand, navigate, and contribute to this repository.
 Read it before doing anything else.
 
+**Before you count commits, or say how far behind or ahead anything is, run `python3 tools/clone_check.py`.**
+The clone you were handed is probably shallow: its history is cut off, git counts what is left, and nothing warns you.
+`python3 tools/clone_check.py --fix` fetches the rest. Why: `audit/clone-register/README.md`.
+
 ---
 
 ## What This Is
