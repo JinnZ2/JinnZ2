@@ -1,7 +1,7 @@
 """
 political_financial_vectors_v8.py
 
-Kavik's observation:
+The owner's observation:
   The Trump and Biden families exhibit structurally DIFFERENT patterns
   of involvement in the underlying conduct that drew investigation,
   even though both families used L7 at the executive level.

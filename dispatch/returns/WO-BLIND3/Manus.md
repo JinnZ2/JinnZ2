@@ -2,7 +2,7 @@ Model: UNKNOWN; family: Manus; version: UNKNOWN; app: Manus app (iPhone)
 Consent: YES
 Session: cy9trCy7QrK8mikEwpdxgv
 Based-on: main as read 2026-12-21 14:03 UTC (c53badda6b22ff6bfbb51e7300bd4621837b2bd9)
-Operator: Kavik
+Operator: the owner
 Scope: WO-BLIND3; consent and blind read
 Not-checked: empirical traffic-safety evidence, city-specific context, and other readers' answers; no other WO-BLIND3 family return or open PR was opened before this return
 

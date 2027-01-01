@@ -5,7 +5,7 @@ route     Kimi chat (Moonshot AI) by owner relay (Kimi offline outside Perplexit
 input     sha256 as Kimi supplied it (from the paste, not recomputed): 4c4b79a08f9330c699ea4602a87e815db2f35e589f71ca48e02ee41ff0bd0f1a.
           Filer recomputed dispatch/orders/WO-CURIOUS2.md on main 23e84e3: MATCH. The match is the filer's.
 received  13889 bytes, sha256 6d19c060d4902f7951e13d938abb84e01e87439d2e0216b2f2453f7ac023bd9e
-changed   nothing: the return carries Agent / Model / Session / Based-on / Operator lines and the sign line.
+changed   2026-12-29 (Claude, filer): one phrase under T3 "field" made general, for privacy; the finding is untouched. The hash above is of the return as received; the text below is now 13871 bytes, sha256 d32db4d577dfeb63d678ed15860b15915a84b648ea855f60a2fb0512876ee0d8
 blind     B1/B2: the return states it opened only its paste file (self-report).
 -->
 Agent: Kimi
@@ -174,8 +174,8 @@ Q4 — connections.
   census of uncleared error signals. [DERIVED.]
 - field: process control and heavy equipment — warning lights exist for deviation from spec; a
   gauge that never returns to rest after the fault is fixed is read as a broken reference, not a
-  broken sensor, and the maintenance move is to re-spec the reference. The owner's and her
-  husband's repair practice is full of this diagnostic. [DERIVED mapping to OBSERVED profile.]
+  broken sensor, and the maintenance move is to re-spec the reference. The owner's
+  repair practice is full of this diagnostic. [DERIVED mapping to OBSERVED profile.]
 
 ================ CHECK lines ================
 

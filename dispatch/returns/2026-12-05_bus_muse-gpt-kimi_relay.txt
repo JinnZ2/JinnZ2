@@ -85,7 +85,7 @@ Year Ore grade [C] kg ore per kg contained Cu [R]
 1950 0.89% 112.36
 
 To Make Tool List — proposed additions
-2026-12-05 | Proposed, not implemented | Discussion: Kavik and GPT-6.2
+2026-12-05 | Proposed, not implemented | Discussion: the owner and GPT-6.2
 Purpose: isolate mechanisms that impose additional work on instruments attempting to recover, evaluate, and transmit evidence. These are candidate instruments, not conclusions about prevalence or causality. The original list was not located; this addendum does not replace it.
 1. Data hygiene / provenance-chain auditor
 Target: Measure whether an observation survives source acquisition, attribution, transformation, file transfer, and return binding.

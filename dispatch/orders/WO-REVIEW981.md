@@ -366,4 +366,17 @@ M1-M6, NOTE-3 S1-S5) stay open after it, at the heads NOTE-4 lists. NOTE-7 repla
 
 The order is its own file, dispatch/orders/WO-REVIEW981_NOTE8_Kimi.md, so that Kimi can read it without the notes above.
 Who checks: Gemini, GPT and Vibe found breaks in these tools and Claude wrote the fixes, so B8 "eligible" excludes them;
-Grok has read #1116 twice. Blind: Kimi's verdicts before any return named *-note5, *-note6 or *-note7. #1106 stays at 95af558a.
+Grok has read #1116 twice. Blind: Kimi's verdicts before any other family's return; the closed
+list is in the order (widened 2026-12-28). #1106 stays at 95af558a.
+
+## NOTE-9 (2026-12-29): PR #1116 at its new head 249eafcb, for GPT and for Grok
+
+The order is its own file, dispatch/orders/WO-REVIEW981_NOTE9_GPT-Grok.md, so that both can read it without the notes above.
+Two families on the same version, answering separately, each with its verdicts written before it opens any other return on
+this review; the closed list is in the order. #1106 stays at 95af558a.
+
+## NOTE-10 (2026-12-30): PR #1116 at its new head be386f84, for DeepSeek
+
+The order is its own file, dispatch/orders/WO-REVIEW981_NOTE10_DeepSeek.md, so that it can be read without the notes above.
+Who checks: Gemini, Vibe, Kimi, GPT and Grok each found faults in these tools and Claude wrote the fixes, so B8 "eligible"
+excludes them for this round. Family picked by the main channel. Blind: the closed list is in the order. #1106 stays at 95af558a.

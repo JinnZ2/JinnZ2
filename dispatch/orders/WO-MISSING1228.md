@@ -32,6 +32,8 @@ blind    NOT BLIND to the build: it's a code review. BLIND to each other, and do
          or WO-M3Z-KIMI before yours is in
 why these two   GPT: the pull request names a GPT look as the one it waits for. GPT also wrote the design, so
          Grok reads too, and has not touched either build. Kimi patched it, GLM passed the comparison of the builds
+moved    2026-12-31: the Research Engineer in Perplexity reads it in place of Grok, since it needs code run. Not if it reports a Claude,
+         GPT, Kimi or GLM model
 return   dispatch/returns/WO-MISSING1228/<Family>-M1.md
 ```
 

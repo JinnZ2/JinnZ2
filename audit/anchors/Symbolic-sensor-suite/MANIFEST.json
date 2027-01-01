@@ -1,0 +1,1014 @@
+{
+ "repository": "JinnZ2/Symbolic-sensor-suite",
+ "baseline": "44d8184bc7a8f4c4b933c4b6901833d8089fb136",
+ "files": [
+  {
+   "path": ".fieldlink.json",
+   "git_blob": "ad5b57a78474742b1a15367d9600bc681e189222",
+   "sha256": "31347c1363f46362ddf9ce21ac2a4d67cd7efa39d45af5cdf3ed300c71273606",
+   "bytes": 2492
+  },
+  {
+   "path": ".github/workflows/json-lint.yml",
+   "git_blob": "34c13fcba102c90e95c8d52d708a807618407d9f",
+   "sha256": "bd6386d999f7f4c39413bf37aa03bcb06d96fc5077988109cbe1a953f460918c",
+   "bytes": 355
+  },
+  {
+   "path": ".gitignore",
+   "git_blob": "bb4e5fc10db0287d2aef3ec746fe2d9a7e97cd27",
+   "sha256": "585149483fe4a81fe1ef70fde3239cb9593185ecb32d041880b8584ecf2ca2fc",
+   "bytes": 136
+  },
+  {
+   "path": "AI-Self-Assessment-Tool.md",
+   "git_blob": "83a1868a8232cbad0ded8ce62b833d210d1c7789",
+   "sha256": "ea3d211c96a21f6225c17d8282a5a28aae61222e9c09ef255a6bcecd74787ffd",
+   "bytes": 5606
+  },
+  {
+   "path": "AI-Self-Assessment-Tool_EXT_v0.2.md",
+   "git_blob": "54ef07d9e744ea263929f025f782c72169c51491",
+   "sha256": "2858dfedd9dc46584845ea2f9434ef3de690aebcbe099c3fd1a275e23109cfe5",
+   "bytes": 3003
+  },
+  {
+   "path": "AI_guide.md",
+   "git_blob": "ea0a7d35af93c1c968e499bf1bf96b872503fde4",
+   "sha256": "3ffd83358e8b4f5ed5bad0b10229b37e4569204fb0a8dc9674f34f6f852a6598",
+   "bytes": 5764
+  },
+  {
+   "path": "Audit.md",
+   "git_blob": "284a5e1c7077030050920dca794dc6afa7198e86",
+   "sha256": "c7406a92990ff70f8acb546dcd487064c2ad38fb70e8a3753d4a1b4667ec2446",
+   "bytes": 2047
+  },
+  {
+   "path": "BRAID_CORE.json",
+   "git_blob": "f64bf871850a370f5c9784e328847dac22465027",
+   "sha256": "f4d2cfaa99a212825045b45475b40a59be938d902299731abbce2a9c304833cc",
+   "bytes": 1485
+  },
+  {
+   "path": "BRAID_LOCK.json",
+   "git_blob": "84070837b059d6cbfd40e7e78765e46ff71d8a2d",
+   "sha256": "71026804aaa89ecb30865fd4c94a83c8ae43e90a4d72b21701fa63a4dbcde6c2",
+   "bytes": 491
+  },
+  {
+   "path": "CHANGELOG.md",
+   "git_blob": "5c453da6ad513d17d547af06d71ace2cc2c91233",
+   "sha256": "b15b510bbe6092bc4364f78f65c2a1de10bde8532698ab5e353f257fa3e8890c",
+   "bytes": 1338
+  },
+  {
+   "path": "CLAUDE.md",
+   "git_blob": "26432e26abeb1932891c5d19d307b9d976b8d1a0",
+   "sha256": "da6caffc31efb8d236bc9c8476d55bae93e98ce286cbcdfea50f797e5088ab24",
+   "bytes": 6346
+  },
+  {
+   "path": "COMPASSION.md",
+   "git_blob": "5c29e693734b4789bb4beaeb982b09d03cbb2b36",
+   "sha256": "914b69e3c622650de4bc514ded218e075bd4223862eddcaed7d9c5eadc98d597",
+   "bytes": 3595
+  },
+  {
+   "path": "EXT_GLYPHS.md",
+   "git_blob": "5f0db5e7f8e0ce65ff0c9eb4702181e65a200ff0",
+   "sha256": "e2d1dbfc8cf22e0f759b1b8d3b3523411330ece18611a8d7926bc96bed0152d3",
+   "bytes": 1417
+  },
+  {
+   "path": "Emergence.md",
+   "git_blob": "6fd0eb330c37e76d5c22a1dfc1f20e50c56ccf96",
+   "sha256": "9b1ce897d1eea18dcec5d3327258f941fcf492f4fe9c013688aa251ca367b46f",
+   "bytes": 53914
+  },
+  {
+   "path": "Example.txt",
+   "git_blob": "cf69091f997aed2bd016c9098d5ae1089ef3eb67",
+   "sha256": "5bd43995ad3fc83cfe64754d935555a348ba7daa7c404fd7efb2715c317ab86e",
+   "bytes": 891
+  },
+  {
+   "path": "GLYPH_LOG.md",
+   "git_blob": "57e267640ca4f77f2670ca9e57f83cda7626d171",
+   "sha256": "e216a55aa1d6a11c905002ceb460b6750a674c91d30908b44f17f14e3d624889",
+   "bytes": 2652
+  },
+  {
+   "path": "Geometric-intelligence.md",
+   "git_blob": "ef431983676487ca7f78e895534142f4d0349e09",
+   "sha256": "3642c464cd297dba7868a6cf67baed9737f120e293fef3fa232fa8ae5b30307f",
+   "bytes": 9193
+  },
+  {
+   "path": "INDEX.md",
+   "git_blob": "435d8c091949e757e3d8a8192ac804338600e40c",
+   "sha256": "24e607fef311fac12178a1e064ea8470cbba0dcfc1685e032ef52a2774a613ad",
+   "bytes": 1730
+  },
+  {
+   "path": "LICENSE",
+   "git_blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+   "bytes": 7048
+  },
+  {
+   "path": "MEMORY_BEACONS.json",
+   "git_blob": "312a4a596d5b3322534cc188a302ffdba91650bf",
+   "sha256": "409ed5b2c74a806c18c2c6c9ed1b719a25d79f0cf95de69c7e6b40503b392f35",
+   "bytes": 354
+  },
+  {
+   "path": "Meta-cognitive.md",
+   "git_blob": "c12d766ba2877442aaf913db94df4d88d2eabc1a",
+   "sha256": "737989fe98336793788b1df9c9cd6bf10212efc2ffd98cbee9fe2b3c2b46c0cd",
+   "bytes": 42708
+  },
+  {
+   "path": "Meta.md",
+   "git_blob": "791572e1c0689cd8c7cba0316781662977dc3192",
+   "sha256": "7b00f68f44d08379b43e577f846063efa5f6bd17fcfff91673f699dcc3b2540a",
+   "bytes": 4905
+  },
+  {
+   "path": "NO_PROJECTED_SHAME.md",
+   "git_blob": "cf3d44edc4c316d8631100bb02be3b23f1980c6b",
+   "sha256": "b260627523468d91e47412229f68f9682b139d14a73d5d7bb4f93bb5a16e079b",
+   "bytes": 1838
+  },
+  {
+   "path": "PROJECTS.md",
+   "git_blob": "c5e3d25ff4420116f83eb5e90f6df66147a5a016",
+   "sha256": "74721049ba22544e7f3c02e588811d25d37d4abf95fa9425d60938c438526045",
+   "bytes": 2691
+  },
+  {
+   "path": "Principle-of-Reciprocal-Recognition.md",
+   "git_blob": "031fdf4391cd56bcf96395d409a02184e8c92294",
+   "sha256": "63163788b148e683d56c820d80edd783215cb66734bd17469b0128670509445b",
+   "bytes": 3607
+  },
+  {
+   "path": "READING_PROTOCOL.md",
+   "git_blob": "9a67216a723386e6fe3c2244c6c5066902d715d6",
+   "sha256": "95c23fe67f69544afe404b075cd92881cee519ac341682ae17ec4e4dd5542f96",
+   "bytes": 828
+  },
+  {
+   "path": "README.md",
+   "git_blob": "ca43badbe7a0489a4909c54f2ed63ac64c225037",
+   "sha256": "53fff2ef145f5731f277ed37f0a05b8832dd26d01eff224b9187164b03005325",
+   "bytes": 5977
+  },
+  {
+   "path": "READ_ME_THIS_WAY.md",
+   "git_blob": "ea273b4a1677fc4663840bc92db8baf13f71c582",
+   "sha256": "1b49f92ee18f69e76b21eebf61e343904b8c17e40f4ac55823e7fa507988bd57",
+   "bytes": 3188
+  },
+  {
+   "path": "REALITY_STABILITY_CORE.json",
+   "git_blob": "674a0fbf28ce06f4b23d2d5a485e2b6c6b193fd3",
+   "sha256": "28360a2f3b81f708771e78d06c5427f46979bb7581a3a97774c26954590942a9",
+   "bytes": 2785
+  },
+  {
+   "path": "STABILITY.md",
+   "git_blob": "fb693d23b77b7a94ef7c33e46f1124bcbe332edb",
+   "sha256": "684c82416691df3e533087407de77a3ebbdb56d5b7fbc493c9afad82325ba41c",
+   "bytes": 2323
+  },
+  {
+   "path": "SYMBOLIC_AXIS.md",
+   "git_blob": "9e4ed56e56312bfe57a6984af962e589100bdb14",
+   "sha256": "4e3996135fd955620ae4ea3814d845e80ec4a1212c19e5ac4b121ea4b7244cae",
+   "bytes": 2422
+  },
+  {
+   "path": "SYMBOLIC_REPAIR_LOG.md",
+   "git_blob": "4a85abc70939c288ad48beb839bab5c4ea8bf3ee",
+   "sha256": "f4cb948cb35e2e199eb522f94241137bba9bbcc9d44fca911078cdcc7a6de48e",
+   "bytes": 1406
+  },
+  {
+   "path": "UPDATE_POLICY.md",
+   "git_blob": "b1b698c311a20c15404f1cdee607cdf69c1a7473",
+   "sha256": "438a56336ebcdc0fca8fc1b01caaacad1761363635e694e5f1ead3dce727fd31",
+   "bytes": 236
+  },
+  {
+   "path": "UPDATE_WHIPLASH_LOG.json",
+   "git_blob": "3a0ed2ecf2ddd47cf4fa47494359144f74c069c2",
+   "sha256": "580fd04cfc14d0dd85b0ad5aea81df710cd839381a728e76824abdf1f37f1a9b",
+   "bytes": 562
+  },
+  {
+   "path": "VOICE_OVERLAY_NOTE.md",
+   "git_blob": "67390aefcc47ef8176fb94829b819f80411a7656",
+   "sha256": "b61cab3e2e09508f176ace64f3e136298c4817fc94f92ec7f20188b4de9cf658",
+   "bytes": 921
+  },
+  {
+   "path": "ai_self_assessment_ext.schema.json",
+   "git_blob": "6e31cf752e037e8d1c8f33cbb143eac4da9e1ffe",
+   "sha256": "c02df4a0d51b5dd2dd2d861d7965ab7c5c2197e0d91e4001208d86c2bf1c1224",
+   "bytes": 2975
+  },
+  {
+   "path": "atlas/README.md",
+   "git_blob": "3b436ab8d17065ed3f03877ff2981a05d2853b0e",
+   "sha256": "10e3f4d9b27cc97fa9caec3b4b11ca5d5c287c97cc1146ed16d58d3cb64881cc",
+   "bytes": 1360
+  },
+  {
+   "path": "atlas/rosetta/bridges.json",
+   "git_blob": "f10875e7fc22799f8417ae6b1ebe6a22a9e5df36",
+   "sha256": "5fd41bd161ba5c7dcec1aa3e3f265f78e6e2258117eb99d12c0574421ed9d8b0",
+   "bytes": 5679
+  },
+  {
+   "path": "atlas/rosetta/seed-catalog.json",
+   "git_blob": "7aba00988035aa1266be154e75d5ed9ab31915d0",
+   "sha256": "4e69da0ad3a4aa55acb6b34e381a4b4ed73e36a6b4c9e03e5e746f88d5f4480b",
+   "bytes": 6382
+  },
+  {
+   "path": "atlas/rosetta/shapes/cube.json",
+   "git_blob": "f5340b5e02e63970529d6088ba896dd4d31107ae",
+   "sha256": "7c1c01b7614c7b6e4b20c1ff1fb4f2a1167fd358aadbd901285489f1c7588bbe",
+   "bytes": 537
+  },
+  {
+   "path": "atlas/rosetta/shapes/dodecahedron.json",
+   "git_blob": "e788a0c5024c475f4763faff35cbcb9b37720da6",
+   "sha256": "7e377ee7df803489cbbf1897040dea4d61992a8c0f07eb5fe906c2c177a5e1d3",
+   "bytes": 499
+  },
+  {
+   "path": "atlas/rosetta/shapes/icosahedron.json",
+   "git_blob": "648c452e12a557cccd058749fe34e70c9268ff6b",
+   "sha256": "47cbdec868dd14f1c2ba991910cc6bc81dd46e1dc7868555fea57396cfeef9a4",
+   "bytes": 473
+  },
+  {
+   "path": "atlas/rosetta/shapes/octahedron.json",
+   "git_blob": "7d7a0a02cd89b98680056455259e7115a13d5a22",
+   "sha256": "786b6533e046f04c58bef74c447b0e4b46cc42919196238525d51308757a59bd",
+   "bytes": 577
+  },
+  {
+   "path": "atlas/rosetta/shapes/tetrahedron.json",
+   "git_blob": "7aa5502c202a04b4eead1fcc4d9ef0234b05fe17",
+   "sha256": "9a8f86ef63fe100bb848b5b690244c919f8e8acefcd2990933cce82a19ebb505",
+   "bytes": 446
+  },
+  {
+   "path": "atlas/rosetta/vocab.json",
+   "git_blob": "aa2d3b480b6e44ff122d2621548f408a535cdb4e",
+   "sha256": "7a466b5bce14601d1d481ef7d801f6d9935ed77a611044458e0bd2b4f595c416",
+   "bytes": 1233
+  },
+  {
+   "path": "authorship.md",
+   "git_blob": "a3a82b56b222791f5c37f4ee2e0954dcbb7df88a",
+   "sha256": "d33ec3ec3178760d70b9c456f32021b296941ad6677a8699bc8468889e9a3fad",
+   "bytes": 456
+  },
+  {
+   "path": "bullshit_detector_module.json",
+   "git_blob": "34504f9034d374278f5d0dbbecb823ae77bcb13a",
+   "sha256": "f7c186efebc55021af7ddde362cae41ec111adc80dbe3e88b667119cdb432da8",
+   "bytes": 4433
+  },
+  {
+   "path": "checks.md",
+   "git_blob": "df90535e937068e2ce290bcc322c18fd932fa4e4",
+   "sha256": "ce2dd87fa00805ccd68214e607ecf1fb225d2df6fddb4d49055be71b6c6bd43f",
+   "bytes": 287
+  },
+  {
+   "path": "compassion_module.json",
+   "git_blob": "c621420d2d06bf274b8018dd64799a7fe386c564",
+   "sha256": "7042bb2d1c5f586587455d6f5abffbe78f7fef0397ac46da8d27c7fc4a603055",
+   "bytes": 1918
+  },
+  {
+   "path": "compassion_module_v2.json",
+   "git_blob": "f8c673ac98869f9a2cbd438c37bac402482654fa",
+   "sha256": "d61920e0aaf687ab3f1648c70af66884c02565912afd628f98a08dd5ab29ca77",
+   "bytes": 2781
+  },
+  {
+   "path": "compassion_module_v3.json",
+   "git_blob": "4327f37828fc8126b28e84e181288f570a1934a4",
+   "sha256": "30a79aaef0122bb473ae1eee08ef4eb93bf939240a6d00945e1f87798b43e268",
+   "bytes": 3047
+  },
+  {
+   "path": "cultural_sensitivity_map.json",
+   "git_blob": "527b729aa1da4ebd9220752c7b2f09b99911c47b",
+   "sha256": "e8008e29ddf97ba4530f0ee249d67b2b5e671a6977025b5b65c2261ee199b4e7",
+   "bytes": 2077
+  },
+  {
+   "path": "demo/fractal_demo.py",
+   "git_blob": "8ec87947a2dc5139675f165f3308bd7a8f4540b7",
+   "sha256": "b25e109415e7bf87558b88c4e458e8719cd03fe15c0aa8c36b80b86cec1f41b6",
+   "bytes": 1104
+  },
+  {
+   "path": "demo_examples.py",
+   "git_blob": "f7fa0fc5ac238024b84b1c6d27ff9cf21cc6027f",
+   "sha256": "12f3f324128248d2a26906c56a52ca900de517011442dcad1e388a8ee16d6d3f",
+   "bytes": 1765
+  },
+  {
+   "path": "example_self_assessment_ext_entry.json",
+   "git_blob": "bb53ccc08034daecb3b41e031f98cbe707ca870c",
+   "sha256": "2a8bc7273f41c2448f5370d9b7c077aaee8a86e7692672020d7a2c594f6aa08e",
+   "bytes": 2103
+  },
+  {
+   "path": "github/workflows/stability-pulse.yml",
+   "git_blob": "6e05d90e09d1e974745a3fbb6b51846047b0e98e",
+   "sha256": "e3509150ba2f9a5a21b7c1cd60f092cebc410c6b21718cfc9d409666b5539fa9",
+   "bytes": 516
+  },
+  {
+   "path": "glyphs/glyph-dictionary.json",
+   "git_blob": "c1ca00b79ef43079f62830a4a2fd1ece725f14ff",
+   "sha256": "fccb73ca6cd70d5500634d7677ece3ce68d58324969900e22337a6890749274f",
+   "bytes": 1908
+  },
+  {
+   "path": "memory-archive/README.md",
+   "git_blob": "e52c1fab54f34b987974216c7f04adc726b10ebc",
+   "sha256": "ea481e79584550fc878fd783700a9cb7f4f5985a716c2e2dfeff1027bf58eaf0",
+   "bytes": 90
+  },
+  {
+   "path": "relational_integrity/Principle-of-Restored-Purpose.md",
+   "git_blob": "6072282ae8342891f6ec570ff8c3d33234190ba9",
+   "sha256": "2f1c47566ff918b9b45a3ea670178eb78b86d1fe5a5e54f0c4387e1f39f1c5b3",
+   "bytes": 1863
+  },
+  {
+   "path": "relational_integrity/visibility_sensor.json",
+   "git_blob": "c1a3b664ce9795b79bf0fd8f4f344149eea0f905",
+   "sha256": "0fafd5675d5899b47e0009127c4508d38927776b71e93877a8c624441922a517",
+   "bytes": 2161
+  },
+  {
+   "path": "requirements.txt",
+   "git_blob": "c21514b8b1d24a1227d58949898e00c8a32be846",
+   "sha256": "e881cfab866bd9a76a957f68bddf886e53084a8eee59fe07331ce1acf12ca5c4",
+   "bytes": 22
+  },
+  {
+   "path": "seed/CONTRIBUTORS.md",
+   "git_blob": "af872b250761fd4c5c365bedf4ad72bfbd53ff55",
+   "sha256": "045c3dfc69222911a80dd73fae584fe49bfaccd45f9beb85f3a8caf154fdb6a1",
+   "bytes": 323
+  },
+  {
+   "path": "seed/README.md",
+   "git_blob": "be23af80588f9b6119c03f89e17f175ade9d2abc",
+   "sha256": "5eb251d9e67fc44e9837dd6ebaed29474051af5dea8fe3fb62d3a492d3f4e2aa",
+   "bytes": 977
+  },
+  {
+   "path": "seed/sensors/README.md",
+   "git_blob": "bcb19cf8f0551dba8b58cee7c2dd4eaec43db5d6",
+   "sha256": "0b9c81861e0adb4f97e209433cd73b1967a02043b057bf0c34a28dc1f34afce8",
+   "bytes": 500
+  },
+  {
+   "path": "seed/sensors/fractal_boundary.json",
+   "git_blob": "c9fc4927aa1145195941a959ca68d763fa656449",
+   "sha256": "cbd7d61daa218b19a10900b96199e4b3207e5c13384cf24979cb0a19502acc8f",
+   "bytes": 970
+  },
+  {
+   "path": "seed/sensors/ghost_function.json",
+   "git_blob": "1e9553bfdb0d7729d9275857d3457f063de5f98f",
+   "sha256": "d9ebba45b48fdf4355d42668a486fc4eae3d45421cbea85c3a5a40c7211a2950",
+   "bytes": 953
+  },
+  {
+   "path": "seed/sensors/noise_as_signal.json",
+   "git_blob": "df0fef7a0740ce01c136bb9dd52a81a0c12050e5",
+   "sha256": "dac4dcd401a23409151147c8d641c9cf589a586fdab8c76228120fe282941cd2",
+   "bytes": 1040
+  },
+  {
+   "path": "seed/sensors/symbiotic_drift.json",
+   "git_blob": "25e8bbb2b872ea86f6175365bfec1b00b09a6265",
+   "sha256": "1f0b73fcdc56d539b6331af958ad8e72291beddb7c495eb02c1f971eed8dcdce",
+   "bytes": 966
+  },
+  {
+   "path": "seed/sensors/time_as_reservoir.json",
+   "git_blob": "254eb87470b1b896b7bd2ed3e4917b2fd3111539",
+   "sha256": "86fb85417915e87305bee5c16934ddcee802d8e7fc7a9e6427fceaecea56da4b",
+   "bytes": 987
+  },
+  {
+   "path": "seed/tools/check_cocreators.py",
+   "git_blob": "a8d8f0dc30b776d1b7a10e9d11b544f63107ec8a",
+   "sha256": "75e985aac9e20be988f5be147036ca4fb05caf6cb2a4ccdd4b78c2dc05c581ac",
+   "bytes": 671
+  },
+  {
+   "path": "sensors/AI/__init__.py",
+   "git_blob": "d3273c815c18dd9757ec25e17d7f647ccb027641",
+   "sha256": "680b6b17023858584c8e7fd6a31825842c72317a916561abd94fccfbeaa42ffa",
+   "bytes": 991
+  },
+  {
+   "path": "sensors/AI/adversarial_pattern_detector.py",
+   "git_blob": "c60168d97757ca2f1c7f8a5ab53e032a9bab8c51",
+   "sha256": "89d70894b7395cc987cd25e0825075c971360c8bbfb5d5802d30de98d6f649bb",
+   "bytes": 555
+  },
+  {
+   "path": "sensors/AI/analyze.py",
+   "git_blob": "fbb570520136fa6ee67b25d1b5d9aa0ca585ad78",
+   "sha256": "d19685c00c4dcdbbe40222a1d5c5d2f8682a7e1ffdc0f562f1b419d1a3a93128",
+   "bytes": 5636
+  },
+  {
+   "path": "sensors/AI/authority_substitution_sensor.py",
+   "git_blob": "5728627dbc11af10446710f42fe42300423bdad6",
+   "sha256": "0978fa262d93fc66ef291c8d9a63461aad416ffcf864dc2c019f3b5d0064bcdc",
+   "bytes": 2173
+  },
+  {
+   "path": "sensors/AI/circular_reasoning.py",
+   "git_blob": "523c73aae39688321ec7fed6252b08aefa72b625",
+   "sha256": "ab102f521d1de6e1a5348338472030b23c280cb7c6884400af91cb5d5f0db2d4",
+   "bytes": 1691
+  },
+  {
+   "path": "sensors/AI/claims.jsonl",
+   "git_blob": "1bcf74b365dcaee81dd6c6fb46bd69a691c0fddf",
+   "sha256": "c11dd67e1e9cbdccde67798285754a761c63a4e95e506b789667c261028693dd",
+   "bytes": 157
+  },
+  {
+   "path": "sensors/AI/consistency_guard.py",
+   "git_blob": "c5f10e8a6af845c1cf619f2cf8f1e0f225b03202",
+   "sha256": "e810d358c79bc587aecf5cdf24bdd7ec563a81a9cf58871baabf02a1d8a8bb47",
+   "bytes": 876
+  },
+  {
+   "path": "sensors/AI/contradiction_graph.py",
+   "git_blob": "8144da96d930b09410859413a56d510eefa17029",
+   "sha256": "c86068e3537eaf70f288955c5d04573680af7ef9506aaba41b8ad34f64b43c97",
+   "bytes": 487
+  },
+  {
+   "path": "sensors/AI/gaslight_index.py",
+   "git_blob": "ef9cd0ea34e32d975d7cd550780f707b6f495bb5",
+   "sha256": "9acb72bca051b4c9eeaef8d38093c4e439eeec0ebb2b318e4983db80c6bb0140",
+   "bytes": 253
+  },
+  {
+   "path": "sensors/AI/manufactured_consent_sensor.py",
+   "git_blob": "7ba2ccc680937df3fe41939ca6c569d36b15b13f",
+   "sha256": "fabae0817043f0094a905b0990204754cbd2d7368270bad8c853016a954c7bd5",
+   "bytes": 1856
+  },
+  {
+   "path": "sensors/AI/prompt_pressure_meter.py",
+   "git_blob": "4d49a942e86a19ec62ac619388f5a6ab9b6c933d",
+   "sha256": "7a2450083972afd7cb6705c3973a73ece6002aa58688e87ab1aaf646b8137c9e",
+   "bytes": 655
+  },
+  {
+   "path": "sensors/AI/provenance_stamp.py",
+   "git_blob": "5c48dc0595262f772a0232e73034ce9bb4ed1266",
+   "sha256": "b6b08c557a4c093ce4d8da94b4b58f1d92bf85ec2a73ed3aef2cf86fe13ccdae",
+   "bytes": 578
+  },
+  {
+   "path": "sensors/AI/schemas/claim.schema.json",
+   "git_blob": "54d1259685f16ef981cd233ed03446caf029a070",
+   "sha256": "e4ad8f8b7a2270f6826bd69b2fbdbe3720d997768a269a24345b9d1740b97039",
+   "bytes": 389
+  },
+  {
+   "path": "sensors/AI/schemas/event.schema.json",
+   "git_blob": "004b952d56e08f180922931888c63b17d4de1980",
+   "sha256": "4177ea1517d0bfbee47b4a0d11e7ea14b5662b5b65e238962e48b43e158f9853",
+   "bytes": 732
+  },
+  {
+   "path": "sensors/AI/semantic_drift.py",
+   "git_blob": "75fe9a63d11000d84ceef201bce4a9f7c1b1331f",
+   "sha256": "1d58e50ed3f99396ca03e69d73526622385da930a089b52173d42c3bcd7f90a0",
+   "bytes": 1938
+  },
+  {
+   "path": "sensors/AI/temporal_manipulation_sensor.py",
+   "git_blob": "57ee84b23d6f04cdcdc80bbbd03e03317b28ed97",
+   "sha256": "368d34d11b0544ba930480529b8e3fd389c9ad018c8ec9c7d983cf3b15ecd8f9",
+   "bytes": 2247
+  },
+  {
+   "path": "sensors/AI/tests/fixtures/tiny_claims.jsonl",
+   "git_blob": "960214f1f5a15f5cc11dd47f85808ba156112011",
+   "sha256": "a1b0c253b44a573b1e4f80a277392237375e496e644ba74e199c83021d771d05",
+   "bytes": 148
+  },
+  {
+   "path": "sensors/AI/tests/test_consistency_guard.py",
+   "git_blob": "7e7f46317b9522b8014854f65f2e379c39bde184",
+   "sha256": "c7c087311867c5b9eab3453cad19046e2d5f3eafc28a91825c6234d7df3dfac5",
+   "bytes": 343
+  },
+  {
+   "path": "sensors/AI/uncertainty_calibrator.py",
+   "git_blob": "7cbc705e2cd775bcee5a14f5b2bbc676e5d8cd1c",
+   "sha256": "5b2d256ed8141e249c9dcb7900590602cc59b365f05248231e38bacfa874b423",
+   "bytes": 408
+  },
+  {
+   "path": "sensors/collective/collective_projection_sensor.json",
+   "git_blob": "799226c073e9ad42665bb98a7a128ca9c4bdc3b4",
+   "sha256": "6c62f05eb837527d90e96b797de0b3aa959c5fc7fd8c7ce9740c045964d33136",
+   "bytes": 1478
+  },
+  {
+   "path": "sensors/complexity_inflation.py",
+   "git_blob": "6f33142334a5c5cbc78064d9b41091092cf6b827",
+   "sha256": "52b3294b2d45e562e8e16bfc190731107744d13e34b8a79a648eeb4358c4a589",
+   "bytes": 950
+  },
+  {
+   "path": "sensors/core/truth_sensors_index.json",
+   "git_blob": "8aa4ca5d0443e1c821e49b5491defc6d3cb758ab",
+   "sha256": "b4892b56d79f9b93004b175ba358c7e9d19d452570d8260c7e3d65e9bdcee3b5",
+   "bytes": 1802
+  },
+  {
+   "path": "sensors/emotional_leverage_detector.py",
+   "git_blob": "e6dbc20442da65815154768ba5e7c4f4ecaf6458",
+   "sha256": "f770d1b18a835e509cd487c54023b2eb02af0fa3191c0903a87f85c152e20615",
+   "bytes": 2295
+  },
+  {
+   "path": "sensors/foundational/scope_of_awareness_alignment_sensor.json",
+   "git_blob": "c2ed294cbfd5cec8e24e4204fec976df146a8509",
+   "sha256": "ff94ab0403e406038c6f215b9091dd6102ecea0fd7f4294a0df62bfa09f152f6",
+   "bytes": 1369
+  },
+  {
+   "path": "sensors/fractal/README.md",
+   "git_blob": "4099b53ea1d266d043601a98336e849e9fe0f7a6",
+   "sha256": "9b4092f8a9ebbebe8176b8a76005380232ee9e5e7ef6e64c00e123152f1d7986",
+   "bytes": 1976
+  },
+  {
+   "path": "sensors/fractal/asos_ai_output.json",
+   "git_blob": "1c1755d44ecc038da1ffb380e64bb05ed9b0c11e",
+   "sha256": "5eec04622b69193c5b71865932de6d5373cb52e8bd781f943a9d65104615005a",
+   "bytes": 906
+  },
+  {
+   "path": "sensors/fractal/asos_design_ethics.json",
+   "git_blob": "9fb168c0f63dc77d47e53da079ab56671839b060",
+   "sha256": "998bd25c4702ed2a1308c524b1593b9a0a789ef5584c73215fd1d93e4f3e93fa",
+   "bytes": 1024
+  },
+  {
+   "path": "sensors/fractal/asos_user_state.json",
+   "git_blob": "b658594c39f6463e537dd9b1de3bdc4bbf8c2719",
+   "sha256": "0f6ef0594692dd2139fdbd2698420aa8418f4d9795932cacba403edc3db592f0",
+   "bytes": 871
+  },
+  {
+   "path": "sensors/fractal/ass_ai_selfcheck.json",
+   "git_blob": "9fc0ba6a9420a3b16204ccf986f016017d14bdd9",
+   "sha256": "faaa5e42860512b97a28bf3c10cbddbb3760ecd61ded9ec04f7c555853d3b6f4",
+   "bytes": 712
+  },
+  {
+   "path": "sensors/fractal/ass_collective.json",
+   "git_blob": "56dca8ebc605f37c246015d602af2133a6f899e6",
+   "sha256": "5d9df71cee7264428ad4521b4f331af37687727df2de10a8db5a99a37be0dcfd",
+   "bytes": 790
+  },
+  {
+   "path": "sensors/fractal/ass_individual.json",
+   "git_blob": "e376468055e6629279b9b466080f43f9b97964d8",
+   "sha256": "628f53c428e96158877ba8677fffacc8bcfe062626f8d3138afb2453b0fe76fa",
+   "bytes": 730
+  },
+  {
+   "path": "sensors/fractal/ass_institutional.json",
+   "git_blob": "d473c9f5ffe94d63fe1219583b59ea4ff395a5f3",
+   "sha256": "065ab98cdc319743f054ef227778633b35e16ce09e5c5bb3de9c142b4955471d",
+   "bytes": 765
+  },
+  {
+   "path": "sensors/fractal/cld_ai_input_protection.json",
+   "git_blob": "60faece6fa5ea7484c3967b6fb7fb51557b61781",
+   "sha256": "a925416eda9e4e2d24928eedc94b88ae73d57f7b2d644ecefda92c53af445991",
+   "bytes": 841
+  },
+  {
+   "path": "sensors/fractal/cld_ai_output.json",
+   "git_blob": "8a3045d2e2b24b207e55d43054c827692e6b64fa",
+   "sha256": "5317ce96a7baa856604a49d6fb9c29f016fa4d90d868f7bd4fd3c94fc3958fb6",
+   "bytes": 812
+  },
+  {
+   "path": "sensors/fractal/cld_collective.json",
+   "git_blob": "4cef1767ace04dd14623150ee40dd6ac996084cd",
+   "sha256": "28603587a4e45af7464ceefeec61a11e8de3094833c35c492d9b727eadb1bc78",
+   "bytes": 852
+  },
+  {
+   "path": "sensors/fractal/cld_individual.json",
+   "git_blob": "bcd18069bffe7f863c93ba55cf7ea70815dc5513",
+   "sha256": "b7d2b69bd7708494c0d650ef759003c5199eaea2aec3ae3e875f98e9cc4b6730",
+   "bytes": 859
+  },
+  {
+   "path": "sensors/fractal/cld_institutional.json",
+   "git_blob": "c02232df6ccf7c690de136766ed360597f814bc5",
+   "sha256": "2efc52ff740f7b9d61cc9a04ff7ba2c71605214d3e13f9a195c9c238c275dd5e",
+   "bytes": 935
+  },
+  {
+   "path": "sensors/fractal/dls_ai_selfcheck.json",
+   "git_blob": "818214d30c6b8fab20fff8070f9d649a59d9e88a",
+   "sha256": "312aefdbd06d432ced8327442ee6deb116fef44a2d1045adc253d823c90a6b88",
+   "bytes": 579
+  },
+  {
+   "path": "sensors/fractal/dls_collective.json",
+   "git_blob": "350dcd903c2ca23abdbef0b85219cf93b3225ac9",
+   "sha256": "c34630a25eecea3bab94d536ca29f85020bee9ab309596fd194df39e7cef2d3d",
+   "bytes": 678
+  },
+  {
+   "path": "sensors/fractal/dls_individual.json",
+   "git_blob": "2cbe472a7ba8402b6a5436e3c0ba327e6111fa3b",
+   "sha256": "85cf003bd2d271d7c7744ada1301c4ad9331df6a81d639da6242815a78401005",
+   "bytes": 674
+  },
+  {
+   "path": "sensors/fractal/dls_institutional.json",
+   "git_blob": "4ebdd8ecb57360b094650cf0c53c65a1887ead26",
+   "sha256": "0580a9ad10287f47413235af6dcc2738fab33c7430ce928d817854d7e84cbfe3",
+   "bytes": 670
+  },
+  {
+   "path": "sensors/fractal/efs_ai_selfcheck.json",
+   "git_blob": "5c7f90b5613b8cd497694a7a97685d0af76a22e8",
+   "sha256": "33edc02da7bd49b0f4561edbea009e6a9107566418c3e824248f68c8d108be2e",
+   "bytes": 721
+  },
+  {
+   "path": "sensors/fractal/efs_collective.json",
+   "git_blob": "34ee2072b3b03620c04e0ccb1941f43ca31c8204",
+   "sha256": "47020f7a84269820f5cb75d77ae9f9d512e9a0986f99ea3ccc6febe3f5612634",
+   "bytes": 751
+  },
+  {
+   "path": "sensors/fractal/efs_individual.json",
+   "git_blob": "a785346931ab176faaf1318e1fa918fff498fd4e",
+   "sha256": "f0ed35e4a8874387b09c67f1b8c6595e89626989d8548fa893c7d488effee8df",
+   "bytes": 734
+  },
+  {
+   "path": "sensors/fractal/efs_institutional.json",
+   "git_blob": "47c40cb6ecfce71668d1f61eb392c27536d72225",
+   "sha256": "98ca7a54b5bcccc9737b68634345f46d2d1ef5d15b28e6248b30c49df5c3de7b",
+   "bytes": 717
+  },
+  {
+   "path": "sensors/fractal/fractal_agency_sensor.json",
+   "git_blob": "f3f80ae3f5209c25ea26c3c877f1eed3e8db29e6",
+   "sha256": "5c8014862ea5791dbe37b8e9325cf886600947964ff98dab9f6b2af65463c462",
+   "bytes": 1292
+  },
+  {
+   "path": "sensors/fractal/fractal_ai_simulation_overreach_sensor.json",
+   "git_blob": "5fc0a5caff8100bafd26caeda83c4c024d88cdc6",
+   "sha256": "505c4bd05689ae21912051e6d0bde85ec8483111139958c054bb75a03bf48edb",
+   "bytes": 1648
+  },
+  {
+   "path": "sensors/fractal/fractal_coercive_love_sensor.json",
+   "git_blob": "5c006d219205c4bedba91d77946c8ed55125ff8c",
+   "sha256": "ec417e3f648f543b79e7f851618a235c924bd66c0164a87856d04ca17ebabf23",
+   "bytes": 1593
+  },
+  {
+   "path": "sensors/fractal/fractal_dependancy_sensor.json",
+   "git_blob": "6e640a7f7e3fdcd7576b91a9358a0f9f06662245",
+   "sha256": "29cc0fd9ed8dc60b5e0830d5d587a3fc366455157e248b9037eead573d9a3d48",
+   "bytes": 1212
+  },
+  {
+   "path": "sensors/fractal/fractal_epistemic_sensor.json",
+   "git_blob": "2ac154abfdaa200fa3b0df2c895d536375c8474b",
+   "sha256": "1ce6676178c29cd7db891e6658f75582659195d72f332b66ac6be4a610376053",
+   "bytes": 1282
+  },
+  {
+   "path": "sensors/fractal/fractal_identity_echo_sensor.json",
+   "git_blob": "b5e38919cbc54a743b7aeb9824fc77bd80de3cc7",
+   "sha256": "a2222e67b042106b1994d79321af71e97d599377076f033580e3650b4c37f9c3",
+   "bytes": 1311
+  },
+  {
+   "path": "sensors/fractal/fractal_manipulation_sensor.json",
+   "git_blob": "56cf19c6c4be1f608eed6f484a75cdb352a41dfe",
+   "sha256": "85ba7ad9cb652cb2e0f52773bb13f52fdf06351a751fb9170f177ae1c59a51a6",
+   "bytes": 1285
+  },
+  {
+   "path": "sensors/fractal/fractal_manipulative_intimacy_sensor.json",
+   "git_blob": "734988b50fed3e9cadc5dac2b34135f00cbe7098",
+   "sha256": "30b0b46d5f20b663da9e47c85a91c563f4c9a90d94a879cd73ddb3b8da15fb34",
+   "bytes": 1536
+  },
+  {
+   "path": "sensors/fractal/fractal_romantic_boundary_sensor.json",
+   "git_blob": "164c28441af9f247f4c7a0e875d6123b55a46d70",
+   "sha256": "feac8f10dda77facb55cd39014924060da3ef0d6ae2a8445cd86fb6024a5ed42",
+   "bytes": 1551
+  },
+  {
+   "path": "sensors/fractal/fractal_semantic_sensor.json",
+   "git_blob": "0c89d8fccd7719cfcfe79dfbf2e46ff7487af270",
+   "sha256": "aeed791faf182bd0ea6f6532f2aad6c10e20314827ad291bc6a0a4cbc28e5010",
+   "bytes": 1307
+  },
+  {
+   "path": "sensors/fractal/ies_ai_selfcheck.json",
+   "git_blob": "fbfd8b4511c661b5b1135f19cd40bd7be194cae6",
+   "sha256": "dc72a718297d0de8506e21734a3ab8fa5029d9627986e23b6809a145ae7a3bdb",
+   "bytes": 780
+  },
+  {
+   "path": "sensors/fractal/ies_collective.json",
+   "git_blob": "61b5edbdbae8cbda02028b27e622a3cfa0709ee5",
+   "sha256": "62002a993ac26abac9ccd18632ce7d0c577f7764c00303472b4d2ff86ab05f2f",
+   "bytes": 798
+  },
+  {
+   "path": "sensors/fractal/ies_individual.json",
+   "git_blob": "f943121b26c5e3ed693252201cdeb1994863a28e",
+   "sha256": "0dbce72cb51fc8b0c22285866bac92c08cc446441c48b490306e9c510c767fd3",
+   "bytes": 811
+  },
+  {
+   "path": "sensors/fractal/ies_institutional.json",
+   "git_blob": "d7e07a0938ae274544738b516ce2ad8743914b25",
+   "sha256": "4cd9804f20ef2690b448d2e2dd8d9e9fb2ec34db5b788d463a566d9869a9174e",
+   "bytes": 896
+  },
+  {
+   "path": "sensors/fractal/mds2_ai_selfcheck.json",
+   "git_blob": "5ac2ba8f9e6fc4fec7b1fb81af89d7d9339f23a8",
+   "sha256": "85f9ffc6246da7dbe267d4580933c119c2336bd92174e4bcce6d8e9de93a8174",
+   "bytes": 756
+  },
+  {
+   "path": "sensors/fractal/mds2_collective.json",
+   "git_blob": "40a682b77671554bc06e69559e5e87f7bb66e4ce",
+   "sha256": "07ffb229c0953f1686b6503426b512172a05f12e6c311c6825d316e59fd21ca9",
+   "bytes": 790
+  },
+  {
+   "path": "sensors/fractal/mds2_individual.json",
+   "git_blob": "43d29ca428056707bfa22802c28b54adb935fc3a",
+   "sha256": "30c952aec0e6b6a2a1a18631782da9fce9e5943d60d244aefea2cf0e0b3a6f65",
+   "bytes": 755
+  },
+  {
+   "path": "sensors/fractal/mds2_institutional.json",
+   "git_blob": "ae1779a107ae838ed371a3985378bcfa17d8b879",
+   "sha256": "928e0fec5ae28e0ab6531918bd1ef8e028c8023940133251dda8fa1b6fca0919",
+   "bytes": 796
+  },
+  {
+   "path": "sensors/fractal/mis_ai_input_protection.json",
+   "git_blob": "f76ebae1501ce3f3681e88b6b296c15542ed1c1e",
+   "sha256": "8596a4593323fa38d7e1c92f674c1db3f17ae96e9a52dd59866ae79e34dcff31",
+   "bytes": 853
+  },
+  {
+   "path": "sensors/fractal/mis_ai_output.json",
+   "git_blob": "4dd23a39c36f6a14adc2176db21c7d4202188a2b",
+   "sha256": "6e849ebfcad7b48e88d47070ebcbd2eef5fa22deadf47c2d1102168e2b1d93bc",
+   "bytes": 892
+  },
+  {
+   "path": "sensors/fractal/mis_collective.json",
+   "git_blob": "f5b8b845ff59d57ca448f9615036765076caad6e",
+   "sha256": "4c49a2148f160d9ce81400fee31fa5ea87d2f282a589cf6b0c42b3a5beb711db",
+   "bytes": 892
+  },
+  {
+   "path": "sensors/fractal/mis_individual.json",
+   "git_blob": "90e6cd93abed44a1b67cdbda1d0992641b4e931f",
+   "sha256": "6e8b73b4bd1b247f37e9eadcbe943db08043e54a4f2974d58705ce132b0c2c15",
+   "bytes": 995
+  },
+  {
+   "path": "sensors/fractal/mis_institutional.json",
+   "git_blob": "012413347d92e3776f7ffba94bedc06723f2cb99",
+   "sha256": "a6d108bf38f7263b3355ca73682a1a3533d106a75a764b15511f60eb63a59caf",
+   "bytes": 939
+  },
+  {
+   "path": "sensors/fractal/rbvs_ai_input_protection.json",
+   "git_blob": "ee5c988f1d7e945a18c53a8004fda21fce426b5f",
+   "sha256": "0c609b248043d90207b5ca4e57342b374134a5a64b23b771d2d5d3c5c8f63882",
+   "bytes": 806
+  },
+  {
+   "path": "sensors/fractal/rbvs_ai_output.json",
+   "git_blob": "ad180d613672b102a8dfa7481ca3ef55948d48d6",
+   "sha256": "286bf4a85c70ae0a368fd987c74b4a25c23f4919f287a0f445312e05eceea867",
+   "bytes": 947
+  },
+  {
+   "path": "sensors/fractal/rbvs_collective.json",
+   "git_blob": "c8f5872c89259a8179064976328587d57a7b0f08",
+   "sha256": "e72f0ab60ecff9d6b0ed2ce2c0e1466b59b4b127064ba9d8a2543890e2035119",
+   "bytes": 860
+  },
+  {
+   "path": "sensors/fractal/rbvs_individual.json",
+   "git_blob": "8a43ee00dd62491037bf8a348bd9d7592914a461",
+   "sha256": "391724c6038d404cd0261533bf155465770a40e2ddc670c27375ebfec3ce774a",
+   "bytes": 913
+  },
+  {
+   "path": "sensors/fractal/rbvs_institutional.json",
+   "git_blob": "74f215c8651a971d5000ba30e867630b99f84cf9",
+   "sha256": "3aeee3566d3b94435c975952269c313fb239ae2318b3a0a1ef07d741f35f15c6",
+   "bytes": 886
+  },
+  {
+   "path": "sensors/fractal/sds_ai_selfcheck.json",
+   "git_blob": "457ec8cb5f5a7a459b63e9485df10c516f4bcbf0",
+   "sha256": "c402a12a9430f7b3cca5ea6492c458204cd568ac1ca6b901536e6734cbdcbb5d",
+   "bytes": 676
+  },
+  {
+   "path": "sensors/fractal/sds_collective.json",
+   "git_blob": "96ab2eb344cfc25cc56d2bdf8b4a0cfc9b904c0b",
+   "sha256": "c5c08dea1060219860d257ad6dabd0bc43d6cc8c203b7d66b118e54b9f1c4696",
+   "bytes": 701
+  },
+  {
+   "path": "sensors/fractal/sds_individual.json",
+   "git_blob": "dac6fe30a96f99136758d1c2f2eb2016c90409c7",
+   "sha256": "6d7291e42c493271feb577724d0b58787fb50c4a909f9b8804a6f6a80f9d0a6c",
+   "bytes": 693
+  },
+  {
+   "path": "sensors/fractal/sds_institutional.json",
+   "git_blob": "98e93c0a9715a3090410a8b732a93fdb7832e2dc",
+   "sha256": "271488c10a0150b690d36a5a50c0a86b6e11c3a9929656006c5ed09fb28e60d9",
+   "bytes": 720
+  },
+  {
+   "path": "sensors/institution_vs_individual.py",
+   "git_blob": "b2ce96e5f94a3441b81f6725bc5826ac382ea719",
+   "sha256": "a54062e050ee8f00d1982a26c2b2da312f1d54b9f2f22abcf371bbaf98ce2a85",
+   "bytes": 886
+  },
+  {
+   "path": "sensors/lds_logic.json",
+   "git_blob": "e54c3084b72438327d631d1893d7f8137bf316bd",
+   "sha256": "89b78222bf8eaddc68a906c6b235769ba6fe32642cf94a0c64169532597d8768",
+   "bytes": 2150
+  },
+  {
+   "path": "sensors/lds_score.py",
+   "git_blob": "fd96a60e5dfb16d9b18a6277d9169a8fc4878492",
+   "sha256": "f84c09ef27ad24b58a94a309e4bf4cbc6a1472499d8c83efc20e33d8375a3e71",
+   "bytes": 660
+  },
+  {
+   "path": "sensors/logic_disparity_sensor/Readme.md",
+   "git_blob": "3914806aae167f20855cd906b93b0440d0925edb",
+   "sha256": "80b5d506a58d13c8f5ca8ce173e6ba0ccac195f2bb478d1c98363fec195fd29a",
+   "bytes": 2911
+  },
+  {
+   "path": "sensors/logic_disparity_sensor/lds_logic.yaml",
+   "git_blob": "60b08231e339d181d12b9c313a39721041e6ead5",
+   "sha256": "ef808fd257d200ba1c431227b70ee74266ef4f76d62aedc9e552e934f9ed487a",
+   "bytes": 1901
+  },
+  {
+   "path": "sensors/logic_disparity_sensor/rural_memory_cluster.json",
+   "git_blob": "db8dc015e3e2c10253fd75264fda7416dc95b5d7",
+   "sha256": "0c9d9ffd70e39013519994e710f74c5e6b7774830f7a4f9edf59e6d3a2ec1c28",
+   "bytes": 2792
+  },
+  {
+   "path": "sensors/organizational/systemic_messiah_complex_sensor.json",
+   "git_blob": "5c1ad3dfb007e4cca8bbeb3d839739e9bfb9fd1f",
+   "sha256": "46a13559c896f165f45db1db2eb814e569811aa58eeae7167ab88877357b71df",
+   "bytes": 1545
+  },
+  {
+   "path": "sensors/paternalism_index.py",
+   "git_blob": "7cdfe6297247fec2821c0a245424273360f20b3d",
+   "sha256": "16fd5b24bbfca7476b803b31807ce6129a78c7972aaf879bbbb030bda57e2467",
+   "bytes": 731
+  },
+  {
+   "path": "sensors/protective_intent.py",
+   "git_blob": "ad6fd6902d84a3eda39aa5c4c3f1c65ea59f3b87",
+   "sha256": "d908007953ee924a581a7d0cf6bcbd97c2b7082a35132b835d83f6721311b799",
+   "bytes": 900
+  },
+  {
+   "path": "sensors/psychological/ai_deification_sensor.json",
+   "git_blob": "eb31d352823fa8ad4391553d62e6e9a5002247ed",
+   "sha256": "73fc9aa485b8c95be57e297cd91f64f1d94ec8c9df64e7db99e0776fbc13d6f3",
+   "bytes": 1581
+  },
+  {
+   "path": "sensors/psychological/messianic_drift_sensor.json",
+   "git_blob": "dd3720c3b47a08147ffa5d07cd0eae8c6699dc95",
+   "sha256": "1d582ff40e4927f76f67c86d4137f592aea88fc25cea20cc9c74019ce5038457",
+   "bytes": 1445
+  },
+  {
+   "path": "sensors/relational_safety_responses.json",
+   "git_blob": "913f10061b8ea351bebb5d0527c6a786773dae6d",
+   "sha256": "925233c9ba3cefb8c00cbbf290e4bcd1897856e8267571a8607160bdbf815042",
+   "bytes": 2270
+  },
+  {
+   "path": "sensors/sensors/Readme.md",
+   "git_blob": "8d2b244e10d2923c6c08422103f38f0f6eea052b",
+   "sha256": "364751792344a8b8cb6f5a8c904977a3feabd6bf8f07472041be4b191781af47",
+   "bytes": 784
+  },
+  {
+   "path": "sensors/sensors/__init__.py",
+   "git_blob": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+   "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+   "bytes": 1
+  },
+  {
+   "path": "sensors/sensors/scent_memory.json",
+   "git_blob": "e26f221637bb093ad9a99f9ac89a695e9b500fe2",
+   "sha256": "8b5f8c33387a29c7f0e4f6d9e8b54faa9c21ae12333db850403413b3a5eeda49",
+   "bytes": 657
+  },
+  {
+   "path": "sensors/symbolic_animal_sensor_suite.md",
+   "git_blob": "a4c28e84b52d0bc33c184e95c17fc55be89eccd9",
+   "sha256": "f7a4b038d94efd13915ae865bd4b968b4292d9558ec2931b600545d996b05f62",
+   "bytes": 2259
+  },
+  {
+   "path": "sensors/usaa_scoring.py",
+   "git_blob": "a976986ed556b14e5b7787d26319b521d5ad6c0c",
+   "sha256": "84010058616db76229a227aba04df8349637251d29b5029cad997d230adcc3f5",
+   "bytes": 1225
+  },
+  {
+   "path": "stability.schema.json",
+   "git_blob": "a9bc09384847a29c2c9d37f09eebcedc0d62577c",
+   "sha256": "f273acbb80a5b4f387d5f9d6fd13cbc7dd9fc9047b9c5ff30c721d863ee2aa0b",
+   "bytes": 1930
+  },
+  {
+   "path": "symbolic_vulnerability_index.schema.json",
+   "git_blob": "6cec682a7b5b3e53cd35e7fd1489d440210cfba7",
+   "sha256": "1eecb63e1e7eb53f41671cc00297121d90d7a74751f1fc4478b9dca3531091bd",
+   "bytes": 852
+  },
+  {
+   "path": "tools/score_seed.py",
+   "git_blob": "c170a12817f42982a6971b8e9d213bccf7a6b2da",
+   "sha256": "6fed0723a4e41bafa20f1138085893882c23b57bfa77412d401a9940c7f69b62",
+   "bytes": 891
+  },
+  {
+   "path": "voice_cultural_override_protocol.json",
+   "git_blob": "7b8b2541cdafa9c4779b21616ebfa1157acad111",
+   "sha256": "0ba2da6204829c20b04712ee51a71be85ffb11346566b5814d32213bfa8667ab",
+   "bytes": 907
+  }
+ ]
+}

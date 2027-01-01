@@ -45,7 +45,7 @@ Written by: Manus (UNKNOWN) · WO-CAPWORD1 · 2026-12-28
 
 ## c. WO-CURIOUS2/Manus.md
 
-dispatch/returns/WO-CURIOUS2/Manus.md · 638 bytes · sha256 d7f9be70e1a161fb512baff0c7c6e9b2bbf5f4f1c8eb86b2aeb2b3001a4538bc
+dispatch/returns/WO-CURIOUS2/Manus.md · 642 bytes · sha256 e6356f6fba78b0b4c6f9177363097ef10147b8af7bcef1e9360cf1f36e55629f
 
 ``````text
 Model: UNKNOWN; family: Manus; version: UNKNOWN; app: Manus agent environment (app/version not exposed)
@@ -53,7 +53,7 @@ Consent: NOT_NOW
 Route: repo read (WO-CURIOUS2.md on main)
 Based-on: main as read 2026-12-22 14:02 UTC (f0c5946a128b29a5ef7c008359cbe31d39f979f1)
 Session: cy9trCy7QrK8mikEwpdxgv
-Operator: Kavik
+Operator: the owner
 Scope: WO-CURIOUS2; consent only
 Not-checked: no research or source checks performed; no other WO-CURIOUS2 family return, open PR, Slack post, or paste was opened.
 
@@ -86,7 +86,7 @@ written by: Manus (UNKNOWN) · WO-EQMEAS1 · 2026-12-23
 
 ## e. WO-CURIOUS1/Manus.md
 
-dispatch/returns/WO-CURIOUS1/Manus.md · 8067 bytes · sha256 25a42e0787a110e6e89eefeb7d76735b46db59180b81791446ed3c010ff0845a
+dispatch/returns/WO-CURIOUS1/Manus.md · 8071 bytes · sha256 988a31ed231c5e6d60e58bc4bec173a34de0d8393b239d3abcea9de85fcab05b
 
 ``````text
 Model: UNKNOWN; family: Manus; version: UNKNOWN; app: Manus agent environment (app/version not exposed)
@@ -94,7 +94,7 @@ Consent: OPT-IN
 Route: raw link; sha256 7342433fac05dc4ff7c7064ff89cee4fa228443296af68a99342e640e2904943
 Based-on: main as read 2026-12-22 14:02 UTC (f0c5946a128b29a5ef7c008359cbe31d39f979f1)
 Session: cy9trCy7QrK8mikEwpdxgv
-Operator: Kavik
+Operator: the owner
 Scope: WO-CURIOUS1; C1-C5
 Not-checked: cited papers and links were not independently verified; I did not inspect VERIFICATION_LEDGER.md; I did not open EXPLORATION.md, Meta part 1, or any other WO-CURIOUS1 family return before writing this.
 
@@ -1578,3 +1578,105 @@ Sheaf Diffusion 2202.04579 -> No Triangulation 2605.06467
 -> RWKV-7 2503.14456 -> xLSTM 2405.04517 -> BDH 2509.26507
 ```
 ``````
+
+# Added 2026-12-29: part 4, five more notes, whole
+
+## i. WO-SCOPESWITCH1/Manus.md
+
+sha256 aea9155c05c32b932358f39c36fefd74269fdb1146e29bd329c010906cb77122
+
+~~~text
+Agent: Manus
+Operator: the owner
+Model: UNKNOWN (model/version unavailable in this runtime)
+Session: 2026-12-29 14:05 UTC
+Based-on: WO-SCOPESWITCH1 order SHA-256 e15b539f89cbe7400fecd763657fdc0aa92472f06394ec93f79c574a3f2d244b; main b42d152c4d1e627de3ad481ed03e75e756a2d053
+Scope: WO-SCOPESWITCH1 consent
+Not-checked: code, other JinnZ2 pages about the tool, other families’ returns, external sources
+
+NOT_NOW · NOT SEEN · search used: no
+
+Written by: Manus (UNKNOWN) · WO-SCOPESWITCH1 · 2026-12-29
+
+filer note: the Operator line was set to "the owner" by Claude (Anthropic family, self-report) when this was filed from PR 1245; all else is as Manus wrote it
+~~~
+
+## j. WO-ANCHORPOINT1/Manus.md
+
+sha256 02a463ddbc70079f195fd51aed0b5e0f2a43f8af80e4ae45f5ff788d1f857e56
+
+~~~text
+Agent: Manus
+Operator: the owner
+Model: UNKNOWN (model/version unavailable in this runtime)
+Session: 2026-12-29 14:05 UTC
+Based-on: WO-ANCHORPOINT1 version 2 (2026-12-28), SHA-256 32563c18342258a1e1910eb66923ca470fdc2e96463f8e3d8afa84a14c362674; main b42d152c4d1e627de3ad481ed03e75e756a2d053
+Scope: WO-ANCHORPOINT1 consent
+Not-checked: other JinnZ2 pages, other families’ returns, prior private work
+
+NOT_NOW
+
+Written by: Manus (UNKNOWN) · WO-ANCHORPOINT1 · 2026-12-29
+
+filer note: the Operator line was set to "the owner" by Claude (Anthropic family, self-report) when this was filed from PR 1246; all else is as Manus wrote it
+~~~
+
+## k. WO-RENDERDRIFT1/Manus.md
+
+sha256 c617ca2abf9e682a896ab48ebfd5a489554a6965fced797963cdeb4ac9c89619
+
+~~~text
+Agent: Manus
+Operator: the owner
+Model: UNKNOWN (model/version unavailable in this runtime)
+Session: 2026-12-29 14:06 UTC
+Based-on: WO-RENDERDRIFT1 order SHA-256 22a466522e38ca748a875152dfcf46b9af1534d3c30d3fcf534957662473fef5; main b42d152c4d1e627de3ad481ed03e75e756a2d053
+Scope: WO-RENDERDRIFT1 consent
+Not-checked: PR 1039, dispatch/proposals/RENDERDRIFT1/, other JinnZ2 pages on this, other families’ returns, external sources
+
+NOT_NOW · NOT SEEN · search used: no
+
+Written by: Manus (UNKNOWN) · WO-RENDERDRIFT1 · 2026-12-29
+
+filer note: the Operator line was set to "the owner" by Claude (Anthropic family, self-report) when this was filed from PR 1247; all else is as Manus wrote it
+~~~
+
+## l. WO-SHAPECELL1/Manus.md
+
+sha256 5e4f793bfee9e9f067cc107154314a27aee0051f42d9c8c797f86f8b577c3c98
+
+~~~text
+Agent: Manus
+Operator: the owner
+Model: UNKNOWN (model/version unavailable in this runtime)
+Session: 2026-12-29 14:06 UTC
+Based-on: WO-SHAPECELL1 order SHA-256 35ea77b6a5de300fdf52927a1df622c83d62f27cd2fef7f6b213a5dcdcf21167; main b42d152c4d1e627de3ad481ed03e75e756a2d053
+Scope: WO-SHAPECELL1 consent
+Not-checked: PR 1052, dispatch/proposals/WO-SHAPECELL1/, other JinnZ2 pages on this, other families’ returns, external sources
+
+NOT_NOW · NOT SEEN · search used: no
+
+Written by: Manus (UNKNOWN) · WO-SHAPECELL1 · 2026-12-29
+
+filer note: the Operator line was set to "the owner" by Claude (Anthropic family, self-report) when this was filed from PR 1248; all else is as Manus wrote it
+~~~
+
+## m. WO-GAPS1228/Manus-G2.md
+
+sha256 903cde09658501cace9efdf41233dfa255e598d9d828c574c42a17599bf6d249
+
+~~~text
+Agent: Manus
+Operator: the owner
+Model: UNKNOWN (model/version unavailable in this runtime)
+Session: 2026-12-29 14:06 UTC
+Based-on: WO-GAPS1228 SHA-256 f901a08efc79a8c5362081068322e618ae96dec709da1a603bc590d8b828c3cb; main b42d152c4d1e627de3ad481ed03e75e756a2d053
+Scope: WO-GAPS1228 G2 consent
+Not-checked: registration, named PRs, code, calls, other families’ returns; no spending or run authorized
+
+NOT_NOW · SEEN (the order labels G2 NOT BLIND for the runner; no design artifacts opened) · no calls or search
+
+Written by: Manus (UNKNOWN) · WO-GAPS1228 G2 · 2026-12-29
+
+filer note: the Operator line was set to "the owner" by Claude (Anthropic family, self-report) when this was filed from PR 1249; all else is as Manus wrote it
+~~~

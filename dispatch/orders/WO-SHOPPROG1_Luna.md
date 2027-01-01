@@ -69,6 +69,9 @@ Q3  HERS: what waits on the owner, one line each (e.g. opening a shop account, a
 ## Return
 
 ```text
+route     changed 2026-12-30: a shop return never goes in a pull request, on the bus (board, log, return files) or in
+          Slack. Give it to the owner in chat, and only there. Prices, balances, payment status and account
+          details are private. The file, pull request and log steps below no longer apply; the questions do
 file      dispatch/returns/WO-SHOPPROG1/Luna.md, in a PR that touches dispatch/ only
           (Dropbox copy under your own folder is fine as well; the bus file is the one that counts)
 top lines Agent / Operator / Model / Session / Based-on / Scope / Not-checked   (all seven; G5 and G10 held
