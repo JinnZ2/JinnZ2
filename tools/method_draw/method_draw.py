@@ -28,6 +28,7 @@ import sys
 import unicodedata
 
 MAX_TRIES = 100000
+SEED = re.compile(r"[0-9a-f]{40}(\|round [2-9])?")
 
 
 def _key(*parts):
@@ -47,10 +48,14 @@ def _names(names, what):
     return out
 
 
-def draw(seed, methods, families):
-    """families: {name: set of methods it can't run}. Returns (tries used, {family: method}, methods nobody took)."""
+def draw(seed, methods, families, practice=False):
+    """families: {name: set of methods it can't run}. Returns (tries used, {family: method}, methods nobody took).
+    The seed is a full commit SHA here too. practice=True takes any seed, and what comes out is not a draw."""
     if not seed or seed != _name(seed):
         raise ValueError("no seed, or stray spaces in it: it is fixed and written down before the draw")
+    if not practice and not SEED.fullmatch(seed):
+        raise ValueError("the seed is not a full commit SHA in lower case (a second round adds '|round 2'); "
+                         "to try the tool out, add --practice, or practice=True from Python")
     methods = _names(methods, "method")
     families = dict(zip(_names(families, "family"), ({_name(c) for c in cant} for cant in families.values())))
     for f, cant in families.items():
@@ -76,16 +81,13 @@ def main(argv=None):
     p.add_argument("--family", action="append", required=True, help='NAME or "NAME:-M2,M3" for methods it can\'t run')
     a = p.parse_args(argv)
     try:
-        if not a.practice and not re.fullmatch(r"[0-9a-f]{40}(\|round [2-9])?", a.seed):
-            raise ValueError("the seed is not a full commit SHA in lower case (a second round adds '|round 2'); "
-                             "to try the tool out, add --practice")
         names, fams = [], {}
         for x in a.family:
             name, _, cant = x.partition(":-")
             names.append(name)
             fams[_name(name)] = {_name(c) for c in cant.split(",") if c.strip()}
         _names(names, "family")
-        k, got, left = draw(a.seed, a.method, fams)
+        k, got, left = draw(a.seed, a.method, fams, a.practice)
     except ValueError as e:
         print(f"NO DRAW: {e}", file=sys.stderr)
         return 2

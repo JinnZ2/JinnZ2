@@ -44,8 +44,9 @@ python3 tools/method_draw/method_draw.py --seed <SHA> --method A --method B --me
 ```
 
 ```text
-seed       the full 40-character SHA, lower case; a second round is "<SHA>|round 2". The tool refuses anything else.
-           --practice takes any seed, and its output then opens with PRACTICE, so it can't pass for a draw
+seed       the full 40-character SHA, lower case; a second round is "<SHA>|round 2". The tool refuses anything else,
+           on the command line and when draw() is called from Python. --practice takes any seed, and its output then
+           opens with PRACTICE, so it can't pass for a draw. practice=True does the same from Python, but prints no mark
 names      spaces at the ends are dropped and a run of spaces counts as one. No comma, "|" or ":-" in a name
 ```
 
@@ -141,16 +142,18 @@ method is a decision that may need an anchor point.
 ## Checked how
 
 ```text
-tests      14 pass. Two draws were worked out with sha256sum and match the tool. Over 6,000 seeds each possible deal
+tests      15 pass. Two draws were worked out with sha256sum and match the tool. Over 6,000 seeds each possible deal
            of three methods to three families came up about equally often, with and without one can't-run entry.
            That was tested at three by three only, and it doesn't hold at two by two: there, one can't-run entry leaves
            a single deal (3,000 of 3,000 seeds), against 1,522 and 1,478 without it
-planted    24 errors, one at a time, in a scratch copy of the tool: 24 of 24 made a test fail
+planted    29 errors, one at a time, in a scratch copy of the tool: 29 of 29 made a test fail
 review     Gemini, WO-REVIEW1222, 2026-12-29: worked a draw out by hand and matched it. Found that spaces were trimmed
            in one list only, that any seed was taken, and that a comma in a name worked in one place and not the other.
            All three reran true and are fixed here
            Kimi, WO-REVIEW1222, 2026-12-31: worked a draw out by hand and matched it. Found that a can't-run line can fix
            the deal for every seed and that this page didn't say so. Claude reran it; the counts above are Claude's
+own read   Claude, 2026-12-31: draw() called from Python still took any seed, while this page said the tool refuses it.
+           Neither review found that. It is fixed here
            No family but Claude has looked at the fixes
 not yet    no question has been drawn
 ```
