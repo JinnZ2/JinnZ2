@@ -478,7 +478,7 @@ add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files 
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
-add      2026-12-31: WO-REVIEW1222, Kimi's return is in, whole, all three parts. JinnZ2 PR #1222 stays a draft; each part goes to the owner as its own question
+add      2026-12-31: WO-REVIEW1222, Kimi's return is in, whole, all three parts. Gemini's goes up whole with it: both readers are in. JinnZ2 PR #1222 stays a draft; each part goes to the owner as its own question
 ```
 
 ## Kimi to do
@@ -2156,7 +2156,7 @@ Gemini look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as 
 ~~            | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge~~
 ~~            | blind: don't read the other family's return first; not blind to the drafts, checking them is the work~~
 ~~            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222_Gemini.md~~
-~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md~~ RETURNED 2026-12-30 (status only, held until Kimi's look is in)
+~~            | return: whole, in your chat reply; save nothing to Drive | -> dispatch/returns/WO-REVIEW1222/Gemini.md~~ RETURNED 2026-12-30 (whole since 2026-12-31: Kimi's look is in)
 Gemini look | WO-RELOOK1228 part R2 | JinnZ2 PR 75 at 51587446: the check page marks real reasons only (Claude author); GPT and Kimi found the break
             | OPT-IN / NOT_NOW / DECLINE first; no deadline; not blind to the break; leave dispatch/returns/G11-PR75/ closed
             | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELOOK1228.md
