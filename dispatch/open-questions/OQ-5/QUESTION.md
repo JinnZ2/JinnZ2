@@ -22,7 +22,8 @@ same hole as a check with no test behind it.
 OBSERVED  the fixtures aren't on Simulators main. They are only on PR 360's branch, so nothing on main is affected today
 OBSERVED  mg003.py takes its limits from the input it is given: three numerical ones (floating point, integration, step size) and three
           physical ones (difference, resolution, uncertainty). Operations carry one of their own, the functional tolerance
-OBSERVED  the code refuses a negative limit. Claude found no upper bound on any of them. One reader
+          Calibration observations carry an uncertainty bound, and a fit is accepted inside the larger of that and the physical limits
+OBSERVED  the code refuses a negative limit. Claude found no upper limit on any of them. One reader
 OBSERVED  run_calibration.py compares each result with its expected value inside a tolerance that stands in the expected-results file
 OBSERVED  test_contract.py holds five fixture files and the expected results to the sha256 written down at the freeze. So a later change
           to them fails that test, unless the manifest is changed too. It can't say whether a limit was too wide on the day of the freeze
