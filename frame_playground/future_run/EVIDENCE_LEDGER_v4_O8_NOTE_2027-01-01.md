@@ -334,4 +334,153 @@ vehicle's homeostasis contribution, the no-repair zone, the permanent damage
 modes - but the survival term is conditional on the biology, not on the
 vehicle.
 
+## 11. Owner's evaluation priorities (2027-01-01, 05:20 CST)
+
+  "Agreed.  So the gap between the biologies skill to repair and fix the
+  vehicle and the gap between the ability and skill to provide its own
+  homeostasis, are probably the most important to evaluate. Yes let's search
+  for cold soak, then post PR"
+
+PROPOSED (owner, text). The two terms the owner names as most important to
+evaluate, both properties of the biology rather than the vehicle:
+
+- Gap 1: the biology's skill to repair and fix the vehicle.
+- Gap 2: the biology's ability and skill to provide its own homeostasis
+  (replacing what the vehicle's heat and thermal environment provided).
+
+Neither term has a dataset in anything read in this note or in the section 12
+search: both stay void. The owner's yes merged the section 10 correction PR
+(merge 04b20bd, 2027-01-01), and directed the cold-soak search recorded in
+section 12 before posting the next PR.
+
+## 12. Cold-soak search (2027-01-01, per the owner's direction)
+
+What was searched: cold-soak EV range and stationary-cabin data, primary
+sources, read at source. What was not searched: diesel semi idle fuel burn,
+human cold-navigation skill studies, field repair skill studies. Voids below.
+
+12.1 MotorTrend long-term Lucid Air Grand Touring Performance, cold-soak
+range test (published Feb 2023, read at source 2027-01-01).
+OBSERVED:
+- Overnight cold soak unplugged: 100 percent charge, driveway, temperature
+  fell from 32 F to an overnight low of 3 F (about -16 C). Drive day never
+  exceeded 12 F (about -11 C).
+- Morning: battery still indicated full, but the range estimate dropped from
+  446 to 408 mi with a "Energy limited due to cold temperature" warning.
+- Result: 282 mi at a constant 70 mph, finishing with 3 percent remaining;
+  the car cut power below 55 mph within a mile of the "power reduced due to
+  low battery" alarm, at a displayed 5 percent charge and 13 mi of range.
+- Cabin heat: climate set to 72 F, cabin measured 50 F after 15 minutes,
+  48 F after 30 minutes; set point raised to 80 F, cabin leveled at 67 F.
+  The car withheld heat at the cold edge.
+- Range estimate error: indicated remaining range overpromised by at least
+  38 percent for the entire drive; 50 percent of the battery covered 140 mi
+  while the car claimed the other 50 percent would deliver 202 mi.
+DERIVED:
+- 282 mi against the car's 446-mile EPA combined range = 0.63 of EPA, from a
+  cold-soak start, the first measured EPA-basis cold-soak point found. It
+  coincides with the bottom of the O8 warm-start band (0.63-0.84).
+- 282 mi against MotorTrend's own same-protocol 70 mph warm baseline of
+  347 mi (56 F, summer tires) = 0.81.
+Grid-down relevance, OBSERVED at the cold edge of one US-sold car: the
+vehicle's homeostasis delivery is throttled (72 F set, 50 F delivered), its
+self-report of remaining energy is wrong by 38 percent or more, and it stops
+moving at a displayed 5 percent, not at zero.
+
+12.2 Transport Canada ecoTECHNOLOGY for Vehicles, EVS26 paper (2012, read at
+source 2027-01-01). Three BEVs, chassis dynamometer, work supporting SAE
+J1634. OBSERVED:
+- At -7 C, BEV driving range fell about 20 percent versus 20 C.
+- At -7 C, maximum cabin heating cut range a further about 25 percent.
+- At -18 C / -20 C with maximum cabin heating, range was reduced 55-60
+  percent versus no auxiliary load at 20 C.
+Denominator caution: the baseline is 20 C with no auxiliary load, not the
+EPA label; no per-car EPA conversion is possible from the paper (void). This
+is the coldest controlled cold test with maximum cabin heat found.
+
+12.3 US DOE program record, "Impact of Cold Ambient Temperatures and Extreme
+Conditions on Electric Vehicles" (Sep 2024, Argonne testing, read at source
+2027-01-01). This record contains the closest measured term to the O9
+stationary-homeostasis question. OBSERVED:
+- Dynamometer testing 0 F to 95 F per SAE J1634. At 20 F, BEV range
+  decreased 41 percent (vs 10 percent for an ICEV).
+- Stationary cabin maintenance, BEV with 60 kWh usable battery: 72 F cabin
+  held for 27 hours at 20 F outside; about 15 hours at 0 F. Equivalent to
+  losing 8-10 miles of range per hour at 20 F, 9-12 miles per hour at 0 F.
+- Stationary cabin maintenance, ICEV: a typical idling gasoline vehicle
+  loses about 6 miles of range per hour at 20 F and holds cabin temperature
+  for over two days from a full 16-gallon tank. No ICEV data at 0 F.
+- Real-world corroboration quoted inside the record: 1.6 kW draw holding a
+  65 F cabin at 15 F ambient with resistance heating (Car and Driver,
+  January 2022, cited as primary within the record).
+- Blizzard climatology: the highest annual blizzard probability in the
+  contiguous US, 61.6-76.4 percent, about one blizzard every 1.5 years,
+  occurs in North Dakota, South Dakota, and Minnesota - the owner's region.
+DERIVED: the stopped vehicle's homeostasis duration is measured, for a
+passenger BEV, at 0 F and 20 F; below -18 C it is void. The ICEV anchor is a
+16-gallon passenger car; the owner's loaded semi with its larger fuel tank
+would scale differently, and semi idle fuel burn was not searched (void).
+
+12.4 Green NCAP winter tests (21 EVs, published December 2025, read at
+source 2027-01-01). Laboratory, 23 km mixed cycle, three states: 23 C warm;
+-7 C after sitting out overnight (cold start); -7 C after pre-heating while
+plugged in. OBSERVED per-model consumption and range tables are at the
+source; examples of cold-start range versus the same car at 23 C:
+- Mercedes CLA EQ 250+: 722 km warm, 379 km cold start, 484 km preheated.
+- Tesla Model Y: 481 km warm, 232 km cold start, 333 km preheated.
+- Kia EV4: 586 km warm, 345 km cold start, 422 km preheated.
+- Citroen e-C3: 279 km warm, 134 km cold start, 183 km preheated.
+DERIVED: cold-soak-start fraction of the same car's 23 C lab range, all 21
+cars: 0.43 (Mercedes EQE 350+) to 0.73 (BYD Sealion 7), mean about 0.56.
+Denominator is the same-car 23 C lab range, not the EPA label, so these are
+not comparable to the 0.63-0.84 EPA-basis band above. Note for the cold-soak
+family: at only -7 C with cabin heat to 23 C, cold-start fractions already
+bracket 0.51.
+
+12.5 Alaska Energy Authority, EV cold weather data collection (March 2024,
+read at source 2027-01-01). Real winter fleet data, Anchorage, average
+winter temperature 26 F. OBSERVED:
+- 2023 Lucid Air Pure AWD: rated 4.4 mi/kWh, achieved an average of
+  2.3 mi/kWh across the winter months.
+- Fleet winter average 2.90 mi/kWh across the Teslas logged.
+- Vehicles did not report energy lost to cold soaking or phantom drain; the
+  gap between vehicle-reported use and metered energy delivered is measured
+  in the presentation.
+Caution in the source itself: data based on vehicle estimates plus metered
+charging, not instrumented driving.
+
+12.6 What was not found. No measured cold-soak range data below -20 C on any
+usable denominator (void); the El Prix 2026 numbers are warm-start runs. No
+dataset for the biology's field repair skill at cold (Gap 1, void). No
+dataset for unaided human homeostasis skill contingent on vehicle failure
+(Gap 2, void). CATL announced a test rig able to reproduce -50 C and wind;
+that is a capability announcement, not published range data (not evidence).
+
+12.7 Applied to the ledger, 2027-01-01:
+
+1. S1 gains one dated line: the first measured EPA-basis cold-soak point is
+   0.63 (Lucid Air GT Performance, overnight unplug soak at 3 F, day max
+   12 F, 282 of 446 mi). 0.51 remains below every measured EPA-basis point,
+   warm-start or cold-soak; kept as floor.
+2. O9 stays OPEN. It now holds: one measured EPA-basis cold-soak point
+   (0.63), a measured stationary-cabin term for passenger vehicles (27 h at
+   20 F, about 15 h at 0 F, 60 kWh BEV; ICEV over two days on 16 gal at
+   20 F), and two named voids for the biology's skill terms (Gaps 1 and 2,
+   section 11). Nothing measures the owner's semi case directly.
+3. The two gaps the owner names as most important to evaluate stay the two
+   open terms of O9. Nothing read here reduces them.
+
+Sources read at source for section 12, 2027-01-01:
+
+- MotorTrend:
+  https://www.motortrend.com/reviews/2022-lucid-air-grand-touring-performance-yearlong-review-update-1-cold-weather-range-test
+- Transport Canada (EVS26 paper):
+  https://tc.canada.ca/en/programs/ecotechnology-vehicles-program/technical-papers/impact-driving-cycle-climate-electrical-consumption-range-fully-electric-passenger-vehicles
+- US DOE program record (Argonne):
+  https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf
+- Green NCAP:
+  https://www.greenncap.com/press-releases/driving-home-for-christmas-green-ncap-tests-reveal-how-cold-weather-cuts-ev-range-and-the-simple-habit-that-will-make-your-life-easier/
+- Alaska Energy Authority:
+  https://www.akenergyauthority.org/Portals/0/What%20We%20Do/Renewable%20Energy%20and%20Energy%20Efficiency/Electric%20Vehicles/AKEVWG/2024.03.22%20EV%20Cold%20Weather%20Data%20Collection%20and%20Results%20Presentation.pdf
+
 Agent: Perplexity Computer (GLM 5.3, self-report), thread bdf3cfc9-8790-4583-8de1-84ebe16b438a
