@@ -1,0 +1,332 @@
+diff --git a/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py b/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py
+index 1885150..4f95225 100644
+--- a/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py
++++ b/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py
+@@ -26,7 +26,9 @@ reading and are not independent.
+ Run from the repository root:
+     python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py [--check]
+ """
+-import json, pathlib, sys
++import copy, json, pathlib, sys
++
++from checklist_chain import position
+ 
+ CS = pathlib.Path(__file__).resolve().parents[2]
+ REPO = CS.parents[1]
+@@ -104,6 +106,26 @@ NOTE_UPDATE = ("2026-12-31 (BAEA-003-MOMR-DEC): the full November 2026 report wa
+  "opec.org (OPEC-MOMR-2026-11-PDF); see ACQ-16 status event 4. The note above stays as written.")
+ 
+ 
++def extend_checklist(items):
++    """ACQ-16 gains event 4 and the later access; ACQ-17 is added. In place, on a checklist in the R3 state."""
++    i16 = next(i for i in items if i.get("item_id") == "ACQ-16")
++    i16["status_events"].append(copy.deepcopy(EVENT_ACQ16))
++    i16["effective_status"] = {"status": "PARTIALLY_ACQUIRED", "as_of": EVENT_ACQ16["at"],
++                               "as_of_event_seq": 4, "declared_in": REC,
++                               "note": "Effective at as_of. The original status above is kept as written."}
++    comps = i16["acquisition_scope"]["components"]
++    full = next(c for c in comps if c["component"] == "Full Monthly Oil Market Report from OPEC")
++    full["status"] = "ACQUIRED_PRESERVED"
++    full["sources"] = ["OPEC-MOMR-2026-11-PDF"]
++    full["access_update"] = ("2026-12-31: downloaded from the assetdb link after the opec.org landing "
++                             "page passed its Cloudflare interstitial in a browser session. The "
++                             "2026-11-30 access_attempt above stays as written.")
++    i16["outstanding_requirements"] = [c["component"] for c in comps if c["status"] != "ACQUIRED_PRESERVED"]
++    if "OPEC-MOMR-2026-11-PDF" not in i16["sources"]:
++        i16["sources"].append("OPEC-MOMR-2026-11-PDF")
++    items.append(copy.deepcopy(ACQ17))
++
++
+ def migrate():
+     mp = CS / "SOURCE_MANIFEST.json"
+     m = json.loads(mp.read_text())
+@@ -121,32 +143,9 @@ def migrate():
+     app["note_update_2026-12-31"] = NOTE_UPDATE
+ 
+     items = m["acquisition_checklist_section_2"]
+-    i16 = next(i for i in items if i.get("item_id") == "ACQ-16")
+-    e4 = [e for e in i16["status_events"] if e.get("event_seq") == 4]
+-    if e4 and e4[0] != EVENT_ACQ16:
+-        raise SystemExit("ACQ-16 event 4 already present with different content; nothing written")
+-    if not e4:
+-        i16["status_events"].append(EVENT_ACQ16)
+-        i16["effective_status"] = {"status": "PARTIALLY_ACQUIRED", "as_of": EVENT_ACQ16["at"],
+-                                   "as_of_event_seq": 4, "declared_in": REC,
+-                                   "note": "Effective at as_of. The original status above is kept as written."}
+-        comps = i16["acquisition_scope"]["components"]
+-        full = next(c for c in comps if c["component"] == "Full Monthly Oil Market Report from OPEC")
+-        full["status"] = "ACQUIRED_PRESERVED"
+-        full["sources"] = ["OPEC-MOMR-2026-11-PDF"]
+-        full["access_update"] = ("2026-12-31: downloaded from the assetdb link after the opec.org landing "
+-                                 "page passed its Cloudflare interstitial in a browser session. The "
+-                                 "2026-11-30 access_attempt above stays as written.")
+-        i16["outstanding_requirements"] = [c["component"] for c in comps if c["status"] != "ACQUIRED_PRESERVED"]
+-        if "OPEC-MOMR-2026-11-PDF" not in i16["sources"]:
+-            i16["sources"].append("OPEC-MOMR-2026-11-PDF")
+-
+-    have17 = [i for i in items if i.get("item_id") == "ACQ-17"]
+-    if have17:
+-        if have17[0] != ACQ17:
+-            raise SystemExit("ACQ-17 already present with different content; nothing written")
+-    else:
+-        items.append(ACQ17)
++    # Refuses any checklist that is not exactly the state before or after this work order.
++    if position(items) == 0:
++        extend_checklist(items)
+ 
+     return {mp: json.dumps(m, indent=1, ensure_ascii=True) + "\n"}
+ 
+diff --git a/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R3_migrate.py b/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R3_migrate.py
+index 7cbd4c3..f02e997 100644
+--- a/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R3_migrate.py
++++ b/case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R3_migrate.py
+@@ -18,6 +18,8 @@ Run from the repository root:
+ """
+ import json, pathlib, sys
+ 
++from checklist_chain import position
++
+ CS = pathlib.Path(__file__).resolve().parents[2]
+ REPO = CS.parents[1]
+ WO, BY = "BAEA-003-R3", "Perplexity Computer (implementer; not independent)"
+@@ -164,32 +166,22 @@ def structure(n, it):
+             "outstanding_requirements": [c["component"] for c in comps if c["status"] != "ACQUIRED_PRESERVED"]}
+ 
+ 
++def extend_checklist(items):
++    """Add the R3 structure to the 16 planned items, in place."""
++    if [it["item"] in PLAN for it in items] != [True] * len(PLAN):
++        raise SystemExit("checklist items differ from the migration plan; nothing written")
++    for n, it in enumerate(items, 1):
++        it.update(structure(n, it))
++
++
+ def migrate():
+     mp = CS / "SOURCE_MANIFEST.json"
+     m = json.loads(mp.read_text())
+     items = m["acquisition_checklist_section_2"]
+-    # 2026-12-31 (BAEA-003-MOMR-DEC): dated additions after R3 (ACQ-17) are not in PLAN and are left
+-    # untouched. This migration governs exactly the 16 items of the R3 commit and numbers them 1-16.
+-    planned = [it for it in items if it["item"] in PLAN]
+-    if len(planned) != len(PLAN):
+-        raise SystemExit("checklist items differ from the migration plan; nothing written")
+-    # 2026-12-31 (BAEA-003-MOMR-DEC): an item extended by a later dated work order accepts that work
+-    # order's events appended after the R3 events, and its effective status, scope and requirements as
+-    # re-derived from them. What must stay byte-identical is what this migration wrote: original
+-    # status text (structure reads it), the item numbering and the R3 events themselves, in order.
+-    # The current-state validator and the later migration's own --check carry the rest.
+-    LATER_OK = {"BAEA-003-MOMR-DEC"}
+-    for n, it in enumerate(planned, 1):
+-        new = structure(n, it)
+-        later = [e for e in it.get("status_events", [])[len(new["status_events"]):]]
+-        tolerate = later and all(e.get("work_order") in LATER_OK for e in later)
+-        for k, v in new.items():
+-            if k in it and it[k] != v:
+-                if tolerate and (k == "status_events" and it[k][:len(v)] == v
+-                                 or k in ("effective_status", "acquisition_scope", "outstanding_requirements")):
+-                    continue
+-                raise SystemExit(f"{it['item']}: {k} already present with different content; nothing written")
+-            it[k] = v
++    # The checklist must be exactly the state this migration leaves, or the state a later work order named in
++    # checklist_chain.CHAIN leaves after it. In a later state there is nothing for this migration to write.
++    if position(items) == 0:
++        extend_checklist(items)
+     ver = {"register": "VERIFICATION_EVENT_REGISTER", "work_order": WO,
+            "contract": "contracts/BAEA-003_VALIDATION_CONTRACT_v3.json verification_event_schema",
+            "rule": "An evidence record may say INDEPENDENTLY_VERIFIED only by event_ref to an event here whose declared relationship to the implementation meets the contract's independence rule. Declarations are recorded as DECLARED_NOT_AUDITED.",
+diff --git a/case_studies/petroleum_forecast_2027/scripts/migrations/checklist_chain.py b/case_studies/petroleum_forecast_2027/scripts/migrations/checklist_chain.py
+new file mode 100644
+index 0000000..bdb5253
+--- /dev/null
++++ b/case_studies/petroleum_forecast_2027/scripts/migrations/checklist_chain.py
+@@ -0,0 +1,54 @@
++"""Replays the acquisition checklist through its known migrations, in order.
++
++A migration's --check has to accept what a later work order added, without accepting anything else. Reading the
++`work_order` text inside the manifest cannot do that, because the edit under test can write that text itself.
++So the accepted states are computed here from the migration scripts, and the manifest is compared with them.
++
++CHAIN is the allow-list. Adding a later work order means adding its file here, one deliberate edit, and giving that
++file an `extend_checklist(items)` function that changes a list of items exactly as its migration does.
++"""
++import copy, importlib.util, pathlib
++
++HERE = pathlib.Path(__file__).resolve().parent
++CHAIN = ["BAEA-003-R3_migrate.py", "BAEA-003-MOMR-DEC_migrate.py"]
++FIELDS = ("item_id", "status_events", "effective_status", "acquisition_scope", "outstanding_requirements")
++
++
++def _load(name):
++    spec = importlib.util.spec_from_file_location("chain_" + name.split("_")[0].replace("-", "_"), HERE / name)
++    mod = importlib.util.module_from_spec(spec)
++    spec.loader.exec_module(mod)
++    return mod
++
++
++def states(items):
++    """The checklist after each link of CHAIN, starting from the original fields of the planned items."""
++    plan = _load(CHAIN[0]).PLAN
++    cur = [{k: copy.deepcopy(v) for k, v in it.items() if k not in FIELDS} for it in items if it["item"] in plan]
++    out = []
++    for name in CHAIN:
++        _load(name).extend_checklist(cur)
++        out.append(copy.deepcopy(cur))
++    return out
++
++
++def differences(items, state, allow_missing=False):
++    """Where the structured fields of `items` differ from one computed state; extra, absent or moved items too."""
++    have, want = [i["item"] for i in items], [i["item"] for i in state]
++    if have != want:
++        return [f"checklist items differ from the migration plan: unexpected {[i for i in have if i not in want]}, "
++                f"missing {[i for i in want if i not in have]}"]
++    # An item a later work order added is compared whole; a planned item on the fields the migrations write.
++    plan = _load(CHAIN[0]).PLAN
++    return [f"{i['item']}: {k} already present with different content" for i, s in zip(items, state)
++            for k in (FIELDS if i["item"] in plan else sorted(set(i) | set(s)))
++            if (k in i or not allow_missing) and i.get(k) != s.get(k)]
++
++
++def position(items):
++    """Index in CHAIN of the state the checklist is in, or stop. Only the first state may have fields missing."""
++    found = [differences(items, s, allow_missing=(n == 0)) for n, s in enumerate(states(items))]
++    for n, d in enumerate(found):
++        if not d:
++            return n
++    raise SystemExit(min(reversed(found), key=len)[0] + "; nothing written")
+diff --git a/tests/test_migration_guards.py b/tests/test_migration_guards.py
+new file mode 100644
+index 0000000..823a70b
+--- /dev/null
++++ b/tests/test_migration_guards.py
+@@ -0,0 +1,130 @@
++"""Checklist guards: what the migrations' own --check must refuse (BAEA-003 R22).
++
++Each test edits a temporary copy of the manifest and runs the migration scripts on it. The manifest is never the
++authority on which work order an entry belongs to, so several edits carry a listed work order's label on purpose.
++"""
++import contextlib, copy, json, pathlib, shutil, subprocess, sys, tempfile, unittest
++
++from harness import CS, ROOT
++
++LISTED = "BAEA-003-MOMR-DEC"
++MIGRATIONS = CS + "/scripts/migrations"
++
++
++@contextlib.contextmanager
++def tree(mutate=None):
++    with tempfile.TemporaryDirectory() as t:
++        d = pathlib.Path(t)
++        shutil.copytree(ROOT / MIGRATIONS, d / MIGRATIONS, ignore=shutil.ignore_patterns("__pycache__"))
++        (d / "registers").mkdir()
++        shutil.copy(ROOT / "registers/VERIFICATION_EVENT_REGISTER.json", d / "registers")
++        m = json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text())
++        if mutate:
++            mutate({i["item_id"]: i for i in m["acquisition_checklist_section_2"]}, m)
++        (d / CS / "SOURCE_MANIFEST.json").write_text(json.dumps(m, indent=1, ensure_ascii=True) + "\n")
++        yield d
++
++
++def script(d, wo, *args):
++    return subprocess.run([sys.executable, str(d / MIGRATIONS / f"{wo}_migrate.py"), *args], capture_output=True, text=True)
++
++
++def event(it, wo, status="ACQUIRED"):
++    last = it["status_events"][-1]
++    return {**copy.deepcopy(last), "event_seq": last["event_seq"] + 1, "kind": "ACQUISITION", "work_order": wo,
++            "at": "2027-01-01T04:00:00Z", "status": status, "basis": "synthetic"}
++
++
++def promote(it, wo):
++    """Narrow the scope to what is preserved, then call the item acquired: the R22 defect."""
++    it["status_events"].append(event(it, wo))
++    it["acquisition_scope"]["components"] = [c for c in it["acquisition_scope"]["components"] if c["status"] == "ACQUIRED_PRESERVED"]
++    it["acquisition_scope"]["declared_scope"] = "Narrowed."
++    it["outstanding_requirements"] = []
++    it["effective_status"].update(status="ACQUIRED", as_of="2027-01-01T04:00:00Z", as_of_event_seq=it["status_events"][-1]["event_seq"])
++
++
++def new_item(wo):
++    def m(by_id, man):
++        it = copy.deepcopy(by_id["ACQ-17"])
++        it.update(item="Synthetic later item", item_id="ACQ-18")
++        for e in it["status_events"]:
++            e["work_order"] = wo
++        man["acquisition_checklist_section_2"].append(it)
++    return m
++
++
++class ChecklistGuards(unittest.TestCase):
++    def check(self, mutate=None, wo="BAEA-003-R3"):
++        with tree(mutate) as d:
++            return script(d, wo, "--check")
++
++    def refused(self, mutate, wo="BAEA-003-R3"):
++        r = self.check(mutate, wo)
++        self.assertNotEqual(r.returncode, 0, "accepted: " + r.stdout)
++        self.assertIn("nothing written", r.stderr)
++
++    def test_current_record_is_accepted(self):
++        for wo in ("BAEA-003-R3", LISTED):
++            r = self.check(wo=wo)
++            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
++
++    def test_new_item_from_an_unlisted_work_order_is_refused(self):
++        self.refused(new_item("BAEA-003-UNLISTED"))
++
++    def test_new_item_carrying_a_listed_label_is_refused(self):
++        self.refused(new_item(LISTED))
++
++    def test_dated_addition_altered_is_refused(self):
++        for key in ("status", "sources", "acquisition_scope"):
++            with self.subTest(key):
++                self.refused(lambda i, m: i["ACQ-17"].update({key: "altered"}))
++                self.refused(lambda i, m: i["ACQ-17"].update({key: "altered"}), LISTED)
++
++    def test_event_from_an_unlisted_work_order_is_refused(self):
++        self.refused(lambda i, m: i["ACQ-04"]["status_events"].append(event(i["ACQ-04"], "BAEA-003-UNLISTED", i["ACQ-04"]["effective_status"]["status"])))
++
++    def test_scope_text_of_an_extended_item_is_fixed(self):
++        m = lambda i, m: i["ACQ-16"]["acquisition_scope"].update(declared_scope="Rewritten.")
++        self.refused(m)
++        self.refused(m, LISTED)
++
++    def test_scope_text_of_an_untouched_item_is_fixed(self):
++        self.refused(lambda i, m: i["ACQ-04"]["acquisition_scope"].update(declared_scope="Rewritten."))
++
++    def test_promotion_by_narrowed_scope_and_a_listed_label_is_refused(self):
++        self.refused(lambda i, m: promote(i["ACQ-04"], LISTED))
++
++    def test_extended_item_promoted_by_dropping_a_component_is_refused(self):
++        self.refused(lambda i, m: promote(i["ACQ-16"], LISTED))
++
++    def test_requirements_and_components_of_an_extended_item_are_fixed(self):
++        self.refused(lambda i, m: i["ACQ-16"].update(outstanding_requirements=[]))
++        self.refused(lambda i, m: i["ACQ-16"]["acquisition_scope"]["components"].pop())
++
++    def test_r3_events_are_fixed(self):
++        for n in ("ACQ-04", "ACQ-16"):
++            with self.subTest(n):
++                self.refused(lambda i, m: i[n]["status_events"][0].update(basis="Rewritten."))
++
++    def test_rebuilds_the_record_from_the_original_fields(self):
++        """Strip every structured field and ACQ-17, run both migrations: the record comes back the same."""
++        def strip(by_id, man):
++            items = man["acquisition_checklist_section_2"]
++            items.remove(by_id["ACQ-17"])
++            by_id["ACQ-16"]["sources"].remove("OPEC-MOMR-2026-11-PDF")
++            for it in items:
++                for k in ("item_id", "status_events", "effective_status", "acquisition_scope", "outstanding_requirements"):
++                    del it[k]
++        with tree(strip) as d:
++            self.assertNotEqual(script(d, "BAEA-003-R3", "--check").returncode, 0)
++            for wo in ("BAEA-003-R3", LISTED):
++                r = script(d, wo)
++                self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
++                self.assertEqual(script(d, "BAEA-003-R3", "--check").returncode, 0)
++            rebuilt = json.loads((d / CS / "SOURCE_MANIFEST.json").read_text())
++        self.assertEqual(rebuilt, json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text()))
++
++
++if __name__ == "__main__":
++    unittest.main()
