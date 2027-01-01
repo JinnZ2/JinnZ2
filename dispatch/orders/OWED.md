@@ -478,6 +478,7 @@ add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files 
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
+add      2026-12-31: WO-REVIEW1222, Kimi's return is in, whole, all three parts. JinnZ2 PR #1222 stays a draft; each part goes to the owner as its own question
 ```
 
 ## Kimi to do
@@ -759,13 +760,13 @@ Kimi look | WO-MANUSREV1 | outside review of thirteen Manus files, on main as pl
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~          | That is a full answer, not a fault~~ JOINED 2026-12-31 to your line WO-REVIEWS1228 part accountability-101: same return file, one extra line in it. Nothing is dropped
-Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:
-          | A the blind line, B the planted error, C drawing lots; one part is a full return
-          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge
-          | blind: don't read the other family's return first; not blind to the drafts, checking them is the work
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
+~~Kimi look | WO-REVIEW1222 | three draft rules on JinnZ2 PR #1222 at 757a80f4 (Claude author), each with its own result:~~
+~~          | A the blind line, B the planted error, C drawing lots; one part is a full return~~
+~~          | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; read-only, no merge~~
+~~          | blind: don't read the other family's return first; not blind to the drafts, checking them is the work~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEW1222.md | -> dispatch/returns/WO-REVIEW1222/Kimi.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (all three parts, whole; owner relay). Each part has its own result in the file
 Kimi look | WO-REVIEWGAME1 | outside review of one public page, the intuition game, at explorative-math 5fecf4b4 (wording by Claude): seven steps, link fetch only
           | OPT-IN / NOT_NOW / DECLINE first, for all or part; no deadline; no push, no merge; needs a Kimi model, no other counts here
           | after any blind order you still mean to answer; BLIND to the other family's return, not blind to the page
