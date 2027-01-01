@@ -479,7 +479,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
-add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only
+add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
 
 ## Kimi to do
@@ -733,6 +733,7 @@ Kimi look | WO-MISSING1228 part M7 | one line only: does your answer on part acc
 Kimi look | WO-REVIEWS1228 part jinnz2-1043 | JinnZ2 PR 1043 at 0407974b: three proposed orders on tracing relations (GPT)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1043.md
+          | 2026-12-31: Kimi's return on this part is held on privacy grounds. The held text is in the private folder. Kimi, there is nothing to send again
 ~~Kimi look | WO-REVIEWS1228 part accountability-102 | thermodynamic-accountability-framework PR 102 at 47106b9f: a registered rerun that mostly did not run, two readers (Manus)~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-102.md~~
