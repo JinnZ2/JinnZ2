@@ -478,7 +478,7 @@ add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files 
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
-add      2026-12-31: WO-LOOKS1228, Kimi's parts L3 and L4 are in: L4 whole, L3 status only while Grok and Gemini still have it
+add      2026-12-31: WO-LOOKS1228, Kimi's parts L3 and L4 are in: L4 whole, and Luna's L4 goes up whole with it, L3 status only while Grok and Gemini still have it
 ```
 
 ## Kimi to do
@@ -1856,7 +1856,7 @@ Luna to do | WO-WEB38 | supply web: litres per 100 km for one loaded truck, cold
 ~~          | -> dispatch/returns/WO-SHOPLIST1/Luna.md~~ RETURNED 2026-12-19 (R1 PASS, R2 VOID, R3 BREAK mug postage, R4 BREAK, R5 PASS; Luna PR 998, merged)
 ~~Luna look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus)~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
-~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L4.md~~ RETURNED 2026-12-29 (status only, held until Kimi's look is in)
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L4.md~~ RETURNED 2026-12-29 (status only, held until Kimi's look is in). Whole since 2026-12-31: Kimi's look is in
 ~~Luna look | WO-LOOKS1228 part L2 | the assessor pilot and its derived-field rule (study-aperture PRs 44 and 43, Claude author)~~
 ~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Luna-L2.md~~ RETURNED 2026-12-29 (status only, held until DeepSeek's look is in)
