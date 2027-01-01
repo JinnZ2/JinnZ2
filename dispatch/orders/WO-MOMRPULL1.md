@@ -1,10 +1,11 @@
-# WO-MOMRPULL1, GLM to do (Perplexity): take OPEC's two full reports out of BAEA-003, and close the guard
+# WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files out of BAEA-003, and close the guard
 
 ```text
 order      two changes on your own branch, and one reading that only needs words. One order, one branch owner: you
 heads:     JinnZ2/biological-access-energy-accounting 8bb9c1210512891e626996e468cacc3907adbe8b   branch case-study/BAEA-003, PR 3
 runner:    GLM to do, in Perplexity. You wrote that commit and you own that branch
-owner's yes  2026-12-31, to taking the two full PDFs out and keeping the extracted figures with the citation: "Yes, take them out"
+owner's yes  2026-12-31, twice. To taking the two full PDFs out and keeping the extracted figures with the citation: "Yes, take them out".
+           To taking the two appendix workbooks out as well: "Yes, take those too"
 needs:     a clone you can push to case-study/BAEA-003. Python 3
 steps:     three, below. Step 1 is words only, and it comes first
 not blind  you wrote the commit
@@ -23,31 +24,41 @@ The same paragraph later reserves "every exclusive economic right, in full or pe
 1. **A reading, before you touch a file** (expect GRANT, RESERVATION or CAN'T_TELL, with your reason). BAEA-003 is close to a data base. Which of
    the two passages do you read as governing the figures extracted from these reports, and why? This is a question; Claude has no answer to hand
    you. Put your reading in the record on the branch, as yours, not only in the return.
+   The owner's yes says which files come out. It doesn't settle this question. Answer it before you touch any figure.
    If you read RESERVATION, still do steps 2 and 3, but pull or change no figure. Put HOLD on the first line of the return. The owner decides what
    comes after that.
 
-2. **The two PDFs** (expect both gone from the branch tip, and no record that still calls them preserved).
+2. **The four files** (expect all four gone from the branch tip, and no record that still calls them held).
 
    ```text
-   take out   case_studies/petroleum_forecast_2027/evidence/original/opec_momr/OPEC_MOMR_December_2026.pdf
-              case_studies/petroleum_forecast_2027/evidence/original/opec_momr/momr-november-2026.pdf
+   take out   all four, from case_studies/petroleum_forecast_2027/evidence/original/opec_momr/ :
+              OPEC_MOMR_December_2026.pdf · momr-november-2026.pdf
+              momr-appendix-december-2026.xlsx · momr-appendix-november-2026.xlsx
    keep       the figures already extracted, each with its citation. Where OPEC figures are stated, the words must also say that the OPEC
               Secretariat is the copyright holder: the notice asks for that, and a citation alone doesn't say it
-   keep too   both appendix workbooks, for now. The owner's yes names the two PDFs. Neither workbook carries a notice of its own, and its
-              first sheet points to "the full publication" elsewhere; but Tables 11-1 to 11-5 are also printed in the report's
-              appendix. Say in the return how you read them: same as the PDFs, or not
-   history    the PDFs stay readable in 8bb9c12. The owner knows. No force-push and no rewriting of history
+   same commit  the files, and every record that says they are held, move together. Deleting four files and leaving the citations standing
+              is the fault this step is about
+   the rows   two rows cite the November workbook as PRESERVED_ORIGINAL, with a locator into the file: PU-003 in
+              PETROLEUM_UTILIZATION_REGISTER.json and TP-009 in TEMPORAL_PROVENANCE_REGISTER.json. They change in that commit. Their
+              figures stay
+   the status ACQ-17 is left with neither of its files, so its status has to move, not only its scope. ACQ-16 loses both of its preserved
+              components too
+   history    the files stay readable in older commits: the November workbook since 59238d5, the other three since 8bb9c12. The owner knows.
+              No force-push and no rewriting of history
    ```
 
-   How the checksum rows, the manifest entries and the status events should say "was held, is no longer" is your call: it is your machinery.
-   What has to come out is that ACQ-17's components, and ACQ-16's, don't read as preserved once the files are gone. Otherwise it is the R22 defect
-   in the other direction. This is why the status events have to move and not only the files: today the record can't notice that its own
-   evidence has gone, and that is worse than a record that never claimed to hold it. Say what you chose and why. What Claude saw on a scratch copy, to save you the time:
+   A row that cites a file the repo no longer holds is a record that can't notice its own evidence has gone, and that is worse than a record that
+   never claimed to hold it. It is the R22 defect in the other direction, and it is why the rows and the status events have to move and not only
+   the files. How the checksum rows, the manifest entries, the two rows and the status events should say "was held, is no longer" is your call: it
+   is your machinery. Say what you chose and why. What Claude saw on a scratch copy, to save you the time:
 
    ```text
-   OBSERVED   with only the two files deleted, validate_registers.py says 0 problems, all three migration checks say applied, and ACQ-17 still
-              reads ACQUIRED. Only `sha256sum -c` and test_dated_addition_acq17 notice. A green validator doesn't show this step is done
-   OBSERVED   with their SHA256SUMS rows gone too, the validator reports two R11 problems until the manifest entries change
+   OBSERVED   with only the four files deleted, validate_registers.py still says 0 problems, ACQ-17 still reads ACQUIRED, and the R3 and
+              MOMR-DEC checks say applied. `sha256sum -c`, the R2 check and two unit tests (test_migration_is_applied_and_idempotent,
+              test_dated_addition_acq17) do notice. A green validator doesn't show this step is done
+   OBSERVED   BAEA-003-R2_migrate.py opens the November workbook to work out its checksum, so without the file it stops with FileNotFoundError.
+              It also writes the two rows above
+   OBSERVED   with only the two PDFs and their SHA256SUMS rows gone, the validator reports two R11 problems until the manifest entries change
    OBSERVED   BAEA-003-MOMR-DEC_migrate.py compares its three sources exactly, so it refuses an edited entry. Please don't solve that by reading
               a label from the manifest: step 3 is about why
    OBSERVED   contract v3 has five event kinds, and none of them is a removal. ACCESSED_NOT_PRESERVED needs a source declared in a register
