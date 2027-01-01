@@ -340,6 +340,45 @@ class BlindLine(unittest.TestCase):
             for v in (self.order(line), self.ret(line)):
                 self.assertTrue(v and v[0].startswith("BLIND_STATE"), line)
 
+    def test_a_word_in_front_of_the_state_changes_it(self):
+        # Kimi WO-REVIEW1222 A2: "PARTLY BLIND" and "SEMI BLIND" passed as BLIND
+        for said in ("PARTLY BLIND: the cases are on the board", "SEMI BLIND", "SEMI-BLIND", "Mostly BLIND", "DOUBLE BLIND",
+                     "(PARTLY) BLIND", "**PARTLY BLIND**: x", "Kimi PARTLY BLIND", "UNBLIND", "NOT  BLIND: saw it"):
+            self.assert_state_fault(said)
+
+    def test_a_negation_other_than_not_blind_is_flagged(self):
+        # Claude, rerunning that break: these say the opposite of BLIND and passed as BLIND
+        for said in ("not BLIND", "ISN'T BLIND", "NOT REALLY BLIND", "NEVER BLIND", "HARDLY BLIND", "NON-BLIND",
+                     "S1 not BLIND: saw it"):
+            self.assert_state_fault(said)
+
+    def test_a_word_that_takes_the_state_back_is_flagged(self):
+        for said in ("BLIND mostly", "BLIND (partly)", "BLIND: partly", "BLIND, mostly", "BLIND-ish", "BLIND: not really"):
+            self.assert_state_fault(said)
+
+    def test_a_later_part_with_an_odd_state_is_flagged(self):
+        for said in ("S1 BLIND: search first \u00b7 S2 PARTLY BLIND: saw it", "S1 BLIND: why; PARTLY BLIND: saw it",
+                     "S1 BLIND: search first\n  S2 PARTLY BLIND: saw it", "S1 BLIND: search first\nS2 not BLIND: saw it",
+                     "S1 BLIND, S2 PARTLY BLIND", "S1 BLIND: why, S2 PARTLY BLIND: saw it",
+                     "S1 BLIND: why. S2 isn't BLIND: saw it"):
+            self.assert_state_fault(said)
+
+    def test_a_step_label_or_a_runner_may_come_first(self):
+        # the format's own example opens with a label, so "the first word must be a state" would refuse it
+        for said in ("S1 BLIND: search before you open the page \u00b7 S2-S5 NOT BLIND: they check that page",
+                     "steps 1 and 2 BLIND: search first \u00b7 the rest NOT BLIND: they check it", "**BLIND**: open nothing",
+                     "A BLIND: search first \u00b7 B and C NOT BLIND: the page is open", "BLIND (open no other return)",
+                     "Gemini NOT BLIND: saw it; Kimi and GPT BLIND", "BLIND to the other return", "BLIND - open no return",
+                     "S1 BLIND. S2 NOT BLIND: saw it", "BLIND: don't open it; stay BLIND to the other return",
+                     "BLIND: search first, S2 is open to all", "NOT BLIND: partly read the page first",
+                     "NOT BLIND: the log gave it away. S1 was BLIND until then"):
+            self.assertEqual(self.order(f"blind: {said}\n"), [], said)
+            self.assertEqual(self.ret(f"blind: {said}\n"), [], said)
+
+    def assert_state_fault(self, said):
+        for v in (self.order(f"blind: {said}\n"), self.ret(f"blind: {said}\n")):
+            self.assertTrue(v and v[0].startswith("BLIND_STATE"), (said, v))
+
     def test_a_line_that_is_not_the_blind_line_is_not_a_reason(self):
         # Gemini WO-REVIEW1222 A2, break 1: a part line or an unknown header passed as the reason
         for state in ("NOT BLIND", "VOID", "S1 BLIND · S2 NOT BLIND"):

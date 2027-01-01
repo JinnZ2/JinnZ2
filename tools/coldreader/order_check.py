@@ -28,9 +28,22 @@ VAGUE_LIST = re.compile(r"\ball\s+(\d+\s+)?(listed|named|the)\s+(breaks|items|ca
 BLIND_KEY = re.compile(r"^([\s>*-]*)blind(?:\*\*)?(?:\s*:\s*(?:\*\*)?\s*(.*)|\s{2,}(.+)|\s*)$", re.I)
 BLIND_WORD = re.compile(r"\b(NOT BLIND|BLIND|VOID)\b")
 UNSETTLED = re.compile(r"\s*(?:[|/?]|,?\s*(?:or\s+)?(?:NOT BLIND|BLIND|VOID)\b)")
-PART_NAME = re.compile(r"(?i:the|rest|and|to|all|others?|steps?|parts?|rows?|[a-z]{0,3}\d+[a-z]?)|[A-Z]\w*")
+# what may stand before a state: a step or part label, or a runner's name. A closed list, because any other word there
+# changes the state ("PARTLY BLIND", "NEVER BLIND"). A new runner's name is added here, or the line uses a step label
+PART_NAME = re.compile(r"(?i:the|rest|and|to|all|both|others?|steps?|parts?|rows?|[a-z]{0,3}\d+[a-z]?)|[A-Z]|"
+                       r"Aisha|Claude|DeepSeek|Gemini|GLM|GPT|Grok|Indus|Jais|Kimi|Luna|Manus|Perplexity|Qwen|Vibe")
+# what may follow a state: its end, a mark that opens the reason, or a word that says to what or until when
+AFTER_STATE = re.compile(r"\s*(?:$|[:.,;)]|\*\*|\()|\s+(?:[-\u2013\u2014]\s|"
+                         r"(?:to|until|on|and|from|before|while|because)\b)")
+# a state taken back by the words right after it. A short list, so it catches the plain cases only
+HEDGE = re.compile(r"[\s:.,;(*\u2013\u2014-]*(?:partly|partially|mostly|mainly|largely|nearly|almost|semi|in part|"
+                   r"to a point|for the most part|sort of|kind of|not (?:really|quite|fully|entirely|completely))\b", re.I)
+# a state with a word in front that isn't a part name, where a new entry would start ("S2 PARTLY BLIND: why")
+ODD_STATE = re.compile(r"[\s*>-]*(?:[^:.,]{1,60}\bBLIND\s*(?::|$)|(?:steps?\s+|parts?\s+)?[A-Za-z]{0,3}\d+[a-z]?\b"
+                       r"[^:.,]{1,60}\bBLIND\b)")
 NEXT_LINE = re.compile(r"\s*(?:\*\*)?(?:step\s*\d|\d+[a-z]?\s*[:.)]|(?-i:[A-Z]{1,3}\d+[a-z]?\b|"
                        r"[A-Z][\w -]{1,30}(?:\*\*)?:(?:\s|\*\*|$)))|.*\bexpected\b.*\bgot\b", re.I)
+ODD_LINE = re.compile(r"[\s*>-]*(?:steps?\s+|parts?\s+)?[A-Za-z]{0,3}\d+[a-z]?\b[^:.,]{1,60}\bBLIND\s*(?::|$)")
 TAGS = {"[C]": "copied", "[R]": "recomputed", "[NC]": "not checked"}
 MISSING_STATES = {"MISSING", "BLOCKED", "UNKNOWN", "NOT_APPLICABLE", "NEED-MISSING", "VOID"}
 VERDICTS = {"MATCH", "MISMATCH"} | MISSING_STATES
@@ -85,6 +98,8 @@ def _entry(text, at=0):
     m = BLIND_WORD.search(text, at, at + 80)
     if not m or not _part_names(text[at:m.start()]) or UNSETTLED.match(text, m.end()):
         return None
+    if not AFTER_STATE.match(text, m.end()) or (m.group(1) == "BLIND" and HEDGE.match(text, m.end())):
+        return None
     return m
 
 
@@ -106,7 +121,7 @@ def _blind_text(text, first=False):
             out, indent, bare = (out or []) + [said], len(m.group(1)), not said and ":" not in line
         elif out is None or indent is None:
             continue
-        elif _entry(line) or (line.strip() and not NEXT_LINE.match(line)
+        elif _entry(line) or ODD_LINE.match(line) or (line.strip() and not NEXT_LINE.match(line)
                               and (bare or len(line) - len(line.lstrip()) > indent)):
             out.append(line)
             bare = False
@@ -120,7 +135,7 @@ def _blind(field, states):
     starts after '·', ';' or a new line, or after a comma, a full stop or 'and' when it names its part. A state named
     later, inside a reason, is only a word in the reason (Gemini WO-REVIEW1222 A2: 'BLIND: do not mark VOID' was
     refused). NOT BLIND and VOID say why, in any script."""
-    entries = []
+    entries, odd = [], False
     for piece in re.split(r"[·;\n]", field):
         end = None
         for stop, at in [(0, 0)] + [m.span() for m in re.finditer(r"[.,]\s+|\s+and\s+", piece)]:
@@ -132,12 +147,16 @@ def _blind(field, states):
                 end = m.end()
             elif at == 0:
                 break
+            else:
+                o = ODD_STATE.match(piece, at)
+                odd |= bool(o) and not m and (not piece[end:stop].strip() or o.group(0).rstrip().endswith(":"))
         if end is None and entries:
+            odd |= bool(ODD_STATE.match(piece))
             entries[-1][1] += " " + piece
         elif end is None and piece.strip():
             break
     v = []
-    if not entries or any(s not in states for s, _ in entries):
+    if odd or not entries or any(s not in states for s, _ in entries):
         v.append(f"BLIND_STATE: 'blind:' must open with {' or '.join(states)}, each part with its own")
     for state, why in entries:
         if state != "BLIND" and state in states and sum(c.isalpha() for c in why) < 2:

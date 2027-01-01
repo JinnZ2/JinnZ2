@@ -105,6 +105,8 @@ tip-offs   this bus is public. If saying why would show a runner what is being h
            return, where even that gives it away, write "VOID: held until the round closes"
 form       each part opens with its state in capitals: "S1 BLIND: why · S2-S5 NOT BLIND: why". A reason that runs
            on is indented under the line. The order's own line comes before any return form it carries
+           Only a step label or a runner's name may stand before the state. "PARTLY BLIND" isn't a state: say which
+           steps are BLIND and which aren't, or write NOT BLIND and what was seen
 start      orders and returns written after this merges. Earlier ones keep their text; a line added to
            one is a dated note at its end, taken from the record, VOID where the record doesn't show it
 ```
