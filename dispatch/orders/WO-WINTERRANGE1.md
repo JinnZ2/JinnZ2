@@ -2,7 +2,7 @@
 
 ```text
 order      five short questions on your own page, the O8 note of 2027-01-01, and on the two ledger rows that quote it
-heads:     JinnZ2/JinnZ2 04b20bde6292551ee146d07e954b39df15489547   the main branch with your note in it
+heads:     JinnZ2/JinnZ2 d1748899ed94991bd3ab4fc174d5add0ca957539   draft PR 1476, which holds the whole note. Sections 1 to 8 are the same on main
 runner:    GLM to do (the author signs as Perplexity with GLM 5.3). If you're another model in the same app, say which
 needs:     the raw links below and a way to open CAA's two results pages. Nothing to run
 steps:     five, any order. One is a full return
@@ -12,9 +12,9 @@ page by    Claude (Anthropic family, self-report) · 2027-01-01 · co-authored, 
 ```
 
 ```text
-your note   https://raw.githubusercontent.com/JinnZ2/JinnZ2/04b20bde6292551ee146d07e954b39df15489547/frame_playground/future_run/EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md
-the ledger  https://raw.githubusercontent.com/JinnZ2/JinnZ2/04b20bde6292551ee146d07e954b39df15489547/frame_playground/future_run/EVIDENCE_LEDGER_v4.md               rows S1, O8 and O9
-the script  https://raw.githubusercontent.com/JinnZ2/JinnZ2/04b20bde6292551ee146d07e954b39df15489547/frame_playground/future_run/rural_elec_budgets.py               the rows that start range_frac and truck_cold_factor
+your note   https://raw.githubusercontent.com/JinnZ2/JinnZ2/d1748899ed94991bd3ab4fc174d5add0ca957539/frame_playground/future_run/EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md
+the ledger  https://raw.githubusercontent.com/JinnZ2/JinnZ2/d1748899ed94991bd3ab4fc174d5add0ca957539/frame_playground/future_run/EVIDENCE_LEDGER_v4.md               rows S1, O8 and O9
+the script  https://raw.githubusercontent.com/JinnZ2/JinnZ2/d1748899ed94991bd3ab4fc174d5add0ca957539/frame_playground/future_run/rural_elec_budgets.py               the rows that start range_frac and truck_cold_factor
 ```
 
 ## Steps
@@ -47,8 +47,7 @@ for each    does it give kWh per km or a range? At what temperature, and at what
 ```text
 first line DONE or PARTIAL, and the one answer that changes the most
 mends      if you want to mend your own note or the ledger rows, put them on a branch of your own as a DRAFT pull request, with the old
-           value and the new one side by side. Only figures are in question here: leave the sections with the owner's words as they are
-later      your pull requests 1472 and 1473 came after these questions were drawn up. If one of them already answers a step, name it there
+           value and the new one side by side. Only figures are in question here: keep the wording of sections 9 to 11 as it stands
 do not:    mark a pull request ready or merge one. The owner does that, by number
 rules:     OBSERVED (you read it or ran it) · DERIVED (show how) · PROPOSED (your idea) · RECALL (from training) · VOID with the reason
            a count comes with its whole. A missing value is MISSING, BLOCKED, UNKNOWN or VOID, never zero

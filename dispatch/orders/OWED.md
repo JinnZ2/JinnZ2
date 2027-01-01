@@ -487,8 +487,8 @@ add      2027-01-01: who wrote it, corrected. WO-MISSING1228 part M12 called stu
 add      2026-12-31: WO-ORDERCENSUS1, Luna to do: a list of written orders that no family holds, by name and place. Family picked by the main channel, on the owner's yes
 add      2027-01-01: WO-SADDLELOOK1, Kimi look: a script and its review page, Mathematic-economics draft PR 126. WO-CURRENCYFIX1 NOTE-1, GPT look: the five mended
          WO-CURRENCY1C drafts at their new heads. Both families picked by the main channel
-add      2027-01-01: WO-WINTERRANGE1, GLM to do: questions to the author of the O8 winter range note. WO-AOSBUILD1, GPT look: Simulators draft PR 403.
-         Both picked by the main channel
+add      2027-01-01: WO-WINTERRANGE1 and WO-IDLEBURN1, GLM to do: questions to the author of the O8 winter range note and its two searches.
+         WO-AOSBUILD1, GPT look: Simulators draft PR 403. All picked by the main channel
 ```
 
 ## Kimi to do
@@ -1738,9 +1738,12 @@ GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note
 GLM to do | WO-MOMRPULL1 NOTE-1 | for Perplexity, who owns the branch: no check guards the checksums of the four files that are gone. Two smaller repairs with it. biological-access-energy-accounting PR 3, at 2181761e
           | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1_NOTE1_GLM.md | -> dispatch/returns/WO-MOMRPULL1/GLM-2.md
-GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note (O8, on main since 2027-01-01) and on ledger rows S1, O8 and O9
+GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note (O8) and on ledger rows S1, O8 and O9, as they stand in draft PR 1476 at d1748899
           | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only · not blind: your own page, questions and not findings · one answered step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERRANGE1.md | -> dispatch/returns/WO-WINTERRANGE1/GLM.md
+GLM to do | WO-IDLEBURN1 | seven short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at d1748899
+          | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading, and one web search · not blind: your own work, questions and not findings · one answered step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDLEBURN1.md | -> dispatch/returns/WO-IDLEBURN1/GLM.md
 ```
 ## Luna to do
 ```text
