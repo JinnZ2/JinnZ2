@@ -468,6 +468,8 @@ add      2026-12-31: WO-SYNCLABEL1, GPT look: a repair of the sync label, Rosett
 add      2026-12-31: WO-NKREAD1, Grok look: one question on Simulators draft PR 402 at 990b2f5c. WO-REGSHIFT1 NOTE-1, GPT to do: a correction to the order's Related list
 add      2026-12-31: WO-ZOOMCORE1, GPT look, and WO-ZOOMBENCH1, Kimi look: two drafts on Mandala-Computing, 45 at 39bd0f51 and 46 at 26314f7e. Neither merges on a look
 add      2026-12-31: three blind looks at notes by Perplexity, all drafts: WO-RELAYSIM1 (DeepSeek, PR 1432), WO-OQ1READ1 (Kimi, PR 1433), WO-WELLSRC1 (Grok, accountability PR 156)
+add      2026-12-31: WO-TPIMSREAD1, Luna look, blind: a note on truck-parking feeds and its script, JinnZ2 draft PR 1438 at 651a6680
+add      2026-12-31: WO-PRIVLINE1, Kimi look: one new rule line for every family, JinnZ2 draft PR 1440 at a347fa25. It holds nobody until it merges
 ```
 
 ## Kimi to do
@@ -849,6 +851,10 @@ Kimi look | WO-OQ1READ1 | do the sources say what this possibility for OQ-1 says
           | four steps, any one is a full return · needs a way to open and search for papers, nothing to run
           | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OQ1READ1.md | -> dispatch/returns/WO-OQ1READ1/Kimi.md
+Kimi look | WO-PRIVLINE1 | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | four steps, any one is a full return · reading only, made-up cases only · not blind
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1892,6 +1898,11 @@ Luna look | WO-DIAGTEST2 | are the expected numbers in this test right, and work
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
           | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1, 2 and 4 by reading · four steps, any one is a full return · the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST2.md | -> dispatch/returns/WO-DIAGTEST2/Luna.md
+Luna look | WO-TPIMSREAD1 | do the truck-parking feeds and the script do what this note says they do? JinnZ2 draft PR 1438 at 651a6680 (Perplexity author, GLM 5.3, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | four steps, any one is a full return · needs a way to open web pages and feeds; step 3 needs Python 3 and nothing else
+          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TPIMSREAD1.md | -> dispatch/returns/WO-TPIMSREAD1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
