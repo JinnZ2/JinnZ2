@@ -31,6 +31,11 @@ blind:       REQUIRED (2026-12-28). BLIND, or NOT BLIND with where and why; by s
                           anything else to leave shut (the author's own answers, a review)
                NOT BLIND  what this order or its files already show the runner, and why
              e.g. "S1 BLIND: search before you open the page · S2-S5 NOT BLIND: they check that page"
+             Every blind order carries this, word for word (2026-12-30): "Until your return is in, don't open
+             dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a
+             full answer, not a fault." The log covers many subjects, so it can show a reader something first.
+             This holds for the blind orders already open, on their board lines. A run that has to read the log to find
+             its work says so on the blind line
 steps:       numbered; each names its expected result; an open search step ("find one
              new break") names its stop rule: "expect a break, or NONE_FOUND with what
              was tried" (pilot run 1: two of Claude's own orders lacked it)
@@ -47,11 +52,6 @@ if missing:  1 the exact file at the exact commit in the repo
              4 stop and return NEED-MISSING: <what was needed>; do not reconstruct.
              A guess, if made, is labelled GUESS with what it was guessed from
              (Muse's fallback ladder)
-blind:       every blind order carries this, word for word (2026-12-30): "Until your return is in, don't open
-             dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read. That is a
-             full answer, not a fault." The log covers many subjects, so it can show a reader something first.
-             This holds for the blind orders already open, on their board lines. A run that has to read the log to find
-             its work says so on the blind line
 do not:      post, push, commit (unless the order says otherwise)
 name:        never write the owner's name, neither the one they go by nor their legal first name, in any file, file
              name, branch, commit, PR title, PR text, comment or board line. Where a credit is wanted, write JinnZ2.
