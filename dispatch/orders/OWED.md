@@ -480,6 +480,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
+add      2026-12-31: WO-PLANTLINE1, DeepSeek look: one section of the order form, on JinnZ2 draft PR 1222 at 6c7e1074. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -3730,6 +3731,11 @@ DeepSeek look | WO-RELAYSIM1 | does this simulation test what the goodwill relay
               | four steps, any one is a full return · steps 1, 2 and 4 by reading, step 3 needs Python 3 and nothing else
               | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELAYSIM1.md | -> dispatch/returns/WO-RELAYSIM1/DeepSeek.md
+DeepSeek look | WO-PLANTLINE1 | can a reader follow this section of the order form without guessing? JinnZ2 draft PR 1222 at 6c7e1074 (Claude author)
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+              | one section, one question, reading only · three of its entries are reworded since other families passed it
+              | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLANTLINE1.md | -> dispatch/returns/WO-PLANTLINE1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
