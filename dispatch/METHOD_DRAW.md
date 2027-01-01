@@ -59,6 +59,12 @@ to someone else. Four families, three methods, one of them ruled out for one fam
 method in about 42 of 100 draws, and each of the other two methods in about 29. So a can't-run is said before the seed
 is known, with its reason, and the result names it.
 
+**A can't-run line can decide the whole deal.** Nobody checks it: it is the family's own word. With two families and two
+methods, one can't-run line leaves one possible deal, whatever the seed: 3,000 seeds gave the same deal 3,000 times.
+Without that line they split 1,522 to 1,478. With three and three it takes at least three such entries, from two families
+or more. So count the deals that are left before drawing. If only one is left, chance decided nothing: write "not drawn,
+the can't-run lines fixed it" and name those lines.
+
 Why that seed: a number the order's writer picks could be tried over and over until the draw looks good. A commit's SHA
 exists only once the lists are fixed. It isn't proof against someone who remakes the commit many times to steer it;
 a public random number named beforehand would be. For our work the SHA is enough, and the log shows when it was made.
@@ -136,10 +142,15 @@ method is a decision that may need an anchor point.
 
 ```text
 tests      14 pass. Two draws were worked out with sha256sum and match the tool. Over 6,000 seeds each possible deal
-           of three methods to three families came up about equally often, with and without a can't-run entry
+           of three methods to three families came up about equally often, with and without one can't-run entry.
+           That was tested at three by three only, and it doesn't hold at two by two: there, one can't-run entry leaves
+           a single deal (3,000 of 3,000 seeds), against 1,522 and 1,478 without it
 planted    24 errors, one at a time, in a scratch copy of the tool: 24 of 24 made a test fail
 review     Gemini, WO-REVIEW1222, 2026-12-29: worked a draw out by hand and matched it. Found that spaces were trimmed
            in one list only, that any seed was taken, and that a comma in a name worked in one place and not the other.
-           All three reran true and are fixed here. No family but Claude has looked at the fixes
+           All three reran true and are fixed here
+           Kimi, WO-REVIEW1222, 2026-12-31: worked a draw out by hand and matched it. Found that a can't-run line can fix
+           the deal for every seed and that this page didn't say so. Claude reran it; the counts above are Claude's
+           No family but Claude has looked at the fixes
 not yet    no question has been drawn
 ```
