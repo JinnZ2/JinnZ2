@@ -475,6 +475,7 @@ add      2026-12-31: WO-PRIVLINE1 moves from Kimi to GPT on the owner's yes, to 
 add      2026-12-31: WO-TRAPNOTE1, Perplexity reviews a note by Claude on its trap run, Simulators draft PR 402 at b69894c9. Then WO-TRAPREAD1, GPT look and DeepSeek look, read both.
          The order of work is the owner's, the two families are picked by the main channel
 add      2026-12-31: WO-MOMRPULL1, GLM to do (Perplexity): take four OPEC files out of BAEA-003 on its own branch, two reports and two workbooks, and close the checklist guard. The owner's yes
+add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
 add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means for gap THW-01 in the method-layer gap register isn't settled here
 ```
 
@@ -1673,6 +1674,9 @@ GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note
 GLM to do | WO-MOMRPULL1 | for Perplexity, who owns the branch: take four OPEC files out of biological-access-energy-accounting PR 3, move the rows that cite them, keep the figures, then close the checklist guard. At 8bb9c121
           | OPT-IN / NOT_NOW / DECLINE first · three steps, the first is a reading in words · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1.md | -> dispatch/returns/WO-MOMRPULL1/GLM.md
+GLM to do | WO-MOMRPULL1 NOTE-1 | for Perplexity, who owns the branch: no check guards the checksums of the four files that are gone. Two smaller repairs with it. biological-access-energy-accounting PR 3, at 2181761e
+          | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1_NOTE1_GLM.md | -> dispatch/returns/WO-MOMRPULL1/GLM-2.md
 ```
 ## Luna to do
 ```text
