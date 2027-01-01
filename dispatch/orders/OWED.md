@@ -462,6 +462,8 @@ add      2026-12-31: method-layer PR 91, the scope moves page, version 7, is mer
 add      2026-12-31: WO-DEFRULE1, Gemini look: a cold read of EPA's DEF warranty memo and rule, for thermodynamic-accountability-framework draft PR 155 at 2ae7d71c. Family picked by the main channel
 add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-FORM1 returns in JinnZ2 draft PR 1427 at d656d59a. Family picked by the main channel
 add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page, method-layer draft PR 93 at 0d8b317f. Family picked by the main channel
+add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe. WO-DIAGTEST2, Luna look: the same draft after the mend, Rosetta-Shape-Core draft PR 69
+         at 0bd989a2. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -1264,10 +1266,10 @@ Grok look | WO-RELOOK1230 part 1030 | JinnZ2 draft PR 1030 at ac23c300 (GPT auth
 ~~          | -> dispatch/returns/WO-GAPMIX1/Grok.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (OPT-IN, step 1 whole; steps 2 to 7 need a clone and are GPT's now)
-Grok look | WO-DIAGTEST1 | Rosetta-Shape-Core draft PR 69 at aa91dffe: would this test still notice if the sync number were wrong?
-          | five steps, any one is a full return; 1 to 3 can be done by reading · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge
-          | no deadline · do step 2 before the pull request's page · the log can stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST1_Grok.md | -> dispatch/returns/WO-DIAGTEST1/Grok.md
+~~Grok look | WO-DIAGTEST1 | Rosetta-Shape-Core draft PR 69 at aa91dffe: would this test still notice if the sync number were wrong?~~
+~~          | five steps, any one is a full return; 1 to 3 can be done by reading · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge~~
+~~          | no deadline · do step 2 before the pull request's page · the log can stay shut~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST1_Grok.md | -> dispatch/returns/WO-DIAGTEST1/Grok.md~~ RETURNED 2026-12-31 (HOLD at aa91dffe, all five steps, whole). Claude mended what it named at 0bd989a2. Next: WO-DIAGTEST2
 ```
 ## Indus to do
 ```text
@@ -1864,6 +1866,10 @@ Luna look | WO-DOIFIX1 | do the mended links point at the papers the pages mean?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · one step is a full return · no deadline
           | Claude and Grok don't count here · the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DOIFIX1_Luna.md | -> dispatch/returns/WO-DOIFIX1/Luna.md
+Luna look | WO-DIAGTEST2 | are the expected numbers in this test right, and worked out apart from the code they check? Rosetta-Shape-Core draft PR 69 at 0bd989a2 (Perplexity and Claude authors)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1, 2 and 4 by reading · four steps, any one is a full return · the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST2.md | -> dispatch/returns/WO-DIAGTEST2/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
