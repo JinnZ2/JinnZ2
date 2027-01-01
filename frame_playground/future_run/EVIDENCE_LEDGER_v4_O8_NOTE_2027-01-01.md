@@ -330,6 +330,11 @@ to the vehicle:
 Neither term has a dataset in anything read in this note or in the section 12 search:
 both stay void.
 
+OPEN, PROPOSED: the two gaps are coupled. When a fuel failure stops the engine, the cab
+heat ends, and the repair moves the person outside into the same cold. So the quantity to
+measure is the time the repair takes against how long hands and core last. Both sides are
+unmeasured (VOID).
+
 ## 12. Cold-soak search (2027-01-01)
 
 What was searched: cold-soak EV range and stationary-cabin data, primary
