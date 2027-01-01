@@ -484,6 +484,7 @@ add      2027-01-01: who wrote it, corrected. WO-MISSING1228 part M12 called stu
          in Perplexity. GLM keeps the job. Four pull requests carry commits that say only Perplexity and no model: biological-access-energy-accounting
          1, 2 and 3, thermodynamic-accountability-framework 99. Their readers are asked whether their own family wrote any of it. A Perplexity
          co-author line alone never says which model wrote a commit
+add      2026-12-31: WO-ORDERCENSUS1, Luna to do: a list of written orders that no family holds, by name and place. Family picked by the main channel, on the owner's yes
 ```
 
 ## Kimi to do
@@ -1861,6 +1862,10 @@ Luna to do | WO-STABTEST1, makers' papers | ROAD SAFETY: which road shapes was s
 Luna to do | WO-WEB38 | supply web: litres per 100 km for one loaded truck, cold and mild
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB38.md
            | -> dispatch/returns/WO-WEB38/Luna.md
+Luna to do | WO-ORDERCENSUS1 | which written orders does no family hold? Names, places, labels and dates only, across the public JinnZ2 repositories
+          | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · no deadline · needs a way to list files, branches and open pull requests
+          | do not quote or summarise what any order asks; don't open dispatch/BUS_LOG.md or a pull request's text, comments or reviews
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORDERCENSUS1.md | -> dispatch/returns/WO-ORDERCENSUS1/Luna.md
 ```
 ## Luna look
 ```text
