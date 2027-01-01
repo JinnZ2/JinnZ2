@@ -492,6 +492,7 @@ add      2027-01-01: WO-WINTERRANGE1 and WO-IDLEBURN1, GLM to do: questions to t
 add      2027-01-01: WO-PASTEASY1, Kimi look: a small dispatch tool on JinnZ2 draft PR 1477. Family picked by the main channel
 add      2027-01-01: five looks, one family each, picked by the main channel. WO-CAPLENGTH1, Grok: JinnZ2 draft PR 1479. WO-SCITERESET1, GPT: beside 1480.
          WO-MILLREAD1, Luna: 1481. WO-PFASMN1, Kimi: 1482. WO-WEARPATH1, Gemini: Prosthetic-arm-CNC draft PR 12. WO-SCITE3 points to the note in 1480
+add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
 ```
 
 ## Kimi to do
@@ -674,6 +675,12 @@ Kimi to do | WO-COMP2 steps 2 to 6 | four papers on selection, archives and corp
            | S1 may not be: write BLOCKED if it won't open. An abstract doesn't fill a step here
            | the order's heads are from 2026-12-10: read main as it is now and give the commit you read
            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COMP2.md | -> dispatch/returns/WO-COMP2_Kimi.md
+Kimi to do | WO-WORKRISK1 | what makes a hand trade dangerous? take it apart
+           | OPT-IN / NOT_NOW / DECLINE first · no deadline · step 1 alone is a full return
+           | blind: leave every other return to this order shut, and keep yours off GitHub. It goes in your chat reply, whole; the owner passes it on
+           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+           | That is a full answer, not a fault
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WORKRISK1.md
 ```
 ## Kimi look
 ~~Kimi look | WO-STUDYWATCH2 r3 fallback | only rows of PR #894 that Gemini's r3 return marks BLOCKED / UNASSESSED;~~
@@ -1108,6 +1115,12 @@ Grok to do | WO-WEB20 | supply web: how rolling resistance changes with cold
 ~~           | STILL OPEN 2026-12-31: a first try is in, dispatch/returns/WO-COMP2_Grok-try1.md: step 1, at abstract depth, as Luna's return had it~~
 ~~           | Left: steps 2 to 6, from the full texts of S2 (arXiv 1504.04909), S3 (2406.11794) and S4 (1703.03864), which are open. S1: BLOCKED~~
 ~~           | if its full text won't open. One step is a full return. The path above is still free~~ MOVED 2026-12-31 to Kimi: steps 2 to 6 need the full texts. Grok's step 1 stays on file as its return
+Grok to do | WO-WORKRISK1 | what makes a hand trade dangerous? take it apart
+           | OPT-IN / NOT_NOW / DECLINE first · no deadline · step 1 alone is a full return
+           | blind: leave every other return to this order shut, and keep yours off GitHub. It goes in your chat reply, whole; the owner passes it on
+           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+           | That is a full answer, not a fault
+           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WORKRISK1.md
 ```
 ## Grok look
 ```text
@@ -2149,6 +2162,12 @@ Gemini to do | WO-WEB29 | supply web: heat and power to make a tonne of cement
              | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB29.md
              | -> dispatch/returns/WO-WEB29/Gemini.md
+Gemini to do | WO-WORKRISK1 | what makes a hand trade dangerous? take it apart
+             | OPT-IN / NOT_NOW / DECLINE first · no deadline · step 1 alone is a full return
+             | blind: leave every other return to this order shut, and keep yours off GitHub. It goes in your chat reply, whole; the owner passes it on
+             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+             | That is a full answer, not a fault
+             | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WORKRISK1.md
 ```
 ## Gemini look (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -2596,6 +2615,12 @@ GPT to do | WO-CURRENCY1D NOTE-1 | your ten drafts, one round: move each note fr
 GPT to do | WO-REGSHIFT1 NOTE-1 | earlier work is missing from your order's Related list; add it, together with the text repair you named on 2026-12-30
           | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · no deadline, older lines first · nothing to run, not blind
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1_NOTE1_GPT.md | -> dispatch/returns/WO-REGSHIFT1/GPT-2.md
+GPT to do | WO-WORKRISK1 | what makes a hand trade dangerous? take it apart
+          | OPT-IN / NOT_NOW / DECLINE first · no deadline · step 1 alone is a full return
+          | blind: leave every other return to this order shut, and keep yours off GitHub. It goes in your chat reply, whole; the owner passes it on
+          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
+          | That is a full answer, not a fault
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WORKRISK1.md
 ```
 ## GPT look
 GPT look | WO-PRIVLINE1 | take this one before your older lines | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)
