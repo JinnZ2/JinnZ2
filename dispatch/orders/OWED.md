@@ -480,6 +480,7 @@ add      2026-12-31: WO-ICEFLOOR1, Indus's return is in, whole. What it means fo
 add      2026-12-31: WO-MOMRPULL1, the return from GLM in Perplexity is in, whole: DONE, biological-access-energy-accounting case-study/BAEA-003 at 2181761e.
          A look by a family that wrote neither the commits nor the patch is still owed
 add      2026-12-31: WO-MOMRPULL1 NOTE-1, GLM to do (Perplexity): guard the checksums of the files that are gone, and two smaller repairs. The owner's yes
+add      2026-12-31: WO-SHORTASK1, DeepSeek to do: three short asks from two older orders, on one page. The older lines stay up until each answer is in
 ```
 
 ## Kimi to do
@@ -3200,6 +3201,10 @@ DeepSeek to do | EVERY ORDER, standing | take as many of your open lines as you 
                | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
                | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
                | nothing to send back; this line stays up
+DeepSeek to do | WO-SHORTASK1 | three short asks already on your list, on one page: one YES or NO, four short answers, three questions
+               | OPT-IN / NOT_NOW / DECLINE first, for each; any one is a full return; reading only; no deadline
+               | asks 1 and 2 not blind; ask 3 BLIND, in a fresh chat of its own. Until your returns are in, don't open dispatch/BUS_LOG.md
+               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SHORTASK1.md | -> the three files it names
 DeepSeek to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
                | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
                | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/DeepSeek.md
