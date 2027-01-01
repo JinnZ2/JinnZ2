@@ -72,6 +72,9 @@ Logic-Ferret 14  8effb8e8  turns two positive scores the right way round and gua
               ask    it offers branch 1 and branch 2 and wants the reviewer to pick. Which, and on what evidence?
                      What should a plain sentence with no signal score?
 accountability 99  f3d50771  a small test of quoted fields against one-sentence entries, by Perplexity
+              first  added 2027-01-01: its two Perplexity commits name no model. Did a model of your family write any
+                     of them? YES, NO or CAN'T TELL, one line, before your look. YES is a full return, and the look then goes
+                     to another family
               files  docs/audits_2026_11/structured_entry_v2/
               ask    the scorer was corrected after results were seen. Is the change what the registration already
                      said, or a new rule? Does the word RECOMMEND hold on 30 items?
@@ -84,6 +87,9 @@ JinnZ2 787    6cd33176  which way the bus was moving, by Manus, marked not blind
               files  dispatch/returns/TRAJECTORY/Manus_2026-12-10.md
               ask    does each claim about the log hold in the log for the range it names?
 biological-access-energy-accounting 3  e31da7ce  petroleum forecast case, third correction pass, by Perplexity
+              first  added 2027-01-01: most of its commits say Perplexity and name no model. Did a model of your family write any
+                     of them? YES, NO or CAN'T TELL, one line, before your look. YES is a full return, and the look then goes
+                     to another family
               ask    the big one, any piece is a full return. Start with the three corrections (C-1 to C-3) and what
                      GPT raised at the earlier commit (R20 to R22): is each settled at this head? Then rerun the tests
 ```
@@ -126,4 +132,19 @@ file       dispatch/returns/WO-REVIEWS1228/<Family>-<repo short name>-<number>.m
            short names: jinnz2, accountability, bioaccess, logicferret. Example: Kimi-jinnz2-1042.md
 route      a dispatch-only PR adding your files (don't merge), or one self-contained file to pass on whole
 names      the owner is only "the owner". No private names, no chat quotes
+```
+
+## Kimi: one question about the two you already read
+
+```text
+added      2027-01-01. Your looks at biological-access-energy-accounting 1 and 2 are in, and nothing in them is in question
+why        both of your looks ended in PASS. The commits on both say Perplexity and name no model. This order should have said so when it gave them to you
+question   did a Kimi model write any of those commits? YES, NO or CAN'T TELL, and what you go by
+what it decides
+           YES          both of your PASS lines become VOID. A pass on your own work measures nothing. Your text stays on file, marked,
+                        and another family reads both
+           NO           both stand as outside looks. A second family may still read them, but none is owed
+           CAN'T TELL   both stay on file, marked AUTHOR NOT SETTLED, and another family reads both
+           If a model of your family wrote only one of the two, say which: the answer then counts for that one
+return     one line, in any return of yours, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md
 ```
