@@ -58,7 +58,7 @@ Sections 1-8 changed. Script sha256 de12b42c33f77a8783c4b21abd410d451c7d28d1add8
 | O5 | vehicles per rural household | 1.83 (NHTS 2022) | value from GPT blind, not re-read at source by Claude | GPT blind R10 |
 | O6 | propane vapor-pressure fit | Antoine constants | below -15 F the RegO table already makes tank delivery VOID; fit matters only near the edge | D8 |
 | O7 | design-night N column | per house | needs blower-door numbers per house | Indus 2 |
-| O9 | vehicle cold-soak stop in a no-repair zone | unmeasured | owner's frame (2027-01-01, text): loaded semi, no repairs within hundreds of miles, driver's biology coupled to the vehicle staying running, permanent engine, fuel, DEF and sensor damage if it stops; unrecovered until spring. Warm-start range bands (O8, now SETTLED) do not transfer to this family; no test data | owner, 2027-01-01 |
+| O9 | vehicle cold-soak stop in a no-repair zone | unmeasured | owner's frame (2027-01-01, text): loaded semi, no repairs within hundreds of miles, driver's biology coupled to the vehicle staying running, permanent engine, fuel, DEF and sensor damage if it stops; unrecovered until spring. Warm-start range bands (O8, now SETTLED) do not transfer to this family; no test data. Corrected 2027-01-01 (owner, text): what stops is the homeostasis the vehicle provides, not the biology; the biology survives if it has the skill and knowledge to navigate such temperatures - that skill term is unmeasured | owner, 2027-01-01 |
 
 ## PROPOSED new checkpoints (Phase C2, untested)
 
