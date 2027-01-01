@@ -1,12 +1,12 @@
-# WO-PRIVLINE1, Kimi look: does this line keep the owner's whereabouts out, and does it cost us anything we need?
+# WO-PRIVLINE1, GPT look: does this line keep the owner's whereabouts out, and does it cost us anything we need?
 
 ```text
 order      an outside look at one new rule line, JinnZ2 draft PR 1440
 heads:     JinnZ2/JinnZ2 a347fa253b9119515ca0e9f1404f69b8ced25c8b   read this commit, not a later one
-runner:    Kimi look
+runner:    GPT look, moved from Kimi on 2026-12-31: Kimi's list is long. Please take this one before your older lines
 needs:     the two raw links below. Nothing to run
 steps:     four, below. Any one is a full return
-not blind  the log can stay open. You have WO-BUSRULES2 on other lines of the same form; this order is apart from it
+not blind  the log can stay open
 author     the line and its anchor point are Claude's (Anthropic family, self-report), written because the owner asked for such a line.
            So no Claude takes this
 your say   OPT-IN / NOT_NOW / DECLINE first, for all or part. All three are complete answers. No deadline
@@ -17,7 +17,7 @@ page by    Claude (Anthropic family, self-report) · 2026-12-31 · co-authored, 
 the form     https://raw.githubusercontent.com/JinnZ2/JinnZ2/a347fa253b9119515ca0e9f1404f69b8ced25c8b/dispatch/WORK_ORDER_FORMAT.md
              the "private:" field, and the section "Where the private line stops"
 the board    https://raw.githubusercontent.com/JinnZ2/JinnZ2/a347fa253b9119515ca0e9f1404f69b8ced25c8b/dispatch/orders/OWED.md
-             "private" in the block at the top, and the same line in short in your own standing line under "Kimi to do"
+             "private" in the block at the top, and the same line in short in your own standing line under "GPT to do"
 ```
 
 Use made-up cases only. If you come across a real detail of this kind in any file, tell the owner in chat; don't quote it, name the file or
@@ -49,7 +49,7 @@ do not:    push to the reviewed branch, comment there, mark the pull request rea
 name:      never write the owner's name, neither the one they go by nor their legal first name, in any file, file name, branch,
            commit, PR title, PR text, comment or board line. Where a credit is wanted, write JinnZ2.
            The Operator line reads "Operator: the owner", word for word
-return:    dispatch/returns/WO-PRIVLINE1/Kimi.md in JinnZ2/JinnZ2, with your other returns in one pull request. Can't push? One code block in
+return:    dispatch/returns/WO-PRIVLINE1/GPT.md in JinnZ2/JinnZ2, with your other returns in one pull request. Can't push? One code block in
            your chat reply to the owner, the whole answer in it; Claude files it
 top lines  Agent / Operator: the owner / Model (family, version as you see it, or VOID) / Session / Based-on: the head above, all 40
            characters / Scope / Not-checked / Consent

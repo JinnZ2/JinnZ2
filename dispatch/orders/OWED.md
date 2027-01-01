@@ -471,6 +471,9 @@ add      2026-12-31: three blind looks at notes by Perplexity, all drafts: WO-RE
 add      2026-12-31: WO-TPIMSREAD1, Luna look, blind: a note on truck-parking feeds and its script, JinnZ2 draft PR 1438 at 651a6680
 add      2026-12-31: WO-PRIVLINE1, Kimi look: one new rule line for every family, JinnZ2 draft PR 1440 at a347fa25. It holds nobody until it merges
 add      2026-12-31: WO-WAYBACKRUN1, Luna look: the toy test of AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743, on main. Family picked by the main channel
+add      2026-12-31: WO-PRIVLINE1 moves from Kimi to GPT on the owner's yes, to be read before GPT's older lines
+add      2026-12-31: WO-TRAPNOTE1, Perplexity reviews a note by Claude on its trap run, Simulators draft PR 402 at b69894c9. Then WO-TRAPREAD1, GPT look and DeepSeek look, read both.
+         The order of work is the owner's, the two families are picked by the main channel
 ```
 
 ## Kimi to do
@@ -852,10 +855,10 @@ Kimi look | WO-OQ1READ1 | do the sources say what this possibility for OQ-1 says
           | four steps, any one is a full return · needs a way to open and search for papers, nothing to run
           | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OQ1READ1.md | -> dispatch/returns/WO-OQ1READ1/Kimi.md
-Kimi look | WO-PRIVLINE1 | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
-          | four steps, any one is a full return · reading only, made-up cases only · not blind
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md
+~~Kimi look | WO-PRIVLINE1 | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
+~~          | four steps, any one is a full return · reading only, made-up cases only · not blind~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md~~ MOVED to GPT 2026-12-31 on the owner's yes: Kimi's list is long
 ```
 ## Grok to do
 ```text
@@ -1661,6 +1664,10 @@ GLM to do | WO-WEB21 | supply web: what the road itself soaks up
           | find one measured value with its source · OPT-IN / NOT_NOW / DECLINE first · used Wed 2027-01-06 if in, later still counts
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB21.md
           | -> dispatch/returns/WO-WEB21/GLM.md
+GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note on your trap run hold? Simulators draft PR 402 at b69894c9, the second run only
+          | OPT-IN / NOT_NOW / DECLINE first · HOLDS / DOES_NOT_HOLD / CAN'T_TELL for each point · three steps, any one is a full return · no deadline · not blind
+          | two looks wait on this answer (WO-TRAPREAD1, GPT and DeepSeek)
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TRAPNOTE1.md | -> dispatch/returns/WO-TRAPNOTE1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -2475,6 +2482,15 @@ GPT to do | WO-REGSHIFT1 NOTE-1 | earlier work is missing from your order's Rela
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1_NOTE1_GPT.md | -> dispatch/returns/WO-REGSHIFT1/GPT-2.md
 ```
 ## GPT look
+GPT look | WO-PRIVLINE1 | take this one before your older lines | does a new rule line keep the owner's whereabouts and contact details out of what we file, and what does it cost? JinnZ2 draft PR 1440 at a347fa25 (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+         | four steps, any one is a full return · reading only, made-up cases only · not blind
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/GPT.md
+GPT look | WO-TRAPREAD1 | take this one before your older lines | does the reading follow from the table? Simulators draft PR 402 at b69894c9, the second run only (Perplexity author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline · three steps, any one is a full return
+         | steps 2 and 3 open when Perplexity's answer is on main, dispatch/returns/WO-TRAPNOTE1/GLM.md; step 1 can be done now
+         | step 1 is BLIND: until it is written, don't open the note, its answer, dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TRAPREAD1.md | -> dispatch/returns/WO-TRAPREAD1/GPT.md
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
 ~~          | read: https://raw.githubusercontent.com/JinnZ2/JinnZ2/claude/dispatch/study-watch-2026-12-16/dispatch/orders/WO-STUDYWATCH2.md~~
 ~~          | PR COMMENT review, line 1 REVIEW_PASS | REVIEW_FAIL | HOLD; or -> dispatch/returns/2026-12-16_GPT_WO-STUDYWATCH2.md~~ RETURNED 2026-12-16 (PR #894 review: REVIEW_FAIL at 9c7419d, corrections; no fabricated study)
@@ -3496,6 +3512,11 @@ Aisha to do | WO-WEB36 | supply web: what crosses between a driver and a truck c
 ```
 ## DeepSeek look (Perplexity automation, DeepSeek)
 ```text
+DeepSeek look | WO-TRAPREAD1 | take this one before your older lines | does the reading follow from the table? Simulators draft PR 402 at b69894c9, the second run only (Perplexity author)
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline · three steps, any one is a full return
+              | steps 2 and 3 open when Perplexity's answer is on main, dispatch/returns/WO-TRAPNOTE1/GLM.md; step 1 can be done now
+              | step 1 is BLIND: until it is written, don't open the note, its answer, dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TRAPREAD1.md | -> dispatch/returns/WO-TRAPREAD1/DeepSeek.md
 ~~DeepSeek look | G11 review of JinnZ2 PRs 791 795 796 (Manus, model not named) and 75 (preflight change, Claude author)~~ RETURNED 2026-12-16 (four PASS, caveats on 791 head SHA and 75 shell)
    read   : https://github.com/JinnZ2/JinnZ2/pull/791.diff https://github.com/JinnZ2/JinnZ2/pull/795.diff https://github.com/JinnZ2/JinnZ2/pull/796.diff https://github.com/JinnZ2/JinnZ2/pull/75.diff
    return : one file G11-PR<n>_DeepSeek_<YYYY-MM-DD>.md naming your model; PASS / HOLD with the line that decides it
