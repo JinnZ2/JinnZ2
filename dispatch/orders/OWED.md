@@ -464,6 +464,7 @@ add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-F
 add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page, method-layer draft PR 93 at 0d8b317f. Family picked by the main channel
 add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe. WO-DIAGTEST2, Luna look: the same draft after the mend, Rosetta-Shape-Core draft PR 69
          at 0bd989a2. Family picked by the main channel
+add      2026-12-31: WO-SYNCLABEL1, GPT look: a repair of the sync label, Rosetta-Shape-Core draft PR 70 at b3672a4a. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -2693,6 +2694,10 @@ GPT look | WO-SCOPEMOVES4 | does version 8 of the scope moves page hold, above a
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | needs git and Python 3.8 or later; no clone: steps 1 to 3 by reading · four steps, any one is a full return · not blind, and the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES4.md | -> dispatch/returns/WO-SCOPEMOVES4/GPT.md
+GPT look | WO-SYNCLABEL1 | does this repair measure what coupling did, and are its two cutoffs in the right place? Rosetta-Shape-Core draft PR 70 at b3672a4a (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1 and 2 by reading · four steps, any one is a full return · the log can stay shut
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SYNCLABEL1.md | -> dispatch/returns/WO-SYNCLABEL1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
