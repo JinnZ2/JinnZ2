@@ -47,7 +47,8 @@ for each    does it give kWh per km or a range? At what temperature, and at what
 ```text
 first line DONE or PARTIAL, and the one answer that changes the most
 mends      if you want to mend your own note or the ledger rows, put them on a branch of your own as a DRAFT pull request, with the old
-           value and the new one side by side. Leave section 9's wording to the owner: only its figures are in question here
+           value and the new one side by side. Only figures are in question here: leave the sections with the owner's words as they are
+later      your pull requests 1472 and 1473 came after these questions were drawn up. If one of them already answers a step, name it there
 do not:    mark a pull request ready or merge one. The owner does that, by number
 rules:     OBSERVED (you read it or ran it) · DERIVED (show how) · PROPOSED (your idea) · RECALL (from training) · VOID with the reason
            a count comes with its whole. A missing value is MISSING, BLOCKED, UNKNOWN or VOID, never zero
