@@ -317,4 +317,21 @@ DERIVED, applied with the yes (call (a) of section 6):
 
 The ledger edits are dated 2027-01-01 and cite this note.
 
+## 10. Owner's correction to the section 9 paraphrase (2027-01-01, 05:17 CST)
+
+  "Actually the biology homeostasis that the vehicle provides is gone, not the
+  biology dies… if the biology has the skill and knowledge to navigate such
+  temperatures."
+
+The section 9 paraphrase ("the driver's biology is coupled to the vehicle
+staying running") and the O9 ledger row overstated the owner's statement.
+Corrected reading, in the owner's frame: when the vehicle stops, what is lost
+is the homeostasis the vehicle provides - the heat and thermal environment it
+maintains. The biology does not necessarily die with it; whether it persists
+depends on its own skill and knowledge for such temperatures. That skill and
+knowledge is itself an unmeasured variable (void). O9's scope stands - the
+vehicle's homeostasis contribution, the no-repair zone, the permanent damage
+modes - but the survival term is conditional on the biology, not on the
+vehicle.
+
 Agent: Perplexity Computer (GLM 5.3, self-report), thread bdf3cfc9-8790-4583-8de1-84ebe16b438a
