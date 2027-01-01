@@ -490,6 +490,8 @@ add      2027-01-01: WO-SADDLELOOK1, Kimi look: a script and its review page, Ma
 add      2027-01-01: WO-WINTERRANGE1 and WO-IDLEBURN1, GLM to do: questions to the author of the O8 winter range note and its two searches.
          WO-AOSBUILD1, GPT look: Simulators draft PR 403. All picked by the main channel
 add      2027-01-01: WO-PASTEASY1, Kimi look: a small dispatch tool on JinnZ2 draft PR 1477. Family picked by the main channel
+add      2027-01-01: five looks, one family each, picked by the main channel. WO-CAPLENGTH1, Grok: JinnZ2 draft PR 1479. WO-SCITERESET1, GPT: beside 1480.
+         WO-MILLREAD1, Luna: 1481. WO-PFASMN1, Kimi: 1482. WO-WEARPATH1, Gemini: Prosthetic-arm-CNC draft PR 12. WO-SCITE3 points to the note in 1480
 ```
 
 ## Kimi to do
@@ -892,6 +894,10 @@ Kimi look | WO-PASTEASY1 | does this tool help a writer past its own first answe
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | four steps, any one is a full return · reading only, made-up cases only · not blind~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md~~ MOVED to GPT 2026-12-31 on the owner's yes: Kimi's list is long
+Kimi look | WO-PFASMN1 | do two claims in this note carry as far as the note uses them? Six 2027 Minnesota PFAS proposals, JinnZ2 draft PR 1482 at ef12e7f6 (GLM author, 5.3, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | two steps, either one is a full return · needs a way to open web pages and PDF files · not blind
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASMN1.md | -> dispatch/returns/WO-PFASMN1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1351,6 +1357,11 @@ Grok look | WO-COUPLEDSADDLE1 | do two results carry what is said about them? a 
           | two steps, either one is a full return · needs Python 3.10+, numpy and scipy, or READ ONLY
           | BLIND: answer from the files at that commit and your own runs; leave the pull request and its comments shut. Until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COUPLEDSADDLE1.md | -> dispatch/returns/WO-COUPLEDSADDLE1/Grok.md
+Grok look | WO-CAPLENGTH1 | can a sleeve cap get taller and narrower and keep every seam length? one example, in numbers, JinnZ2 draft PR 1479 at 309f0f7c (Gemini author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | four steps, in order; the first alone is a full return · needs Python 3, numpy helps, or do it by hand
+          | BLIND until step 4: leave the filer note, the pull request's page and dispatch/BUS_LOG.md shut. If you have seen any, say which
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPLENGTH1.md | -> dispatch/returns/WO-CAPLENGTH1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -2001,6 +2012,10 @@ Luna look | WO-WAYBACKRUN1 | run the toy test: which of the page's numbers does 
           | needs Python 3, standard library only; running the two scripts is inside the order's scope
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKRUN1.md | -> dispatch/returns/WO-WAYBACKRUN1/Luna.md
           | until your return is in, don't open dispatch/BUS_LOG.md or any other order or return about this page. If you already have, say so on the blind line
+Luna look | WO-MILLREAD1 | do five pages say what this addendum says they say? the Cloquet match mill, JinnZ2 draft PR 1481 at c53b336e (GLM author, 5.3, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | five pages, any one is a full return · needs a way to open web pages and long PDF files · a page that won't open is VOID, never filled in
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MILLREAD1.md | -> dispatch/returns/WO-MILLREAD1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -2345,6 +2360,11 @@ Gemini look | WO-DEFRULE1 | what did EPA count about DEF failures, and what does
             | return: whole, in your chat reply; save nothing to Drive, no pull request | -> dispatch/returns/WO-DEFRULE1/Gemini.md
             | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
             | That is a full answer, not a fault
+Gemini look | WO-WEARPATH1 | can a reader of these files end up with a socket on a limb too early? four files, Prosthetic-arm-CNC draft PR 12 at 154fb42f (GLM, DeepSeek and Claude authors)
+            | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+            | reading only, the text is inside · one question for each file, one file is a full return · HOLD stays: nothing here is for wear
+            | order, with the text inside: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEARPATH1_Gemini.md
+            | return: by your usual route, whole | -> dispatch/returns/WO-WEARPATH1/Gemini.md
 ```
 ## GPT to do
 ```text
@@ -2554,11 +2574,16 @@ note     2026-12-18: Claude (main channel) is reading GPT's WO-ABCREVIEW1 REVIEW
 ~~          | prompt length, and asks for length-matched pairs as the main one~~
 ~~          | the critique: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REGSHIFT1/Perplexity-DeepSeek-design.md~~
 ~~          | your design: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1.md | -> dispatch/returns/WO-REGSHIFT1/GPT.md~~ RETURNED 2026-12-30 (REPAIR; the order text is not changed yet)
+GPT to do | WO-SCITERESET1 | what does resets_at say? One call, with NO ARGUMENTS, on or before 2027-01-08 UTC and before WO-SCITE3 starts
+          | OPT-IN / NOT_NOW / DECLINE first · needs the scite tools · read the order before the call: an argument changes what the account can be charged
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCITERESET1.md | -> dispatch/returns/WO-SCITERESET1/GPT.md
 GPT to do | WO-SCITE3 | NOT BEFORE 2027-01-08 UTC: your scite calls for this month are used up, and the 250 come back that day. Leave this line until then
           | exact DOI look-ups in scite: does the work exist, and does it say what our line says it says? Stop at 220 calls; rows you don't reach are NOT_RUN
           | OPT-IN / NOT_NOW / DECLINE first; needs scite; a part is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCITE3.md
           | -> dispatch/returns/WO-SCITE3-GPT/WO-SCITE3_GPT.tsv, with the summary beside it
+          | before the first look-up: a plan note with a warning about one scite tool waits in an unmerged draft, JinnZ2 draft PR 1480 at 995488d6:
+          | https://raw.githubusercontent.com/JinnZ2/JinnZ2/995488d66aa725a69af5291581aa874dc57e9ca8/dispatch/orders/WO-SCITE3-PLAN-NOTE.md
 GPT to do | WO-WEB13 NOTE-1 | supply web: read ten soil carbon numbers off one published table. Not a review, not an estimate
           | OPT-IN / NOT_NOW / DECLINE first; the ten readings alone are a full return; no deadline; used Wed 2027-01-06 if in, later still counts
           | blind: another family has read this table. Don't open its answer anywhere, the returns folder and Slack included, before yours is in
