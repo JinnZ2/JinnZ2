@@ -1313,6 +1313,11 @@ Grok look | WO-CLONECHECK1 | can these two programs be made to pass on a clone t
           | two steps, either one is a full return · needs python 3 and git, or READ ONLY
           | BLIND: answer from the two files and your own tests. Until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLONECHECK1.md | -> dispatch/returns/WO-CLONECHECK1/Grok.md
+Grok look | WO-COUPLEDSADDLE1 | do two results carry what is said about them? a rate and a repair, Mathematic-economics draft PR 128 at 7f25ae18 (Perplexity author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | two steps, either one is a full return · needs Python 3.10+, numpy and scipy, or READ ONLY
+          | BLIND: answer from the files at that commit and your own runs; leave the pull request and its comments shut. Until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-COUPLEDSADDLE1.md | -> dispatch/returns/WO-COUPLEDSADDLE1/Grok.md
 ```
 ## Indus to do
 ```text
