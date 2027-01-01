@@ -464,6 +464,8 @@ add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-F
 add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page, method-layer draft PR 93 at 0d8b317f. Family picked by the main channel
 add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe. WO-DIAGTEST2, Luna look: the same draft after the mend, Rosetta-Shape-Core draft PR 69
          at 0bd989a2. Family picked by the main channel
+add      2026-12-31: WO-SYNCLABEL1, GPT look: a repair of the sync label, Rosetta-Shape-Core draft PR 70 at b3672a4a. Family picked by the main channel
+add      2026-12-31: WO-NKREAD1, Grok look: one question on Simulators draft PR 402 at 990b2f5c. WO-REGSHIFT1 NOTE-1, GPT to do: a correction to the order's Related list
 add      2026-12-31: WO-ZOOMCORE1, GPT look, and WO-ZOOMBENCH1, Kimi look: two drafts on Mandala-Computing, 45 at 39bd0f51 and 46 at 26314f7e. Neither merges on a look
 add      2026-12-31: three blind looks at notes by Perplexity, all drafts: WO-RELAYSIM1 (DeepSeek, PR 1432), WO-OQ1READ1 (Kimi, PR 1433), WO-WELLSRC1 (Grok, accountability PR 156)
 ```
@@ -1281,6 +1283,10 @@ Grok look | WO-RELOOK1230 part 1030 | JinnZ2 draft PR 1030 at ac23c300 (GPT auth
 ~~          | five steps, any one is a full return; 1 to 3 can be done by reading · OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge~~
 ~~          | no deadline · do step 2 before the pull request's page · the log can stay shut~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST1_Grok.md | -> dispatch/returns/WO-DIAGTEST1/Grok.md~~ RETURNED 2026-12-31 (HOLD at aa91dffe, all five steps, whole). Claude mended what it named at 0bd989a2. Next: WO-DIAGTEST2
+Grok look | WO-NKREAD1 | does each claim in this reading follow from its table? Simulators draft PR 402 at 990b2f5c (Perplexity author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline · one question, two files to read, nothing to run
+          | BLIND: answer from the two files alone. Until your answer is written, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-NKREAD1.md | -> one code block in chat, to the owner; no branch, no pull request
 Grok look | WO-WELLSRC1 | do the sources carry what this note says about plugged wells? thermodynamic-accountability-framework draft PR 156 at 53989ae0 (Perplexity author, GLM 5.3, self-report)
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
           | four steps, any one is a full return · needs a way to open papers and reports, nothing to run
@@ -2447,6 +2453,9 @@ GPT to do | WO-WEB13 NOTE-1 | supply web: read ten soil carbon numbers off one p
 GPT to do | WO-CURRENCY1D NOTE-1 | your ten drafts, one round: move each note from the top file to where the order puts it; two need a test or a gap line
           | OPT-IN / NOT_NOW / DECLINE first, for all or part · one push to each draft, one return, no new pull requests, no merge · no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCY1D_NOTE1_GPT.md | -> dispatch/returns/WO-CURRENCY1D/GPT-note1.md
+GPT to do | WO-REGSHIFT1 NOTE-1 | earlier work is missing from your order's Related list; add it, together with the text repair you named on 2026-12-30
+          | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · no deadline, older lines first · nothing to run, not blind
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REGSHIFT1_NOTE1_GPT.md | -> dispatch/returns/WO-REGSHIFT1/GPT-2.md
 ```
 ## GPT look
 ~~GPT look | WO-STUDYWATCH2 | G11 review of JinnZ2 PR #894 (dispatch/STUDY_WATCH_2026-12-16.md, Claude author)~~
@@ -2709,6 +2718,10 @@ GPT look | WO-SCOPEMOVES4 | does version 8 of the scope moves page hold, above a
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | needs git and Python 3.8 or later; no clone: steps 1 to 3 by reading · four steps, any one is a full return · not blind, and the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES4.md | -> dispatch/returns/WO-SCOPEMOVES4/GPT.md
+GPT look | WO-SYNCLABEL1 | does this repair measure what coupling did, and are its two cutoffs in the right place? Rosetta-Shape-Core draft PR 70 at b3672a4a (Claude author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1 and 2 by reading · four steps, any one is a full return · the log can stay shut
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SYNCLABEL1.md | -> dispatch/returns/WO-SYNCLABEL1/GPT.md
 GPT look | WO-ZOOMCORE1 | is each change right, and should the new behaviour be the default for every caller? Mandala-Computing draft PR 45 at 39bd0f51 (Perplexity author, running Gemini, self-report)
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | five steps, any one is a full return · steps 1 to 4 are reading only, step 5 needs a clone and numpy · not blind, and the log can stay shut
