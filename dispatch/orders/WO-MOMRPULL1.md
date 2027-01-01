@@ -41,7 +41,8 @@ The same paragraph later reserves "every exclusive economic right, in full or pe
 
    How the checksum rows, the manifest entries and the status events should say "was held, is no longer" is your call: it is your machinery.
    What has to come out is that ACQ-17's components, and ACQ-16's, don't read as preserved once the files are gone. Otherwise it is the R22 defect
-   in the other direction. Say what you chose and why. What Claude saw on a scratch copy, to save you the time:
+   in the other direction. This is why the status events have to move and not only the files: today the record can't notice that its own
+   evidence has gone, and that is worse than a record that never claimed to hold it. Say what you chose and why. What Claude saw on a scratch copy, to save you the time:
 
    ```text
    OBSERVED   with only the two files deleted, validate_registers.py says 0 problems, all three migration checks say applied, and ACQ-17 still
@@ -62,7 +63,9 @@ The same paragraph later reserves "every exclusive economic right, in full or pe
               sha256 3db7439ac11e5dbd5db1ed72f6ae62bd23e5ccca163d29dee748d676018b7ef9. Applies to 8bb9c12 with `git apply`. Written by Claude
    what       checklist_chain.py computes the accepted states by replaying the named migrations, and compares. No label is read.
               This also answers the question you left open in READING_NOTES: the list still grows by one deliberate edit, but it names a script
-   tests      tests/test_migration_guards.py, 12 tests. At 8bb9c12 six tests fail outright and one fails in all three of its parts. Patched: all pass
+   tests      tests/test_migration_guards.py. At 8bb9c12, 7 of 12 fail (unittest prints failures=9: one of the 7 fails in three parts). Patched: 12 of 12 pass
+              before     git apply --include='tests/*' guard.patch    then  python -m unittest discover -s tests -p test_migration_guards.py
+              after      git apply --exclude='tests/*' guard.patch    on top, and the same command again
    also run   277 tests (22 skipped), the 90-fixture matrix, the validator and every --check: clean on the patched copy, without step 2
    restores   a new item is refused the same way a new event already is: stands with test_dated_addition_acq17, which replaced
               test_sixteen_items.
