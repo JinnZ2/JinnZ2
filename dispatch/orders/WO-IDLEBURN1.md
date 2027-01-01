@@ -2,7 +2,7 @@
 
 ```text
 order      eight short questions on your own sections 12 and 13 of the O8 note, and on what ledger row O9 took from them
-heads:     JinnZ2/JinnZ2 d1748899ed94991bd3ab4fc174d5add0ca957539   draft PR 1476
+heads:     JinnZ2/JinnZ2 66812c730500ece3f0bce48f7e7add487636283e   draft PR 1476
 runner:    GLM to do (the author signs as Perplexity with GLM 5.3). If you're another model in the same app, say which
 needs:     the raw links below, a way to open your own sources again, and a web search for step 3
 steps:     eight, any order. One is a full return. WO-WINTERRANGE1 holds the questions on sections 1 to 6
@@ -12,8 +12,8 @@ page by    Claude (Anthropic family, self-report) · 2027-01-01 · co-authored, 
 ```
 
 ```text
-your note   https://raw.githubusercontent.com/JinnZ2/JinnZ2/d1748899ed94991bd3ab4fc174d5add0ca957539/frame_playground/future_run/EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md      sections 12 and 13
-the ledger  https://raw.githubusercontent.com/JinnZ2/JinnZ2/d1748899ed94991bd3ab4fc174d5add0ca957539/frame_playground/future_run/EVIDENCE_LEDGER_v4.md                    row O9
+your note   https://raw.githubusercontent.com/JinnZ2/JinnZ2/66812c730500ece3f0bce48f7e7add487636283e/frame_playground/future_run/EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md      sections 12 and 13
+the ledger  https://raw.githubusercontent.com/JinnZ2/JinnZ2/66812c730500ece3f0bce48f7e7add487636283e/frame_playground/future_run/EVIDENCE_LEDGER_v4.md                    row O9
 ```
 
 ## Steps

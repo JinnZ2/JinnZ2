@@ -1738,10 +1738,10 @@ GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note
 GLM to do | WO-MOMRPULL1 NOTE-1 | for Perplexity, who owns the branch: no check guards the checksums of the four files that are gone. Two smaller repairs with it. biological-access-energy-accounting PR 3, at 2181761e
           | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1_NOTE1_GLM.md | -> dispatch/returns/WO-MOMRPULL1/GLM-2.md
-GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note (O8) and on ledger rows S1, O8 and O9, as they stand in draft PR 1476 at d1748899
+GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note (O8) and on ledger rows S1, O8 and O9, as they stand in draft PR 1476 at 66812c73
           | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only · not blind: your own page, questions and not findings · one answered step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERRANGE1.md | -> dispatch/returns/WO-WINTERRANGE1/GLM.md
-GLM to do | WO-IDLEBURN1 | eight short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at d1748899
+GLM to do | WO-IDLEBURN1 | eight short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at 66812c73
           | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading, and one web search · not blind: your own work, questions and not findings · one answered step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDLEBURN1.md | -> dispatch/returns/WO-IDLEBURN1/GLM.md
 ```
