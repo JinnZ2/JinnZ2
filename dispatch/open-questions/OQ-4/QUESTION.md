@@ -18,6 +18,17 @@ OBSERVED  tools/coldreader/order_check.py on main has no blind-line test. The pu
 OBSERVED  draft PR 1222 adds the test and makes the line required in orders and returns. Not merged, and under review
 ```
 
+Two separate defects, and each needs its own repair:
+
+```text
+1 OBSERVED  no test         on main nothing checks a blind line, so a missing or wrong one is never reported
+2 DERIVED   false alarms    the draft check would report 59 good returns as faulty. They say what was seen first, under another name
+                            than the one it looks for (part 1 below). Found by Claude, recounting its own table
+```
+
+The second isn't a smaller version of the first. Somebody who meets 59 false alarms stops reading the alarms, and then the true ones go past
+as well. So the check shouldn't run by itself, not even to report only, before part 1 is settled.
+
 ## What it would have said about December
 
 Counted by Claude on main at 34551164: files added under dispatch/orders and dispatch/returns since 2026-12-01 UTC, read as they stand now,
@@ -32,6 +43,9 @@ files counted                                    398        818
   a "blind:" line that names no state             11         47
   passes                                          14          2
 ```
+
+The two rows with no line, 505 and 264 returns, carry the 59 false alarms inside them: 46 and 13. So 769 returns have no "blind:" line, and 710
+of those have no "Saw first" line either.
 
 ```text
 not faults      the line wasn't required in December, and many of these are builds and lookups with nothing to be blind to
