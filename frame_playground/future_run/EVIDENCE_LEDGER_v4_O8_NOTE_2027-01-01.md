@@ -285,4 +285,36 @@ actually requires; that is the owner's framing decision, not a data question.
 - FIA, How do EVs perform at -32 C (secondary, used only to confirm the -32 C
   figure and the CAA table): https://www.fia.com/news/how-do-evs-perform-32degc-24-models-face-ultimate-winter-test
 
+## 9. Owner's yes and the grid-down frame (2027-01-01, addendum before merge)
+
+The header statement that nothing in the ledger is changed by this note held until the
+owner's yes arrived. It arrived by text on 2027-01-01 (05:15 CST), after this note was
+drafted:
+
+  "Yes…. I drive a loaded semi truck where if the battery stops the biological
+  homeostasis goes with it … no repairs coming, none within hundreds of miles, and
+  if the biology can't fix it it's dead weight until spring. Permanent engine
+  damage, fuel and DEF and sensor damage will result."
+
+Recorded as the owner's own words, nothing added. What it states for the key: the
+grid-down vehicle case is a loaded semi in extreme cold where a stop is not
+recoverable (no repairs within hundreds of miles; unrecovered until spring), the
+driver's biology is coupled to the vehicle staying running, and a stop carries
+permanent damage modes beyond range: engine, fuel, DEF, sensors.
+
+DERIVED, applied with the yes (call (a) of section 6):
+
+1. O8 moves to SETTLED as a measured band: EPA-basis range fraction 0.63-0.84 for
+   the US-sold El Prix cars at about -16 to -32 C and 0.57-0.86 for the CAA cars
+   at -7 to -15 C, both warm-start continuous runs.
+2. S1's 0.51 is kept and re-labelled: a conservative floor for the cold-soak,
+   no-repair family the owner names, not a DERIVED expected value. The measured
+   band does not transfer to that family; nothing read here measures it (void).
+   Section 5's voids are the owner's operative case.
+3. The grid-down gap opens as its own item (O9 in the ledger): vehicle cold-soak
+   stop in a no-repair zone, with the owner's damage modes (engine, fuel, DEF,
+   sensors) in scope. Unmeasured.
+
+The ledger edits are dated 2027-01-01 and cite this note.
+
 Agent: Perplexity Computer (GLM 5.3, self-report), thread bdf3cfc9-8790-4583-8de1-84ebe16b438a
