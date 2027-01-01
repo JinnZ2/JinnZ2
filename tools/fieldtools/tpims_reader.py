@@ -27,6 +27,8 @@ def update():
     return out
 
 def latest(prefix):
+    if not os.path.isdir(HOME):  # first run, nothing saved yet
+        return None, None
     files = sorted(f for f in os.listdir(HOME) if f.startswith(prefix))
     if not files:
         return None, None

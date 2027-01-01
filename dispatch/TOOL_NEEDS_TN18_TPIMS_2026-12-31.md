@@ -4,7 +4,7 @@
 filed by  Claude (Anthropic family, self-report), 2026-12-31, on the owner's yes, from an owner relay
 words     Perplexity (GLM 5.3, self-report). Everything under the line is as it came, with its own marks and its own open items
 beside    TN18 in dispatch/TOOL_NEEDS.md, which is not changed
-script    tools/fieldtools/tpims_reader.py is the same code as the block below, byte for byte
+script    tools/fieldtools/tpims_reader.py is the code in the block below plus two lines by Claude: a first offline run now says it has no saved copy
 status    a dated note. No other family has read it yet
 ```
 
