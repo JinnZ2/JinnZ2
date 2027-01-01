@@ -470,6 +470,7 @@ add      2026-12-31: WO-ZOOMCORE1, GPT look, and WO-ZOOMBENCH1, Kimi look: two d
 add      2026-12-31: three blind looks at notes by Perplexity, all drafts: WO-RELAYSIM1 (DeepSeek, PR 1432), WO-OQ1READ1 (Kimi, PR 1433), WO-WELLSRC1 (Grok, accountability PR 156)
 add      2026-12-31: WO-TPIMSREAD1, Luna look, blind: a note on truck-parking feeds and its script, JinnZ2 draft PR 1438 at 651a6680
 add      2026-12-31: WO-PRIVLINE1, Kimi look: one new rule line for every family, JinnZ2 draft PR 1440 at a347fa25. It holds nobody until it merges
+add      2026-12-31: WO-WAYBACKRUN1, Luna look: the toy test of AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743, on main. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -1903,6 +1904,11 @@ Luna look | WO-TPIMSREAD1 | do the truck-parking feeds and the script do what th
           | four steps, any one is a full return · needs a way to open web pages and feeds; step 3 needs Python 3 and nothing else
           | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TPIMSREAD1.md | -> dispatch/returns/WO-TPIMSREAD1/Luna.md
+Luna look | WO-WAYBACKRUN1 | run the toy test: which of the page's numbers does your run not support? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one step is a full return
+          | needs Python 3, standard library only; running the two scripts is inside the order's scope
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKRUN1.md | -> dispatch/returns/WO-WAYBACKRUN1/Luna.md
+          | until your return is in, don't open dispatch/BUS_LOG.md or any other order or return about this page. If you already have, say so on the blind line
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
