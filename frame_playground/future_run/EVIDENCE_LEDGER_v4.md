@@ -28,7 +28,7 @@ the cold-climate coupling items (outage x cold x fuel logistics), which is the p
 
 | # | item | v3 | v4 | evidence | raised by |
 |---|---|---|---|---|---|
-| S1 | EV range fraction at -22 F | 0.53 | 0.51 | DERIVED: 0.59 - (42/50) x 0.09 = 0.514, from the key's own +20 F and -30 C anchors; range order 148 > 128 > 125 mi holds | GPT blind R1 |
+| S1 | EV range fraction at -22 F | 0.53 | 0.51 | DERIVED: 0.59 - (42/50) x 0.09 = 0.514, from the key's own +20 F and -30 C anchors; range order 148 > 128 > 125 mi holds. 2027-01-01: measured EPA-basis band 0.63-0.84 (warm-start runs) sits above it; 0.51 kept as a conservative floor for the cold-soak family (O9), see EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md | GPT blind R1 |
 | S2 | US residential chimney fires per year | 25,000 | 14,200 | OBSERVED: CPSC 2021-2023 Residential Fire Loss Estimates, Table 1a (confined subset 10,500-13,700) | Claude, from GLM and Kimi flags |
 | S3 | ASABE fuel rate 0.044 gal/hp-h | 0.044, unlabelled | 0.044, labelled diesel | OBSERVED: ASABE 2013 factors as tabled by Mississippi State Extension, Farm Machinery Cost Calculations (diesel 0.044, gasoline 0.060, LP 0.08). Kimi R5 value 0.0307 not supported; its cited page returns 404 | Kimi R5, GPT B2 |
 | S4 | transformer growth label | ambiguous | "160-260% of 2021 (+60-160%)" | DERIVED: label now says level vs increase; number unchanged | GPT blind |
@@ -41,6 +41,7 @@ the cold-climate coupling items (outage x cold x fuel logistics), which is the p
 | S11 | ACH50 divisor note | unscoped | design night, not annual average | DERIVED | Indus 2 |
 | S12 | cold-load pickup note | COP divides all load | COP divides only the heat share | DERIVED | GPT blind D2 |
 | S13 | critical-access hospital fuel hours | VOID | VOID, note: NFPA 99 Class X, 24-96 h bounds | OBSERVED bound, site value still unknown | GLM 4 |
+| O8 | EV range below -30 C on an EPA basis | none (open in v4) | measured EPA-basis band 0.63-0.84 at about -16 to -32 C, 0.57-0.86 at -7 to -15 C (warm-start continuous runs); 0.51 kept as floor for the cold-soak family (O9) | OBSERVED/DERIVED: NAF/Motor El Prix 2026 and CAA EV Circuit 2025 read at source, EPA trims from fueleconomy.gov, per-car temperatures where given; see EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md; owner yes 2027-01-01 (text) | Kimi R1 |
 
 Effect on outputs (DERIVED, script run): hours to 32 F indoors at -30 F outside moved by 0.1-2.1 h
 (L 10.9 -> 10.8, N 19.9 -> 20.1, T 34.6 -> 33.7, S 26.7 -> 26.5, M 84.4 -> 82.3). No verdict in
@@ -57,7 +58,7 @@ Sections 1-8 changed. Script sha256 de12b42c33f77a8783c4b21abd410d451c7d28d1add8
 | O5 | vehicles per rural household | 1.83 (NHTS 2022) | value from GPT blind, not re-read at source by Claude | GPT blind R10 |
 | O6 | propane vapor-pressure fit | Antoine constants | below -15 F the RegO table already makes tank delivery VOID; fit matters only near the edge | D8 |
 | O7 | design-night N column | per house | needs blower-door numbers per house | Indus 2 |
-| O8 | EV range below -30 C on an EPA basis | none | no measured EPA-basis data found | Kimi R1 (carried from v3) |
+| O9 | vehicle cold-soak stop in a no-repair zone | unmeasured | owner's frame (2027-01-01, text): loaded semi, no repairs within hundreds of miles, driver's biology coupled to the vehicle staying running, permanent engine, fuel, DEF and sensor damage if it stops; unrecovered until spring. Warm-start range bands (O8, now SETTLED) do not transfer to this family; no test data | owner, 2027-01-01 |
 
 ## PROPOSED new checkpoints (Phase C2, untested)
 
