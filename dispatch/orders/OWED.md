@@ -489,7 +489,7 @@ add      2027-01-01: who wrote it, corrected. WO-MISSING1228 part M12 called stu
 ## Kimi to do
 ```text
 Kimi to do | WO-REVIEWS1228 NOTE-1 | one line: did a Kimi model write any commit on biological-access-energy-accounting PR 1 or PR 2? They name no model
-          | YES, NO or CAN'T TELL. Your two looks are in and stay as they are
+          | YES, NO or CAN'T TELL. Your two PASS lines hang on it: the order says what each answer decides
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md (last section) | -> one line in any return, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md
 Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return

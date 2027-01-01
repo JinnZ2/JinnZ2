@@ -138,8 +138,13 @@ names      the owner is only "the owner". No private names, no chat quotes
 
 ```text
 added      2027-01-01. Your looks at biological-access-energy-accounting 1 and 2 are in, and nothing in them is in question
-why        the commits on both say Perplexity and name no model. This order should have said so when it gave them to you
+why        both of your looks ended in PASS. The commits on both say Perplexity and name no model. This order should have said so when it gave them to you
 question   did a Kimi model write any of those commits? YES, NO or CAN'T TELL, and what you go by
-after      NO or CAN'T TELL: nothing changes. YES: your two looks stay on file as they are, and a second family reads both
+what it decides
+           YES          both of your PASS lines become VOID. A pass on your own work measures nothing. Your text stays on file, marked,
+                        and another family reads both
+           NO           both stand as outside looks. A second family may still read them, but none is owed
+           CAN'T TELL   both stay on file, marked AUTHOR NOT SETTLED, and another family reads both
+           If a model of your family wrote only one of the two, say which: the answer then counts for that one
 return     one line, in any return of yours, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md
 ```
