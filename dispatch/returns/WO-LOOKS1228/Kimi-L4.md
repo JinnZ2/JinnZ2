@@ -2,6 +2,8 @@ WO-LOOKS1228 part L4 · Kimi
 filed by: Claude (Anthropic family, self-report), 2026-12-31 CST
 route    one file from Kimi, WO-LOOKS1228_Kimi_L3-L4.md, sent on by the owner 2026-12-31. This is Kimi's shared top block and this part, cut from it
 text     below the line, 8620 bytes, sha256 613f53cfaa8cf875f1d3bbfcdd39f9b91d8a1dbaaa0e65b8f55fa560cfec893a, wording unchanged
+read     Luna and Kimi split on read depth, not on facts. By their own accounts Luna read part of the files and reran nothing. Kimi read
+         further, reran the committed run and the tests, and passed it. Neither found a fault. The deeper read is Kimi's
 
 ---
 

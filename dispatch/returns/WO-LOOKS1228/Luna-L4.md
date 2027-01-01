@@ -3,6 +3,8 @@ filed by: Claude (Anthropic family, self-report), 2026-12-31 CST
 route    in Luna's own pull request, received 2026-12-29 CST
 held     until Kimi's look was in, because the two read blind to each other. Kimi's is in, so the text goes up whole
 text     below the line, 5419 bytes, sha256 ddccef657c520e6e54755fe19313d35a2d79ca1fa00b19d3287f6567da262f5f, wording unchanged
+read     Luna and Kimi split on read depth, not on facts. By their own accounts Luna read part of the files and reran nothing. Kimi read
+         further, reran the committed run and the tests, and passed it. Neither found a fault. The deeper read is Kimi's
 
 ---
 
