@@ -489,6 +489,7 @@ add      2027-01-01: WO-SADDLELOOK1, Kimi look: a script and its review page, Ma
          WO-CURRENCY1C drafts at their new heads. Both families picked by the main channel
 add      2027-01-01: WO-WINTERRANGE1 and WO-IDLEBURN1, GLM to do: questions to the author of the O8 winter range note and its two searches.
          WO-AOSBUILD1, GPT look: Simulators draft PR 403. All picked by the main channel
+add      2027-01-01: WO-PASTEASY1, Kimi look: a small dispatch tool on JinnZ2 draft PR 1477. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -884,6 +885,10 @@ Kimi look | WO-SADDLELOOK1 | what does this script measure, and is the review pa
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · three steps, any one is a full return · no deadline
           | step 1 is BLIND: take the code with the command in the order, and leave the page, the pull request and dispatch/BUS_LOG.md shut until the order says
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SADDLELOOK1.md | -> dispatch/returns/WO-SADDLELOOK1/Kimi.md
+Kimi look | WO-PASTEASY1 | does this tool help a writer past its own first answer, or only look as if it does? JinnZ2 draft PR 1477 at c293687d (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · four steps, any one is a full return · no deadline, older lines first
+          | don't fill the sheet in on a question of your own: it is on HOLD. If your app stops you at a step, write STOPPED and the step
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PASTEASY1.md | -> dispatch/returns/WO-PASTEASY1/Kimi.md
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | four steps, any one is a full return · reading only, made-up cases only · not blind~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PRIVLINE1.md | -> dispatch/returns/WO-PRIVLINE1/Kimi.md~~ MOVED to GPT 2026-12-31 on the owner's yes: Kimi's list is long
