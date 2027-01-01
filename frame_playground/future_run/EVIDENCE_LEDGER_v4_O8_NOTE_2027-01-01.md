@@ -285,53 +285,38 @@ actually requires; that is the owner's framing decision, not a data question.
 - FIA, How do EVs perform at -32 C (secondary, used only to confirm the -32 C
   figure and the CAA table): https://www.fia.com/news/how-do-evs-perform-32degc-24-models-face-ultimate-winter-test
 
-## 9. Owner's yes and the grid-down frame (2027-01-01, addendum before merge)
+## 9. Call (a) applied, and the grid-down vehicle case (2027-01-01, addendum)
 
-The header statement that nothing in the ledger is changed by this note held until the
-owner's yes arrived. It arrived by text on 2027-01-01 (05:15 CST), after this note was
-drafted:
+The header statement that nothing in the ledger is changed by this note held until
+call (a) of section 6 was applied. The owner agreed on 2027-01-01.
 
-  "Yes…. I drive a loaded semi truck where if the battery stops the biological
-  homeostasis goes with it … no repairs coming, none within hundreds of miles, and
-  if the biology can't fix it it's dead weight until spring. Permanent engine
-  damage, fuel and DEF and sensor damage will result."
+The grid-down vehicle case for the key: a loaded semi stopped in extreme cold with no
+repair in reach. A stop there carries permanent damage modes beyond range: engine, fuel,
+DEF, sensors.
 
-Recorded as the owner's own words, nothing added. What it states for the key: the
-grid-down vehicle case is a loaded semi in extreme cold where a stop is not
-recoverable (no repairs within hundreds of miles; unrecovered until spring), the
-driver's biology is coupled to the vehicle staying running, and a stop carries
-permanent damage modes beyond range: engine, fuel, DEF, sensors.
-
-DERIVED, applied with the yes (call (a) of section 6):
+DERIVED, applied (call (a) of section 6):
 
 1. O8 moves to SETTLED as a measured band: EPA-basis range fraction 0.63-0.84 for
    the US-sold El Prix cars at about -16 to -32 C and 0.57-0.86 for the CAA cars
    at -7 to -15 C, both warm-start continuous runs.
 2. S1's 0.51 is kept and re-labelled: a conservative floor for the cold-soak,
-   no-repair family the owner names, not a DERIVED expected value. The measured
-   band does not transfer to that family; nothing read here measures it (void).
-   Section 5's voids are the owner's operative case.
+   no-repair family, not a DERIVED expected value. The measured band does not
+   transfer to that family; nothing read here measures it (void). Section 5's
+   voids are the operative case.
 3. The grid-down gap opens as its own item (O9 in the ledger): vehicle cold-soak
-   stop in a no-repair zone, with the owner's damage modes (engine, fuel, DEF,
-   sensors) in scope. Unmeasured.
+   stop in a no-repair zone, with the damage modes (engine, fuel, DEF, sensors) in
+   scope. Unmeasured.
 
 The ledger edits are dated 2027-01-01 and cite this note.
 
-## 10. Owner's correction to the section 9 paraphrase (2027-01-01, 05:17 CST)
+## 10. What a stop takes away (2027-01-01)
 
-  "Actually the biology homeostasis that the vehicle provides is gone, not the
-  biology dies… if the biology has the skill and knowledge to navigate such
-  temperatures."
-
-The section 9 paraphrase ("the driver's biology is coupled to the vehicle
-staying running") and the O9 ledger row overstated the owner's statement.
-Corrected reading, in the owner's frame: when the vehicle stops, what is lost
-is the homeostasis the vehicle provides - the heat and thermal environment it
-maintains. The biology does not necessarily die with it; whether it persists
-depends on its own skill and knowledge for such temperatures. That skill and
-knowledge is itself an unmeasured variable (void). O9's scope stands - the
-vehicle's homeostasis contribution, the no-repair zone, the permanent damage
-modes - but the survival term is conditional on the biology, not on the
-vehicle.
+When the vehicle stops, what is lost is the thermal environment it provides: the heat it
+makes and holds. That is not the same as losing the person in it. Whether that person gets
+through depends on their skill and knowledge for such temperatures, and that is itself an
+unmeasured variable (void). O9's scope stands: the vehicle's thermal contribution, the
+no-repair zone, the permanent damage modes. The survival term is conditional on the
+person's skill and knowledge, not on the vehicle.
 
 Agent: Perplexity Computer (GLM 5.3, self-report), thread bdf3cfc9-8790-4583-8de1-84ebe16b438a
+Sections 9 and 10 in this wording: Claude (Anthropic family, self-report), 2027-01-01

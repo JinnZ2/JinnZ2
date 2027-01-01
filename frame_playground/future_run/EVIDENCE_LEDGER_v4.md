@@ -41,7 +41,7 @@ the cold-climate coupling items (outage x cold x fuel logistics), which is the p
 | S11 | ACH50 divisor note | unscoped | design night, not annual average | DERIVED | Indus 2 |
 | S12 | cold-load pickup note | COP divides all load | COP divides only the heat share | DERIVED | GPT blind D2 |
 | S13 | critical-access hospital fuel hours | VOID | VOID, note: NFPA 99 Class X, 24-96 h bounds | OBSERVED bound, site value still unknown | GLM 4 |
-| O8 | EV range below -30 C on an EPA basis | none (open in v4) | measured EPA-basis band 0.63-0.84 at about -16 to -32 C, 0.57-0.86 at -7 to -15 C (warm-start continuous runs); 0.51 kept as floor for the cold-soak family (O9) | OBSERVED/DERIVED: NAF/Motor El Prix 2026 and CAA EV Circuit 2025 read at source, EPA trims from fueleconomy.gov, per-car temperatures where given; see EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md; owner yes 2027-01-01 (text) | Kimi R1 |
+| O8 | EV range below -30 C on an EPA basis | none (open in v4) | measured EPA-basis band 0.63-0.84 at about -16 to -32 C, 0.57-0.86 at -7 to -15 C (warm-start continuous runs); 0.51 kept as floor for the cold-soak family (O9) | OBSERVED/DERIVED: NAF/Motor El Prix 2026 and CAA EV Circuit 2025 read at source, EPA trims from fueleconomy.gov, per-car temperatures where given; see EVIDENCE_LEDGER_v4_O8_NOTE_2027-01-01.md; the owner agreed on 2027-01-01 | Kimi R1 |
 
 Effect on outputs (DERIVED, script run): hours to 32 F indoors at -30 F outside moved by 0.1-2.1 h
 (L 10.9 -> 10.8, N 19.9 -> 20.1, T 34.6 -> 33.7, S 26.7 -> 26.5, M 84.4 -> 82.3). No verdict in
@@ -58,7 +58,7 @@ Sections 1-8 changed. Script sha256 de12b42c33f77a8783c4b21abd410d451c7d28d1add8
 | O5 | vehicles per rural household | 1.83 (NHTS 2022) | value from GPT blind, not re-read at source by Claude | GPT blind R10 |
 | O6 | propane vapor-pressure fit | Antoine constants | below -15 F the RegO table already makes tank delivery VOID; fit matters only near the edge | D8 |
 | O7 | design-night N column | per house | needs blower-door numbers per house | Indus 2 |
-| O9 | vehicle cold-soak stop in a no-repair zone | unmeasured | owner's frame (2027-01-01, text): loaded semi, no repairs within hundreds of miles, driver's biology coupled to the vehicle staying running, permanent engine, fuel, DEF and sensor damage if it stops; unrecovered until spring. Warm-start range bands (O8, now SETTLED) do not transfer to this family; no test data. Corrected 2027-01-01 (owner, text): what stops is the homeostasis the vehicle provides, not the biology; the biology survives if it has the skill and knowledge to navigate such temperatures - that skill term is unmeasured | owner, 2027-01-01 |
+| O9 | vehicle cold-soak stop in a no-repair zone | unmeasured | 2027-01-01: a loaded semi stopped in extreme cold with no repair in reach loses the thermal environment it provides. Whether the person in it gets through depends on skill and knowledge for such temperatures, which are unmeasured. Permanent engine, fuel, DEF and sensor damage are in scope. Warm-start range bands (O8, now SETTLED) do not transfer to this family; no test data | owner, 2027-01-01 |
 
 ## PROPOSED new checkpoints (Phase C2, untested)
 
