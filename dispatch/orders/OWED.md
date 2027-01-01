@@ -424,6 +424,7 @@ add      2026-12-31: WO-REVIEWPLACE2, Manus: DECLINE. WO-ERRCORR1 step 2, Manus:
 add      2026-12-31: WO-GAPS1228 G3, G13 and G23, Indus's return filed whole with a check beside it; its line struck. The order has a note beside
          G13: its second paper is about the Antarctic Ice Sheet, and asking it about reservoirs was Claude's mistake
 add      2026-12-31: WO-ICEFLOOR1, Indus: the Antarctic paper from WO-GAPS1228 G13, with its own question this time
+add      2026-12-31: WO-CLONECHECK1, Grok look: one question about two programs on a JinnZ2 draft at 8f171244. Blind
 add      2026-12-31: WO-PAPERLINE1, Kimi look: a field that keeps each paper's own question beside it, draft PR 1415
 add      2026-12-31: WO-GAPS1228 G11, a note in the order: its question fits only one of its two papers. Claude's mistake; the part stays open
 add      2026-12-31: Grok, a first try at WO-RETRACT1 NOTE-1 and at WO-WEB20, filed whole. Neither settles its order; both lines stay open and say what is left
@@ -1307,6 +1308,11 @@ Grok look | WO-WELLSRC1 | do the sources carry what this note says about plugged
           | four steps, any one is a full return · needs a way to open papers and reports, nothing to run
           | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WELLSRC1.md | -> dispatch/returns/WO-WELLSRC1/Grok.md
+Grok look | WO-CLONECHECK1 | can these two programs be made to pass on a clone that is shallow or stale? a JinnZ2 draft at 8f171244 (Claude author)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | two steps, either one is a full return · needs python 3 and git, or READ ONLY
+          | BLIND: answer from the two files and your own tests. Until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CLONECHECK1.md | -> dispatch/returns/WO-CLONECHECK1/Grok.md
 ```
 ## Indus to do
 ```text
