@@ -5,7 +5,22 @@ tool and the routine is G9 ground: it needs a G11 review by a family that is not
 
 A loose clone is either a working clone whose history is not whole or not current, or a stray second copy of a
 repository. Both are listed in [`register.csv`](register.csv), one row each: where, how deep, how stale, who reads it,
-what it has read wrong. Where the wrong readings could not be established the row says UNKNOWN. It does not say clean.
+what it has read wrong, and what its numbers were counted on. UNKNOWN means the wrong readings were not established and
+still could be. VOID means they cannot be: the clone is gone. Neither means clean.
+
+**54 of 69 is what one surviving clone showed. It is not the size of the problem.** What most ended sessions miscounted is VOID.
+
+## How this register's own numbers were counted
+
+| numbers | counted on |
+|---|---|
+| every true count in the table below, the 1127 and 1114 merges, the 12 merges at 0 behind | one JinnZ2 clone made whole from the start; asked, it says not shallow |
+| the wrong counts beside them | the clone as handed over, left shallow on purpose; `--depth` and `--shallow-since` clones made for the test |
+| GitHub copies and shared files | 106 clones with whole history, made for this; each was asked and none is shallow |
+| GitLab, in step and behind | GitLab's head commit, looked up in those GitHub clones. The GitLab copies were not cloned |
+| 30 of 68; 11 behind | not counted here: reported by the sessions that hit them, each after it had a full clone |
+
+No number of this register's own came from a clone that was found shallow and then repaired.
 
 ## The check
 
@@ -55,6 +70,14 @@ off, ahead too high on 447, 75 and 66, and no merge decision changed.
 - NOT REPRODUCED number for number on 447: the result depends on where the clone was cut, and its clone is gone.
 - HOLDS: the merges 1423, 1425, 1426, 1428, 1429, 1430, 1436, 1439, 1441, 1442 and 1443, and 1444 after them, were all 0 behind.
 
+## Corrections to the brief this register was made from
+
+These are faults in the brief, carried in from notes. They are not findings about the repositories.
+
+- It called the repositories whose names end in a hyphen copies. They are the originals.
+- It gave 22 as the number of GitLab copies. That number belongs to another list. Compared here: 66 public copies and 37 older private ones.
+- It said a shallow clone reads too few commits behind. It can also read too many.
+
 ## Did a preflight ever run on a shallow clone?
 
 - **On GitHub: no.** The workflow has fetched the whole history in all four repositories that have it, in every version since 2026-12-02.
@@ -99,13 +122,13 @@ Deleting on GitLab is the owner's own step; no tool used here can do it.
 - The clones of sessions that have ended: the depth was not written down and the clones are gone.
 - Clones on the owner's own devices, and clones other families hold now.
 - Side branches of the 37 older GitLab copies, and copies outside GitHub and GitLab.
-- History cut by hand with `git replace` or grafts: `clone_check.py` does not look for it.
+- History cut by hand with `git replace` or a grafts file: `clone_check.py` reads past it, the preflight does not look for it.
 - Whether files in the other 105 repositories link to the GitLab copies.
 
 ## Run it again
 
 ```
-python3 tools/clone_check.py --selftest                  10 checks: whole, shallow, stale, one-branch
+python3 tools/clone_check.py --selftest                  11 checks: whole, shallow, stale, one-branch, cut by hand
 python3 tools/agent_preflight.py --selftest              23 checks, the last 4 are these
 git rev-list --left-right --count origin/main...<head>   on a shallow clone and on a whole one, then compare
 ```

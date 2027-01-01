@@ -24,7 +24,9 @@ import argparse, os, shutil, subprocess, sys, tempfile
 
 
 def run(repo, *a):
-    r = subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True)
+    # history can also be cut or rewired by hand (git replace, a grafts file); read past both
+    r = subprocess.run(["git", "--no-replace-objects", "-C", repo, *a], capture_output=True, text=True,
+                       env=dict(os.environ, GIT_GRAFT_FILE=os.devnull))
     return r.returncode, r.stdout.strip(), r.stderr.strip()
 
 
@@ -148,6 +150,11 @@ def selftest():
         fix(one)
         s = inspect(one, heads=H)
         want("--fix on a depth 1 clone gives the true counts", pair(s) == (20, 2) and not s["shallow"])
+        git(full, "replace", "--graft", "origin/main~3")
+        raw = subprocess.run(["git", "-C", full, "rev-list", "--count", "origin/topic..origin/main"],
+                             capture_output=True, text=True).stdout.strip()
+        want(f"history cut by hand with git replace: git says {raw}, this still says 20",
+             raw != "20" and pair(inspect(full, heads=H)) == (20, 2))
         commit("main moved")
         s = inspect(full, heads=("origin/main", "origin/topic"))
         want("stale: 0 behind is not printed once the remote has moved", not s["countable"] and pair(s) == (None, None))
