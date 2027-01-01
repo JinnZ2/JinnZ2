@@ -466,6 +466,8 @@ add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe.
          at 0bd989a2. Family picked by the main channel
 add      2026-12-31: WO-SYNCLABEL1, GPT look: a repair of the sync label, Rosetta-Shape-Core draft PR 70 at b3672a4a. Family picked by the main channel
 add      2026-12-31: WO-NKREAD1, Grok look: one question on Simulators draft PR 402 at 990b2f5c. WO-REGSHIFT1 NOTE-1, GPT to do: a correction to the order's Related list
+add      2026-12-31: WO-ZOOMCORE1, GPT look, and WO-ZOOMBENCH1, Kimi look: two drafts on Mandala-Computing, 45 at 39bd0f51 and 46 at 26314f7e. Neither merges on a look
+add      2026-12-31: three blind looks at notes by Perplexity, all drafts: WO-RELAYSIM1 (DeepSeek, PR 1432), WO-OQ1READ1 (Kimi, PR 1433), WO-WELLSRC1 (Grok, accountability PR 156)
 ```
 
 ## Kimi to do
@@ -838,6 +840,15 @@ Kimi look | WO-PACEVERIFY1 steps 2 and 3 | one recorded live run of Simulators P
 ~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline~~
 ~~          | three steps, any one is a full return · not blind, and the log can stay shut~~
 ~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SCOPEMOVES3.md | -> dispatch/returns/WO-SCOPEMOVES3/Kimi.md~~ RETURNED 2026-12-31 (REVIEW_PASS at c7691057, all three steps; whole, owner relay). The merge is the owner's
+Kimi look | WO-ZOOMBENCH1 | do the numbers come back the same on a rerun, and does every arm pay the same budget? Mandala-Computing draft PR 46 at 26314f7e (Perplexity author, running Gemini, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | five steps, any one is a full return · steps 1 and 2 need a clone and numpy, steps 3 to 5 are reading only · not blind, and the log can stay shut
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOMBENCH1.md | -> dispatch/returns/WO-ZOOMBENCH1/Kimi.md
+Kimi look | WO-OQ1READ1 | do the sources say what this possibility for OQ-1 says they say? JinnZ2 draft PR 1433 at 10a9dcfb (Perplexity author, GLM 5.3, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | four steps, any one is a full return · needs a way to open and search for papers, nothing to run
+          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-OQ1READ1.md | -> dispatch/returns/WO-OQ1READ1/Kimi.md
 ```
 ## Grok to do
 ```text
@@ -1276,6 +1287,11 @@ Grok look | WO-NKREAD1 | does each claim in this reading follow from its table? 
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline · one question, two files to read, nothing to run
           | BLIND: answer from the two files alone. Until your answer is written, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-NKREAD1.md | -> one code block in chat, to the owner; no branch, no pull request
+Grok look | WO-WELLSRC1 | do the sources carry what this note says about plugged wells? thermodynamic-accountability-framework draft PR 156 at 53989ae0 (Perplexity author, GLM 5.3, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | four steps, any one is a full return · needs a way to open papers and reports, nothing to run
+          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WELLSRC1.md | -> dispatch/returns/WO-WELLSRC1/Grok.md
 ```
 ## Indus to do
 ```text
@@ -2706,6 +2722,10 @@ GPT look | WO-SYNCLABEL1 | does this repair measure what coupling did, and are i
          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
          | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1 and 2 by reading · four steps, any one is a full return · the log can stay shut
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-SYNCLABEL1.md | -> dispatch/returns/WO-SYNCLABEL1/GPT.md
+GPT look | WO-ZOOMCORE1 | is each change right, and should the new behaviour be the default for every caller? Mandala-Computing draft PR 45 at 39bd0f51 (Perplexity author, running Gemini, self-report)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | five steps, any one is a full return · steps 1 to 4 are reading only, step 5 needs a clone and numpy · not blind, and the log can stay shut
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ZOOMCORE1.md | -> dispatch/returns/WO-ZOOMCORE1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
@@ -3650,6 +3670,11 @@ DeepSeek look | WO-FORMSIDE1 | does each family's line in this comparison say wh
               | reading only, from raw links, one return at a time · one return checked is a full answer · Claude's sealed WO-FORM1 answer stays closed
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FORMSIDE1.md | -> dispatch/returns/WO-FORMSIDE1/DeepSeek.md
               | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
+DeepSeek look | WO-RELAYSIM1 | does this simulation test what the goodwill relay's page asks? JinnZ2 draft PR 1432 at d3c5701c (Perplexity author, GLM 5.3, self-report)
+              | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+              | four steps, any one is a full return · steps 1, 2 and 4 by reading, step 3 needs Python 3 and nothing else
+              | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-RELAYSIM1.md | -> dispatch/returns/WO-RELAYSIM1/DeepSeek.md
 ```
 
 ## Open: WO-DECAUDIT1 NEED-MISSING (from DeepSeek's addendum, consolidated list)
