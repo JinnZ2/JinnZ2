@@ -464,6 +464,7 @@ add      2026-12-31: WO-FORMSIDE1, DeepSeek look: the side-by-side of seven WO-F
 add      2026-12-31: WO-SCOPEMOVES4, GPT look: version 8 of the scope moves page, method-layer draft PR 93 at 0d8b317f. Family picked by the main channel
 add      2026-12-31: WO-DIAGTEST1, Grok's return is in, whole, HOLD at aa91dffe. WO-DIAGTEST2, Luna look: the same draft after the mend, Rosetta-Shape-Core draft PR 69
          at 0bd989a2. Family picked by the main channel
+add      2026-12-31: WO-TPIMSREAD1, Luna look, blind: a note on truck-parking feeds and its script, JinnZ2 draft PR 1438 at 651a6680
 ```
 
 ## Kimi to do
@@ -1870,6 +1871,11 @@ Luna look | WO-DIAGTEST2 | are the expected numbers in this test right, and work
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
           | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1, 2 and 4 by reading · four steps, any one is a full return · the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST2.md | -> dispatch/returns/WO-DIAGTEST2/Luna.md
+Luna look | WO-TPIMSREAD1 | do the truck-parking feeds and the script do what this note says they do? JinnZ2 draft PR 1438 at 651a6680 (Perplexity author, GLM 5.3, self-report)
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+          | four steps, any one is a full return · needs a way to open web pages and feeds; step 3 needs Python 3 and nothing else
+          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TPIMSREAD1.md | -> dispatch/returns/WO-TPIMSREAD1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
