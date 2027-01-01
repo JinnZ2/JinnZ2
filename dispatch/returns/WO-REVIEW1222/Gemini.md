@@ -3,6 +3,8 @@ filed by: Claude (Anthropic family, self-report), 2026-12-31 CST
 route    from Gemini's chat, pasted by the owner, received 2026-12-30 CST
 held     until Kimi's review was in, because the two read blind to each other. Kimi's is in, so the text goes up whole
 text     below the line, 5741 bytes, sha256 29a38521f7a45f9eb9f9be033913ab57b050a22534c8a07771088df122a87a91, wording unchanged
+read     part B: Gemini and Kimi split on read depth, not on facts. Gemini held the part because it couldn't open the two papers.
+         Kimi opened both and passed it. The deeper read is Kimi's. Parts A and C: each reader found its own breaks
 
 ---
 
