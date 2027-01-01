@@ -487,6 +487,8 @@ add      2027-01-01: who wrote it, corrected. WO-MISSING1228 part M12 called stu
 add      2026-12-31: WO-ORDERCENSUS1, Luna to do: a list of written orders that no family holds, by name and place. Family picked by the main channel, on the owner's yes
 add      2027-01-01: WO-SADDLELOOK1, Kimi look: a script and its review page, Mathematic-economics draft PR 126. WO-CURRENCYFIX1 NOTE-1, GPT look: the five mended
          WO-CURRENCY1C drafts at their new heads. Both families picked by the main channel
+add      2027-01-01: WO-WINTERRANGE1 and WO-IDLEBURN1, GLM to do: questions to the author of the O8 winter range note and its two searches.
+         WO-AOSBUILD1, GPT look: Simulators draft PR 403. All picked by the main channel
 ```
 
 ## Kimi to do
@@ -1736,6 +1738,12 @@ GLM to do | WO-TRAPNOTE1 | for Perplexity, who wrote the run: does Claude's note
 GLM to do | WO-MOMRPULL1 NOTE-1 | for Perplexity, who owns the branch: no check guards the checksums of the four files that are gone. Two smaller repairs with it. biological-access-energy-accounting PR 3, at 2181761e
           | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · pushes go to your own branch, case-study/BAEA-003; PR 3 stays unmerged
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOMRPULL1_NOTE1_GLM.md | -> dispatch/returns/WO-MOMRPULL1/GLM-2.md
+GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note (O8) and on ledger rows S1, O8 and O9, as they stand in draft PR 1476 at 66812c73
+          | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only · not blind: your own page, questions and not findings · one answered step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WINTERRANGE1.md | -> dispatch/returns/WO-WINTERRANGE1/GLM.md
+GLM to do | WO-IDLEBURN1 | eight short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at 66812c73
+          | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading, and one web search · not blind: your own work, questions and not findings · one answered step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDLEBURN1.md | -> dispatch/returns/WO-IDLEBURN1/GLM.md
 ```
 ## Luna to do
 ```text
@@ -2841,6 +2849,10 @@ GPT look | WO-CURRENCYFIX1 NOTE-1 | do the mends answer your five findings? The 
          | OPT-IN / NOT_NOW / DECLINE first · one verdict for each draft; a PASS goes to the owner, it does not merge · one draft is a full return · no deadline, older lines first
          | Python 3 helps; no push. One question more: two extra files that the commits don't mention
          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CURRENCYFIX1_NOTE1_GPT.md | -> dispatch/returns/WO-CURRENCYFIX1/GPT.md
+GPT look | WO-AOSBUILD1 | does the first build of a written-down experiment test the claim it is meant to test? Simulators draft PR 403 at b3f84912 (Perplexity with DeepSeek author)
+         | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
+         | reading only · not blind · two steps, the first one is a full return
+         | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-AOSBUILD1.md | -> dispatch/returns/WO-AOSBUILD1/GPT.md
 ```
 ## Vibe to do (formerly Le Chat: renamed, the owner 2026-12-23; Mistral Vibe, GLM self-report; checks Slack #bus-relay daily 9:30 AM CT)
 ```text
