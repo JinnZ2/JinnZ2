@@ -36,6 +36,12 @@ need:        WHAT  the thing needed, quoted
              WHERE ELSE  a second location, if any
              DONE WHEN   the exact return format
              (Muse's NEED block: if WHAT cannot be quoted, the need is not ready to send)
+paper:       PROPOSED 2026-12-31, waits on a look by an outside family. Every paper or source on a list, or in an order
+             drawn from one, keeps on its own line: the gap or question it was gathered for (gap id and one sentence), and
+             how far it has been read. Copy both across when the paper moves.
+             Never "the same questions" for a second paper. Write its own question out, and check it against the title.
+             A paper whose question is lost goes on the list as QUESTION LOST, and isn't sent out until it is found
+             (WO-GAPS1228 G13 sent a paper about Antarctic ice out with a reservoir paper's questions. Indus found it)
 if missing:  1 the exact file at the exact commit in the repo
              2 a mirror: dispatch/, a filed artefact, JinnZ2 main
              3 a quote cache: breaks.json, quotes.json (verbatim text + source commit)
