@@ -1,4 +1,4 @@
-Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14 (31 tests, stdlib unittest; run on
+Status: TN29 record-deviation trace (record_trace.py) built and tested 2026-12-14, ten breaks fixed 2026-12-30 (59 tests, stdlib unittest; run on
 two worked cases: the Cloquet match mill, reproduced node for node, and the Midwest diesel 2026 trace, which added the
 measurand, corrections, stock-as-flow and field-sensor blocks). Not established: use by another family. PROPOSED until a second family has audited it and run it on a case of its own
 (dispatch/orders/WO-RECTRACE1.md).
@@ -27,13 +27,15 @@ FLOW
      v
   chain nodes (the case's own steps), each entry tagged
      OBSERVED   channel + observer role (never a name)
-     DOCUMENTED source (statute layer: the act's own text, split banned / taxed / registered / not_prohibited)
+     DOCUMENTED source (statute layer: the act's own text, split banned / taxed / registered / authorizes /
+                not_prohibited)
      DERIVED    from: [entry ids]
      GAP        searched: [...] + fill_by: [...]
      VOID       unfilled, kept
      |
      v
-  default-claim correction   claim's asserted items vs the act's buckets -> CLAIM_EXCEEDS_STATUTE | MATCHES
+  default-claim correction   claim's asserted items vs the act's buckets -> CLAIM_EXCEEDS_STATUTE | MATCHES |
+                              NOT_EVALUABLE (no act read, or the key is both banned and not)
   logistics check             great-circle distance site -> each documented producer; transport rules beside it
   measurand (optional)        what is counted, and what is NOT the measure (price, futures, crude ...)
   stock as flow (optional)    perishable stored stock is cycled: draw/yr = stored volume / turnover time;
@@ -47,7 +49,8 @@ FLOW
                               fuel-testing labs; Cloquet: comp-room, QC and maintenance workforce)
                               reads: drift against the sensor's own past (baseline vs now), not one-off events;
                               a widened tolerance beside a rising off-spec rate -> DRIFT_HIDDEN_BY_TOLERANCE
-  account status              CORROBORATED | CONSISTENT | NOT_CONTRADICTED | CONTRADICTED_BY_RECORD
+  account status              CORROBORATED | CONSISTENT | NOT_CONTRADICTED | CONTRADICTED_BY_RECORD |
+                              MIXED | ACCOUNTS_DIFFER
                               GAP and VOID never count either way
 
 COMMANDS
@@ -61,7 +64,8 @@ COMMANDS
       MEASURAND_UNPINNED, CORRECTION_NO_BASIS, CORRECTION (field missing), STOCK_NO_TURNOVER,
       STOCK_BAD_TURNOVER, STOCK_UNTAGGED, STOCK_NO_BASIS, SENSOR_INCOMPLETE, SENSOR_BAD_TAG,
       SENSOR_NO_FILLER, SENSOR_NO_READING, SENSOR_NO_ORDER,
-      SENSOR_READ_INCOMPLETE, DERIVED_CYCLE, DERIVED_FROM_ABSENCE, DEFAULT_CLAIM_KEY_UNREAD
+      SENSOR_READ_INCOMPLETE, DERIVED_CYCLE, DERIVED_FROM_ABSENCE, DEFAULT_CLAIM_KEY_UNREAD,
+      NO_ID, STATUTE_KEY_CONFLICT, DEFAULT_CLAIM_NO_STATUTE, LOGISTICS_BAD_COORDS
       a DERIVED entry that rests on itself or on a GAP/VOID slot (directly or through other DERIVED entries)
       is flagged and never counted toward a status; a default-claim key not read in the statute is flagged,
       with a near-match hint, instead of silently counting as NOT_IN_ACT (WO-RECTRACE1, Luna return B4 B5 B7)
@@ -109,7 +113,14 @@ CHOICES THIS BUILD MADE (open to the audit, WO-RECTRACE1)
   - corrections stay in the case file, so a later reader sees the default it is likely to fall into, the
     correction, and the entry it rests on
   - stock as flow uses the shelf-life range as the turnover range; no threshold, no stored-volume guess
+  - records that support and records that are only consistent aren't the same: a contrary record beside supporting ones
+    is MIXED, beside consistent ones it stays CONTRADICTED_BY_RECORD
+  - banned together with any other bucket is a conflict; taxed together with registered is not, both hold at once
+  - "authorizes" is the one verb added, because a real case needed it (WO-RECTRACE1, GPT's Jackson case). requires,
+    exempts and repeals have no bucket yet
 NOT DONE
+  - names in the observer field, a summary labelled as primary text, and "no record, so it is false" written into an
+    entry's prose all still pass (WO-RECTRACE1, Luna B1 to B3, GLM B1): the tool can't read those from the shape
   - fetching records (FOIA, trade data, TRI): the tool holds and checks what a runner brings; pulls are a separate step
   - layers beyond the eight: the audit order asks the families what is missing
 ```
