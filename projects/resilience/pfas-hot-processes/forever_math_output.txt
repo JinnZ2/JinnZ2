@@ -19,6 +19,13 @@ PFOS (first break)       755 C     732 C     709 C     681 C     661 C
 C2F6                     983 C     961 C     940 C     913 C     893 C
 CF4                     1471 C    1440 C    1410 C    1372 C    1344 C
    check against points not used in the fit (99% in 2 s): C2F6 919 C vs 930 published; CF4 1381 C vs 1380
+   that check is weak: it sits 30 C from the fitted point, so it passes for any C2F6 barrier from 300 to 500 kJ/mol
+
+   the fits against rate laws they did not use, fit / law
+   C2F6, shock tube (S32), at 900, 1027, 1177, 1327 C: 1.04, 1.19, 1.35, 1.49
+   CF4, 99.99% in 1 s, heat alone: 1440 C (S3, fitted here), 1551 C (S33, high-pressure limit), 1788 C (S33, 1 bar)
+   CF4 CONFLICT, unresolved: at 1440 C the fit is 274 times faster than S33 at 1 bar. Both are shown from here on.
+   CF4 at 1 bar (S33)       46.2 yr      31.4 d      1.07 d   1.4e+03 s        17 s   half-life at 850, 1000, 1100, 1250, 1450 C
 
    percent of the molecule fed that is left, by gas path
    sludge burner 850 C 2 s           PFOS     <1e-9  C2F6      69.6  CF4       100
@@ -27,6 +34,8 @@ CF4                     1471 C    1440 C    1410 C    1372 C    1344 C
    slag furnace 1300 C 2 s           PFOS     <1e-9  C2F6     <1e-9  CF4      55.7
    cement gas floor 1200 C 8 s       PFOS     <1e-9  C2F6     <1e-9  CF4      87.5
    cement flame core 1800 C 1 s      PFOS     <1e-9  C2F6     <1e-9  CF4     <1e-9
+   CF4 by S33 at 1 bar:  1100 C 2 s 100  1300 C 2 s 99.7  1200 C 8 s 99.9  1800 C 1 s 0.00198
+   C2F6 at 900 C, 5 s by the shock-tube law: 0.38 % left, 0.04 to 1.8 % across its own error band
    Heat alone, evenly held. Cold lanes make real furnaces need more; flame H and OH help some.
 
 3. THE CATCH  HF left over lime at equilibrium, 10% steam, 1 bar (pure solids: shows the slope, not a plant value)
@@ -43,6 +52,8 @@ CF4                     1471 C    1440 C    1410 C    1372 C    1344 C
    stack reading if NONE is caught     6.6 mg/m3 HF, permit limit 50
    stack reading of 0.05 mg/m3 F  =   0.80 % of foam fluorine
    the report's 0.045 against 0.031 mg/m3, if foam was on = 0.26 % of foam fluorine out as HF (its text says foam was off)
+   same at 2% F: 20 kg/h in, +100 mg/kg, 43.9 mg/m3 if none is caught, 0.05 mg/m3 = 0.12 %
+   the 50 mg/m3 limit stays blind to a total loss up to 2.3 % F at 1 t/h
    1% of foam fluorine leaving as CF4 =   72 ug/m3; methods report CF4 down to about 3 to 6
    so the gas side can see about      0.07 % of foam fluorine as CF4; the clinker side cannot see any
    potlining ash days, clinker F out / ash F in (raw-meal F not counted, so this runs high):
@@ -59,7 +70,11 @@ CF4                     1471 C    1440 C    1410 C    1372 C    1344 C
    US military foam waiting, 2 M gal = 7570 t        23 t F at 0.3% F, 151 t at 2% (0.2 to 2% = brands listed in the 2017 report)
       = 4.5 to 30 days of ONE kiln's mineralizer, but 315 days of feeding at 1 t/h: water sets the pace
    EU fluoropolymer waste 2020, 23.5 kt/yr        13.9 to 17.9 kt F/yr (all PVDF .. all PTFE) = 8 to 11 such kilns
-   foam needed to carry one kiln's 0.1% F           69 t/h, nearly all water = 397 GJ/h: cannot be done with foam
+   foam needed to carry one kiln's 0.1% F, nearly all water, against about 700 GJ/h the kiln burns
+      at 0.2% F   104.2 t/h    595 GJ/h    85 % of the heat   104 x the feed rate tried  US stock lasts  3.0 days
+      at 0.3% F    69.4 t/h    397 GJ/h    57 % of the heat    69 x the feed rate tried  US stock lasts  4.5 days
+      at 1.0% F    20.8 t/h    119 GJ/h    17 % of the heat    21 x the feed rate tried  US stock lasts 15.1 days
+      at 2.0% F    10.4 t/h     59 GJ/h     8 % of the heat    10 x the feed rate tried  US stock lasts 30.3 days
 
 CHECKS
   pass  H298 CF4
@@ -77,5 +92,53 @@ CHECKS
   pass  air alone is uphill, water and lime downhill at every T listed
   pass  held-out C2F6 point within 25 C
   pass  held-out CF4 point within 25 C
+  pass  C2F6 fit within a factor of 2 of the shock-tube rate, 1027 to 1327 C
+  pass  CF4 law copied right: 195, 1.12e5, 7.44e6 per s at 2000, 2500, 3000 K
+  pass  page figure: CF4 C for 99.99% in 1 s, 1 bar = 1790
+  pass  page figure: CF4 fit over S33 at 1440 C = 270
+  pass  page figure: C2F6 half-life at 600 C, s = 1.0368e+06
+  pass  page figure: C2F6 half-life at 850 C, s = 3.83
+  pass  page figure: PFOS half-life at 600 C, s = 7.3
+  pass  page figure: CF4 fit half-life at 1100 C, min = 18.4
+  pass  page figure: CF4 1 bar half-life at 1100 C, d = 1.07
+  pass  fitted C2F6 left at 900 C, 5 s lies inside the shock-tube band
+  pass  page figure: C2F6 left at 900 C 5 s, % best = 0.3
+  pass  page figure: C2F6 left at 900 C 5 s, % high = 1.8
+  pass  page figure: C2F6 left at 900 C 5 s, % low = 0.043
   pass  catch weakens as it gets hotter
+  pass  fluorine count closes: stack HF if none is caught, turned back into kg/h, is what went in
+  pass  page figure: foam F in, kg/h = 3
+  pass  page figure: foam F in at 2%, kg/h = 20
+  pass  page figure: clinker gain, mg/kg = 15
+  pass  page figure: clinker gain at 2%, mg/kg = 100
+  pass  page figure: stack if none caught, mg/m3 = 6.6
+  pass  page figure: stack if none caught at 2%, mg/m3 = 44
+  pass  page figure: 0.05 mg/m3 as % of foam F = 0.8
+  pass  page figure: limit blind up to % F = 2.3
+  pass  page figure: trial rise as % of foam F = 0.26
+  pass  page figure: 5 ug/m3 CF4 as % of foam F = 0.07
+  pass  page figure: potlining days, F out / ash F in, % = 86
+  pass  page figure: ash F low, kg/h = 174
+  pass  page figure: ash F high, kg/h = 390
   pass  water heat near 5 to 7 GJ/t
+  pass  fluorine count closes: foam t/h x 24 x F share = 5 t F/day at both ends
+  pass  page figure: kiln F, t/yr = 1650
+  pass  page figure: kiln F, t/day = 5
+  pass  page figure: foam F, t at 0.3% = 23
+  pass  page figure: foam F, t at 2% = 150
+  pass  page figure: foam days, low = 4.5
+  pass  page figure: foam days, high = 30
+  pass  page figure: water days = 315
+  pass  page figure: foam t/h at 0.3% = 70
+  pass  page figure: foam GJ/h at 0.3% = 400
+  pass  page figure: foam t/h at 2% = 10
+  pass  page figure: foam GJ/h at 2% = 59
+  pass  page figure: EU waste F low, t/yr = 14000
+  pass  page figure: EU waste F high, t/yr = 18000
+  pass  page figure: kilns fed low = 8.4
+  pass  page figure: kilns fed high = 10.8
+  pass  page figure: US spar F, t/yr = 9700
+  pass  page figure: world spar F, t/yr = 4.9e+06
+  pass  page figure: AlF3 F, kg/t metal = 13.6
+  pass  README.md still says all 41 quoted figures
+  64 of 64 pass

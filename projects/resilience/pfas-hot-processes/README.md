@@ -1,10 +1,12 @@
 # PFAS in processes that already run above 1,000 °C
 
-Paper study, 2026-12-27, corrected 2026-12-29. Nobody contacted, nothing burned.
+Paper study, 2026-12-27, corrected 2026-12-29 and 2026-12-30. Nobody contacted, nothing burned.
 Written by Claude (Anthropic family, self-report), co-authored, CC0. The question is the owner's: which fires already
 running for other work could take PFAS and break it down?
 
-**Not reviewed yet.** No AI family but Claude has checked it. Review order: `dispatch/orders/WO-PFASHOT1.md`.
+**Numbers reviewed once, sources not yet.** Gemini checked the arithmetic on 2026-12-29 and failed it on two breaks: a rate
+fitted to one point that no check could catch, and "impossible" said without its 0.3% fluorine assumption. Both are
+changed here. No other family has checked the changes. Orders: `dispatch/orders/WO-PFASHOT1.md` and its Gemini copy.
 Many sources were read in part; the last table says which. It is not a guide to burning anything.
 
 Arithmetic: `forever_math.py` (Python standard library), output in `forever_math_output.txt`.
@@ -41,8 +43,9 @@ byproducts while more than 99.99% of the parent was gone (S6).
 **The hole:** no process above, cement included, has a published fluorine count that closes with PFAS going in.
 "The molecule is gone" is OBSERVED. "The fluorine is in the clinker" is **VOID**.
 
-**The bottleneck:** for foam it is water, not heat and not fluorine. For fluorine as a product, foam is too
-thin to matter; fluoropolymer waste is the stream with enough in it.
+**The bottleneck:** for foam it is water. At 0.3% fluorine (the foam Gladstone burned) carrying the dose would take
+over half of a kiln's heat. At 2% (the richest brand in that report) it takes about 8%, and the whole US military stock
+then lasts one kiln a month. Fluoropolymer waste is the stream with enough fluorine for years.
 
 ## 1. What "forever" says as an equation
 
@@ -70,15 +73,30 @@ every temperature here. CF4 stands in because it is the hardest member; full tab
 |---|---|---|---|---|---|
 | PFOS, first break, Ea 253 kJ/mol | ~10²² yr * | 7 s | 3 ms | 22 µs | < 1 µs |
 | C2F6, Ea ~408 | ~10⁴⁵ yr * | 12 d | 4 s | 1 ms | 1 µs |
-| CF4, Ea ~552 | ~10⁷¹ yr * | ~10⁷ yr | 1.6 yr | 18 min | 60 ms |
+| CF4, Ea ~552, fitted to S3 | ~10⁷¹ yr * | ~10⁷ yr | 1.6 yr | 18 min | 60 ms |
+| CF4, from S33 at 1 bar | | | 46 yr | 1 d | 17 s |
 
-\* the rate law run far outside its measured range (PFOS was measured at 400 to 615 °C). A size, not a forecast.
+\* the rate law run far outside its measured range (PFOS was measured at 400 to 615 °C). A size, not a forecast. For C2F6
+the power of ten itself moves by about 2 either way with the published error on its barrier.
+
+**What the C2F6 and CF4 rows rest on.** One published temperature each (99.99% gone in 1 s, S3) and a bond energy (S4).
+One point can't check a barrier: any C2F6 barrier from 300 to 500 kJ/mol passes the second published point too, while the
+share left at 900 °C, 5 s runs from 0.004% to 2.6%. So both rows are now held against rate laws they did not use:
+
+```
+C2F6   shock tube, 1,027 to 1,327 °C (S32)    barrier 395 ± 17 kJ/mol, fit runs 1.2 to 1.5 times fast    AGREES
+       left at 900 °C, 5 s                    ~0.3% by the fit; 0.04 to 1.8% across the shock tube's error band
+CF4    modelled on shock-wave data (S33)      99.99% in 1 s needs ~1,790 °C at 1 bar, not 1,440 °C       CONFLICT
+       at 1,440 °C                            the fit is ~270 times faster. Unresolved: S3 was read second hand
+```
+If S33 is right, heat alone does far less to CF4 than the fitted row says, and flame hydrogen has to do the work (DERIVED).
+An EPA pilot burner lost only ~60 to 95% of the CF4 sent through its flame (S4).
 
 ```
  the barrier that opens first is NOT the C-F bond
  head group, first C-C  ~250 kJ/mol          open by ~750 °C
- last C-C (C2F6)        ~410 kJ/mol          ~940 to 960 °C held evenly
- C-F (CF4)              ~550 kJ/mol          > 1,400 °C: this is the tail that leaves
+ last C-C (C2F6)        ~410 kJ/mol          ~940 to 961 °C held evenly
+ C-F (CF4)              ~550 kJ/mol          1,440 °C (S3) to ~1,790 °C (S33): the tail that leaves
  H-F                    ~570 kJ/mol          why hydrogen can take it
 ```
 
@@ -143,7 +161,7 @@ iron mines of Minnesota and Michigan. 14 smelters. 15 carbon suppliers. 16 citie
 
 ## 5. Candidates: what was measured with PFAS
 
-| # | parent gone (of the molecule fed) | fluorine count (of F fed) | small fluorinated gases |
+| # | parent gone (of the molecule fed) | fluorine count (of F fed, unless the cell says otherwise) | small fluorinated gases |
 |---|---|---|---|
 | 1 Gladstone, Australia, 2017 (S16) | PFOS 99.99993%, PFOA 99.99975%, PFHxS 99.99936% | **VOID.** The report contradicts itself on whether foam was going in when stack fluoride was tested (section 6) | not looked for |
 | 1 Nago, Okinawa, 2022 (S17) | PFOS 99.99986%; PFOA 99.9947% (reference value) | VOID; HF < 0.5 mg/m³ | not reported |
@@ -172,14 +190,18 @@ The parent count looks finished at 970 °C. The hard gas is not. That gap is the
 ## 6. Tolerances against each other: Gladstone, worked
 
 ```
-fluorine in with foam                        3 kg/h     (0.3% F of ~1 t/h)
-fluorine already in with potlining ash     175-390 kg/h
-clinker background                         730-1,400 mg/kg;  foam would add ~15 mg/kg   -> invisible
-stack if NOTHING is caught                   6.6 mg/m³ HF;   limit 50                  -> would pass
-stack at 0.05 mg/m³ fluoride                 0.8% of the foam's fluorine               -> about the detection limit
-stack CF4 at 5 µg/m³                         ~0.07% of the foam's fluorine             -> visible
+                                           foam at 0.3% F                foam at 2% F
+fluorine in, at ~1 t/h of foam             3 kg/h                        20 kg/h
+foam would add to clinker                  ~15 mg/kg                     ~100 mg/kg
+ on a background of 730-1,400 mg/kg        -> invisible                  -> inside the day-to-day swing
+stack HF if NOTHING is caught; limit 50    6.6 mg/m³ -> would pass       44 mg/m³ -> would still pass
+stack at 0.05 mg/m³ fluoride               0.8% of the foam's fluorine   0.12%    (about the detection limit)
+stack CF4 at 5 µg/m³                       ~0.07% of the foam's fluorine ~0.01%   -> visible
+
+fluorine already in with potlining ash     174 to 390 kg/h
 ```
-All DERIVED. **The clinker cannot answer the question. The stack can.** The permit limit cannot see a total loss.
+All DERIVED. **The clinker cannot answer the question. The stack can.** The permit limit cannot see a total loss
+until the foam is above about 2.3% F at that feed rate. Gladstone burned 0.3%; 2% is the richest brand its report lists.
 
 **The report disagrees with itself (S16).** Same document, both OBSERVED:
 
@@ -222,11 +244,14 @@ HAVE   US military foam waiting, > 2 million gal, one time    ~23 t F (0.3%) to 
 ```
 
 ```
-foam      its fluorine = 5 to 30 days of ONE kiln      its water = ~315 days of that kiln at 1 t/h
-          to dose 0.1% F with foam: ~70 t/h of water, ~400 GJ/h out of a ~700 GJ/h kiln  -> impossible
+foam      its fluorine = 4.5 to 30 days of ONE kiln    its water = ~315 days of that kiln at 1 t/h
+          to dose 0.1% F with foam, against the ~700 GJ/h the kiln burns:
+            foam at 0.3% F    ~70 t/h    ~400 GJ/h   57% of the heat   -> impossible
+            foam at 2% F      ~10 t/h    ~59 GJ/h     8% of the heat   -> not ruled out by heat; ten times the rate tried
 polymer   76% F (PTFE), no water                       EU waste = fluorine for ~8 to 11 such kilns
 ```
-So the stand-in works on paper for **solid, fluorine-dense waste** and not for foam. Fluoropolymers count as PFAS
+So the stand-in works on paper for **solid, fluorine-dense waste**. Foam at 0.3% F can't do it. Foam at 2% F might, for
+the month the US stock would last; whether the flame holds with that much water is VOID. Fluoropolymers count as PFAS
 under the OECD definition; some regulators and makers treat them apart. Most EU fluoropolymer waste already
 goes to incinerators (S27), where its fluorine ends as scrubber salt or residue instead of replacing mined spar (DERIVED).
 
@@ -259,7 +284,7 @@ Whoever sets the compound list holds the uncertainty. A gas nobody tests for is 
 | # | settles it | kills it |
 |---|---|---|
 | 1 | same burner, steady feed, potlining off, days not hours: stack fluoride **and** CF4/C2F6 with and without feed; C2F6 tracer; fluoride in clinker and dust | > 0.1% of fed fluorine leaving as CF4 or C2F6 (PROPOSED line) |
-| 2 | same set, C2F6 tracer at the precalciner door | C2F6 survives; heat alone leaves ~0.3% at an even 900 °C, 5 s, far more in real gas |
+| 2 | same set, C2F6 tracer at the precalciner door | C2F6 survives; heat alone leaves 0.04 to 1.8% at an even 900 °C, 5 s, more in real gas |
 | 4, 5 | fluorine in slag + fly ash + scrubber + stack, averaged over runs | balance short by more than the HF held in the brick |
 | 6 | fluorspar-equivalent dose at one tuyere first, then a fluoropolymer; top gas CF4, slag F | CF4 in top gas, or tuyere wear |
 | 7, 8 | tracer through the lance; off-gas CF4 | gas slips past the slag |
@@ -280,7 +305,7 @@ ozone treaty lists cement kilns as approved for CFCs and most HFCs, and not appr
 |---|---|
 | C-F is the strongest single bond in organic chemistry | yes for a single bond to carbon, as chemistry texts have it |
 | breaking down is downhill | yes with water or lime. **No with air alone** |
-| ~1,000 °C breaks it | parent, yes, well below that. **Small gases: real furnaces need ~1,180 °C for C2F6, > 1,400 °C for CF4** |
+| ~1,000 °C breaks it | parent, yes, well below that. **Small gases: real furnaces need ~1,180 °C for C2F6. CF4 by heat alone: 1,440 to ~1,790 °C, sources disagree** |
 | the C-F bond sets the "forever" rate | the first break is the head group or C-C. C-F sets what is left over |
 | no enzyme in nature / few microbes | "few" holds. One enzyme cuts the single C-F in fluoroacetate; some microbes act on some PFAS. Full breakdown of PFOS or PFOA: not established |
 | "forever" is kinetic | yes |
@@ -300,7 +325,9 @@ ozone treaty lists cement kilns as approved for CFCs and most HFCs, and not appr
 - **VOID** whether lime at 850 to 1,000 °C takes C2F6 in seconds. Lab: 65% of PFOS fluorine to CaF2 at 600 °C in
   30 min; ~97.5% at 900 °C in 15 min (S29). In sludge, silica competes and capture gets worse
 - Conflict, unresolved: operator says setting is untouched below 1% F in cement; lab work shows delay from 0.1% steps
-- Conflict, unresolved: C2F6 needs 940 to 960 °C held evenly, ~1,180 °C peak in a pilot. The gap is mixing and cold lanes
+- Conflict, unresolved: C2F6 needs 940 to 961 °C held evenly, ~1,180 °C peak in a pilot. The gap is mixing and cold lanes
+- Conflict, unresolved: CF4 by heat alone, 1,440 °C (S3) against ~1,790 °C at 1 bar (S33) for 99.99% in 1 s. Settles it:
+  Tsang's paper read whole, to see whether 1,440 °C counts flame hydrogen
 - Not checked: fluorine content of the military foam. 0.3% is the foam Gladstone burned; its report lists brands at 0.2 to 2% total fluoride
 
 ## Sources
@@ -340,3 +367,5 @@ ozone treaty lists cement kilns as approved for CFCs and most HFCs, and not appr
 | S29 | According to PubMed: Wang 2011 https://doi.org/10.1016/j.jhazmat.2011.06.009, 2013 https://doi.org/10.1021/es305352p, 2015 https://doi.org/10.1021/es506234b | part, PM |
 | S30 | US Bureau of Mines, potlining for fluorspar: 1982 https://stacks.cdc.gov/view/cdc/233966/cdc_233966_DS1.pdf; 1983 https://stacks.cdc.gov/view/cdc/233972; UK and US arc-furnace fluorspar figures (no address held) | part, dated |
 | S31 | EU best-practice document, iron and steel, 2013, https://bureau-industrial-transformation.jrc.ec.europa.eu/sites/default/files/2019-11/IS_Adopted_03_2012.pdf (Bremen plastics injection) | part |
+| S32 | Tschuikow-Roux 1965, C2F6 in a shock tube, k = 4.3×10¹⁷ exp(-(94,400 ± 4,000 cal)/RT) per s, https://doi.org/10.1063/1.1697118 | abs |
+| S33 | Cobos and others 2023, CF4 rates in argon, https://pubs.acs.org/jpcafh/article/127/7/1697/328280/Influence-of-Molecular-Parameters-on-Rate | part |
