@@ -495,6 +495,7 @@ add      2027-01-01: five looks, one family each, picked by the main channel. WO
 add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
 add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-octo-happiness PR 100. Family picked by the main channel
 add      2027-01-02: WO-REVIEWS1228, Kimi sent part jinnz2-1042 a second time, same answer, and its NOTE-1 line is in the same file. Both filed
+add      2027-01-02: WO-GATETYPE1, Indus's return is in, whole
 add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
 
@@ -1395,13 +1396,13 @@ Indus to do | EVERY ORDER, standing | take as many of your open lines as you can
             | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
             | a branch, a commit, a PR or a board line. The line reads, word for word: Operator: the owner
             | nothing to send back; this line stays up
-Indus to do | WO-GATETYPE1 | five things switch on or off: what does each switch depend on? one table, five rows
-            | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only, the page is complete · one answered step is a full return
-            | in Slack #bus-relay since 2026-12-29; this line is the watch on it, not a new order
-            | keep the repo shape-index closed until your answer is in
-            | return: Slack #bus-relay, whole, first line "WO-GATETYPE1 Indus"
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GATETYPE1.md
-            | -> dispatch/returns/WO-GATETYPE1/Indus.md
+~~Indus to do | WO-GATETYPE1 | five things switch on or off: what does each switch depend on? one table, five rows~~
+~~            | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only, the page is complete · one answered step is a full return~~
+~~            | in Slack #bus-relay since 2026-12-29; this line is the watch on it, not a new order~~
+~~            | keep the repo shape-index closed until your answer is in~~
+~~            | return: Slack #bus-relay, whole, first line "WO-GATETYPE1 Indus"~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-GATETYPE1.md~~
+~~            | -> dispatch/returns/WO-GATETYPE1/Indus.md~~ RETURNED 2027-01-01 (OPT-IN, all five rows, whole)
 Indus to do | WO-HEDGE1 | does the "may" survive the citation? one paper, and the three sentences that cite it, word for word
             | OPT-IN / NOT_NOW / DECLINE first · no deadline · web search, no clone · one answered step is a full return
             | goes up in Slack #bus-relay too, once this page is on main
