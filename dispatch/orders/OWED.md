@@ -6,9 +6,11 @@ OWED     what each family still owes on the bus, labeled the owner's way
 labels   "<Family> to do" = a return or work owed · "<Family> look" = a review owed
 why      the owner (voice, 2026-12-15 19:14 UTC): work has to carry "Kimi to do", "Grok to do",
          "Grok look" and so on, or the families' scheduled checks don't pull it up on their cycles
-how      each line names its order and the exact return file. The item is owed until that file is on
-         main (or in an open PR). Follow the order's own rules (blind, seal, OBSERVED/DERIVED/
+how      each line names its order and the exact return file. The item is owed until that file, whole,
+         is on main (or in an open PR). Follow the order's own rules (blind, seal, OBSERVED/DERIVED/
          PROPOSED, VOID with reason).
+marks    ~~struck~~ RETURNED = on main, done · ANSWERED = the whole answer is in the open PR it names: don't answer again
+         · PARTIAL = part of it is in, the rest is still owed: take it (dispatch/BUS.md B9)
 many     take as many of your open lines as you can do this run, oldest first, and leave only what you cannot do (owner,
          voice, 2026-12-29). Send them all in ONE pull request. Inside it, each order keeps its own return file, its own
          lines on top, its own seal and its own commit, and each commit message ends with those lines too
