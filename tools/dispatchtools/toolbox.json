@@ -36,6 +36,7 @@
   "work_hours_claim": "a count of hours worked, or a comparison of work loads",
   "gap_in_record": "something absent from the record, about to be read as absent from life",
   "mandate_or_backup_removal": "a mandate or rule that removes a working backup, or pushes cost down to others",
+  "own_first_answer": "the writer's own first answer, about to be filed",
   "training_data_pipeline": "a filter or pipeline that decides what text a model is trained on"
  },
  "tools": [
@@ -330,6 +331,22 @@
    "breaks_when": "a stage of unknown kind, or nobody said whether model text is in the source",
    "warning_sign": "a model's silence on a group read as evidence about the group",
    "source": "owner, voice call 2026-12-20"
+  },
+  {
+   "id": "past_easy_answer",
+   "name": "past the easy answer (TN40)",
+   "status": "BUILT",
+   "where": "tools/dispatchtools/past_easy_answer.py",
+   "measures": "what the writer's own first answer left out: where it was true against what was asked, which details can change it, and which the writer can't tell",
+   "fits": [
+    "own_first_answer",
+    "place_transfer",
+    "conditions_changed"
+   ],
+   "fits_tag": "DERIVED",
+   "breaks_when": "it reads form only: a made-up detail, or the one that matters left off, still reads COMPLETE",
+   "warning_sign": "a first answer filed as it came; COMPLETE quoted as if it meant right",
+   "source": "owner, chat 2027-01-01 (paraphrase)"
   },
   {
    "id": "tool_sweep",

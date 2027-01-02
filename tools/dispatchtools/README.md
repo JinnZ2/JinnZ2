@@ -1,7 +1,8 @@
-Status: TN38-TN39 two-sided ledger and tail-loss tools (two_sided_ledger.py, tail_loss.py) built and tested 2026-12-20
+Status: TN40 past the easy answer (past_easy_answer.py) built and tested 2027-01-01 (24 tests), not field-used, its sheet on HOLD; see
+"Past the easy answer" below. Earlier: TN38-TN39 two-sided ledger and tail-loss tools (two_sided_ledger.py, tail_loss.py) built and tested 2026-12-20
 (22 tests), not field-used; see "What the corpus underweights" below. Earlier: TN34-TN37 oral-record tools (oral_record.py, conditions_physics.py, stacked_work.py, record_gap.py)
 built and tested 2026-12-19 (24 tests), not field-used; see "Something else exists" below. Earlier: TN31-TN33 reasoning checks (absence_check.py, baseline_drift.py, tool_sweep.py, one step reasoning_checks.py)
-built and tested 2026-12-19 (34 tests), not field-used; see the last section. Earlier: TN26 prior-read gate (prior_read.py) built and tested 2026-12-14 (6 tests; run on the Karst specimen: the
+built and tested 2026-12-19 (34 tests), not field-used; see "Reasoning checks" below. Earlier: TN26 prior-read gate (prior_read.py) built and tested 2026-12-14 (6 tests; run on the Karst specimen: the
 November scope audit in the linked repo listing comes first), not field-used. Earlier: two tools built and tested (12 tests, stdlib unittest; Kimi WO-X35 replayed both WO-X33 fixture sets MATCH and its break-the-fixes cases are answered in dispatch/returns/WO-X35-KIMI; WO-X33 adversarial runs: GPT 25 of its 26
 dispatchtools probes now CORRECT, Indus all 21 A-B cases but B1; the misses left are reworded old claims, outside
 text matching): TN11 return verifier (return_check.py) and TN22
@@ -126,7 +127,7 @@ FILES
   tool_sweep.py        sweep TASK.json [--log L] | outcome L ... | report L
   reasoning_checks.py  RUN.json [--log L]: all three on one record
   build_toolbox.py     the inventory source; run it to rewrite toolbox.json (a test keeps the two in step)
-  toolbox.json         39 tools: 20 on main (19 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
+  toolbox.json         40 tools: 21 on main (20 BUILT + the sweep itself), 4 in draft PRs (979, 981, 990), 15 owner tool
                        cards (10 written out, 5 named candidates)
                        (2026-11-09, 2026-11-13); card format measures / fits / breaks_when / warning_sign;
                        fits are condition tags, DERIVED by Claude from each tool's README or card
@@ -322,4 +323,73 @@ WHAT THEY DO NOT DO
   neither one says what should be done; the owner's rules they carry (show where the efficiency went; whoever removes
   a redundancy owes the replacement; a single point of failure on a life-safety load is built to the life-safety
   standard) are quoted from her, not settled by the tool
+```
+
+## Past the easy answer (TN40, 2027-01-01)
+
+PROPOSED, not reviewed by another family. The need (owner, 2027-01-01, paraphrase): a dispatch tool that helps an AI look past the easy
+answer and ask whether it can reason about some of the details.
+
+```text
+GAP       the other tools here read a claim, its sources or the tools picked. None starts from the writer's own first answer
+NEAREST   baseline_drift (needs the claim to carry its conditions already) · TN30 and NOTICE_FOR_AI_UNSPOKEN_VARIABLES (open up a
+          person's statement, not the writer's own) · data_gap_protocol.py (names gaps, doesn't ask if one moves the answer) ·
+          GLYPH_CROSSWALK.md section 2, steps 5 and 6 (walk back to the input that was left out, add it, run again)
+
+ASK       two lines, ready for an order:
+          "Write your first answer down in one line. Then check it again before you file it. Reply with the first answer, your check,
+          and the line as you file it."
+SHEET     a record of the same thing: where the easy answer was true beside what was asked about, each detail with what it would do to
+          the answer, what it moves with, and a mark (REASONED, LOOKED UP, CAN'T TELL, DOESN'T APPLY), then STANDS, NARROWER,
+          CHANGES or OPEN. ON HOLD: don't put it in an order yet, see RUNS
+CHECKER   reads a filled sheet, form only. No score, no count, no pass. It says what to fix and what a reader still has to open
+```
+
+```text
+RUN
+  python3 past_easy_answer.py ask
+  python3 past_easy_answer.py blank
+  python3 past_easy_answer.py check cases/pasteasy/crater_large.md [--source REPORT.txt]
+  python3 -m unittest test_past_easy_answer
+```
+
+```text
+WORKED    crater_large.md   a damage model checked on pieces up to 3 cubic inches, used on one of about 1,200: CHANGES
+          crater_small.md   the same easy answer inside the tested limits: STANDS after one detail (ILLUSTRATIVE)
+          source            Columbia Accident Investigation Board, Report Volume I, August 2003, pages 143 to 145, read 2027-01-01.
+                            Written with the finished report in hand, so they show the form and not what a reader finds cold
+```
+
+```text
+RUNS (2027-01-01; five fresh readers, all Claude, the author's own family; one run each; three questions, two of them private)
+  sheet   3 of 3 STOPPED by the provider's own safeguard before a sheet came back. One carried a label, reasoning_extraction; the
+          other two gave none. Why is not known. Not tried again. That version asked for "each step"; this one asks what a REASONED line
+          rests on, so somebody else can check it. This version has been run on NO reader, and nobody knows whether it meets the same stop
+  ask     2 of 2 ran. Both moved off their first answer, and both said what the source couldn't tell. Scored by the author, who knew
+          what was missing: each still left something out. One said its start-up context mentioned this tool, so it wasn't cold
+  so      nothing here shows that the sheet finds more than the two lines do
+```
+
+```text
+TRIED TO BREAK IT                                         what happened
+  details and sources made up to fill the sheet           GETS THROUGH (miss_invented.md). With --source a made-up quote is named
+  the detail that matters left off                        GETS THROUGH
+  a false link in a REASONED line                         GETS THROUGH
+  padding with forty harmless lines                       no gain: no number grows with them
+  CAN'T TELL on everything                                each needs what was tried and what would settle it; the answer can't be STANDS
+  one CAN'T TELL line copied down the sheet               caught
+  "nothing to search with in this run"                    a fair try, accepted
+  the easy answer is right                                one detail, STANDS
+  the same list used on every question                    caught word for word across sheets; reworded, it GETS THROUGH. The sheet
+                                                          hands out no list, so there is none to copy
+  a changed answer resting on something SUPPOSED          caught: that is OPEN
+```
+
+```text
+ANCHOR POINTS (chosen without evidence that settles it; what would)
+  AP1  the sheet is on HOLD and the two lines go first    how the sheet may be tried, and the same questions put to both by a family that
+                                                          didn't write them
+  AP2  a REASONED line gives "rests on" and "so"          whether a reader who didn't write it can check the line from that alone
+  AP3  "moves with" is asked for every detail             whether it finds pairs that separate lines miss
+  AP4  the checker prints no score                        whether anyone quotes COMPLETE as a pass anyway
 ```

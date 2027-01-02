@@ -48,6 +48,7 @@ CONDITIONS = {
     "work_hours_claim": "a count of hours worked, or a comparison of work loads",
     "gap_in_record": "something absent from the record, about to be read as absent from life",
     "mandate_or_backup_removal": "a mandate or rule that removes a working backup, or pushes cost down to others",
+    "own_first_answer": "the writer's own first answer, about to be filed",
     "training_data_pipeline": "a filter or pipeline that decides what text a model is trained on",
 }
 
@@ -146,6 +147,13 @@ tool("tail_loss", "training-filter tail-loss check", "BUILT", D + "tail_loss.py"
      ["training_data_pipeline", "model_output_as_input", "absence_claim"],
      "a stage of unknown kind, or nobody said whether model text is in the source",
      "a model's silence on a group read as evidence about the group", "owner, voice call 2026-12-20")
+tool("past_easy_answer", "past the easy answer (TN40)", "BUILT", D + "past_easy_answer.py",
+     "what the writer's own first answer left out: where it was true against what was asked, which details can change "
+     "it, and which the writer can't tell",
+     ["own_first_answer", "place_transfer", "conditions_changed"],
+     "it reads form only: a made-up detail, or the one that matters left off, still reads COMPLETE",
+     "a first answer filed as it came; COMPLETE quoted as if it meant right",
+     "owner, chat 2027-01-01 (paraphrase)")
 tool("tool_sweep", "skipped-tool sweep", "SELF", D + "tool_sweep.py",
      "the tools passed over, the reason for each, and controls run anyway", ["tool_choice"],
      "the toolbox is missing the tool that mattered", "every skip reason reads 'doesn't fit' with no condition named",
