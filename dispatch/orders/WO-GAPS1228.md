@@ -90,6 +90,8 @@ G16  Kimi      JinnZ2 1037. BLIND to the write-up's three routes: draw 200 six-s
                spread, not the best one
 G17  GLM       biological-access-energy-accounting 2. BLIND to expected_outcome: from PREREGISTRATION_MI.json read only
                constructed_condition for MI08, MI11 and MI14, build one small made-up case for each, then compare
+               added 2027-01-01: the commits on that pull request name no model. If a GLM model may have written them, say so
+               on the blind line. Your answer still counts
 G18  Grok      study-aperture 45. BLIND to RESULTS.md: read NULL.md, write down what you expect, then run run_factors.py
                over every combination of the six factors that can move (64). It makes no model calls
                moved 2026-12-31 to the Research Engineer in Perplexity: it needs code run. Not if it reports a Claude, GPT or GLM model
