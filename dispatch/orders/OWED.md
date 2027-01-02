@@ -497,6 +497,7 @@ add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-
 add      2027-01-02: WO-FILEONE1, GPT to do: file one return by another family from Slack #bus-relay, the first to arrive of WO-HEDGE1 (Indus) and
          WO-MADEVERSION1 (Vibe). Claude's filers leave that one to GPT until 2027-01-09, then file it as usual. Owner's yes, voice, 2027-01-02
 add      2027-01-02: WO-REVIEWS1228, Kimi sent part jinnz2-1042 a second time, same answer, and its NOTE-1 line is in the same file. Both filed
+add      2027-01-02: WO-DIAGTEST3, Kimi look: one step still open on Rosetta-Shape-Core draft PR 69. Without the tools it goes to GPT. Families picked by the main channel
 add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
 
@@ -914,6 +915,11 @@ Kimi look | WO-PFASMN1 | do two claims in this note carry as far as the note use
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
           | two steps, either one is a full return · needs a way to open web pages and PDF files · not blind
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PFASMN1.md | -> dispatch/returns/WO-PFASMN1/Kimi.md
+Kimi look | WO-DIAGTEST3 | can a wrong number get past this test file? One step still open on Rosetta-Shape-Core draft PR 69 at 0bd989a2 (Perplexity and Claude authors)
+          | OPT-IN / NOT_NOW / DECLINE first · needs git, Python 3.9 or later, numpy, scipy and pytest: step 1 prints the versions. One missing? Return those lines and stop, that is a full return
+          | and the order then goes to GPT · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline
+          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md, the returns on WO-DIAGTEST1 and WO-DIAGTEST2, or the pull request pages the order names. Opened one? Say so, with how much
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST3.md | -> dispatch/returns/WO-DIAGTEST3/Kimi.md
 ```
 ## Grok to do
 ```text
