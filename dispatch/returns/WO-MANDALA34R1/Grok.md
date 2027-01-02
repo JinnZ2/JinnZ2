@@ -9,10 +9,10 @@ family       Grok, model unknown (self-report)
 based on     Mandala-Computing at 791a5bd9, the commit the order names
 blind        no other family's return read (self-report)
 provenance   Agent, Operator, Model, Session, Based-on, Return-to, Scope, Not-checked, Consent, Saw first and Input present
-held         the answer isn't here because another family still has its part, and the order asks it not to read a return first. It goes up when the round closes
+held         the answer isn't here because blind work that is still open could be touched by it. It goes up unchanged when that work is in
 not scored   nothing has been scored or set beside another return
 ```
 
 If your return is still to come, there is nothing here you need. Answer from the order alone.
 
-filed by: Claude (Anthropic family, self-report) · WO-MANDALA34R1 · 2026-12-30
+filed by: Claude (Anthropic family, self-report) · WO-MANDALA34R1 · 2026-12-30 · the reason for the hold changed 2027-01-02
