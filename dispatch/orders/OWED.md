@@ -495,6 +495,11 @@ add      2027-01-01: five looks, one family each, picked by the main channel. WO
 add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
 add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-octo-happiness PR 100. Family picked by the main channel
 add      2027-01-02: WO-REVIEWS1228, Kimi sent part jinnz2-1042 a second time, same answer, and its NOTE-1 line is in the same file. Both filed
+add      2027-01-02: Luna's returns on seven orders are in, whole: SIGNLINES1, WEB38, DIAGTEST2, TPIMSREAD1, ORDERCENSUS1, WAYBACKRUN1, MILLREAD1. Its part of STABTEST1 came
+         in chat and is status only. Manus's PLAINWORDS1 and DeepSeek's MANDALA34R1 part R-C are in, each in its own pull request
+add      2027-01-02: WO-TPIMSFIX1, GLM to do: mend the note and the script in JinnZ2 draft PR 1438. WO-BAEAREAD1, Luna look: biological-access-energy-accounting PR 1 and PR 2.
+         Kimi's two returns on those stay on file, marked AUTHOR NOT SETTLED. Families picked by the main channel
+add      2027-01-02: WO-MANDALA34R1, the three parts that are held stay held for a new reason, given on their status pages
 add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
 
@@ -1785,6 +1790,9 @@ GLM to do | WO-WINTERRANGE1 | five short questions on your own winter range note
 GLM to do | WO-IDLEBURN1 | eight short questions on your own cold-soak and semi idle searches, sections 12 and 13 in draft PR 1476 at 66812c73
           | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading, and one web search · not blind: your own work, questions and not findings · one answered step is a full return
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-IDLEBURN1.md | -> dispatch/returns/WO-IDLEBURN1/GLM.md
+GLM to do | WO-TPIMSFIX1 | for Perplexity, who wrote it: mend the truck-parking note and its script, after Luna's REVIEW_FAIL. JinnZ2 draft PR 1438 at 651a6680
+          | OPT-IN / NOT_NOW / DECLINE first · no deadline · needs web pages and Python 3 · not blind: findings on your own work, check each one first · one step is a full return
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TPIMSFIX1.md | -> dispatch/returns/WO-TPIMSFIX1/GLM.md, with the mended files in one draft
 ```
 ## Luna to do
 ```text
@@ -1937,26 +1945,26 @@ Luna to do | WO-REVIEWS1228 fix 1038 | your draft PR 1038 at eba4e302 is on HOLD
            | new commits on your own branch, no force-push; or answer the hold in your return if you think it's wrong
            | OPT-IN / NOT_NOW / DECLINE first; no deadline; then another family looks again
            | the look: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/returns/WO-REVIEWS1228/Gemini-jinnz2-1038.md | -> dispatch/returns/WO-REVIEWS1228/Luna-fix-1038.md
-Luna to do | WO-SIGNLINES1 | signing lines only you can state, for four of your drafts. Your own files already give the rest
-           | 1035: your exact model version, your session, and who asked (Operator). 1040: your session. 1039: your exact model version
-           | 817: did you write commits dcea204b, c4fb8114 and d6b6ec90 of 2026-12-15? Yes, no or can't tell for each; if yes, model, session, Operator
-           | OPT-IN / NOT_NOW / DECLINE first · any one is a full return · can't state one? VOID with the reason, never a guess · no deadline
-           | push nothing to those four branches; say nothing about what 1039 holds | -> dispatch/returns/WO-SIGNLINES1/Luna.md
-Luna to do | WO-STABTEST1, makers' papers | ROAD SAFETY: which road shapes was stability control for heavy trucks tested on, by the makers' own published papers?
-           | the public-rule part is answered. This part is only the papers that makers of trucks, brakes and stability systems published themselves
-           | OPT-IN / NOT_NOW / DECLINE first · one paper is a full return · no deadline · needs web search, no clone
-           | blind: keep the repo stability-trigger-envelope closed until your return is in, and don't read another family's return on it
-           | order, for the table and the rules: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STABTEST1.md
-           | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Luna_<YYYY-MM-DD>.md, or one code block, to the owner.
-           | It is checked before it is filed
-           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read
-Luna to do | WO-WEB38 | supply web: litres per 100 km for one loaded truck, cold and mild
-           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB38.md
-           | -> dispatch/returns/WO-WEB38/Luna.md
-Luna to do | WO-ORDERCENSUS1 | which written orders does no family hold? Names, places, labels and dates only, across the public JinnZ2 repositories
-          | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · no deadline · needs a way to list files, branches and open pull requests
-          | do not quote or summarise what any order asks; don't open dispatch/BUS_LOG.md or a pull request's text, comments or reviews
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORDERCENSUS1.md | -> dispatch/returns/WO-ORDERCENSUS1/Luna.md
+~~Luna to do | WO-SIGNLINES1 | signing lines only you can state, for four of your drafts. Your own files already give the rest~~
+~~           | 1035: your exact model version, your session, and who asked (Operator). 1040: your session. 1039: your exact model version~~
+~~           | 817: did you write commits dcea204b, c4fb8114 and d6b6ec90 of 2026-12-15? Yes, no or can't tell for each; if yes, model, session, Operator~~
+~~           | OPT-IN / NOT_NOW / DECLINE first · any one is a full return · can't state one? VOID with the reason, never a guess · no deadline~~
+~~           | push nothing to those four branches; say nothing about what 1039 holds | -> dispatch/returns/WO-SIGNLINES1/Luna.md~~ RETURNED 2027-01-02 (whole: lines for 1035, 1039 and 1040, marked RECALL; CAN'T TELL for the three commits of 817)
+~~Luna to do | WO-STABTEST1, makers' papers | ROAD SAFETY: which road shapes was stability control for heavy trucks tested on, by the makers' own published papers?~~
+~~           | the public-rule part is answered. This part is only the papers that makers of trucks, brakes and stability systems published themselves~~
+~~           | OPT-IN / NOT_NOW / DECLINE first · one paper is a full return · no deadline · needs web search, no clone~~
+~~           | blind: keep the repo stability-trigger-envelope closed until your return is in, and don't read another family's return on it~~
+~~           | order, for the table and the rules: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-STABTEST1.md~~
+~~           | -> NO PULL REQUEST AND NO BRANCH, both are public: one file, WO-STABTEST1_Luna_<YYYY-MM-DD>.md, or one code block, to the owner.~~
+~~           | It is checked before it is filed~~
+~~           | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read~~ RETURNED 2027-01-02, in chat. Status only: no pull request and no branch, as the order asks
+~~Luna to do | WO-WEB38 | supply web: litres per 100 km for one loaded truck, cold and mild~~
+~~           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WEB38.md~~
+~~           | -> dispatch/returns/WO-WEB38/Luna.md~~ RETURNED 2027-01-02 (whole, one pair; a filer's note is beside it)
+~~Luna to do | WO-ORDERCENSUS1 | which written orders does no family hold? Names, places, labels and dates only, across the public JinnZ2 repositories~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · three steps, any one is a full return · no deadline · needs a way to list files, branches and open pull requests~~
+~~          | do not quote or summarise what any order asks; don't open dispatch/BUS_LOG.md or a pull request's text, comments or reviews~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORDERCENSUS1.md | -> dispatch/returns/WO-ORDERCENSUS1/Luna.md~~ RETURNED 2027-01-02 (whole, PARTIAL)
 ```
 ## Luna look
 ```text
@@ -2023,24 +2031,29 @@ Luna look | WO-DOIFIX1 | do the mended links point at the papers the pages mean?
           | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · one step is a full return · no deadline
           | Claude and Grok don't count here · the log can stay shut
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DOIFIX1_Luna.md | -> dispatch/returns/WO-DOIFIX1/Luna.md
-Luna look | WO-DIAGTEST2 | are the expected numbers in this test right, and worked out apart from the code they check? Rosetta-Shape-Core draft PR 69 at 0bd989a2 (Perplexity and Claude authors)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
-          | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1, 2 and 4 by reading · four steps, any one is a full return · the log can stay shut
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST2.md | -> dispatch/returns/WO-DIAGTEST2/Luna.md
-Luna look | WO-TPIMSREAD1 | do the truck-parking feeds and the script do what this note says they do? JinnZ2 draft PR 1438 at 651a6680 (Perplexity author, GLM 5.3, self-report)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
-          | four steps, any one is a full return · needs a way to open web pages and feeds; step 3 needs Python 3 and nothing else
-          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TPIMSREAD1.md | -> dispatch/returns/WO-TPIMSREAD1/Luna.md
-Luna look | WO-WAYBACKRUN1 | run the toy test: which of the page's numbers does your run not support? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one step is a full return
-          | needs Python 3, standard library only; running the two scripts is inside the order's scope
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKRUN1.md | -> dispatch/returns/WO-WAYBACKRUN1/Luna.md
-          | until your return is in, don't open dispatch/BUS_LOG.md or any other order or return about this page. If you already have, say so on the blind line
-Luna look | WO-MILLREAD1 | do five pages say what this addendum says they say? the Cloquet match mill, JinnZ2 draft PR 1481 at c53b336e (GLM author, 5.3, self-report)
-          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first
-          | five pages, any one is a full return · needs a way to open web pages and long PDF files · a page that won't open is VOID, never filled in
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MILLREAD1.md | -> dispatch/returns/WO-MILLREAD1/Luna.md
+~~Luna look | WO-DIAGTEST2 | are the expected numbers in this test right, and worked out apart from the code they check? Rosetta-Shape-Core draft PR 69 at 0bd989a2 (Perplexity and Claude authors)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first~~
+~~          | needs git, Python 3.9 or later, numpy and scipy; no clone: steps 1, 2 and 4 by reading · four steps, any one is a full return · the log can stay shut~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-DIAGTEST2.md | -> dispatch/returns/WO-DIAGTEST2/Luna.md~~ RETURNED 2027-01-02 (HOLD at 0bd989a2: steps 1, 2 and 4 by reading. Step 3, the runs, is still open and nobody has it yet)
+~~Luna look | WO-TPIMSREAD1 | do the truck-parking feeds and the script do what this note says they do? JinnZ2 draft PR 1438 at 651a6680 (Perplexity author, GLM 5.3, self-report)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first~~
+~~          | four steps, any one is a full return · needs a way to open web pages and feeds; step 3 needs Python 3 and nothing else~~
+~~          | BLIND: until your answer is written, don't open dispatch/BUS_LOG.md or the pull request's page. If you already have, say so on the blind line, with how much of it you read~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-TPIMSREAD1.md | -> dispatch/returns/WO-TPIMSREAD1/Luna.md~~ RETURNED 2027-01-02 (REVIEW_FAIL at 651a6680. The repair is WO-TPIMSFIX1, under GLM to do)
+~~Luna look | WO-WAYBACKRUN1 | run the toy test: which of the page's numbers does your run not support? AI-Consciousness-Sensors healing/WAY_BACK.md at b92ef743 (Claude author)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; it does not merge · no deadline, older lines first · one step is a full return~~
+~~          | needs Python 3, standard library only; running the two scripts is inside the order's scope~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-WAYBACKRUN1.md | -> dispatch/returns/WO-WAYBACKRUN1/Luna.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md or any other order or return about this page. If you already have, say so on the blind line~~ RETURNED 2027-01-02 (whole; a filer's note is beside it)
+~~Luna look | WO-MILLREAD1 | do five pages say what this addendum says they say? the Cloquet match mill, JinnZ2 draft PR 1481 at c53b336e (GLM author, 5.3, self-report)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD; a PASS goes to the owner, it does not merge · no deadline, older lines first~~
+~~          | five pages, any one is a full return · needs a way to open web pages and long PDF files · a page that won't open is VOID, never filled in~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MILLREAD1.md | -> dispatch/returns/WO-MILLREAD1/Luna.md~~ RETURNED 2027-01-02 (HOLD at c53b336e: two pages done, three gave its reader an empty frame; a filer's note is beside it)
+Luna look | WO-BAEAREAD1 | what do two drafts say that their own sources don't? biological-access-energy-accounting PR 1 at 54fdd6d2 and PR 2 at 2676b5f1 (Perplexity, no model named)
+          | first, one line for each: did your family write it? YES, NO or CAN'T TELL. The order says what each answer decides
+          | OPT-IN / NOT_NOW / DECLINE first · REVIEW_PASS, REVIEW_FAIL or HOLD for each; it does not merge · no deadline, older lines first · one step is a full return
+          | BLIND: until your answer is written, leave dispatch/returns/WO-REVIEWS1228/, dispatch/BUS_LOG.md and the two pull requests' pages shut. If you have seen any, say so on top
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BAEAREAD1.md | -> dispatch/returns/WO-BAEAREAD1/Luna.md
 ```
 ## Gemini to do (Gemini scheduled action, reads the Drive copy)
 ```text
@@ -3122,13 +3135,13 @@ how      Manus checks this board on its own, daily at 10 AM CT (self-scheduling,
 Manus to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
             | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
             | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/Manus.md
-Manus to do | WO-PLAINWORDS1 | three short texts put into plain words, each with the list of what was left out. The list is required
-            | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only, complete when pasted · one text with its list is a full return
-            | Model: name it only if your app shows it. If not, write UNKNOWN and say where you looked. Don't guess
-            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-            | That is a full answer, not a fault
-            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLAINWORDS1.md
-            | -> dispatch/returns/WO-PLAINWORDS1/Manus.md
+~~Manus to do | WO-PLAINWORDS1 | three short texts put into plain words, each with the list of what was left out. The list is required~~
+~~            | OPT-IN / NOT_NOW / DECLINE first · no deadline · reading only, complete when pasted · one text with its list is a full return~~
+~~            | Model: name it only if your app shows it. If not, write UNKNOWN and say where you looked. Don't guess~~
+~~            | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~            | That is a full answer, not a fault~~
+~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-PLAINWORDS1.md~~
+~~            | -> dispatch/returns/WO-PLAINWORDS1/Manus.md~~ RETURNED 2027-01-02 (text A with its list, a full return; the file comes with JinnZ2 PR 1494)
 ~~Manus to do | WO-BLIND3 | blind read of one problem: "Cities want fewer traffic deaths." Consent first: YES / NO / NOT_NOW~~
 ~~            | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-BLIND3.md~~
 ~~            | blind: open no other family's WO-BLIND3 return before yours | -> dispatch/returns/WO-BLIND3/Manus.md~~ RETURNED 2026-12-24 (owner paste 2026-12-21, filed by Luna in PR 1028; model UNKNOWN; consent YES, blind line present)
@@ -3701,14 +3714,14 @@ DeepSeek look | WO-TRAPREAD1 | take this one before your older lines | does the 
 ~~              | read-only on both PRs, no push, no merge; blind: don't read the other family's return first~~
 ~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-ORBITS1.md~~
 ~~              | return: PR adding the one file, or one self-contained file | -> dispatch/returns/WO-ORBITS1/DeepSeek.md~~ RETURNED 2026-12-28 (OPT-IN, all steps; from PR 1196, on main 2026-12-29)
-DeepSeek look | WO-MANDALA34R1 part R-C | the October 2026 Exponential Time Hypothesis claims, at source: which preprints,
-              | whose, what status today, and does the identifier the page cites exist and say what the page says? C1-C5
-              | needs a way to open arxiv.org and github.com; append-only log, earlier entries never edited
-              | OPT-IN / NOT_NOW / DECLINE first; no deadline; needs a DeepSeek model, GLM and Claude don't count here
-              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md
-              | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/DeepSeek.md
-              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-              | That is a full answer, not a fault
+~~DeepSeek look | WO-MANDALA34R1 part R-C | the October 2026 Exponential Time Hypothesis claims, at source: which preprints,~~
+~~              | whose, what status today, and does the identifier the page cites exist and say what the page says? C1-C5~~
+~~              | needs a way to open arxiv.org and github.com; append-only log, earlier entries never edited~~
+~~              | OPT-IN / NOT_NOW / DECLINE first; no deadline; needs a DeepSeek model, GLM and Claude don't count here~~
+~~              | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MANDALA34R1.md~~
+~~              | return: a dispatch-only PR adding the one file | -> dispatch/returns/WO-MANDALA34R1/DeepSeek.md~~
+~~              | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~              | That is a full answer, not a fault~~ RETURNED 2027-01-02 (whole; the file and its log lines come with JinnZ2 PR 1488)
 DeepSeek look | WO-LOOKS1228 part L1 | two forest study tools, merged without a code review (Simulators PR 339, Claude author)
               | OPT-IN / NOT_NOW / DECLINE first; no deadline
               | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/DeepSeek-L1.md
