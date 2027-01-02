@@ -93,6 +93,14 @@ Source: owner, voice call 2026-12-19, as relayed by the main channel: "what kind
 to be able to reason about things? From a very different direction than what their corpus is heavy on." and "Think
 about the tools that are not being used and why it wouldn't seem to fit it, but maybe it should be run."
 Built and tested 2026-12-19 (34 tests in test_reasoning_checks.py, stdlib unittest; worked cases in cases/reasoning/).
+Fixed 2026-12-21 for the 9 breaks (B1-B9) in the WO-REASONCHECK1 Gemini review (PR 1008, HOLD): unknown channel
+requirements and scope groups no longer read CLEAR; includes cannot override carries_only; more absence wording;
+a place shift is DRIFTED; duplicate readings are all compared; true/false and NaN are not numbers; a DOES_NOT_FIT
+naming an unknown or irrelevant condition is weight-shaped and fails; NOT_AVAILABLE keeps a BUILT tool in the
+controls (UNAVAILABLE_BUT_BUILT). 44 tests.
+Fixed 2026-12-30 for the two breaks in GPT's review of PR 1019 (REVIEW_FAIL): plain absence wording ("none failed",
+"the count was zero", "never seen") now reads as absence wording, and "not zero" or "not rare" does not; an infinite
+reading no longer HOLDS inside an open range, and a reading or bound that is not a finite number is flagged. 49 tests.
 Not established: use by any family on a real run. PROPOSED until a second family has run them on a case of its own.
 
 ```text
@@ -105,10 +113,12 @@ Not established: use by any family on a real run. PROPOSED until a second family
                          (kind or stated)       conditions vs readings  not picked, with its reason
   per item               MEASURED / REACHABLE   HOLDS / SHIFTED /       reason code; W = weight-shaped
                          / UNMEASURED / VOID    UNREAD (VOID)           (UNFAMILIAR, UNUSUAL, NOT_CONSIDERED,
-                         per writer group                               VOID, fit unnamed, fit contradicts card)
+                         per writer group                               VOID, fit unnamed, fit contradicts card,
+                                                                        fit condition unknown or irrelevant)
   per claim / run        CLEAR                  HOLDS                   NEAR control: a skipped tool whose card
-                         UNMEASURED_GAPS        DRIFTED (shift or       fits the task, most likely wrongly skipped
-                         NEGATIVE_ON_UNMEASURED  NEW_VARIABLE)          FAR control: fits none of it, rotated by
+                         UNMEASURED_GAPS        DRIFTED (shift,         fits the task, most likely wrongly skipped
+                         NEGATIVE_ON_UNMEASURED  NEW_VARIABLE or        FAR control: fits none of it, rotated by
+                                                 PLACE_SHIFT)
                          INCOMPLETE             PARTIAL / UNANCHORED    fewest past control runs
                                 ▼                      ▼                      ▼
                          reasoning_checks.py: one block, REASONING CHECKS, for the return;

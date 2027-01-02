@@ -18,7 +18,8 @@ A part left out of the record is reported VOID (not run), never as passed. The p
 into a return under the heading REASONING CHECKS; --log appends the sweep to a JSON Lines ledger.
 
 usage:  python3 reasoning_checks.py RUN.json [--log LEDGER.jsonl] [--json]
-exit:   1 any finding (UNMEASURED_GAPS, NEGATIVE_ON_UNMEASURED, DRIFTED, REASON_VOID, FIT_CONTRADICTS_CARD) /
+exit:   1 any finding (UNMEASURED_GAPS, NEGATIVE_ON_UNMEASURED, DRIFTED, or a sweep FAIL_FLAG: REASON_VOID,
+          FIT_CONTRADICTS_CARD, FIT_CONDITION_UNKNOWN, FIT_CONDITION_IRRELEVANT) /
         3 nothing found but a part VOID or incomplete / 0 all three ran and found nothing / 2 usage
 """
 import argparse
@@ -53,8 +54,7 @@ def run(rec, events=()):
         out["void_parts"].append("task")
     finding = any(a["verdict"] in ("UNMEASURED_GAPS", "NEGATIVE_ON_UNMEASURED") for a in out["absence"]) or \
         any(d["verdict"] == "DRIFTED" for d in out["drift"]) or \
-        bool(out["sweep"] and any(f.startswith(("REASON_VOID", "FIT_CONTRADICTS_CARD"))
-                                  for f in out["sweep"]["flags"]))
+        bool(out["sweep"] and any(f.startswith(ts.FAIL_FLAGS) for f in out["sweep"]["flags"]))
     incomplete = bool(out["void_parts"]) or \
         any(a["verdict"] == "INCOMPLETE" for a in out["absence"]) or \
         any(d["verdict"] in ("PARTIAL", "UNANCHORED") for d in out["drift"])
