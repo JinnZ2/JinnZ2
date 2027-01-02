@@ -28,7 +28,7 @@ counts          in-window hits 18 rows on 18 unique works, 12 gaps (18 / 18 / 13
                 G23-002 moved to Unread on the owner's decision 2026-12-24)
                 {TOWARD_FILL_PARTIAL: 7, BOUNDS: 11, CONFIRMS_OPEN: 0, AGAINST: 0}
                 dedupe by DOI, else arXiv id, else normalized title; works already in the 12-10 or 12-16
-                files skipped (arXiv 2612.18744, ESSOAr 10.22541/essoar.15013937, arXiv 2612.25066)
+                files skipped (arXiv 2612.18744, ESSOAr 10.22541/essoar.15013937/v1, arXiv 2612.25066)
 register flag   RESEARCH_GAPS.md regenerated 2026-12-21 now lists as Retired ids:
                   CFA_001..005, CFA_020, CFA_022, CFA_025, CFA_026, CFA_028, CFA_036, CFA_037, CFA_038,
                   CFA_042..044, CFA_048..053, CFA_055, CFA_056, EGD_001..003, EGD_007, HVD_001, HVD_007, RVC_001
