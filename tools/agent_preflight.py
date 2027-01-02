@@ -7,6 +7,7 @@ reports G10 (identity) without holding.
                                    [--no-fetch] [--branch NAME]
   python3 tools/agent_preflight.py --selftest
 
+A shallow clone, or one whose fetch of the base failed, is a HOLD: its counts and its commit list are not whole.
 Prints PASS or HOLD with one line per reason. Exit 0 PASS, 1 HOLD, 2 usage/git error.
 G10 is REPORT ONLY: it never adds a hold, so the exit code four CI callers read is unchanged
 (audit/preflight-consumers/README.md).
@@ -1119,15 +1120,43 @@ def assess_assignments(repo, base, head="HEAD", declaration_path="ASSIGNMENT_DEC
         return result
 
 
+def history_state(repo, remote, base, fetch_error):
+    """Why this clone cannot be trusted to count, as (blocking reasons, notes). Read-only.
+
+    Anchor point, 2026-12-31 (HOLD, not a note): before this, a shallow clone passed with an unsigned commit
+    sitting past the cut, and a clone whose fetch had failed passed G1 while behind. Both printed PASS. The
+    alternative, a note beside a PASS, was not taken because callers read the exit code. If this HOLD stops
+    sound work, come back to this line. Evidence: audit/clone-register/README.md.
+    """
+    bad, notes = [], []
+    if git(repo, "rev-parse", "--is-shallow-repository") == "true":
+        bad.append("shallow clone: its history is cut off, so commits past the cut are never read and a count of "
+                   f"behind or ahead can be wrong either way. Run: git fetch --unshallow {remote}, then this again")
+    if fetch_error is None:
+        return bad, notes
+    # a fetch can fail on one branch name and still bring the base; only an old base is a reason to hold
+    r = subprocess.run(["git", "-C", repo, "ls-remote", remote, f"refs/heads/{base}"], capture_output=True, text=True)
+    now = r.stdout.split()[0] if not r.returncode and r.stdout.strip() else None
+    here = git(repo, "rev-parse", "-q", "--verify", f"{remote}/{base}", ok=True)
+    if now and now == here:
+        notes.append(f"fetch failed in part ({fetch_error}); {remote}/{base} is current, other branches may be old: G3 is partial")
+    else:
+        bad.append(f"fetch failed ({fetch_error}), so {remote}/{base} here may be old and 0 behind may be false")
+    return bad, notes
+
+
 def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=None, id_assign_regex=None,
           routine_since=ROUTINE_SINCE, operator_since=OPERATOR_SINCE,
           assignment_declarations="ASSIGNMENT_DECLARATIONS.json", assignment_json=None):
     holds, notes = [], []
+    fetch_error = None
     gates = {"G1": "PASS", "G3": "PASS", "G4": "NOT_CONFIGURED", "G5": "PASS", "G10": "NOT_APPLICABLE"}
     if fetch:
         # all branch heads, not just base: shallow single-branch clones otherwise see no one else
         # Do not truncate full history: G4 requires origins, not a 200-commit window.
-        git(repo, "fetch", "-q", remote, f"+refs/heads/*:refs/remotes/{remote}/*", ok=True)
+        r = subprocess.run(["git", "-C", repo, "fetch", "-q", remote, f"+refs/heads/*:refs/remotes/{remote}/*"],
+                           capture_output=True, text=True)
+        fetch_error = (r.stderr.strip().splitlines() or ["no reason given"])[0] if r.returncode else None
     head_ref = f"{remote}/{base}" if git(repo, "rev-parse", "-q", "--verify", f"{remote}/{base}", ok=True) else base
     mb = git(repo, "merge-base", "HEAD", head_ref, ok=True)
     tip = git(repo, "rev-parse", head_ref)
@@ -1149,9 +1178,15 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
         else:
             notes.append("gates: all NOT_APPLICABLE (already in base)")
         return holds, notes
+    # Before any count: is the history whole, and is the base current? (A merged HEAD, above, is true either way.)
+    cut, cut_notes = history_state(repo, remote, base, fetch_error)
+    notes += cut_notes
+    if not fetch:
+        notes.append(f"--no-fetch: {head_ref} was not compared with the remote; 0 behind means behind this copy of it")
+    holds += [f"history: {why}" for why in cut]
     # G1
     if mb != tip:
-        behind = git(repo, "rev-list", "--count", f"HEAD..{head_ref}")
+        behind = "an unknown number of" if cut else git(repo, "rev-list", "--count", f"HEAD..{head_ref}")
         holds.append(f"G1 behind {head_ref} by {behind} commit(s): resync and re-read your scope")
     mine = set(filter(None, git(repo, "diff", "--name-only", f"{mb}..HEAD").splitlines())) if mb else set()
     if mb and mb != tip:
@@ -1303,6 +1338,9 @@ def check(repo, base="main", remote="origin", id_regex=None, fetch=True, branch=
             gates[g] = "HOLD"
     if any(h.startswith("G1") for h in holds):
         gates["G1"] = "HOLD"
+    for g in ("G1", "G3", "G5") if cut else ():
+        if gates[g] != "HOLD":
+            gates[g] = "NOT_ASSESSED(history)"
     # SIM-AUD-003 (GPT, 2026-12-02): say per gate what ran, so an unconfigured gate can't hide in a PASS
     notes.append("gates: " + ", ".join(f"{g}={v}" for g, v in gates.items()))
     return holds, notes
@@ -1428,7 +1466,44 @@ def selftest():
     h, n, _ = check_with_fake_gh(GH_NO_PRS, branch="x/y/z")
     gate = next((x for x in n if x.startswith("gates: ")), "")
     c19 = not h and "G10=PASS(1 named)" in gate
-    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17, c18, c19]
+    # History (2026-12-31): a clone that cannot see the whole history, or the base as it is now, never passes.
+    up = tempfile.mkdtemp()
+    url = "file://" + up
+    def g(at, *a):
+        subprocess.run(["git", "-C", at, "-c", "user.name=t", "-c", "user.email=t@t", "-c", "commit.gpgsign=false", *a],
+                       check=True, capture_output=True, env=env_new)
+    def clone(*a):
+        to = tempfile.mkdtemp()
+        subprocess.run(["git", "clone", "-q", *a, url, to], check=True, capture_output=True)
+        return to
+    def look(at):
+        os.environ["PATH"] = gitdir                      # no gh, no network
+        try:
+            h, n = check(at, branch="x/y/z")
+        finally:
+            os.environ["PATH"] = old_path
+        return h, n, next((x for x in n if x.startswith("gates: ")), "")
+    signed = f"{full}\nModel: grok-4"
+    g(up, "init", "-q", "-b", "main"); g(up, "commit", "-q", "--allow-empty", "-m", "base")
+    g(up, "checkout", "-q", "-b", "x/y/z"); g(up, "commit", "-q", "--allow-empty", "-m", "nothing signed")
+    for i in range(6):
+        g(up, "commit", "-q", "--allow-empty", "-m", f"s{i}\n{signed}")
+    g(up, "checkout", "-q", "main"); g(up, "commit", "-q", "--allow-empty", "-m", "main moved")
+    g(up, "checkout", "-q", "x/y/z"); g(up, "merge", "-q", "--no-ff", "-m", f"sync\n{signed}", "main")
+    whole, cut = clone(), clone("--depth", "4", "--no-single-branch")
+    h, n, gate = look(whole)
+    c20 = any(x.startswith("G5") for x in h) and not any(x.startswith("history") for x in h)   # whole: sees it
+    h, n, gate = look(cut)                                # cut: cannot see it, and must not say PASS
+    c21 = any(x.startswith("history: shallow") for x in h) and "G5=NOT_ASSESSED(history)" in gate
+    g(up, "checkout", "-q", "main"); g(up, "commit", "-q", "--allow-empty", "-m", "moved again")
+    g(whole, "remote", "set-url", "origin", url + "-gone")
+    h, n, gate = look(whole)                              # fetch fails: 0 behind is not known to be true
+    c22 = any(x.startswith("history: fetch failed") for x in h) and "G1=NOT_ASSESSED(history)" in gate
+    g(whole, "remote", "set-url", "origin", url)
+    g(up, "branch", "topic"); g(whole, "update-ref", "refs/remotes/origin/topic/old", "HEAD")
+    h, n, gate = look(whole)                              # one branch name clashes, the base came through
+    c23 = not any(x.startswith("history") for x in h) and any("fetch failed in part" in x for x in n)
+    ok = [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11, c12, c13, c14, c15, c16, c17, c18, c19, c20, c21, c22, c23]
     print(f"selftest: {len(ok)} checks, {ok.count(False)} failed")
     return 0 if all(ok) else 1
 
