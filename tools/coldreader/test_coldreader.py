@@ -22,6 +22,7 @@ runner: GPT; credit the return to whoever runs it
 needs: clone
 heads: explorative-math {SHA}
 rules: [C] copied from the named source; [R] recomputed by the runner; [NC] not checked
+blind: BLIND: open no other return on this order before yours is in
 steps:
 1. run the suite; expect 613 OK
 2. run the report; expect VALID
@@ -33,6 +34,7 @@ GOOD_RETURN = f"""RETURN, GPT, WO-T1, 2026-12-06
 runner: GPT
 model: GPT-6.2 (self-reported)
 heads: explorative-math {SHA}, shallow false
+blind: BLIND
 step 1: expected 613 OK · got 613 OK · MATCH
 step 2: expected VALID · got BLOCKED · BLOCKED
 not checked: other heads
@@ -306,6 +308,146 @@ class PartKeyedSteps(unittest.TestCase):
         for line in ("1: expected a break got nothing", "Step 2: expected x got nothing"):
             v = oc.check_return(self.BASE + line + "\n")
             self.assertTrue(any(x.startswith("STEP_VERDICT") for x in v), line)
+
+
+class BlindLine(unittest.TestCase):
+    """Every order and return says BLIND, or NOT BLIND with where and why (owner yes 2026-12-28)."""
+    O = "blind: BLIND: open no other return on this order before yours is in\n"
+    R = "blind: BLIND\n"
+
+    def order(self, line):
+        self.assertIn(self.O, GOOD_ORDER)
+        return oc.check_order(GOOD_ORDER.replace(self.O, line))
+
+    def ret(self, line):
+        self.assertIn(self.R, GOOD_RETURN)
+        return oc.check_return(GOOD_RETURN.replace(self.R, line))
+
+    def test_missing_line_is_flagged(self):
+        for v in (self.order(""), self.ret(""), self.order("blind:\n"), self.ret("blind:\n")):
+            self.assertEqual([x.split(":")[0] for x in v], ["FIELD_MISSING"])
+            self.assertIn("blind", v[0])
+
+    def test_a_step_result_is_not_a_reason(self):
+        for step in ("step 1: expected 5 · got 5 · MATCH", "1. expected five, got five",
+                     "**Step 2**: ran the suite", "R1 expected BLIND rows · got 3 · MATCH"):
+            for line in ("blind: NOT BLIND\n", "blind: VOID\n"):
+                v = self.ret(line + step + "\n")
+                self.assertTrue(any(x.startswith("BLIND_REASON") for x in v), (line, step))
+
+    def test_line_without_a_state_is_flagged(self):
+        for line in ("blind: yes\n", "blind: don't read the other return\n", "blind: n/a\n"):
+            for v in (self.order(line), self.ret(line)):
+                self.assertTrue(v and v[0].startswith("BLIND_STATE"), line)
+
+    def test_a_word_in_front_of_the_state_changes_it(self):
+        # Kimi WO-REVIEW1222 A2: "PARTLY BLIND" and "SEMI BLIND" passed as BLIND
+        for said in ("PARTLY BLIND: the cases are on the board", "SEMI BLIND", "SEMI-BLIND", "Mostly BLIND", "DOUBLE BLIND",
+                     "(PARTLY) BLIND", "**PARTLY BLIND**: x", "Kimi PARTLY BLIND", "UNBLIND", "NOT  BLIND: saw it"):
+            self.assert_state_fault(said)
+
+    def test_a_negation_other_than_not_blind_is_flagged(self):
+        # Claude, rerunning that break: these say the opposite of BLIND and passed as BLIND
+        for said in ("not BLIND", "ISN'T BLIND", "NOT REALLY BLIND", "NEVER BLIND", "HARDLY BLIND", "NON-BLIND",
+                     "S1 not BLIND: saw it"):
+            self.assert_state_fault(said)
+
+    def test_a_word_that_takes_the_state_back_is_flagged(self):
+        for said in ("BLIND mostly", "BLIND (partly)", "BLIND: partly", "BLIND, mostly", "BLIND-ish", "BLIND: not really"):
+            self.assert_state_fault(said)
+
+    def test_a_later_part_with_an_odd_state_is_flagged(self):
+        for said in ("S1 BLIND: search first \u00b7 S2 PARTLY BLIND: saw it", "S1 BLIND: why; PARTLY BLIND: saw it",
+                     "S1 BLIND: search first\n  S2 PARTLY BLIND: saw it", "S1 BLIND: search first\nS2 not BLIND: saw it",
+                     "S1 BLIND, S2 PARTLY BLIND", "S1 BLIND: why, S2 PARTLY BLIND: saw it",
+                     "S1 BLIND: why. S2 isn't BLIND: saw it"):
+            self.assert_state_fault(said)
+
+    def test_a_step_label_or_a_runner_may_come_first(self):
+        # the format's own example opens with a label, so "the first word must be a state" would refuse it
+        for said in ("S1 BLIND: search before you open the page \u00b7 S2-S5 NOT BLIND: they check that page",
+                     "steps 1 and 2 BLIND: search first \u00b7 the rest NOT BLIND: they check it", "**BLIND**: open nothing",
+                     "A BLIND: search first \u00b7 B and C NOT BLIND: the page is open", "BLIND (open no other return)",
+                     "Gemini NOT BLIND: saw it; Kimi and GPT BLIND", "BLIND to the other return", "BLIND - open no return",
+                     "S1 BLIND. S2 NOT BLIND: saw it", "BLIND: don't open it; stay BLIND to the other return",
+                     "BLIND: search first, S2 is open to all", "NOT BLIND: partly read the page first",
+                     "NOT BLIND: the log gave it away. S1 was BLIND until then"):
+            self.assertEqual(self.order(f"blind: {said}\n"), [], said)
+            self.assertEqual(self.ret(f"blind: {said}\n"), [], said)
+
+    def assert_state_fault(self, said):
+        for v in (self.order(f"blind: {said}\n"), self.ret(f"blind: {said}\n")):
+            self.assertTrue(v and v[0].startswith("BLIND_STATE"), (said, v))
+
+    def test_a_line_that_is_not_the_blind_line_is_not_a_reason(self):
+        # Gemini WO-REVIEW1222 A2, break 1: a part line or an unknown header passed as the reason
+        for state in ("NOT BLIND", "VOID", "S1 BLIND · S2 NOT BLIND"):
+            for after in ("A1 checked the suite", "A1 ran the check", "Scope: Part A, Part B", "  A1 checked code",
+                          "**Scope**: all of it", "  Scope: Part A", "A1 ran it\n  and it held",
+                           "\nThis paragraph follows."):
+                v = self.ret(f"blind: {state}\n{after}\n")
+                self.assertEqual([x.split(":")[0] for x in v], ["BLIND_REASON"], (state, after))
+
+    def test_a_state_word_inside_a_reason_is_only_a_word(self):
+        # Gemini WO-REVIEW1222 A2, break 2: these were refused, or their last words went unread
+        for line in ("blind: BLIND: do not mark VOID\n", "blind: BLIND: never write VOID here\n",
+                     "blind: BLIND: open nothing, VOID is for returns\n",
+                     "blind: NOT BLIND: the order states the counts. BLIND to any other return\n"):
+            self.assertEqual(self.order(line), [], line)
+            self.assertEqual(self.ret(line), [], line)
+
+    def test_an_unsettled_or_unfilled_line_is_flagged(self):
+        for line in ("blind: NOT BLIND? Actually BLIND, never mind\n", "blind: BLIND | NOT BLIND | VOID\n",
+                     "blind: BLIND, or NOT BLIND and what you saw first, or VOID and why\n",
+                     "blind: BLIND / NOT BLIND\n", "blind: open nothing, stay BLIND\n"):
+            for v in (self.order(line), self.ret(line)):
+                self.assertTrue(v and v[0].startswith("BLIND_STATE"), line)
+
+    def test_a_reason_counts_in_any_script(self):
+        for line in ("blind: NOT BLIND: 记忆\n", "blind: NOT BLIND: видел ответ\n"):
+            self.assertEqual(self.order(line), [], line)
+
+    def test_a_reason_may_wrap_under_the_line(self):
+        for line in ("blind: NOT BLIND:\n  the order gives the counts\n",
+                     "**blind:** S1 BLIND: search first\n"
+                     "   S2 to S5 NOT BLIND: they check the page,\n   and it is open\n",
+                     "blind: BLIND\nS2 NOT BLIND: read the first return after S1\n",
+                     "blind\nNOT BLIND: the order gives the counts\n"):
+            self.assertEqual(self.order(line), [], line)
+            self.assertEqual(self.ret(line), [], line)
+
+    def test_an_order_is_read_by_its_own_line_not_the_return_form_it_carries(self):
+        form = "return\n  blind: BLIND, or NOT BLIND and what you saw first, or VOID and why\n"
+        self.assertEqual(self.order("blind: BLIND: open no other return\n" + form), [])
+        self.assertEqual(self.order("blind     BLIND to the other family's return.\n          NOT BLIND to the page: "
+                                    "it gives the counts\n" + form), [])
+        self.assertEqual(self.order("blind: BLIND: open no other return\nblind: VOID, for a return\n"), [])
+        self.assertEqual(self.order("blind  readers come first\nblind: BLIND: open no other return\n"), [])
+        self.assertTrue(self.order(form)[0].startswith("BLIND_STATE"))
+
+    def test_not_blind_needs_a_reason(self):
+        for line in ("blind: NOT BLIND\n", "blind: NOT BLIND.\n",
+                     "blind: S1 NOT BLIND · S2 BLIND: search first\n",
+                     "blind: Gemini NOT BLIND; Kimi and GPT BLIND\n",
+                     "blind: BLIND. S2 NOT BLIND\n", "blind: S1 BLIND, S2 NOT BLIND\n",
+                     "blind: S1 BLIND and S2 NOT BLIND\n", "blind: S1 NOT BLIND and S2 BLIND\n",
+                     "blind: s1 BLIND · the rest NOT BLIND\n"):
+            for v in (self.order(line), self.ret(line)):
+                self.assertEqual([x.split(":")[0] for x in v], ["BLIND_REASON"], line)
+
+    def test_void_is_for_returns_and_needs_a_reason(self):
+        self.assertTrue(self.order("blind: VOID, not known\n")[0].startswith("BLIND_STATE"))
+        self.assertTrue(self.ret("blind: VOID\n")[0].startswith("BLIND_REASON"))
+        self.assertEqual(self.ret("blind: VOID, memory was on and can't be listed\n"), [])
+
+    def test_stated_lines_conform(self):
+        for line in ("blind: NOT BLIND: the order gives the author's own counts\n",
+                     "blind: S1 BLIND: search before the page · S2-S5 NOT BLIND: they check it\n",
+                     "blind: NOT BLIND: reason held until the round closes\n",
+                     "blind: S1 BLIND\n  S2 NOT BLIND: read the first return after S1\n"):
+            self.assertEqual(self.order(line), [], line)
+            self.assertEqual(self.ret(line), [], line)
+
 
 if __name__ == "__main__":
     unittest.main()

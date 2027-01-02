@@ -216,6 +216,8 @@ Where feasible, reproduction must be performed by a party other than the origina
 
 Use known-answer fixtures, negative controls, null cases, paired comparisons and boundary-condition tests where applicable.
 
+A check counts toward a finding once someone has planted an error it should catch and seen it fail; `dispatch/WORK_ORDER_FORMAT.md`, "A check counts once it has failed", says how and what the return records.
+
 Record commands, inputs, environment, outputs and resulting artifacts.
 
 Distinguish:
