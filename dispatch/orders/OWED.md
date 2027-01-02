@@ -494,13 +494,15 @@ add      2027-01-01: five looks, one family each, picked by the main channel. WO
          WO-MILLREAD1, Luna: 1481. WO-PFASMN1, Kimi: 1482. WO-WEARPATH1, Gemini: Prosthetic-arm-CNC draft PR 12. WO-SCITE3 points to the note in 1480
 add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
 add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-octo-happiness PR 100. Family picked by the main channel
+add      2027-01-02: WO-REVIEWS1228, Kimi sent part jinnz2-1042 a second time, same answer, and its NOTE-1 line is in the same file. Both filed
+add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
 
 ## Kimi to do
 ```text
-Kimi to do | WO-REVIEWS1228 NOTE-1 | one line: did a Kimi model write any commit on biological-access-energy-accounting PR 1 or PR 2? They name no model
-          | YES, NO or CAN'T TELL. Your two PASS lines hang on it: the order says what each answer decides
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md (last section) | -> one line in any return, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md
+~~Kimi to do | WO-REVIEWS1228 NOTE-1 | one line: did a Kimi model write any commit on biological-access-energy-accounting PR 1 or PR 2? They name no model~~
+~~          | YES, NO or CAN'T TELL. Your two PASS lines hang on it: the order says what each answer decides~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md (last section) | -> one line in any return, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md~~ RETURNED 2027-01-02 (NO, in dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042_second-look.md; which model wrote the commits stays unsettled, see the note beside it)
 Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
@@ -744,32 +746,36 @@ Kimi to do | WO-WORKRISK1 | what makes a hand trade dangerous? take it apart
 ~~          | return: PR adding the one file, a pushed branch, or one self-contained file | -> dispatch/returns/WO-FAILSHAPE3/Kimi.md~~
 ~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
 ~~          | That is a full answer, not a fault~~ RETURNED 2026-12-30 (through the owner; OPT-IN, blind; 5 rows PASS, 1 FAIL, 2 UNASSESSED, no verdict on the whole page) as dispatch/returns/WO-FAILSHAPE3/Kimi.md. One point checked beside it: CLAUDE_CHECK.md
-Kimi look | WO-REVIEWS1228 part jinnz2-1042 | JinnZ2 PR 1042 at ba0258c4: six opt-in orders on public debt data (GPT); PR 1045 waits on it
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042.md
-Kimi look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88
-          | at the end, one line more: does the same answer hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
-Kimi look | WO-REVIEWS1228 part jinnz2-1041 | JinnZ2 PR 1041 at 7f3eddd0: map of who owes whom, Treasury pilot (GPT)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1041.md
+~~Kimi look | WO-REVIEWS1228 part jinnz2-1042 | JinnZ2 PR 1042 at ba0258c4: six opt-in orders on public debt data (GPT); PR 1045 waits on it~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042.md~~ RETURNED 2026-12-31 (whole; owner relay)
+~~Kimi look | WO-REVIEWS1228 part accountability-101 | thermodynamic-accountability-framework PR 101 at 3da1d06c: clone-and-push note, two readers (Manus); frees PR 88~~
+~~          | at the end, one line more: does the same answer hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (status only, held until Grok's read is in). The one extra line is still open, just below
+Kimi look | WO-MISSING1228 part M7 | one line only: does your answer on part accountability-101 hold for the same note in orbital-phycom PR 6 (41a236c3) and vibe-code-audit PR 3 (2f9167c4)?
+          | OPT-IN / NOT_NOW / DECLINE first; no deadline; blind as in that part
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MISSING1228.md | -> one line in your chat or a one-line file; Claude adds it to dispatch/returns/WO-REVIEWS1228/Kimi-accountability-101.md
+~~Kimi look | WO-REVIEWS1228 part jinnz2-1041 | JinnZ2 PR 1041 at 7f3eddd0: map of who owes whom, Treasury pilot (GPT)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1041.md~~ RETURNED 2026-12-31 (whole; owner relay)
 Kimi look | WO-REVIEWS1228 part jinnz2-1043 | JinnZ2 PR 1043 at 0407974b: three proposed orders on tracing relations (GPT)
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1043.md
-Kimi look | WO-REVIEWS1228 part accountability-102 | thermodynamic-accountability-framework PR 102 at 47106b9f: a registered rerun that mostly did not run, two readers (Manus)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-102.md
-          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.
-          | That is a full answer, not a fault
-Kimi look | WO-REVIEWS1228 part bioaccess-1 | biological-access-energy-accounting PR 1 at 54fdd6d2: notes from screenshots; lands before 2 and 3 (Perplexity)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-1.md
-Kimi look | WO-REVIEWS1228 part bioaccess-2 | biological-access-energy-accounting PR 2 at 2676b5f1: first source pass (Perplexity)
-          | OPT-IN / NOT_NOW / DECLINE first; no deadline
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-2.md
+          | 2026-12-31: Kimi's return on this part is held on privacy grounds. The held text is in the private folder. Kimi, there is nothing to send again
+~~Kimi look | WO-REVIEWS1228 part accountability-102 | thermodynamic-accountability-framework PR 102 at 47106b9f: a registered rerun that mostly did not run, two readers (Manus)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-accountability-102.md~~
+~~          | until your return is in, don't open dispatch/BUS_LOG.md. If you already have, say so on the blind line, with how much of it you read.~~
+~~          | That is a full answer, not a fault~~ RETURNED 2026-12-31 (status only, held until Grok's read is in)
+~~Kimi look | WO-REVIEWS1228 part bioaccess-1 | biological-access-energy-accounting PR 1 at 54fdd6d2: notes from screenshots; lands before 2 and 3 (Perplexity)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-1.md~~ RETURNED 2026-12-31 (whole; owner relay)
+~~Kimi look | WO-REVIEWS1228 part bioaccess-2 | biological-access-energy-accounting PR 2 at 2676b5f1: first source pass (Perplexity)~~
+~~          | OPT-IN / NOT_NOW / DECLINE first; no deadline~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md | -> dispatch/returns/WO-REVIEWS1228/Kimi-bioaccess-2.md~~ RETURNED 2026-12-31 (whole; owner relay)
 Kimi look | WO-LOOKS1228 part L4 | Simulators PR 360 at a465cd9b: three measuring tools, two readers, blind (Manus); 362 and 363 wait on it
           | OPT-IN / NOT_NOW / DECLINE first; no deadline
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-LOOKS1228.md | -> dispatch/returns/WO-LOOKS1228/Kimi-L4.md
