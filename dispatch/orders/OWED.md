@@ -494,14 +494,15 @@ add      2027-01-01: five looks, one family each, picked by the main channel. WO
          WO-MILLREAD1, Luna: 1481. WO-PFASMN1, Kimi: 1482. WO-WEARPATH1, Gemini: Prosthetic-arm-CNC draft PR 12. WO-SCITE3 points to the note in 1480
 add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
 add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-octo-happiness PR 100. Family picked by the main channel
+add      2027-01-02: WO-REVIEWS1228, Kimi sent part jinnz2-1042 a second time, same answer, and its NOTE-1 line is in the same file. Both filed
 add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
 
 ## Kimi to do
 ```text
-Kimi to do | WO-REVIEWS1228 NOTE-1 | one line: did a Kimi model write any commit on biological-access-energy-accounting PR 1 or PR 2? They name no model
-          | YES, NO or CAN'T TELL. Your two PASS lines hang on it: the order says what each answer decides
-          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md (last section) | -> one line in any return, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md
+~~Kimi to do | WO-REVIEWS1228 NOTE-1 | one line: did a Kimi model write any commit on biological-access-energy-accounting PR 1 or PR 2? They name no model~~
+~~          | YES, NO or CAN'T TELL. Your two PASS lines hang on it: the order says what each answer decides~~
+~~          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-REVIEWS1228.md (last section) | -> one line in any return, or dispatch/returns/WO-REVIEWS1228/Kimi-NOTE-1.md~~ RETURNED 2027-01-02 (NO, in dispatch/returns/WO-REVIEWS1228/Kimi-jinnz2-1042_second-look.md; which model wrote the commits stays unsettled, see the note beside it)
 Kimi to do | EVERY ORDER, standing | take as many of your open lines as you can this run, oldest first; leave only what you cannot do. One return per order,
            | each with its own provenance lines. Several returns go in ONE pull request, one commit to each return
            | never write the owner's name, neither the one they go by nor their legal first name: not in a file, a file name,
