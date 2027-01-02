@@ -19,8 +19,26 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          set +e
+          # A branch behind main can still carry a tool without --holds-file.
+          H=(); grep -q -- '--holds-file' tools/agent_preflight.py && H=(--holds-file "$RUNNER_TEMP/holds.txt")
           python3 -I tools/agent_preflight.py . \
             --base "${{ github.base_ref }}" \
             --branch "${{ github.head_ref }}" \
             --id-regex "${ID_REGEX:-}" \
-            --id-assign-regex "${ID_ASSIGN_REGEX:-}"
+            --id-assign-regex "${ID_ASSIGN_REGEX:-}" \
+            "${H[@]}" > "$RUNNER_TEMP/preflight.out" 2>&1
+          rc=$?
+          # File names in the text can't pass as commands to the runner.
+          k=$(python3 -c 'import secrets; print(secrets.token_hex(16))')
+          echo "::stop-commands::$k"; cat "$RUNNER_TEMP/preflight.out"; echo "::$k::"
+          # Same text on the check page: the reasons used to be in the raw log only.
+          { echo '``````text'; cat "$RUNNER_TEMP/preflight.out"; echo '``````'; } >> "$GITHUB_STEP_SUMMARY"
+          # One error mark for each real HOLD reason, none for notes. The tool writes that list itself.
+          if [ -s "$RUNNER_TEMP/holds.txt" ]; then
+            sed 's/^/::error title=preflight HOLD::/' "$RUNNER_TEMP/holds.txt"
+          elif [ "$rc" -ne 0 ]; then
+            [ "$rc" -eq 1 ] && t="preflight HOLD" || t="preflight could not run"
+            echo "::error title=$t::exit code $rc, the text is on this page"
+          fi
+          exit $rc

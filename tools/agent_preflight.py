@@ -1433,6 +1433,11 @@ def selftest():
     return 0 if all(ok) else 1
 
 
+def _one_line(text):
+    """A reason as one line of a GitHub workflow message: file and branch names in it can't start a new command."""
+    return text.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--selftest"]:
         sys.exit(selftest())
@@ -1443,6 +1448,7 @@ if __name__ == "__main__":
     p.add_argument("--assignment-declarations", default="ASSIGNMENT_DECLARATIONS.json",
                    help="BASE-pinned declaration interface path; does not create a declaration")
     p.add_argument("--assignment-json", metavar="FILE", help="write full declared assignment assessment JSON")
+    p.add_argument("--holds-file", metavar="FILE", help="write the HOLD reasons only, one per line, no notes (for CI marks)")
     a = p.parse_args()
     try:
         holds, notes = check(a.repo, a.base, a.remote, a.id_regex or None, not a.no_fetch, a.branch,
@@ -1450,6 +1456,9 @@ if __name__ == "__main__":
                              assignment_json=a.assignment_json)
     except (RuntimeError, OSError) as e:
         print("ERROR", e); sys.exit(2)
+    if a.holds_file:
+        with open(a.holds_file, "w", encoding="utf-8") as f:
+            f.writelines(_one_line(x) + "\n" for x in holds)
     print("HOLD" if holds else "PASS")
     for x in holds + notes:
         print(" -", x)
