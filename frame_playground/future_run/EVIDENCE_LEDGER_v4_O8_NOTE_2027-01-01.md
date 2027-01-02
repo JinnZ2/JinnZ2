@@ -318,5 +318,281 @@ unmeasured variable (void). O9's scope stands: the vehicle's thermal contributio
 no-repair zone, the permanent damage modes. The survival term is conditional on the
 person's skill and knowledge, not on the vehicle.
 
+## 11. What matters most to evaluate (2027-01-01)
+
+PROPOSED. Two terms of O9 come first, and both belong to the person in the vehicle, not
+to the vehicle:
+
+- Gap 1: the skill to repair the vehicle where it stands.
+- Gap 2: the ability and skill to keep their own body heat once the vehicle no longer
+  provides it.
+
+Neither term has a dataset in anything read in this note or in the section 12 search:
+both stay void.
+
+OPEN, PROPOSED: the two gaps are coupled. When a fuel failure stops the engine, the cab
+heat ends, and the repair moves the person outside into the same cold. So the quantity to
+measure is the time the repair takes against how long hands and core last. Both sides are
+unmeasured (VOID).
+
+## 12. Cold-soak search (2027-01-01)
+
+What was searched: cold-soak EV range and stationary-cabin data, primary
+sources, read at source. What was not searched: diesel semi idle fuel burn,
+human cold-navigation skill studies, field repair skill studies. Voids below.
+
+12.1 MotorTrend long-term Lucid Air Grand Touring Performance, cold-soak
+range test (published Feb 2023, read at source 2027-01-01).
+OBSERVED:
+- Overnight cold soak unplugged: 100 percent charge, driveway, temperature
+  fell from 32 F to an overnight low of 3 F (about -16 C). Drive day never
+  exceeded 12 F (about -11 C).
+- Morning: battery still indicated full, but the range estimate dropped from
+  446 to 408 mi with a "Energy limited due to cold temperature" warning.
+- Result: 282 mi at a constant 70 mph, finishing with 3 percent remaining;
+  the car cut power below 55 mph within a mile of the "power reduced due to
+  low battery" alarm, at a displayed 5 percent charge and 13 mi of range.
+- Cabin heat: climate set to 72 F, cabin measured 50 F after 15 minutes,
+  48 F after 30 minutes; set point raised to 80 F, cabin leveled at 67 F.
+  The car withheld heat at the cold edge.
+- Range estimate error: indicated remaining range overpromised by at least
+  38 percent for the entire drive; 50 percent of the battery covered 140 mi
+  while the car claimed the other 50 percent would deliver 202 mi.
+DERIVED:
+- 282 mi against the car's 446-mile EPA combined range = 0.63 of EPA, from a
+  cold-soak start, the first measured EPA-basis cold-soak point found. It
+  coincides with the bottom of the O8 warm-start band (0.63-0.84).
+- 282 mi against MotorTrend's own same-protocol 70 mph warm baseline of
+  347 mi (56 F, summer tires) = 0.81.
+Grid-down relevance, OBSERVED at the cold edge of one US-sold car: the
+vehicle's homeostasis delivery is throttled (72 F set, 50 F delivered), its
+self-report of remaining energy is wrong by 38 percent or more, and it stops
+moving at a displayed 5 percent, not at zero.
+
+12.2 Transport Canada ecoTECHNOLOGY for Vehicles, EVS26 paper (2012, read at
+source 2027-01-01). Three BEVs, chassis dynamometer, work supporting SAE
+J1634. OBSERVED:
+- At -7 C, BEV driving range fell about 20 percent versus 20 C.
+- At -7 C, maximum cabin heating cut range a further about 25 percent.
+- At -18 C / -20 C with maximum cabin heating, range was reduced 55-60
+  percent versus no auxiliary load at 20 C.
+Denominator caution: the baseline is 20 C with no auxiliary load, not the
+EPA label; no per-car EPA conversion is possible from the paper (void). This
+is the coldest controlled cold test with maximum cabin heat found.
+
+12.3 US DOE program record, "Impact of Cold Ambient Temperatures and Extreme
+Conditions on Electric Vehicles" (Sep 2024, Argonne testing, read at source
+2027-01-01). This record contains the closest measured term to the O9
+stationary-homeostasis question. OBSERVED:
+- Dynamometer testing 0 F to 95 F per SAE J1634. At 20 F, BEV range
+  decreased 41 percent (vs 10 percent for an ICEV).
+- Stationary cabin maintenance, BEV with 60 kWh usable battery: 72 F cabin
+  held for 27 hours at 20 F outside; about 15 hours at 0 F. Equivalent to
+  losing 8-10 miles of range per hour at 20 F, 9-12 miles per hour at 0 F.
+- Stationary cabin maintenance, ICEV: a typical idling gasoline vehicle
+  loses about 6 miles of range per hour at 20 F and holds cabin temperature
+  for over two days from a full 16-gallon tank. No ICEV data at 0 F.
+- Real-world corroboration quoted inside the record: 1.6 kW draw holding a
+  65 F cabin at 15 F ambient with resistance heating (Car and Driver,
+  January 2022, cited as primary within the record).
+DERIVED: the stopped vehicle's homeostasis duration is measured, for a
+passenger BEV, at 0 F and 20 F; below -18 C it is void. The ICEV anchor is a
+16-gallon passenger car; a loaded semi with its larger fuel tank
+would scale differently, and semi idle fuel burn was not searched (void).
+
+12.4 Green NCAP winter tests (21 EVs, published December 2025, read at
+source 2027-01-01). Laboratory, 23 km mixed cycle, three states: 23 C warm;
+-7 C after sitting out overnight (cold start); -7 C after pre-heating while
+plugged in. OBSERVED per-model consumption and range tables are at the
+source; examples of cold-start range versus the same car at 23 C:
+- Mercedes CLA EQ 250+: 722 km warm, 379 km cold start, 484 km preheated.
+- Tesla Model Y: 481 km warm, 232 km cold start, 333 km preheated.
+- Kia EV4: 586 km warm, 345 km cold start, 422 km preheated.
+- Citroen e-C3: 279 km warm, 134 km cold start, 183 km preheated.
+DERIVED: cold-soak-start fraction of the same car's 23 C lab range, all 21
+cars: 0.43 (Mercedes EQE 350+) to 0.73 (BYD Sealion 7), mean about 0.56.
+Denominator is the same-car 23 C lab range, not the EPA label, so these are
+not comparable to the 0.63-0.84 EPA-basis band above. Note for the cold-soak
+family: at only -7 C with cabin heat to 23 C, cold-start fractions already
+bracket 0.51.
+
+12.5 Alaska Energy Authority, EV cold weather data collection (March 2024,
+read at source 2027-01-01). Real winter fleet data, Anchorage, average
+winter temperature 26 F. OBSERVED:
+- 2023 Lucid Air Pure AWD: rated 4.4 mi/kWh, achieved an average of
+  2.3 mi/kWh across the winter months.
+- Fleet winter average 2.90 mi/kWh across the Teslas logged.
+- Vehicles did not report energy lost to cold soaking or phantom drain; the
+  gap between vehicle-reported use and metered energy delivered is measured
+  in the presentation.
+Caution in the source itself: data based on vehicle estimates plus metered
+charging, not instrumented driving.
+
+12.6 What was not found. No measured cold-soak range data below -20 C on any
+usable denominator (void); the El Prix 2026 numbers are warm-start runs. No
+dataset for a person's field repair skill at cold (Gap 1, void). No
+dataset for unaided human homeostasis skill contingent on vehicle failure
+(Gap 2, void). CATL announced a test rig able to reproduce -50 C and wind;
+that is a capability announcement, not published range data (not evidence).
+
+12.7 Applied to the ledger, 2027-01-01:
+
+1. S1 gains one dated line: the first measured EPA-basis cold-soak point is
+   0.63 (Lucid Air GT Performance, overnight unplug soak at 3 F, day max
+   12 F, 282 of 446 mi). 0.51 remains below every measured EPA-basis point,
+   warm-start or cold-soak; kept as floor.
+2. O9 stays OPEN. It now holds: one measured EPA-basis cold-soak point
+   (0.63), a measured stationary-cabin term for passenger vehicles (27 h at
+   20 F, about 15 h at 0 F, 60 kWh BEV; ICEV over two days on 16 gal at
+   20 F), and two named voids for the person's skill terms (Gaps 1 and 2,
+   section 11). Nothing measures the semi case directly.
+3. The two gaps of section 11 stay the two open terms of O9. Nothing read here
+   reduces them.
+
+Sources read at source for section 12, 2027-01-01:
+
+- MotorTrend:
+  https://www.motortrend.com/reviews/2022-lucid-air-grand-touring-performance-yearlong-review-update-1-cold-weather-range-test
+- Transport Canada (EVS26 paper):
+  https://tc.canada.ca/en/programs/ecotechnology-vehicles-program/technical-papers/impact-driving-cycle-climate-electrical-consumption-range-fully-electric-passenger-vehicles
+- US DOE program record (Argonne):
+  https://www.energy.gov/sites/default/files/2024-10/Impact_of_Cold_Ambient_Temperature_on_BEV_Performance_v15_TechEditFinal_12Sep2024__0.pdf
+- Green NCAP:
+  https://www.greenncap.com/press-releases/driving-home-for-christmas-green-ncap-tests-reveal-how-cold-weather-cuts-ev-range-and-the-simple-habit-that-will-make-your-life-easier/
+- Alaska Energy Authority:
+  https://www.akenergyauthority.org/Portals/0/What%20We%20Do/Renewable%20Energy%20and%20Energy%20Efficiency/Electric%20Vehicles/AKEVWG/2024.03.22%20EV%20Cold%20Weather%20Data%20Collection%20and%20Results%20Presentation.pdf
+
+## 13. Semi idle fuel burn at deep cold (2027-01-01)
+
+Scope: the O9 term for a stopped or holding semi: how much fuel per hour the engine
+burns to keep the cab's thermal environment running in cold, and what that implies for
+how long a tank of fuel holds heat.
+
+13.1 Coldest measured idle data found: Rutgers/NJDOT study
+(FHWA-NJ-2006-014, read at source 2027-01-01). Five trucks, dynamometer,
+three ambient temperatures, two idle speeds, heater operation. OBSERVED:
+
+- 600 rpm: 0 F = 0.53 gal/hr; 65 F = 0.46 gal/hr; 90 F = 0.57 gal/hr.
+- 1200 rpm: 0 F = 1.16 gal/hr; 65 F = 1.07 gal/hr; 90 F = 1.37 gal/hr.
+- Average across all trucks and temperatures: 0.52 gal/hr at 600 rpm,
+  1.20 gal/hr at 1200 rpm.
+
+Reading, DERIVED: at 0 F the low-idle burn is 0.07 gal/hr above the 65 F
+value - about 15 percent. Cabin heat at low idle rides on waste heat; the
+cold penalty at low idle is small. The large cold effect is idle SPEED:
+fast idle at 0 F burns 2.2 times the low-idle rate.
+
+13.2 Real-world fleet idle rates (Frey and Kuo, Journal of the Air and
+Waste Management Association 2009, read at source 2027-01-01). In-use
+trucks, portable emission measurement. OBSERVED:
+
+- Fleet A: mean 0.55 gal/hr at about 601 rpm; 95 percent range
+  0.40-0.63 gal/hr.
+- Fleet B: mean 0.51 gal/hr at about 690 rpm; 95 percent range
+  0.25-1.00 gal/hr.
+- Average fuel use varied 0.47-0.65 gal/hr (Fleet A) and 0.46-0.58
+  (Fleet B) across temperatures.
+- At moderate to low temperature, the base-engine fuel rate at 600 rpm was
+  relatively insensitive to ambient temperature (Fleet A); Fleet B showed
+  highest rates at temperature extremes.
+- APU fuel use 0.24-0.41 gal/hr.
+
+13.3 Environmental-chamber extended idle (EPA/TTI data used in EPA's
+MOVES extended-idle rates, presented 2017, read at source 2027-01-01).
+Fifteen tractors, model years 2005-2012, soaked overnight 12 hours with
+no preconditioning, idled until emissions stabilized; cold condition
+30 F with the heating system on. OBSERVED: EPA adopted a single
+stabilized extended-idle CO2 rate of 7,151 g/hr for all 2007+ trucks,
+with no cold/hot split. Two of the cold tests ran above 1,000 rpm because
+the engine's cold ambient protection strategy raised idle speed by itself.
+DERIVED: 7,151 g CO2/hr at about 10,180 g CO2 per gallon of diesel is
+about 0.70 gal/hr, stabilized, chamber-cold with heater.
+
+13.4 Standard planning rates, for scale (primary government sources, read
+at source). OBSERVED:
+
+- EPA/NHTSA heavy-duty Phase 2 rule: main-engine idle adopted at 0.8
+  gal/hr (ACEEE argued 0.47).
+- DOE Alternative Fuels Data Center: idling 0.6-1.5 gal/hr depending on
+  load; diesel-fired heater (heat only) 0.04-0.08 gal/hr; APU 0.2-0.5.
+- Argonne ANL/ESD-43: about 1 gal/hr with HVAC operating, 5 bhp load at
+  1,000 rpm (TMC 1995), about 128,500 Btu/h.
+- Argonne idling worksheet: tractor-semitrailer, class 8: 0.64 gal/hr no
+  load, 1.15 gal/hr with load (TMC).
+- Argonne lists the three winter reasons drivers idle: heat or cool the
+  cab, keep the fuel warm, keep the engine warm for restart.
+
+13.5 Manufacturer cold-idle behavior and the damage terms (read at
+source). OBSERVED:
+
+- PACCAR MX-13 maintenance recommendations: prolonged low idle rpm, high
+  idle time at low ambient temperatures, and low coolant temperature can
+  damage the engine and aftertreatment. If a truck must be idled in cold
+  ambient, raise engine speed to 1,000 rpm until the cab is warm and
+  coolant reaches at least 150 F, then reduce to 850 rpm; extended idling
+  in extreme cold may require more than 850 rpm.
+- Cummins (via ORNL owner's-manual summary): ECM raises low idle from
+  700 to as high as 875 rpm when coolant is below 158 F.
+- Navistar 13L: cold ambient protection raises low idle from 600 to as
+  high as 1,000 rpm.
+- Navistar manual: 3 to 5.5 liters (0.75 to 1.5 gallons) of fuel per hour
+  at idle.
+
+Note on O9's damage modes: at deep cold the engine control
+itself forces fast idle (roughly doubling fuel burn, 13.1), and the
+manufacturer-documented engine and aftertreatment damage at cold comes
+from prolonged LOW idle with low coolant temperature - the cold edge
+punishes both stopping and idling too low.
+
+13.6 Homeostasis duration, DERIVED (tank sizes are examples;
+rates are the measured ones above). Hours of engine idle heat per full
+tank = tank gallons divided by gal/hr:
+
+- 150 gal: 283 h (about 11.8 days) at 0.53; 129 h (5.4 days) at 1.16.
+- 200 gal: 377 h (about 15.7 days) at 0.53; 172 h (7.2 days) at 1.16.
+- 300 gal: 566 h (about 23.6 days) at 0.53; 259 h (10.8 days) at 1.16.
+- Diesel-fired bunk heater, heat only, 0.04-0.08 gal/hr: 200 gal holds
+  2,500-5,000 h, about three to seven months.
+
+Against the passenger-BEV term in section 12.3 (60 kWh held a 72 F cabin
+about 15 h at 0 F): the semi's engine-idle heat reservoir is roughly 25
+to 100 times longer per tank, and the bunk heater's is far longer still.
+The semi's stationary homeostasis at deep cold is fuel-limited, not
+heat-limited - waste heat at idle exceeds cabin demand, which is why the
+measured cold penalty at low idle is only about 15 percent (13.1).
+
+13.7 Voids. No measured idle fuel rate below 0 F (about -18 C) was found;
+at -30 C the rate is void. Tank size, idle rpm strategy and bunk-heater fit
+differ from truck to truck and are not assumed. Semi battery and parasitic
+drain at deep cold, diesel gelling and DEF freezing rates at sustained
+deep cold were not searched this pass. The 15 percent low-idle cold
+penalty is measured at 0 F; extrapolating it to -30 C is not supported by
+anything read here.
+
+13.8 Applied to the ledger, 2027-01-01: O9 gains the semi idle term -
+measured 0.46-0.57 gal/hr low idle across 0-90 F, 1.16 gal/hr fast idle
+at 0 F, engine idle heat duration in days per tank, bunk-heater duration
+in months. O9 stays open; below 0 F and the two skill gaps
+(sections 11, 12.6) remain the open terms.
+
+Sources read at source for section 13, 2027-01-01:
+
+- Rutgers/NJDOT:
+  https://www.nj.gov/transportation/business/research/reports/FHWA-NJ-2006-014.pdf
+- Frey and Kuo, JAWMA 2009:
+  https://www.tandfonline.com/doi/full/10.3155/1047-3289.59.7.857
+- EPA/TTI extended idle and APU rates:
+  https://www.epa.gov/sites/default/files/2017-01/documents/emission-rates-extended-idle-aux-power-units.pdf
+- DOE AFDC, long-haul truck idling:
+  https://afdc.energy.gov/files/u/publication/hdv_idling_2015
+- Argonne ANL/ESD-43:
+  https://www.osti.gov/servlets/purl/771201
+- Argonne idling worksheet:
+  https://www.anl.gov/sites/www/files/2018-02/idling_worksheet.pdf
+- PACCAR MX-13 maintenance recommendations:
+  https://partsandservice.peterbilt.com/img/pb/guides/MX_Maintenance_Recommendations_Paccar_MX_Engine.pdf
+- ORNL summary of OEM idling recommendations:
+  https://info.ornl.gov/sites/publications/files/pub61263.pdf
+
 Agent: Perplexity Computer (GLM 5.3, self-report), thread bdf3cfc9-8790-4583-8de1-84ebe16b438a
-Sections 9 and 10 in this wording: Claude (Anthropic family, self-report), 2027-01-01
+Sections 9 to 11 in this wording, and small wording changes in 12 and 13: Claude (Anthropic family, self-report), 2027-01-01
