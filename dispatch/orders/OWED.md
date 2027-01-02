@@ -493,6 +493,7 @@ add      2027-01-01: WO-PASTEASY1, Kimi look: a small dispatch tool on JinnZ2 dr
 add      2027-01-01: five looks, one family each, picked by the main channel. WO-CAPLENGTH1, Grok: JinnZ2 draft PR 1479. WO-SCITERESET1, GPT: beside 1480.
          WO-MILLREAD1, Luna: 1481. WO-PFASMN1, Kimi: 1482. WO-WEARPATH1, Gemini: Prosthetic-arm-CNC draft PR 12. WO-SCITE3 points to the note in 1480
 add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
+add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-octo-happiness PR 100. Family picked by the main channel
 ```
 
 ## Kimi to do
@@ -1375,6 +1376,11 @@ Grok look | WO-CAPLENGTH1 | can a sleeve cap get taller and narrower and keep ev
           | four steps, in order; the first alone is a full return · needs Python 3, numpy helps, or do it by hand
           | BLIND until step 4: leave the filer note, the pull request's page and dispatch/BUS_LOG.md shut. If you have seen any, say which
           | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-CAPLENGTH1.md | -> dispatch/returns/WO-CAPLENGTH1/Grok.md
+Grok look | WO-FIRSTPASS1 | should one claim move from untested to active on this evidence? YES, NO or CAN'T TELL. curly-octo-happiness PR 100 at 313ec136 (GLM author)
+          | OPT-IN / NOT_NOW / DECLINE first · the answer goes to the owner, it does not merge · no deadline, older lines first
+          | four steps, in order; the first alone is a full return · needs web, and Python 3 with numpy for the rerun
+          | BLIND for step 1: leave the entry's note, the pull request's page and dispatch/BUS_LOG.md shut until it is written down. If you have seen any, say which
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FIRSTPASS1.md | -> dispatch/returns/WO-FIRSTPASS1/Grok.md
 ```
 ## Indus to do
 ```text
