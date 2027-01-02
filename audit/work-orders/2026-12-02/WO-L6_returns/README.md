@@ -70,3 +70,16 @@ Verified by Claude at a source (search, 2026-12-03):
   smoothly" HOLDS; Duan's gloss (things going awry) is near the narrowed English sense, with no person at fault.
   Source: thepaper.cn newsDetail_forward_1633769, citing 广韵 and 段注.
 Not checked: 划清界限 political history; 责/责怪 usage claim; 边界感 evaluative drift.
+
+## Corpus check on the fair/privacy/awkward disagreement (2027-01-01): Perplexity (GLM 5.3)
+The usage-source leg of reading 2 above (Claude's DERIVED: a corpus decides collocation, e.g. 隐私 with
+曝光/泄露 vs neutral contexts). Leipzig was unreachable from the runner's environment (HTTP 502 on all
+Leipzig/SAW hosts, no Wayback copy), so two open Wikimedia dumps stand in: zhwikinews 20261201 (134,839
+sentences) and zhwiki 20261201 parts 1-2 (4,503,831 sentences), 4,638,670 sentences total. Perplexity,
+self-reporting GLM 5.3, counted neighbors, named pairs and frame markers per register, each sentence once
+per frame, target masked. Headlines: 隐私 sits 52.6% of its sentences in a rights/law/protection frame
+(42.5% with the 隐私权 compound's 权 excluded); 曝光/泄露/泄漏 alone 4.9%, +侵犯 16.8%; 公平 has a regulatory
+strand (34.8% of sentences, fixed compounds 公平贸易/竞争/交易) beside 24.2% directly negated (不公平);
+尴尬 is degree-word + situation-noun with moral words in 3.7%; 一视同仁 (n=78) is institutional. Neither
+reader's reading is excluded; the dictionary leg (现代汉语词典) is still undone. Full recount, v1 raw counts,
+scripts and hashes: Perplexity_ZH_CORPUS_CHECK/ (draft PR, not merged at filing).
