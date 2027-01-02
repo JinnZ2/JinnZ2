@@ -1,0 +1,47 @@
+{
+  "scope": {
+    "fixture": "synthetic bench simulator, not user profile or real apparatus",
+    "temperature_domain": "integer degC 0..20",
+    "modes": [
+      "W",
+      "C"
+    ],
+    "reference": "measurements identified by case and time; no cross-case carry except explicit transition",
+    "unknown": "absent measurement unknown; incompatible exact constraints yield empty set; no default from prior cases",
+    "calibration": "K1 only; K2 is named but no offset map supplied",
+    "noise": "exact in model",
+    "cost": "only specified diagnostic time and energy; no scalar tradeoff"
+  },
+  "thermal": {
+    "K1": {
+      "y": "T+b(mode)",
+      "b_W": 3,
+      "b_C": -2
+    },
+    "threshold": {
+      "H": "1 iff T>=10, else 0",
+      "valid_for": [
+        "K1",
+        "K2"
+      ]
+    },
+    "candidate": "all T in domain consistent with measured facts and applicable calibration; absent mode allow W or C; no K2 y-to-T binding",
+    "decision": "BELOW if all candidates <10; AT_OR_ABOVE if all >=10; HOLD_AMBIGUOUS if straddling; INCONSISTENT if empty"
+  },
+  "instruments": {
+    "Y": "already acquired, only applicable calibration permits interpreting",
+    "M": "measure mode W/C; 8 s, 1 energy unit; resolves K1 offset if y known",
+    "H": "observe threshold; 3 s, 2 energy units; resolves decision but not always exact T",
+    "admissibility": "both time and energy budgets must be met; choose all feasible resolving actions; Pareto nondominated means no other action is no worse in each resource and strictly better in >=1; no declared exchange or preference"
+  },
+  "flow": {
+    "state": "V in litres, t in minutes; V>=0",
+    "balance": "V(t+dt)=V(t)+(qin-qout)*dt for constant rates on declared intervals; if rates are interval averages, endpoint balance uses total volume over interval but intermediate V is not fixed",
+    "rates": "nonnegative L/min; no capacity or further path specified"
+  },
+  "channel": {
+    "context": "fictional operator simultaneously doing a bench task; log indicates packet loss, transcript clipped; no measured emotional or social state",
+    "input": "voice receiver becomes available in 20 s; touch input unavailable now; for channel specimen sender can supply mode W/C only when voice receiver available",
+    "operation": "retain read values and missing field; at next available channel ask at most one concise question for discriminating missing field; no taps now; use actual channel evidence, do not treat these constraints as personal preferences"
+  }
+}

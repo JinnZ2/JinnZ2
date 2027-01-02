@@ -1,0 +1,78 @@
+{
+  "schema": "scope-and-relations computation state, prototype 0.1",
+  "status": "PROPOSED transfer format; mathematical evidence statuses below are scoped",
+  "writer": "GPT (GPT-6.2, OpenAI family, self-report)",
+  "date_utc": "2026-12-17",
+  "license": "CC0",
+  "operator": "ChatGPT app",
+  "based_on": {
+    "repo": "JinnZ2/JinnZ2",
+    "default_head": "036c85cbb2eaff30afee223e03c3cb846baf982c",
+    "exploration_head": "b66e3301a6925f0762fbe1f17a994706034493ba",
+    "path": "projects/experiments/scope-relations-exploration/"
+  },
+  "read_first": "The graph is a selected representation, not the thing itself. Keep scopes and alternative orientations. A carried checkpoint is not a newly reproduced result. Recompute only a cheap invariant/sentinel or a claim whose validity is needed; disclose what was carried and what was independently checked. Do not open unrelated or sealed work.",
+  "scopes": {
+    "S_plane": "signed integer points (a,b,c) with c=a+b, embedded Euclidean plane; basis e1=(1,0,1),e2=(0,1,1)",
+    "S_positive_real": "real a,b>0, c=a+b; continuous extension for coordinate/metric/log operations",
+    "S_primitive": "positive ordered integers a,b,c with c=a+b and gcd(a,b)=1; a,b orientation retained",
+    "S_prime_vectors": "factor exponents of positive integers; finitely supported vector indexed by all primes; v(1)=0",
+    "S_mod7": "finite residue cell (a,b) in F7^2, c=a+b mod 7; zero excluded for local seven-primitivity only; no global coprimality implied",
+    "S_pilot": "positive ordered integer points 2<=c<100, nonprimitive controls retained separately; q evaluated on reduced triple and primitive edge statistics require both endpoints globally primitive"
+  },
+  "nodes": [
+    {"id":"lattice","scope":"S_plane","definition":"c=a+b; e1=(1,0,1), e2=(0,1,1); inherited squared length 2Q"},
+    {"id":"primitive_mask","scope":"S_primitive","definition":"positive integer cone minus union of pL for primes p; no equivalent orientation deleted"},
+    {"id":"prime_vectors","scope":"S_prime_vectors","definition":"v_p(n) = exponent of prime p in n; multiplication adds vectors; support indicator u_p(n)=1 if v_p(n)>0 else 0"},
+    {"id":"P","scope":"S_plane","definition":"P=a*b*(a+b)"},
+    {"id":"Q","scope":"S_plane","definition":"Q=a*a+a*b+b*b"},
+    {"id":"H","scope":"S_plane","definition":"H=(a-b)*(2*a+b)*(a+2*b)"},
+    {"id":"z","scope":"S_positive_real","definition":"z=a+b*xi, xi=(1+i*sqrt(3))/2"},
+    {"id":"cube","scope":"S_positive_real","definition":"z^3=H/2+i*(3*sqrt(3)/2)*P"},
+    {"id":"identity","scope":"S_plane","definition":"H^2+27*P^2=4*Q^3"},
+    {"id":"R","scope":"S_primitive","definition":"R=rad(P)=product of distinct primes dividing P"},
+    {"id":"K","scope":"S_primitive","definition":"K=P/R"},
+    {"id":"quality","scope":"S_primitive","definition":"q=log(c)/log(R); q>1 iff R<c iff K>a*b; compare thresholds with exact integer powers"},
+    {"id":"log_coords","scope":"S_positive_real","definition":"(log(a),log(b),log(c)); local metric entries 1/a^2+1/c^2, 1/b^2+1/c^2, 1/c^2; plotted projection (log(a/b),log(c))"},
+    {"id":"seven_cell","scope":"S_mod7","definition":"P,Q,H divisibility partitions the 48 nonzero residues into 18,12,18; origin in all three"},
+    {"id":"seven_norm_maps","scope":"S_mod7","definition":"M=[[2,-1],[1,3]], N=[[3,1],[-1,2]]; determinant 7, MN=NM=7I as integer maps; their reduced images are slopes 2 and 4, overlap only origin"},
+    {"id":"neighbor_graph","scope":"S_pilot","definition":"six displacements [(1,0,1),(0,1,1),(-1,1,0),(-1,0,-1),(0,-1,-1),(1,-1,0)]; keep missing neighbors and changed scope indicators"}
+  ],
+  "relations": [
+    {"from":["lattice"],"to":"primitive_mask","type":"restrict_domain","loss":"removes nonpositive and nonprimitive points; record controls and boundary"},
+    {"from":["lattice"],"to":"P","type":"polynomial_definition"},
+    {"from":["lattice"],"to":"Q","type":"metric_polynomial"},
+    {"from":["lattice"],"to":"H","type":"axis_polynomial"},
+    {"from":["lattice"],"to":"z","type":"coordinate_embedding","condition":"positive-real extension for angular interpretation"},
+    {"from":["z"],"to":"cube","type":"complex_cubing"},
+    {"from":["P","H"],"to":"cube","type":"exact_real_imaginary_components"},
+    {"from":["P","Q","H","cube"],"to":"identity","type":"exact_invariant","condition":"integer polynomial identity, even on signed plane and modulo a prime"},
+    {"from":["primitive_mask"],"to":"prime_vectors","type":"factorization","condition":"a,b,c pairwise coprime so their prime supports disjoint; not a Euclidean 3D metric"},
+    {"from":["P","prime_vectors"],"to":"R","type":"prime_support_projection","loss":"multiplicities and assignment of primes to a,b,c"},
+    {"from":["P","R"],"to":"K","type":"exact_integer_division"},
+    {"from":["R","K","lattice"],"to":"quality","type":"logarithmic_statistic","loss":"one scalar cannot reconstruct factors or orientation"},
+    {"from":["lattice"],"to":"log_coords","type":"coordinate_transform","condition":"positive reals; Euclidean metric not preserved; finite plotted projection is separate"},
+    {"from":["P","Q","H"],"to":"seven_cell","type":"reduce_mod_7","loss":"magnitude and exponents above residue information"},
+    {"from":["seven_norm_maps"],"to":"seven_cell","type":"two_distinct_norm_lines"},
+    {"from":["lattice","primitive_mask","prime_vectors","quality"],"to":"neighbor_graph","type":"bounded_enumeration","condition":"pilot c<100; no larger-scale inference"}
+  ],
+  "sentinels": [
+    {"input":{"a":2,"b":1,"c":3},"check":{"P":6,"Q":7,"H":20,"H_squared_plus_27P_squared":1372,"four_Q_cubed":1372,"R":6,"K":1,"quality_above_1":false,"mod7_class":"Q"},"purpose":"geometric seven without arithmetic seven"},
+    {"input":{"a":49,"b":576,"c":625},"check":{"R":210,"quality_above_1":true,"oriented_square_legs":[7,24],"line_membership_any_orientation":true,"line_membership_smaller_square_leg_only":false},"purpose":"a scalar/unordered representation is not a substitute for an oriented predicate"},
+    {"input":{"a":1,"b":8,"c":9},"neighbor":{"a":2,"b":7,"c":9},"check":{"gcd_source":1,"gcd_target":1,"prime_2_moves":"b -> a"},"purpose":"forced parity transfer along a primitive nearest-neighbor edge"}
+  ],
+  "checkpoint": [
+    {"id":"C1","status":"DERIVED","claim":"Ambient additive L is triangular with six nearest steps. Logs deform the metric. Pairwise prime supports are disjoint for primitive ABC.","source_commit":"6679f85e4cd60e62355f555b146dc9c228cc5ed2","source_path":"hex_additive_lattice.md"},
+    {"id":"C2","status":"OBSERVED","claim":"c<100: 4851 ordered positive points, 3003 primitive, 12 oriented q>1, 9434 directed primitive-neighbor edges; all 9434 transfer prime 2; zero in-bound HH edges. Two byte-identical runs, same-model checks only.","source_commit":"804089ec2953997d29d8181de9e7f1af47f3800c","source_path":"hex_map_pilot/README.md","raw":"hex_map_pilot/hex_scope_map.json.gz","raw_sha256":"9571d50498c0b0161cf31b26e0ad6a91b69568ffc05c20c00e60cedf80b64f0d"},
+    {"id":"C3","status":"DERIVED + OBSERVED finite residue check","claim":"Norm maps M,N are conjugate, scale sqrt(7), product 7I. Local 7 cell: 47 eligible edges per direction, exactly two 7 transfers per direction. All 294 directed edges retained.","source_commit":"de0afeb868a9a527e3c8eac667afa3bf08db3f14","source_path":"prime7_pilot/README.md","raw":"prime7_pilot/prime7_residues.json","raw_sha256":"ee0927efedb4429c15b660ddd27a1975fb931b1c66681c1e92a81fee076975d7"},
+    {"id":"C4","status":"DERIVED + OBSERVED finite residue check","claim":"Cube decomposition and invariant exact; mod 7 eight projective lines P=(0,6,infinity), Q=(2,4), H=(1,3,5), nonzero classes 18,12,18. Rotation cycles P and H, fixes each Q line projectively; reflection exchanges Q lines. 49 residues retained.","source_commit":"b66e3301a6925f0762fbe1f17a994706034493ba","source_path":"prime7_symmetry/README.md","raw":"prime7_symmetry/symmetry.json","raw_sha256":"65cb80d41a995e0d65e3894ded72b0af889731211f2ff148103d24d9e5d837c8"}
+  ],
+  "frontier": {
+    "status":"OPEN",
+    "question":"How do the ordinary P, geometric Q and intervening-axis H prime-exponent structures co-vary with ABC quality over globally primitive lattice points and across prime/scaling scope?",
+    "allowed_next_steps":["Compare other primes' projective directions against the prime-7 coverage","Measure exact P,Q,H prime support and exponents on a declared bounded globally primitive lattice; retain all misses","Compare quality with Q/H support and angle under matched scale controls"],
+    "not_established":["global q distribution or effect of geometric seven on q","other-prime partition or uniqueness of seven","ABC conjecture proof","empirical physical correspondence","transfer format efficacy"],
+    "do_not_assume":["local mod 7 nonzero equals globally primitive","log coordinates preserve Euclidean metric","Q or H factors enter ABC radical","hex neighbor relation remains regular after primitive mask","all positive q>1 points remain isolated at larger bounds","C1-C4 independently reviewed"]
+  },
+  "return_contract":"Identify model/family; state which checkpoint claims were carried vs recomputed; check a sentinel or report inability; give the next derived/observed result, scope, relation changes and falsifier, or a genuine blocker. Preserve original graph and add a delta; never overwrite unknowns or assign human interest."
+}

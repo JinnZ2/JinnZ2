@@ -1,0 +1,24 @@
+coupling pairs: 64; independent flips: 256; failures: 0
+eighth observer: all 8 choices give seven others, 2E/J multiplicities [(0,1),(1,4),(2,2)]
+two observer positions (ordered, equality allowed): (opposite phase parity, distinct signatures), counts: [((0, 3), 32), ((1, 4), 32)]
+all eight coupling observers, fibers: [[0, 4], [1, 5], [2, 6], [3, 7]]
+relative-coordinate composition: 512 triples; failures: 0
+ring cover: four positive steps switch hidden coordinate; eight return; all 8 starts
+color modulus 2 phase-only True bit-only False labels 2
+color modulus 3 phase-only False bit-only False labels 3
+color modulus 4 phase-only True bit-only False labels 4
+color modulus 5 phase-only False bit-only False labels 5
+color modulus 6 phase-only False bit-only False labels 6
+color modulus 7 phase-only False bit-only False labels 7
+color modulus 8 phase-only False bit-only False labels 8
+SAT formulas: 256 states/formula: 64 SAT: 95 failures: 0 multiplicities: [(4, 120), (8, 80), (12, 40), (16, 16)]
+ring edges: 8 degrees: [2] bipartite: True cycles: {3: 0, 4: 0, 5: 0, 6: 0, 8: 1} 2E/J: [(1, 8)]
+ring+flips edges: 12 degrees: [3] bipartite: False cycles: {3: 0, 4: 4, 5: 8, 6: 4, 8: 5} 2E/J: [(0, 4), (1, 8)]
+square x bit edges: 12 degrees: [3] bipartite: True cycles: {3: 0, 4: 6, 5: 0, 6: 16, 8: 6} 2E/J: [(0, 4), (1, 8)]
+all proposals edges: 28 degrees: [7] bipartite: False cycles: {3: 56, 4: 210, 5: 672, 6: 1680, 8: 2520} 2E/J: [(0, 4), (1, 16), (2, 8)]
+fixed aligned neighbors 1 pure ring/free: [('1', '0'), ('1', '0'), ('1', '0'), ('1', '0')] SAT-unit ring/free: [('0', '0'), ('1/2', '0'), ('1/2', '0'), ('0', '0')]
+fixed aligned neighbors 2 pure ring/free: [('2', '0'), ('2', '0'), ('2', '0'), ('2', '0')] SAT-unit ring/free: [('0', '0'), ('1', '0'), ('1', '0'), ('0', '0')]
+fixed aligned neighbors 3 pure ring/free: [('3', '0'), ('3', '0'), ('3', '0'), ('3', '0')] SAT-unit ring/free: [('1', '0'), ('3/2', '0'), ('3/2', '0'), ('1', '0')]
+fixed aligned neighbors 4 pure ring/free: [('4', '0'), ('4', '0'), ('4', '0'), ('4', '0')] SAT-unit ring/free: [('2', '0'), ('2', '0'), ('2', '0'), ('2', '0')]
+fixed aligned neighbors 5 pure ring/free: [('5', '0'), ('5', '0'), ('5', '0'), ('5', '0')] SAT-unit ring/free: [('3', '0'), ('3', '0'), ('3', '0'), ('3', '0')]
+fixed aligned neighbors 8 pure ring/free: [('8', '0'), ('8', '0'), ('8', '0'), ('8', '0')] SAT-unit ring/free: [('6', '0'), ('6', '0'), ('6', '0'), ('6', '0')]

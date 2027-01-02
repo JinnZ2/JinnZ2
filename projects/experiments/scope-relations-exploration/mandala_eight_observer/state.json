@@ -1,0 +1,136 @@
+{
+  "schema": "exploration-mandala-eight-v0.1",
+  "status": "bounded finite model; transfer untested",
+  "source": {
+    "repo": "JinnZ2/Mandala-Computing",
+    "commit": "107aebf4757780f0c15e330a0f85e59aefa8e662"
+  },
+  "scope": {
+    "states": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "coupling_strength": "J>0",
+    "units": "twice normalized pair energy C=2E/J",
+    "mechanism": "mathematical toy, no physical observer perturbation tested"
+  },
+  "coordinates": {
+    "phase": "s mod 4",
+    "hidden_bit": "floor(s/4)",
+    "reconstruct": "s=r+4h"
+  },
+  "relations": [
+    {
+      "id": "coupling",
+      "operation": "C(a,b)=[0,1,2,1][(a-b) mod 4]",
+      "visibility": "phase only; reflection-symmetric scalar"
+    },
+    {
+      "id": "sat",
+      "operation": "h(s) is truth bit; energy 2 per unsatisfied clause",
+      "visibility": "hidden bit only"
+    },
+    {
+      "id": "root_moves",
+      "operation": "choose any state 0..7",
+      "source": "root relax_step"
+    },
+    {
+      "id": "ring_moves",
+      "operation": "s -> (s±1) mod 8",
+      "source": "RootOctahedralGeometry width 1"
+    },
+    {
+      "id": "ring_plus_flips",
+      "operation": "ring moves or s xor 4",
+      "status": "experimental"
+    },
+    {
+      "id": "cube_moves",
+      "operation": "change r by ±1 mod 4 at fixed h, or toggle h at fixed r",
+      "status": "experimental"
+    },
+    {
+      "id": "relative",
+      "operation": "delta=(s-p) mod 8; s=(p+delta) mod 8",
+      "reference": "p selected from S, other seven read as targets"
+    },
+    {
+      "id": "compose",
+      "operation": "r=(r_a+r_b) mod 4; h=h_a XOR h_b XOR [r_a+r_b>=4]"
+    }
+  ],
+  "observer": {
+    "p": "variable in S; concrete current reference unspecified",
+    "instrument": "pair coupling for bounded sweep",
+    "physical_feedback": "UNKNOWN/not modeled",
+    "owner_pointer": "eighth viewing a 7; intended correspondence OPEN"
+  },
+  "known": {
+    "single_observer_other_seven_histogram": {
+      "0": 1,
+      "1": 4,
+      "2": 2
+    },
+    "all_coupling_observer_fibers": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ]
+    ],
+    "sat_formula_count": 256,
+    "sat_state_count": 16384,
+    "sat_decomposition_failures": 0,
+    "composition_trials": 512,
+    "composition_failures": 0,
+    "cycle_counts": {
+      "ring_plus_flips": {
+        "cycles4": 4,
+        "cycles5": 8
+      },
+      "cube": {
+        "cycles4": 6,
+        "cycles5": 0
+      }
+    }
+  },
+  "frontier": [
+    {
+      "id": "F1",
+      "status": "UNTESTED",
+      "task": "cold reader transfers coordinates, observer and graph rules without original narrative; derive a novel check"
+    },
+    {
+      "id": "F2",
+      "status": "UNTESTED",
+      "task": "matched proposal-budget dynamics across graphs, retaining misses"
+    },
+    {
+      "id": "F3",
+      "status": "UNKNOWN",
+      "task": "physical coupling and intended meaning of eighth-observer analogy"
+    }
+  ],
+  "checks": {
+    "probe_sha256": "beabc904e54bde7a6ef16b77eca0bb428def9c5b2002bfa38a4e2939be83f316",
+    "output_sha256": "44068ecebfe776c6bdec62d0d7be8da9fa3f08609ea8e752c97ce26700c35fda"
+  }
+}
