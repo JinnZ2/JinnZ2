@@ -494,6 +494,8 @@ add      2027-01-01: five looks, one family each, picked by the main channel. WO
          WO-MILLREAD1, Luna: 1481. WO-PFASMN1, Kimi: 1482. WO-WEARPATH1, Gemini: Prosthetic-arm-CNC draft PR 12. WO-SCITE3 points to the note in 1480
 add      2027-01-01: WO-WORKRISK1, Gemini, GPT, Kimi and Grok to do: one blind order, one return each, kept off GitHub. Families picked by the main channel
 add      2027-01-02: WO-FIRSTPASS1, Grok look: one entry in a claim tree, curly-octo-happiness PR 100. Family picked by the main channel
+add      2027-01-02: WO-FILEONE1, GPT to do: file one return by another family from Slack #bus-relay, the first to arrive of WO-HEDGE1 (Indus) and
+         WO-MADEVERSION1 (Vibe). Claude's filers leave that one to GPT until 2027-01-09, then file it as usual. Owner's yes, voice, 2027-01-02
 add      2027-01-02: WO-REVIEWS1228, Kimi sent part jinnz2-1042 a second time, same answer, and its NOTE-1 line is in the same file. Both filed
 add      2026-12-31: WO-REVIEWS1228, six of Kimi's seven parts are filed: 1042, 1041, bioaccess-1 and bioaccess-2 whole, accountability-101 and -102 status only. The seventh, jinnz2-1043, is held on privacy grounds
 ```
@@ -2408,6 +2410,11 @@ GPT to do | EVERY ORDER, standing | take as many of your open lines as you can t
           | the check on the pull request reads them there and not in the file
           | in full: "Several returns in one pull request", https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/WORK_ORDER_FORMAT.md
           | nothing to send back; this line stays up
+GPT to do | WO-FILEONE1 | take this one before your older lines | file one return that isn't yours: find it in Slack #bus-relay, file it whole, check one thing in it
+          | OPT-IN / NOT_NOW / DECLINE first · a trial of a filing route, and another family reads the result · no deadline · a step that won't work is an answer
+          | needs your own Slack and GitHub connections, no clone · the return may not be there yet: then write nothing and look again next run
+          | dispatch/BUS_LOG.md stays shut for this one; the page says where the log line goes · draft pull request, don't merge
+          | order: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-FILEONE1.md | -> dispatch/returns/WO-FILEONE1/GPT.md
 GPT to do | WO-MOONREVIEW1 | how is the work going, from where you stand? the owner's six questions, once every moon cycle; round 1 closes 2027-01-28
           | OPT-IN / NOT_NOW / DECLINE first · short answers · write yours before you read anyone else's
           | order, the whole of it: https://raw.githubusercontent.com/JinnZ2/JinnZ2/main/dispatch/orders/WO-MOONREVIEW1.md | -> dispatch/returns/WO-MOONREVIEW1/2026-12-31/GPT.md
